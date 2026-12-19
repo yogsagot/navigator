@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="ro" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fotografii - Navigator</title>
+<meta name="description" content="Pluginul photos afișează în panouri ce spune EXIF-ul unei imagini, redenumește imaginile după momentul în care au fost fotografiate și transformă multe imagini deodată. Are nevoie de Pillow,...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/ro/plugin_photos/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin_photos/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin_photos/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin_photos/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin_photos/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin_photos/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin_photos/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin_photos/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin_photos/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin_photos/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin_photos/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin_photos/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin_photos/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin_photos/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugin_photos/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin_photos/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin_photos/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin_photos/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin_photos/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin_photos/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin_photos/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin_photos/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin_photos/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin_photos/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin_photos/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin_photos/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin_photos/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin_photos/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin_photos/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin_photos/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin_photos/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin_photos/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin_photos/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin_photos/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin_photos/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin_photos/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin_photos/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin_photos/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin_photos/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin_photos/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin_photos/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin_photos/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin_photos/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin_photos/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin_photos/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin_photos/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin_photos/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin_photos/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin_photos/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin_photos/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin_photos/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin_photos/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin_photos/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin_photos/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin_photos/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin_photos/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin_photos/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin_photos/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin_photos/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin_photos/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin_photos/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin_photos/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugin_photos/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin_photos/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Fotografii</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">C</span>uprins</a>
+    <a href="../../install/index.html"><span class="hot">I</span>nstalare</a>
+    <a href="../themes/index.html"><span class="hot">T</span>eme</a>
+    <a href="../../dev/guides/ro/index.html"><span class="hot">G</span>hiduri</a>
+    <a href="../../dev/reference/index.html"><span class="hot">R</span>eferință</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>imbă</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin_photos/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin_photos/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin_photos/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin_photos/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin_photos/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin_photos/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin_photos/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin_photos/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin_photos/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin_photos/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin_photos/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin_photos/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin_photos/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh_TW/plugin_photos/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin_photos/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin_photos/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin_photos/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin_photos/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin_photos/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin_photos/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin_photos/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin_photos/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin_photos/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin_photos/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin_photos/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin_photos/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin_photos/index.html" lang="sv">Svenska</a></li>
+<li><a href="index.html" lang="ro" aria-current="true">Română</a></li>
+<li><a href="../../hu/plugin_photos/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin_photos/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin_photos/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin_photos/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin_photos/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin_photos/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin_photos/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin_photos/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin_photos/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin_photos/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin_photos/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin_photos/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin_photos/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin_photos/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin_photos/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin_photos/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin_photos/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin_photos/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin_photos/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin_photos/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin_photos/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin_photos/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin_photos/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin_photos/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin_photos/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin_photos/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin_photos/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin_photos/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin_photos/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin_photos/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin_photos/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin_photos/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin_photos/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa_AF/plugin_photos/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin_photos/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Fontul monospațiat al sistemului</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Cuprins</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Cuprins">
+    <div class="frame">
+      <p class="caption">Cuprins</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Ajutor Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Fișiere și directoare</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Panouri</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Operații cu fișiere</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Arhive</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Comparare</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Arbori de directoare</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Alte locuri decât discul</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Lucrul ca root</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Conexiuni</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Marcaje</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Vizualizarea și modificarea fișierelor</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Vizualizatorul</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Editorul</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Macrouri</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Lucrul cu Navigator</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Linia de comandă și consola</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Pornirea Navigator</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Ferestre</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Casete de dialog</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Copiere și lipire</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Setări</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Taste și culori</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Meniul utilizatorului și asocierile de fișiere</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Pluginuri</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Instrumente</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Calculatorul</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Utilitare</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Jocul</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Ajutor despre ajutor</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Pluginuri</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_assistant/index.html">Asistent</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_binaries/index.html">Binare</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_fifteen/index.html">Cincisprezece</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_api/index.html">Client API</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_irc/index.html">Client IRC</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_containers/index.html">Containere și Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vcs/index.html">Control versiuni</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_backups/index.html">Copii de rezervă</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_encryption/index.html">Criptare</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_httpindex/index.html">Directoare HTTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_documents/index.html">Documente</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mail/index.html">E-mail</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_tags/index.html">Etichete</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Fotografii</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%C3%AEn-panouri">În panouri</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#redenumire-dup%C4%83-data-fotografierii">Redenumire după data fotografierii</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#transformarea-imaginilor">Transformarea imaginilor</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_git/index.html">Git</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snapshots/index.html">Instantanee</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_processes/index.html">Listă de procese</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mines/index.html">Mine</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_music/index.html">Muzică</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_dirsizes/index.html">Mărimile directoarelor</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_pdftools/index.html">Operații PDF</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_packages/index.html">Pachete</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_share/index.html">Partajare web</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_player/index.html">Player</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_preview/index.html">Previzualizare alăturată</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_projects/index.html">Proiecte</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_reversi/index.html">Reversi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vaults/index.html">Seifuri</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_lsp/index.html">Servere de limbaj</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_services/index.html">Servicii</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_smb/index.html">SMB (partajare Windows)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_klondike/index.html">Solitaire Klondike</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin_snake/index.html">Șarpe</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ro" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Fotografii</h1>
+<article>
+<p>Pluginul photos afișează în panouri ce spune EXIF-ul unei imagini, redenumește imaginile după momentul în care au fost
+fotografiate și transformă multe imagini deodată. Are nevoie de Pillow, biblioteca de imagini pentru Python
+(<code>pip install Pillow</code>); fără ea comenzile sunt gri și spun asta.</p>
+<h2 id="în-panouri">În panouri<a class="anchor" href="#%C3%AEn-panouri" aria-hidden="true">§</a></h2>
+<p>Caseta <em>Configurare coloane</em> (<kbd>Alt+K</kbd>) are pentru vizualizarea detaliată trei coloane, dezactivate la început:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Coloană</th>
+<th>Ce afișează</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Fotografiat</em></td>
+<td>Când a fost fotografiată imaginea, așa cum a înregistrat camera</td>
+</tr>
+<tr>
+<td><em>Cameră</em></td>
+<td>Producătorul și modelul camerei</td>
+</tr>
+<tr>
+<td><em>Pixeli</em></td>
+<td>Lățimea și înălțimea ei, așa cum se vede (o imagine pe care camera a înregistrat-o ca rotită este afișată rotită)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><kbd>Alt+B</kbd> (ordinea de sortare) are <em>după data fotografierii</em>: imaginile de la cea mai veche, apoi fișierele care nu spun
+când au fost fotografiate.</p>
+<p>Imaginile sunt citite doar cât timp este afișată una dintre aceste coloane sau panoul este sortat după data
+fotografierii, așa că pluginul nu costă nimic într-un director în care nu le folosiți. Se citesc imagini JPEG, TIFF,
+PNG, WebP și (cu pluginurile Pillow pentru ele) HEIC și AVIF.</p>
+<h2 id="redenumire-după-data-fotografierii">Redenumire după data fotografierii<a class="anchor" href="#redenumire-dup%C4%83-data-fotografierii" aria-hidden="true">§</a></h2>
+<p>Selectați imaginile și alegeți <code>Utilitare &gt; Pluginuri &gt; Fotografii (EXIF) &gt; Redenumire după data fotografierii...</code>
+sau aceeași intrare din meniul de clic dreapta al unei imagini (sub <em>Pluginuri</em>). Se deschide caseta Redenumire
+multiplă (<kbd>Alt+A</kbd>) cu data fotografierii fiecărei imagini drept ora ei și masca de nume <code>[Y]-[M]-[D]_[h][m][s]</code>, așa
+că <code>IMG_4021.jpg</code> devine <code>2026-07-14_183302.jpg</code>. Tot ce face caseta este acolo: schimbați masca
+(<code>[Y][M][D]_[C:3]</code>, <code>[N]_[Y]</code>...), vedeți fiecare nume nou înainte să fie redenumit ceva și anulați redenumirea cu
+<kbd>Ctrl+Z</kbd>. O imagine care nu spune când a fost fotografiată folosește ora fișierului ei.</p>
+<p>Masca cu care ați început aici nu este păstrată ca masca proprie a casetei: următorul <kbd>Alt+A</kbd> pornește de la cea pe
+care ați folosit-o ultima dată acolo.</p>
+<h2 id="transformarea-imaginilor">Transformarea imaginilor<a class="anchor" href="#transformarea-imaginilor" aria-hidden="true">§</a></h2>
+<p>Selectați imaginile și alegeți <code>Utilitare &gt; Pluginuri &gt; Fotografii (EXIF) &gt; Transformare imagini...</code>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Opțiune</th>
+<th>Ce face</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Rotire în poziția înregistrată de cameră</em></td>
+<td>Rotește fiecare imagine după cum a înregistrat camera că a fost ținută, ca să apară cu partea corectă în sus peste tot</td>
+</tr>
+<tr>
+<td><em>Micșorare</em></td>
+<td>Micșorează o imagine a cărei latură cea mai lungă depășește numărul de pixeli dat; una mai mică rămâne cum este</td>
+</tr>
+<tr>
+<td><em>Ștergere metadate</em></td>
+<td>Omite EXIF-ul (camera, setările, locul unde a fost fotografiată) și profilul de culoare. Faceți asta înainte de a partaja imagini</td>
+</tr>
+<tr>
+<td><em>Păstrare ore fișiere</em></td>
+<td>Fișierele noi păstrează orele de modificare ale originalelor</td>
+</tr>
+<tr>
+<td><em>Format fișier</em></td>
+<td>Salvează ca JPEG, PNG, WebP sau TIFF, ori fiecare în propriul format</td>
+</tr>
+<tr>
+<td><em>Calitate</em></td>
+<td>Pentru JPEG și WebP: 95 abia se deosebește de original, mai mic înseamnă fișier mai mic</td>
+</tr>
+<tr>
+<td><em>Scriere</em></td>
+<td>Peste originale sau ca fișiere noi cu sufixul adăugat la nume (<code>photo_edited.jpg</code>)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Salvarea din nou a unui JPEG pierde puțină calitate de fiecare dată, orice s-ar alege. Conversia în alt format scrie un
+fișier nou (<code>photo.png</code>) și lasă originalul. Fiecare imagine este scrisă întreagă sau deloc: una care eșuează este
+listată la sfârșit, iar celelalte sunt făcute.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Ajutor</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Instalare</a>
+<a href="../plugin_tags/index.html" data-key="F3" rel="previous"><span class="key">3</span>Anterioara</a>
+<a href="../plugin_ftp/index.html" data-key="F4" rel="next"><span class="key">4</span>Următoarea</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/photos/navigator_plugin_photos/docs/ro/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Cod sursă</a>
+</footer>
+</body>
+</html>

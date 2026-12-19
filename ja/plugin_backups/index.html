@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="ja" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>バックアップ - Navigator</title>
+<meta name="description" content="バックアッププラグインは、restic と BorgBackup のリポジトリをパネルで開きます。リポジトリのスナップショットはディレクトリとして一覧され、それぞれの中にはそのスナップショットが保存した内容があります。F3 はファイルを当時のままの姿で表示し、F5...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/ja/plugin_backups/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin_backups/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin_backups/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin_backups/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin_backups/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin_backups/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin_backups/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin_backups/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin_backups/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin_backups/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin_backups/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin_backups/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin_backups/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin_backups/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugin_backups/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin_backups/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin_backups/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin_backups/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin_backups/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin_backups/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin_backups/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin_backups/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin_backups/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin_backups/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin_backups/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin_backups/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin_backups/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin_backups/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin_backups/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin_backups/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin_backups/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin_backups/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin_backups/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin_backups/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin_backups/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin_backups/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin_backups/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin_backups/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin_backups/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin_backups/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin_backups/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin_backups/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin_backups/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin_backups/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin_backups/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin_backups/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin_backups/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin_backups/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin_backups/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin_backups/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin_backups/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin_backups/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin_backups/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin_backups/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin_backups/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin_backups/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin_backups/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin_backups/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin_backups/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin_backups/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin_backups/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin_backups/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugin_backups/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin_backups/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">バックアップ</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">目</span>次</a>
+    <a href="../../install/index.html"><span class="hot">イ</span>ンストール</a>
+    <a href="../themes/index.html"><span class="hot">テ</span>ーマ</a>
+    <a href="../../dev/guides/ja/index.html"><span class="hot">ガ</span>イド</a>
+    <a href="../../dev/reference/index.html"><span class="hot">リ</span>ファレンス</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">言</span>語</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin_backups/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin_backups/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin_backups/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin_backups/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin_backups/index.html" lang="ar">العربية</a></li>
+<li><a href="index.html" lang="ja" aria-current="true">日本語</a></li>
+<li><a href="../../zh/plugin_backups/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin_backups/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin_backups/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin_backups/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin_backups/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin_backups/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin_backups/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh_TW/plugin_backups/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin_backups/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin_backups/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin_backups/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin_backups/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin_backups/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin_backups/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin_backups/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin_backups/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin_backups/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin_backups/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin_backups/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin_backups/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin_backups/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin_backups/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin_backups/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin_backups/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin_backups/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin_backups/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin_backups/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin_backups/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin_backups/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin_backups/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin_backups/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin_backups/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin_backups/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin_backups/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin_backups/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin_backups/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin_backups/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin_backups/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin_backups/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin_backups/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin_backups/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin_backups/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin_backups/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin_backups/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin_backups/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin_backups/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin_backups/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin_backups/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin_backups/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin_backups/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin_backups/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin_backups/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin_backups/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin_backups/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin_backups/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa_AF/plugin_backups/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin_backups/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">フ</span>ォント</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> システムの等幅フォント</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ 目次</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="目次">
+    <div class="frame">
+      <p class="caption">目次</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigator ヘルプ</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> ファイルとディレクトリ</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">パネル</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">ファイル操作</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">アーカイブ</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">比較</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">ディレクトリツリー</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">ディスク以外の場所</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">root としての作業</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">接続</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">ブックマーク</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> ファイルを見る、変える</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">ビューア</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">エディタ</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">マクロ</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Navigator を使う</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">コマンドラインとコンソール</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Navigator の起動</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">ウィンドウ</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">ダイアログボックス</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">コピーと貼り付け</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">設定</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">キーと色</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">ユーザーメニューとファイルの関連付け</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">プラグイン</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> ツール</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">電卓</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">ツール</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">ゲーム</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">ヘルプの使い方</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> プラグイン</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_fifteen/index.html">15 パズル</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_api/index.html">API クライアント</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_git/index.html">Git</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_httpindex/index.html">HTTP ディレクトリ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_irc/index.html">IRC クライアント</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_pdftools/index.html">PDF ツール</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_smb/index.html">SMB (Windows 共有)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_share/index.html">Web 共有</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_assistant/index.html">アシスタント</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_klondike/index.html">クロンダイク ソリティア</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_containers/index.html">コンテナと Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_services/index.html">サービス</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snapshots/index.html">スナップショット</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snake/index.html">スネーク</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_tags/index.html">タグ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_dirsizes/index.html">ディレクトリサイズ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_binaries/index.html">バイナリ</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">バックアップ</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA%E3%82%92%E9%96%8B%E3%81%8F">リポジトリを開く</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%E8%A1%A8%E7%A4%BA%E3%81%95%E3%82%8C%E3%82%8B%E5%86%85%E5%AE%B9">表示される内容</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89">パスワード</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vcs/index.html">バージョン管理</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_packages/index.html">パッケージ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_player/index.html">プレーヤー</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_projects/index.html">プロジェクト</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_processes/index.html">プロセス一覧</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mines/index.html">マインスイーパー</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mail/index.html">メール</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_reversi/index.html">リバーシ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vaults/index.html">保管庫</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_photos/index.html">写真</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_preview/index.html">分割プレビュー</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_sudoku/index.html">数独</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_documents/index.html">文書</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_encryption/index.html">暗号化</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_lsp/index.html">言語サーバー</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin_music/index.html">音楽</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ja" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">バックアップ</h1>
+<article>
+<p>バックアッププラグインは、<a href="https://restic.net" rel="noopener" class="external">restic</a> と <a href="https://www.borgbackup.org" rel="noopener" class="external">BorgBackup</a> のリポジトリをパネルで開きます。リポジトリのスナップショットはディレクトリとして一覧され、それぞれの中にはそのスナップショットが保存した内容があります。<kbd>F3</kbd> はファイルを当時のままの姿で表示し、<kbd>F5</kbd> はファイルやディレクトリをもう一方のパネルへコピーして取り出します。スナップショット全体を復元しなくても、必要なものだけを復元できます。ここからリポジトリの中身を変更することはできません。</p>
+<p>プラグインは <code>restic</code> や <code>borg</code> を自分で実行するので、使う方がインストールされている必要があります。コマンドがないとそのメニュー項目は灰色になり、何をインストールすればよいかが表示されます。</p>
+<h2 id="リポジトリを開く">リポジトリを開く<a class="anchor" href="#%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA%E3%82%92%E9%96%8B%E3%81%8F" aria-hidden="true">§</a></h2>
+<ul>
+<li><code>ツール &gt; リンク &gt; restic リポジトリ...</code> または <code>borg リポジトリ...</code>、あるいは <kbd>Alt+F1</kbd>/<kbd>Alt+F2</kbd> のボックスの <em>リンク</em> 部分にある同じ項目。リポジトリは、ツールに渡すときと同じように入力します。<code>/srv/backup</code> のようなディレクトリ、または <code>sftp:ann@nas:/srv/restic</code>、<code>s3:s3.amazonaws.com/bucket</code>、<code>ssh://ann@nas/./borg</code> のようなリモートのリポジトリです。</li>
+<li>パネルでリポジトリのディレクトリにカーソルを置き、右クリックメニューの <em>プラグイン &gt; バックアップリポジトリとして開く</em>。</li>
+</ul>
+<p><kbd>Alt+H</kbd> (切断) は、ほかのリンクと同じようにそれを閉じます。</p>
+<h2 id="表示される内容">表示される内容<a class="anchor" href="#%E8%A1%A8%E7%A4%BA%E3%81%95%E3%82%8C%E3%82%8B%E5%86%85%E5%AE%B9" aria-hidden="true">§</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>場所</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ルート</td>
+<td>restic: 各スナップショット。作成日時と短い id で名前が付きます (<code>2026-12-08_101500_ab12cd34</code>)。borg: 各アーカイブ。それぞれ自身の名前で表示されます</td>
+</tr>
+<tr>
+<td>スナップショットの中</td>
+<td>そのスナップショットが保存したファイルとディレクトリ。サイズ、日時、パーミッション付きで、リンクは指していた先を示します</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>restic はディレクトリを一つずつ一覧するので、巨大なスナップショットでもすぐに開きます。borg はアーカイブを丸ごとしか一覧できないため、borg のアーカイブに初めて入るときにそのファイル名をすべて読み込みます (一度だけ: 一覧は保持されます)。大きなアーカイブでは時間がかかることがあります。</p>
+<p><kbd>F3</kbd> はまずファイル全体を取得します。どちらのツールもファイルの一部だけを読むことができないためです。</p>
+<h2 id="パスワード">パスワード<a class="anchor" href="#%E3%83%91%E3%82%B9%E3%83%AF%E3%83%BC%E3%83%89" aria-hidden="true">§</a></h2>
+<p>リポジトリが暗号化されている場合、Navigator はそのパスワードを尋ね (borg ではパスフレーズと呼びます)、<em>キーリングに保存</em> でデスクトップのキーリングに保存できます。パスワードは環境変数 (<code>RESTIC_PASSWORD</code>、<code>BORG_PASSPHRASE</code>) を通じてツールに渡され、ほかのプログラムから見えるコマンドラインに載ることはありません。</p>
+<p>環境がすでにツールにパスワードを渡している場合 (<code>RESTIC_PASSWORD_FILE</code>、<code>RESTIC_PASSWORD_COMMAND</code>、<code>BORG_PASSCOMMAND</code> など)、何も尋ねられません。</p>
+<p>プラグインは restic のリポジトリをロックせずに読む (<code>--no-lock</code>) ので、バックアップの実行中でも閲覧できます。borg では 1.x のコマンドラインを使います。</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>ヘルプ</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>インストール</a>
+<a href="../plugin_binaries/index.html" data-key="F3" rel="previous"><span class="key">3</span>前へ</a>
+<a href="../plugin_vcs/index.html" data-key="F4" rel="next"><span class="key">4</span>次へ</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/backups/navigator_plugin_backups/docs/ja/README.md" data-key="F8" rel="noopener"><span class="key">8</span>ソースコード</a>
+</footer>
+</body>
+</html>

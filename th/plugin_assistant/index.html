@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="th" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ผู้ช่วย - Navigator</title>
+<meta name="description" content="ปลั๊กอิน assistant ขอให้ Claude ซึ่งเป็นโมเดล AI ของ Anthropic อธิบายไฟล์ เขียนคำสั่งเชลล์ตามสิ่งที่คุณบรรยาย และเขียนข้อความคอมมิต...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/th/plugin_assistant/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin_assistant/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin_assistant/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin_assistant/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin_assistant/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin_assistant/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin_assistant/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin_assistant/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin_assistant/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin_assistant/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin_assistant/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin_assistant/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin_assistant/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin_assistant/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugin_assistant/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin_assistant/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin_assistant/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin_assistant/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin_assistant/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin_assistant/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin_assistant/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin_assistant/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin_assistant/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin_assistant/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin_assistant/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin_assistant/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin_assistant/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin_assistant/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin_assistant/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin_assistant/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin_assistant/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin_assistant/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin_assistant/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin_assistant/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin_assistant/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin_assistant/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin_assistant/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin_assistant/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin_assistant/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin_assistant/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin_assistant/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin_assistant/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin_assistant/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin_assistant/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin_assistant/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin_assistant/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin_assistant/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin_assistant/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin_assistant/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin_assistant/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin_assistant/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin_assistant/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin_assistant/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin_assistant/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin_assistant/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin_assistant/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin_assistant/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin_assistant/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin_assistant/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin_assistant/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin_assistant/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin_assistant/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugin_assistant/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin_assistant/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">ผู้ช่วย</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">ส</span>ารบัญ</a>
+    <a href="../../install/index.html"><span class="hot">ก</span>ารติดตั้ง</a>
+    <a href="../themes/index.html"><span class="hot">ธ</span>ีม</a>
+    <a href="../../dev/guides/th/index.html"><span class="hot">ค</span>ู่มือ</a>
+    <a href="../../dev/reference/index.html"><span class="hot">อ</span>้างอิง</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">ภ</span>าษา</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin_assistant/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin_assistant/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin_assistant/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin_assistant/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin_assistant/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin_assistant/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin_assistant/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin_assistant/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin_assistant/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin_assistant/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin_assistant/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin_assistant/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin_assistant/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh_TW/plugin_assistant/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin_assistant/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin_assistant/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin_assistant/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin_assistant/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin_assistant/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin_assistant/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="index.html" lang="th" aria-current="true">ไทย</a></li>
+<li><a href="../../hi/plugin_assistant/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin_assistant/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin_assistant/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin_assistant/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin_assistant/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin_assistant/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin_assistant/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin_assistant/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin_assistant/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin_assistant/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin_assistant/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin_assistant/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin_assistant/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin_assistant/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin_assistant/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin_assistant/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin_assistant/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin_assistant/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin_assistant/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin_assistant/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin_assistant/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin_assistant/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin_assistant/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin_assistant/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin_assistant/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin_assistant/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin_assistant/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin_assistant/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin_assistant/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin_assistant/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin_assistant/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin_assistant/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin_assistant/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin_assistant/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin_assistant/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin_assistant/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin_assistant/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin_assistant/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin_assistant/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin_assistant/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa_AF/plugin_assistant/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin_assistant/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">แ</span>บบอักษร</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> แบบอักษรความกว้างคงที่ของระบบ</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ สารบัญ</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="สารบัญ">
+    <div class="frame">
+      <p class="caption">สารบัญ</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">วิธีใช้ Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> ไฟล์และไดเรกทอรี</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">พาเนล</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">การจัดการไฟล์</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">ไฟล์บีบอัด</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">การเปรียบเทียบ</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">ต้นไม้ไดเรกทอรี</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">ที่อื่นนอกจากดิสก์</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">การทำงานในฐานะ root</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">การเชื่อมต่อ</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">ที่คั่นหน้า</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> การดูไฟล์และการแก้ไขไฟล์</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">ตัวดู</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">ตัวแก้ไข</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">มาโคร</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> การทำงานกับ Navigator</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">บรรทัดคำสั่งและคอนโซล</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">การเริ่ม Navigator</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">หน้าต่าง</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">กล่องโต้ตอบ</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">คัดลอกและวาง</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">การตั้งค่า</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">ปุ่มและสี</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">เมนูผู้ใช้และการเชื่อมโยงไฟล์</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">ปลั๊กอิน</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> เครื่องมือ</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">เครื่องคิดเลข</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">ยูทิลิตี</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">เกม</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">วิธีใช้ของวิธีใช้</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> ปลั๊กอิน</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_git/index.html">Git</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_smb/index.html">SMB (แชร์ Windows)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vcs/index.html">การควบคุมเวอร์ชัน</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_encryption/index.html">การเข้ารหัสลับ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_dirsizes/index.html">ขนาดไดเรกทอรี</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_backups/index.html">ข้อมูลสำรอง</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_containers/index.html">คอนเทนเนอร์และ Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snake/index.html">งู</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_sudoku/index.html">ซูโดกุ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_preview/index.html">ดูตัวอย่างข้างกัน</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_services/index.html">บริการ</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">ผู้ช่วย</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%E0%B8%84%E0%B8%B3%E0%B8%AA%E0%B8%B1%E0%B9%88%E0%B8%87">คำสั่ง</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%E0%B8%AA%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%96%E0%B8%B9%E0%B8%81%E0%B8%AA%E0%B9%88%E0%B8%87">สิ่งที่ถูกส่ง</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%84%E0%B9%88%E0%B8%B2">การตั้งค่า</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_processes/index.html">รายการโปรเซส</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_reversi/index.html">รีเวอร์ซี</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_photos/index.html">รูปถ่าย</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snapshots/index.html">สแนปช็อต</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vaults/index.html">ห้องนิรภัย</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mail/index.html">อีเมล</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_fifteen/index.html">เกมสิบห้า</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mines/index.html">เก็บกู้ระเบิด</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_pdftools/index.html">เครื่องมือ PDF</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_player/index.html">เครื่องเล่น</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_lsp/index.html">เซิร์ฟเวอร์ภาษา</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_music/index.html">เพลง</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_documents/index.html">เอกสาร</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_share/index.html">แชร์ทางเว็บ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_tags/index.html">แท็ก</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_packages/index.html">แพ็กเกจ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_klondike/index.html">โซลิแทร์คลอนไดก์</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_projects/index.html">โปรเจกต์</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_api/index.html">ไคลเอนต์ API</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_irc/index.html">ไคลเอนต์ IRC</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_httpindex/index.html">ไดเรกทอรี HTTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin_binaries/index.html">ไบนารี</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="th" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">ผู้ช่วย</h1>
+<article>
+<p>ปลั๊กอิน assistant ขอให้ Claude ซึ่งเป็นโมเดล AI ของ Anthropic อธิบายไฟล์ เขียนคำสั่งเชลล์ตามสิ่งที่คุณบรรยาย และเขียนข้อความคอมมิต ปลั๊กอินจะส่งข้อมูลออกไปก็ต่อเมื่อคุณเลือกคำสั่งใดคำสั่งหนึ่งของมันเท่านั้น และจะบอกว่าส่งอะไรก่อนคำขอแรกของเซสชัน</p>
+<p>คุณต้องมีคีย์ API ของ Anthropic จาก Claude Console (<code>console.anthropic.com</code>) ตั้งค่าได้ใน <code>ตัวเลือก &gt; การตั้งค่า &gt; ผู้ช่วย</code> ด้วย <em>คีย์ API...</em> หรือในตัวแปรสภาพแวดล้อม <code>ANTHROPIC_API_KEY</code> หากเครื่องมือบรรทัดคำสั่งของ Anthropic ล็อกอินอยู่ (<code>ant auth login</code>) ก็จะใช้เครื่องมือนั้นเมื่อไม่ได้ตั้งคีย์ไว้ ค่าใช้จ่ายของคำขอจะเรียกเก็บจากบัญชีของคีย์</p>
+<h2 id="คำสั่ง">คำสั่ง<a class="anchor" href="#%E0%B8%84%E0%B8%B3%E0%B8%AA%E0%B8%B1%E0%B9%88%E0%B8%87" aria-hidden="true">§</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>คำสั่ง</th>
+<th>ที่ไหน</th>
+<th>ทำอะไร</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>อธิบายไฟล์นี้</em></td>
+<td><code>ยูทิลิตี &gt; ปลั๊กอิน &gt; ผู้ช่วย</code>, เมนูคลิกขวาของไฟล์ (ใต้ <em>ปลั๊กอิน</em>)</td>
+<td>ส่งไฟล์ใต้เคอร์เซอร์และเปิดคำอธิบายของ Claude ในตัวดู: ไฟล์นี้คืออะไร ประกอบขึ้นอย่างไร มีอะไรที่โดดเด่น</td>
+</tr>
+<tr>
+<td><em>สรุปไฟล์นี้</em></td>
+<td>เช่นเดียวกัน</td>
+<td>ใจความของไฟล์ในไม่กี่ประโยคและประเด็นหลักของไฟล์</td>
+</tr>
+<tr>
+<td><em>คำสั่งจากคำบรรยาย...</em></td>
+<td><code>ยูทิลิตี &gt; ปลั๊กอิน &gt; ผู้ช่วย</code></td>
+<td>ถามว่าคำสั่งควรทำอะไร แล้ววางคำสั่งที่ Claude เขียนลงบนบรรทัดคำสั่ง พร้อมหมายเหตุที่บอกว่าคำสั่งนั้นทำอะไร <strong>คำสั่งจะไม่ถูกเรียกใช้</strong>: อ่านดูก่อน แก้ไขหากจำเป็น แล้วกด <kbd>Enter</kbd> เอง</td>
+</tr>
+<tr>
+<td><em>เสนอข้อความ (ผู้ช่วย)...</em></td>
+<td>หน้าต่างคอมมิตของปลั๊กอิน git เมนู <code>Git</code></td>
+<td>ส่งสิ่งที่ stage ไว้ (<code>git diff --cached</code>) และวางข้อความที่ Claude เขียนลงในบรรทัดข้อความ แก้ไขข้อความก่อนคอมมิต</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>คำตอบของ <em>อธิบาย</em> และ <em>สรุป</em> เป็นหน้า Markdown ที่เก็บไว้ในไดเรกทอรีแคชของ Navigator คุณจึงเปิดอีกครั้งได้จาก <code>ประวัติการดูไฟล์</code></p>
+<h2 id="สิ่งที่ถูกส่ง">สิ่งที่ถูกส่ง<a class="anchor" href="#%E0%B8%AA%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%96%E0%B8%B9%E0%B8%81%E0%B8%AA%E0%B9%88%E0%B8%87" aria-hidden="true">§</a></h2>
+<ul>
+<li><em>อธิบาย</em> และ <em>สรุป</em>: ชื่อไฟล์และข้อความในไฟล์ ไฟล์ที่ใหญ่กว่าขีดจำกัดในการตั้งค่า (เริ่มต้น 256 KiB) จะถูกถามก่อน: คุณส่งส่วนแรกของไฟล์หรือไม่ส่งเลยก็ได้ ไฟล์ไบนารีจะไม่ถูกส่ง</li>
+<li><em>คำสั่งจากคำบรรยาย</em>: สิ่งที่คุณพิมพ์ พาธของไดเรกทอรีในพาเนลที่ใช้งาน ชื่อเชลล์และชื่อระบบปฏิบัติการของคุณ ไม่มีชื่อไฟล์และไม่มีเนื้อหาไฟล์</li>
+<li><em>เสนอข้อความ</em>: การเปลี่ยนแปลงที่ stage ไว้ ไม่เกินขีดจำกัดเดียวกัน</li>
+</ul>
+<p>คำขอแรกของแต่ละเซสชันของ Navigator จะถามก่อนส่ง โดยระบุสิ่งที่จะส่งและโมเดล ไม่มีสิ่งใดถูกส่งเมื่อ Navigator เริ่มทำงาน เมื่อแสดงรายการไดเรกทอรี หรือเมื่อคุณดูไฟล์</p>
+<p>เมื่อโมเดลปฏิเสธที่จะตอบ คุณจะได้รับแจ้ง สำหรับ Opus และ Sonnet คำขอจะมีการสำรองฝั่งเซิร์ฟเวอร์ของ Anthropic ติดไปด้วย: หากโมเดลหนึ่งปฏิเสธด้วยเหตุผลด้านความปลอดภัย อีกโมเดลหนึ่งที่ Anthropic เลือกจะตอบแทนภายในคำขอเดียวกัน</p>
+<h2 id="การตั้งค่า">การตั้งค่า<a class="anchor" href="#%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87%E0%B8%84%E0%B9%88%E0%B8%B2" aria-hidden="true">§</a></h2>
+<p><code>ตัวเลือก &gt; การตั้งค่า &gt; ผู้ช่วย</code>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>การตั้งค่า</th>
+<th>ทำอะไร</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>โมเดล</em></td>
+<td>Claude Opus 5.5 (ความสามารถสูงสุด เป็นค่าเริ่มต้น), Sonnet 5.5 (เร็วกว่า ราคาครึ่งหนึ่ง) หรือ Haiku 5.5 (เร็วที่สุดและถูกที่สุด)</td>
+</tr>
+<tr>
+<td><em>ความพยายาม</em></td>
+<td>โมเดลคิดมากเพียงใดก่อนตอบ ค่าเริ่มต้นคือ <em>กลาง</em> ส่วน <em>สูง</em> ช้ากว่าและแพงกว่า และ <em>ต่ำ</em> เร็วกว่า</td>
+</tr>
+<tr>
+<td><em>ส่วนของไฟล์ที่ส่งได้มากสุด</em></td>
+<td>ขีดจำกัดเป็น KiB ที่ไฟล์ซึ่งใหญ่กว่านี้จะถูกถามก่อน</td>
+</tr>
+<tr>
+<td><em>ถามก่อนคำขอแรกของเซสชัน</em></td>
+<td>เมื่อปิดไว้ จะไม่ถามอะไรเลย เว้นแต่ไฟล์ใหญ่เกินไป</td>
+</tr>
+<tr>
+<td><em>คีย์ API...</em></td>
+<td>ตั้งค่าคีย์ ซึ่งเก็บไว้ใน keyring ของเดสก์ท็อปเมื่อเลือก <em>บันทึกใน keyring</em> ไว้ มิฉะนั้นเก็บใน <code>navigator.ini</code> เป็นข้อความธรรมดา คีย์ว่างจะลบคีย์ออก บรรทัดข้างๆ บอกว่าคีย์ที่ใช้อยู่มาจากที่ใด</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>วิธีใช้</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>การติดตั้ง</a>
+<a href="../plugin_services/index.html" data-key="F3" rel="previous"><span class="key">3</span>ก่อนหน้า</a>
+<a href="../plugin_processes/index.html" data-key="F4" rel="next"><span class="key">4</span>ถัดไป</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/assistant/navigator_plugin_assistant/docs/th/README.md" data-key="F8" rel="noopener"><span class="key">8</span>ซอร์สโค้ด</a>
+</footer>
+</body>
+</html>

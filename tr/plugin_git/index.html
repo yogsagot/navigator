@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="tr" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Git - Navigator</title>
+<meta name="description" content="git eklentisi git&#x27;i Navigator&#x27;a getirir: panellerde her dosyanın durumu ve dal, ayrıca PyCharm&#x27;ın git araçları -- dallarıyla birlikte bir deponun geçmişi, değişiklikleri hazırlayıp commit etmek...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/tr/plugin_git/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin_git/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin_git/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin_git/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin_git/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin_git/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin_git/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin_git/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin_git/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin_git/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin_git/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin_git/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin_git/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin_git/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugin_git/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin_git/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin_git/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin_git/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin_git/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin_git/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin_git/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin_git/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin_git/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin_git/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin_git/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin_git/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin_git/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin_git/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin_git/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin_git/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin_git/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin_git/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin_git/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin_git/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin_git/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin_git/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin_git/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin_git/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin_git/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin_git/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin_git/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin_git/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin_git/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin_git/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin_git/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin_git/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin_git/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin_git/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin_git/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin_git/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin_git/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin_git/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin_git/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin_git/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin_git/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin_git/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin_git/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin_git/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin_git/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin_git/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin_git/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin_git/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugin_git/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin_git/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Git</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">İ</span>çindekiler</a>
+    <a href="../../install/index.html"><span class="hot">K</span>urulum</a>
+    <a href="../themes/index.html"><span class="hot">T</span>emalar</a>
+    <a href="../../dev/guides/tr/index.html"><span class="hot">K</span>ılavuzlar</a>
+    <a href="../../dev/reference/index.html"><span class="hot">B</span>aşvuru</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">D</span>il</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin_git/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin_git/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin_git/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin_git/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin_git/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin_git/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin_git/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin_git/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin_git/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin_git/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin_git/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin_git/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin_git/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh_TW/plugin_git/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin_git/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin_git/index.html" lang="pl">Polski</a></li>
+<li><a href="index.html" lang="tr" aria-current="true">Türkçe</a></li>
+<li><a href="../../nl/plugin_git/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin_git/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin_git/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin_git/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin_git/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin_git/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin_git/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin_git/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin_git/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin_git/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin_git/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin_git/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin_git/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin_git/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin_git/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin_git/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin_git/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin_git/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin_git/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin_git/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin_git/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin_git/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin_git/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin_git/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin_git/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin_git/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin_git/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin_git/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin_git/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin_git/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin_git/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin_git/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin_git/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin_git/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin_git/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin_git/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin_git/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin_git/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin_git/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin_git/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin_git/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin_git/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin_git/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin_git/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa_AF/plugin_git/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin_git/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">Y</span>azı tipi</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Sistemin eş aralıklı yazı tipi</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ İçindekiler</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="İçindekiler">
+    <div class="frame">
+      <p class="caption">İçindekiler</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigator yardımı</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Dosyalar ve dizinler</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Paneller</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Dosya işlemleri</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Arşivler</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Karşılaştırma</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Dizin ağaçları</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Disk dışındaki yerler</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Root olarak çalışma</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Bağlantılar</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Yer imleri</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Dosyalara bakma ve onları değiştirme</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Görüntüleyici</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Düzenleyici</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Makrolar</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Navigator ile çalışma</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Komut satırı ve konsol</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Navigator&#x27;ı başlatma</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Pencereler</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">İletişim kutuları</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Kopyalama ve yapıştırma</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Ayarlar</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Tuşlar ve renkler</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Kullanıcı menüsü ve dosya ilişkilendirmeleri</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Eklentiler</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Araçlar</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Hesap makinesi</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Araçlar</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Oyun</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Yardım hakkında yardım</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Eklentiler</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snapshots/index.html">Anlık görüntüler</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_api/index.html">API istemcisi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_assistant/index.html">Asistan</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_documents/index.html">Belgeler</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_lsp/index.html">Dil sunucuları</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_dirsizes/index.html">Dizin boyutları</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_tags/index.html">Etiketler</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_photos/index.html">Fotoğraflar</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_ftp/index.html">FTP</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Git</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#g%C3%BCnl%C3%BCk">Günlük</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#commit-penceresi">Commit penceresi</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#dallar">Dallar</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#panellerde-durum">Panellerde durum</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#ayarlar">Ayarlar</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_services/index.html">Hizmetler</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_httpindex/index.html">HTTP dizinleri</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_irc/index.html">IRC istemcisi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_binaries/index.html">İkili dosyalar</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_containers/index.html">Kapsayıcılar ve Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vaults/index.html">Kasalar</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mines/index.html">Mayın Tarlası</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_music/index.html">Müzik</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_fifteen/index.html">On beş bulmacası</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_packages/index.html">Paketler</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_pdftools/index.html">PDF araçları</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mail/index.html">Posta</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_projects/index.html">Projeler</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_reversi/index.html">Reversi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_smb/index.html">SMB (Windows paylaşımı)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_processes/index.html">Süreç listesi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vcs/index.html">Sürüm denetimi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_share/index.html">Web paylaşımı</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_preview/index.html">Yan önizleme</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_backups/index.html">Yedekler</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snake/index.html">Yılan</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_player/index.html">Çalar</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin_encryption/index.html">Şifreleme</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="tr" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Git</h1>
+<article>
+<p>git eklentisi git'i Navigator'a getirir: panellerde her dosyanın durumu ve dal, ayrıca PyCharm'ın git araçları --
+dallarıyla birlikte bir deponun geçmişi, değişiklikleri hazırlayıp commit etmek için bir pencere ve dallar kutusu.
+Etkin panelin bulunduğu depo üzerinde çalışır ve <code>git</code> komutunu kendisi çalıştırır; bu yüzden kurulu bir git dışında
+hiçbir şeye ihtiyaç duymaz.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Komut</th>
+<th>Tuş</th>
+<th>Ne açar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Araçlar &gt; Eklentiler &gt; Git &gt; Günlük</code></td>
+<td><kbd>Ctrl+Shift+G</kbd></td>
+<td><a href="#g%C3%BCnl%C3%BCk">Günlük</a></td>
+</tr>
+<tr>
+<td><code>Araçlar &gt; Eklentiler &gt; Git &gt; Commit...</code></td>
+<td><kbd>Alt+Shift+G</kbd></td>
+<td><a href="#commit-penceresi">Commit penceresi</a></td>
+</tr>
+<tr>
+<td><code>Araçlar &gt; Eklentiler &gt; Git &gt; Dallar...</code></td>
+<td><kbd>Ctrl+Shift+B</kbd></td>
+<td><a href="#dallar">Dallar</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Başka bir eklentinin ya da kendi tuş atamalarınızın zaten kullandığı bir tuş boş bırakılır;
+<code>Seçenekler &gt; Yapılandırma &gt; Tuş atamaları</code> pencerelerin tuşlarını <em>Git günlüğü</em> ve <em>Git commit</em> başlıkları altında
+listeler. Bir deponun dışında komutlar gri görünür ve menü nedenini söyler. Paneldeki bir dosyanın sağ tık menüsünde
+(<em>Eklentiler</em> altında) <em>Git: bu dosyanın geçmişi</em> bulunur; yalnızca o dosyanın günlüğünü açar.</p>
+<h2 id="günlük">Günlük<a class="anchor" href="#g%C3%BCnl%C3%BCk" aria-hidden="true">§</a></h2>
+<p>Dallar soldadır: <em>Tüm dallar</em>, çalışılan dal (<em>HEAD</em>), yerel dallar, uzak depoya göre gruplanmış uzak dallar ve
+etiketler. Birinin üzerinde <kbd>Enter</kbd> onun geçmişini gösterir.</p>
+<p>Commit'ler sağdadır, en yenisi en üstte; her birinin yanında commit grafiği, onu gösteren dallar ve etiketler, konusu,
+yazarı, tarihi ve kısa hash'i bulunur. Yazılanlar bunların üzerindeki <em>Filtre</em> satırına gider; bu satır, konusu,
+yazarı ya da hash'i yazılan her sözcüğü içeren commit'leri bırakır. Günlük, <code>Seçenekler &gt; Ayarlar &gt; Git</code> ne kadar
+diyorsa o kadar commit okur (başlangıçta 1000).</p>
+<p>Commit'lerin altında imlecin üzerindeki commit (hash'i, yazarı, tarihi ve iletisinin tamamı) ve değiştirdiği
+dosyalar bulunur. Bir dosyanın üzerinde <kbd>Enter</kbd> ya da <kbd>F3</kbd>, dosyayı commit'ten önceki sürümünün yanında gösterir.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Tuş</th>
+<th>Ne yapar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Tab</kbd>, <kbd>Shift+Tab</kbd></td>
+<td>Dallar, commit'ler ve dosyalar arasında geçiş</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd></td>
+<td>Bir dalda geçmişini gösterir; bir commit'te dosyalarına gider; bir dosyada değişikliklerini gösterir</td>
+</tr>
+<tr>
+<td><kbd>F3</kbd></td>
+<td>İmlecin üzerindeki dosya, commit'ten önceki sürümünün yanında</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+A</kbd></td>
+<td>Tüm dalların geçmişi</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+R</kbd></td>
+<td>Depoyu yeniden okur</td>
+</tr>
+<tr>
+<td><kbd>Esc</kbd></td>
+<td>Pencereyi kapatır</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="commit-penceresi">Commit penceresi<a class="anchor" href="#commit-penceresi" aria-hidden="true">§</a></h2>
+<p>Çalışma ağacındaki değişiklikler <em>Çakışmalar</em>, <em>Hazırlanan</em>, <em>Değişiklikler</em> ve <em>İzlenmeyen</em> başlıkları altındadır;
+her dosyanın yanında panellerin ona verdiği harf bulunur: <code>M</code> değiştirilmiş, <code>A</code> eklenmiş, <code>D</code> silinmiş, <code>R</code> yeniden
+adlandırılmış, <code>?</code> izlenmeyen, <code>U</code> çakışmada. Hem hazırlanan kısımda hem de sonrasında değiştirilmiş bir dosya iki
+kez listelenir.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Tuş</th>
+<th>Ne yapar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Space</kbd>, <kbd>Ins</kbd></td>
+<td>İmlecin üzerindeki dosyayı hazırlar ya da hazırlanmışsa hazırlığını geri alır; bir grubun başlığında tüm grubu. Çakışmadaki bir dosyayı hazırlamak onu çözülmüş olarak işaretler</td>
+</tr>
+<tr>
+<td><kbd>Gray +</kbd>, <kbd>Gray -</kbd></td>
+<td>Her değişikliği hazırlar, tüm hazırlığı geri alır</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd>, <kbd>F3</kbd></td>
+<td>Dosya, öbür sürümünün yanında: hazırlanmış bir dosya HEAD'dekinin, diğerleri hazırlanmış olanın yanında</td>
+</tr>
+<tr>
+<td><kbd>F4</kbd></td>
+<td>Dosyayı düzenler</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Enter</kbd></td>
+<td>Commit</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+R</kbd></td>
+<td>Çalışma ağacını yeniden okur</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>İletiyi <em>İleti</em> satırına yazın ya da tamamını <em>İleti...</em> düğmesiyle Navigator'ın düzenleyicisinde yazın: orada
+kaydedin, pencere onu geri alır. Yeni bir commit oluşturmak yerine son commit'i değiştirmek için <em>Düzelt</em> kutusunu
+işaretleyin; boş bir ileti bu durumda son commit'in iletisiyle doldurulur. Bir şey hazırlanana ve bir ileti olana
+kadar <em>Commit</em> gri kalır. <em>Geri al...</em> düğmesi, sorduktan sonra imlecin üzerindeki dosyadaki (ya da başlığındayken
+tüm gruptaki) değişiklikleri geri alır; git'in izlemediği dosyalara dokunulmaz.</p>
+<p>Navigator bir dosyayı kaydettiğinde ya da kopyalamayı, taşımayı veya silmeyi bitirdiğinde pencere çalışma ağacını
+yeniden okur.</p>
+<p>Başka eklentiler, pencerenin <em>Git</em> menüsüne iletiyi yazmanın yollarını ekleyebilir: assistant eklentisinin <em>İleti öner (Asistan)...</em> öğesi, hazırlanmış olandan bir ileti yazar.</p>
+<h2 id="dallar">Dallar<a class="anchor" href="#dallar" aria-hidden="true">§</a></h2>
+<p>Dalların kutusu: başlığı çalışılan daldır, ardından <em>Yeni dal...</em>, <em>Etiket ya da sürüme geç...</em>, yerel dallar ve
+uzak dallar gelir. Bir dalı seçmek, onunla yapılabilecekleri açar:</p>
+<ul>
+<li><em>Çalışma dalı yap</em> o dala geçer. Uzak bir dal, onu izleyen yeni bir yerel dal olarak alınır.</li>
+<li><em>Şundan yeni dal...</em> oradan başlayan bir dal oluşturur ve ona geçer.</li>
+<li><em>Geçerli dala birleştir</em> onu çalışılan dala birleştirir. Birleştirme çakışmalarda durursa bir kutu bunu bildirir:
+çakışmaları çözün, dosyaları Commit penceresinde hazırlayın ve commit edin.</li>
+<li><em>Yeniden adlandır...</em> yerel bir dalı yeniden adlandırır.</li>
+<li><em>Sil</em> sorduktan sonra yerel bir dalı siler. Commit'leri başka hiçbir dalda bulunmayan bir dal ancak ikinci bir
+sorudan sonra silinir.</li>
+</ul>
+<p>git reddettiğinde (örneğin çalışma ağacında dal değiştirmenin üzerine yazacağı değişiklikler olduğunda) git'in kendi
+iletisi gösterilir. Her değişiklikten sonra paneller ve eklentinin açık pencereleri depoyu yeniden okur.</p>
+<h2 id="panellerde-durum">Panellerde durum<a class="anchor" href="#panellerde-durum" aria-hidden="true">§</a></h2>
+<p>Bir git çalışma ağacında panelin listelediği her dosya ve dizin, <code>Seçenekler &gt; Renkler</code> içindeki <em>VCS</em> öğelerinin
+renklerinde bir harfle biter:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Harf</th>
+<th>Anlamı</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>M</code></td>
+<td>Değiştirilmiş</td>
+</tr>
+<tr>
+<td><code>A</code></td>
+<td>Eklenmiş (hazırlanmış)</td>
+</tr>
+<tr>
+<td><code>D</code></td>
+<td>Silinmiş</td>
+</tr>
+<tr>
+<td><code>R</code></td>
+<td>Yeniden adlandırılmış ya da kopyalanmış</td>
+</tr>
+<tr>
+<td><code>?</code></td>
+<td>İzlenmeyen</td>
+</tr>
+<tr>
+<td><code>!</code></td>
+<td>Yok sayılan</td>
+</tr>
+<tr>
+<td><code>U</code></td>
+<td>Birleştirilmemiş: çözülmesi gereken bir çakışma</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Bir dizin, altında değişenlerin en güçlü harfini alır (<code>U</code>, sonra <code>M</code>, <code>D</code>, <code>R</code>, <code>A</code>, <code>?</code>); yok sayılan bir dosya
+dizini hakkında bir şey söylemez. Panelin başlığı dalı ve dalın upstream'inden ne kadar ileride ve geride olduğunu
+gösterir (<code>main ↑2↓1</code>; ayrık bir HEAD commit'ini gösterir); başlığın ipucu aynı şeyi sözcüklerle söyler. Yol
+okunamayacak kadar kısalmadan önce dal yer açar.</p>
+<p>Git her listelemeden sonra, eklentinin kendi iş parçacığında okunur; bu yüzden yavaş bir <code>git status</code> paneli asla
+bekletmez. <em>Panelleri otomatik yenile</em> açıkken (<code>Seçenekler &gt; Dosya yöneticisi &gt; Ayarlar</code>), Navigator dışında yapılan
+bir <code>git add</code> ya da <code>git commit</code> hemen görülür. Yalnızca yerel disk okunur; hiçbir zaman bir arşiv ya da bir <em>Bul:</em>
+listesi okunmaz.</p>
+<h2 id="ayarlar">Ayarlar<a class="anchor" href="#ayarlar" aria-hidden="true">§</a></h2>
+<p><code>Seçenekler &gt; Ayarlar &gt; Git</code>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Ayar</th>
+<th>Ne yapar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Bir seferde okunan commit sayısı</em></td>
+<td>Günlüğün kaç commit okuduğu</td>
+</tr>
+<tr>
+<td><em>Commit grafiğini çiz</em></td>
+<td>Konuların yanındaki grafik</td>
+</tr>
+<tr>
+<td><em>Günlüğü tüm dallarda aç</em></td>
+<td>Günlük tüm dalların geçmişiyle açılır, aksi halde çalışılan dalla</td>
+</tr>
+<tr>
+<td><em>Git durumu</em></td>
+<td>Panellerde her dosyanın harfi ve dal (<a href="#panellerde-durum">Panellerde durum</a>)</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Yardım</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Kurulum</a>
+<a href="../plugin_ftp/index.html" data-key="F3" rel="previous"><span class="key">3</span>Önceki</a>
+<a href="../plugin_services/index.html" data-key="F4" rel="next"><span class="key">4</span>Sonraki</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/git/navigator_plugin_git/docs/tr/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Kaynak kod</a>
+</footer>
+</body>
+</html>

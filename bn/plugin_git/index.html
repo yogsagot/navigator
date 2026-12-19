@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="bn" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Git - Navigator</title>
+<meta name="description" content="git প্লাগইন Navigator-এ git নিয়ে আসে: প্যানেলে প্রতিটি ফাইলের অবস্থা ও ব্রাঞ্চ, এবং PyCharm-এর git সরঞ্জাম -- রিপোজিটরির ইতিহাস তার ব্রাঞ্চসহ, পরিবর্তন স্টেজ ও কমিট করার একটি উইন্ডো, এবং...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/bn/plugin_git/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin_git/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin_git/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin_git/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin_git/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin_git/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin_git/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin_git/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin_git/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin_git/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin_git/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin_git/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin_git/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin_git/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugin_git/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin_git/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin_git/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin_git/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin_git/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin_git/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin_git/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin_git/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin_git/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin_git/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin_git/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin_git/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin_git/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin_git/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin_git/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin_git/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin_git/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin_git/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin_git/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin_git/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin_git/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin_git/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin_git/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin_git/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin_git/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin_git/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin_git/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin_git/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin_git/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin_git/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin_git/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin_git/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin_git/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin_git/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin_git/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin_git/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin_git/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin_git/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin_git/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin_git/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin_git/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin_git/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin_git/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin_git/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin_git/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin_git/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin_git/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin_git/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugin_git/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin_git/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Git</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">স</span>ূচিপত্র</a>
+    <a href="../../install/index.html"><span class="hot">ই</span>নস্টল</a>
+    <a href="../themes/index.html"><span class="hot">থ</span>িম</a>
+    <a href="../../dev/guides/bn/index.html"><span class="hot">গ</span>াইড</a>
+    <a href="../../dev/reference/index.html"><span class="hot">র</span>েফারেন্স</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">ভ</span>াষা</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin_git/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin_git/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin_git/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin_git/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin_git/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin_git/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin_git/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin_git/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin_git/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin_git/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin_git/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin_git/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin_git/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh_TW/plugin_git/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin_git/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin_git/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin_git/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin_git/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin_git/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin_git/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin_git/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin_git/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="index.html" lang="bn" aria-current="true">বাংলা</a></li>
+<li><a href="../../fa/plugin_git/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin_git/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin_git/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin_git/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin_git/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin_git/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin_git/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin_git/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin_git/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin_git/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin_git/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin_git/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin_git/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin_git/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin_git/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin_git/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin_git/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin_git/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin_git/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin_git/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin_git/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin_git/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin_git/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin_git/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin_git/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin_git/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin_git/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin_git/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin_git/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin_git/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin_git/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin_git/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin_git/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin_git/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin_git/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin_git/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin_git/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin_git/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa_AF/plugin_git/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin_git/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">ফ</span>ন্ট</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> সিস্টেমের মনোস্পেস ফন্ট</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ সূচিপত্র</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="সূচিপত্র">
+    <div class="frame">
+      <p class="caption">সূচিপত্র</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigator সাহায্য</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> ফাইল ও ডিরেক্টরি</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">প্যানেল</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">ফাইলের কাজ</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">আর্কাইভ</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">তুলনা</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">ডিরেক্টরি ট্রি</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">ডিস্ক ছাড়া অন্য জায়গা</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">root হিসেবে কাজ</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">সংযোগ</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">বুকমার্ক</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> ফাইল দেখা ও বদলানো</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">দর্শক</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">সম্পাদক</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">ম্যাক্রো</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Navigator নিয়ে কাজ</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">কমান্ড লাইন ও কনসোল</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Navigator চালু করা</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">উইন্ডো</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">ডায়ালগ বক্স</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">কপি ও পেস্ট</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">সেটিংস</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">কী ও রং</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">ব্যবহারকারী মেনু ও ফাইল অ্যাসোসিয়েশন</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">প্লাগইন</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> সরঞ্জাম</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">ক্যালকুলেটর</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">ইউটিলিটি</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">খেলা</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">সাহায্য বিষয়ে সাহায্য</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> প্লাগইন</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_api/index.html">API ক্লায়েন্ট</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_ftp/index.html">FTP</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Git</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%E0%A6%B2%E0%A6%97">লগ</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%9F-%E0%A6%89%E0%A6%87%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A7%8B">কমিট উইন্ডো</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%9E%E0%A7%8D%E0%A6%9A">ব্রাঞ্চ</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%E0%A6%AA%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B2%E0%A7%87-%E0%A6%85%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE">প্যানেলে অবস্থা</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#%E0%A6%B8%E0%A7%87%E0%A6%9F%E0%A6%BF%E0%A6%82%E0%A6%B8">সেটিংস</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_httpindex/index.html">HTTP ডিরেক্টরিসমূহ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_irc/index.html">IRC ক্লায়েন্ট</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_pdftools/index.html">PDF টুল</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_smb/index.html">SMB (Windows শেয়ার)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_encryption/index.html">এনক্রিপশন</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_share/index.html">ওয়েব শেয়ার</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_containers/index.html">কন্টেইনার ও Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_klondike/index.html">ক্লনডাইক সলিটেয়ার</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_music/index.html">গান</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_photos/index.html">ছবি</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_tags/index.html">ট্যাগ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_dirsizes/index.html">ডিরেক্টরির আকার</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_documents/index.html">নথি</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_fifteen/index.html">পনেরো ধাঁধা</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_packages/index.html">প্যাকেজ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_projects/index.html">প্রকল্প</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_processes/index.html">প্রসেস তালিকা</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_player/index.html">প্লেয়ার</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_binaries/index.html">বাইনারি</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_preview/index.html">বিভক্ত পূর্বদর্শন</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_backups/index.html">ব্যাকআপ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vaults/index.html">ভল্ট</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mines/index.html">মাইন</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mail/index.html">মেইল</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_reversi/index.html">রিভার্সি</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_lsp/index.html">ল্যাঙ্গুয়েজ সার্ভার</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vcs/index.html">সংস্করণ নিয়ন্ত্রণ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_assistant/index.html">সহকারী</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snake/index.html">সাপ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_sudoku/index.html">সুডোকু</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_services/index.html">সেবা</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin_snapshots/index.html">স্ন্যাপশট</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="bn" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Git</h1>
+<article>
+<p>git প্লাগইন Navigator-এ git নিয়ে আসে: প্যানেলে প্রতিটি ফাইলের অবস্থা ও ব্রাঞ্চ, এবং PyCharm-এর git সরঞ্জাম --
+রিপোজিটরির ইতিহাস তার ব্রাঞ্চসহ, পরিবর্তন স্টেজ ও কমিট করার একটি উইন্ডো, এবং ব্রাঞ্চের বাক্স। এটি সক্রিয় প্যানেল যে
+রিপোজিটরিতে আছে তার উপর কাজ করে, এবং <code>git</code> কমান্ড নিজেই চালায়, তাই এর শুধু ইনস্টল করা git দরকার, আর কিছু নয়।</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>কমান্ড</th>
+<th>কী</th>
+<th>যা খোলে</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ইউটিলিটি &gt; প্লাগইন &gt; Git &gt; লগ</code></td>
+<td><kbd>Ctrl+Shift+G</kbd></td>
+<td><a href="#%E0%A6%B2%E0%A6%97">লগ</a></td>
+</tr>
+<tr>
+<td><code>ইউটিলিটি &gt; প্লাগইন &gt; Git &gt; কমিট...</code></td>
+<td><kbd>Alt+Shift+G</kbd></td>
+<td><a href="#%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%9F-%E0%A6%89%E0%A6%87%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A7%8B">কমিট উইন্ডো</a></td>
+</tr>
+<tr>
+<td><code>ইউটিলিটি &gt; প্লাগইন &gt; Git &gt; ব্রাঞ্চ...</code></td>
+<td><kbd>Ctrl+Shift+B</kbd></td>
+<td><a href="#%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%9E%E0%A7%8D%E0%A6%9A">ব্রাঞ্চ</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>যে কী অন্য কোনো প্লাগইন বা আপনার নিজের কী বাইন্ডিং আগে থেকেই ব্যবহার করে, সেটি খালি রাখা হয়;
+<code>বিকল্প &gt; কনফিগারেশন &gt; কী বাইন্ডিং</code> উইন্ডোগুলোর কী <em>Git লগ</em> ও <em>Git কমিট</em>-এর অধীনে দেখায়। রিপোজিটরির বাইরে
+কমান্ডগুলো ধূসর থাকে, এবং মেনু জানায় কেন। প্যানেলে কোনো ফাইলের ডান-ক্লিক মেনুতে (<em>প্লাগইন</em>-এর অধীনে)
+<em>Git: এই ফাইলের ইতিহাস</em> আছে, যা শুধু সেই ফাইলের লগ খোলে।</p>
+<h2 id="লগ">লগ<a class="anchor" href="#%E0%A6%B2%E0%A6%97" aria-hidden="true">§</a></h2>
+<p>ব্রাঞ্চগুলো বাঁ দিকে: <em>সব ব্রাঞ্চ</em>, চেকআউট করা ব্রাঞ্চটি (<em>HEAD</em>), স্থানীয় ব্রাঞ্চ, রিমোট অনুযায়ী রিমোট ব্রাঞ্চ, এবং
+ট্যাগ। কোনোটির উপর <kbd>Enter</kbd> তার ইতিহাস দেখায়।</p>
+<p>কমিটগুলো ডান দিকে, সবচেয়ে নতুনটি উপরে, প্রতিটির সঙ্গে কমিট গ্রাফ, তাতে থাকা ব্রাঞ্চ ও ট্যাগ, তার বিষয়, লেখক, তারিখ
+ও ছোট হ্যাশ। টাইপ করা লেখা তাদের উপরের <em>ফিল্টার</em> লাইনে যায়, যা কেবল সেই কমিটগুলো রাখে যাদের বিষয়, লেখক বা হ্যাশে
+টাইপ করা প্রতিটি শব্দ আছে। লগ ততগুলো কমিট পড়ে যতগুলো <code>বিকল্প &gt; সেটিংস &gt; Git</code> বলে (শুরুতে 1000)।</p>
+<p>কমিটগুলোর নিচে থাকে কার্সরের নিচের কমিটটি (তার হ্যাশ, লেখক, তারিখ ও পুরো বার্তা) এবং সেটি যে ফাইলগুলো বদলেছে। কোনো
+ফাইলের উপর <kbd>Enter</kbd> বা <kbd>F3</kbd> সেটিকে কমিটের আগের সংস্করণের পাশাপাশি দেখায়।</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>কী</th>
+<th>যা করে</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Tab</kbd>, <kbd>Shift+Tab</kbd></td>
+<td>ব্রাঞ্চ, কমিট ও ফাইলের মধ্যে যাওয়া</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd></td>
+<td>ব্রাঞ্চে, তার ইতিহাস দেখানো; কমিটে, তার ফাইলগুলোতে যাওয়া; ফাইলে, তার পরিবর্তন দেখানো</td>
+</tr>
+<tr>
+<td><kbd>F3</kbd></td>
+<td>কার্সরের নিচের ফাইল, কমিটের আগের সংস্করণের পাশে</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+A</kbd></td>
+<td>প্রতিটি ব্রাঞ্চের ইতিহাস</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+R</kbd></td>
+<td>রিপোজিটরি আবার পড়া</td>
+</tr>
+<tr>
+<td><kbd>Esc</kbd></td>
+<td>উইন্ডো বন্ধ করা</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="কমিট-উইন্ডো">কমিট উইন্ডো<a class="anchor" href="#%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%9F-%E0%A6%89%E0%A6%87%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A7%8B" aria-hidden="true">§</a></h2>
+<p>ওয়ার্ক ট্রির পরিবর্তনগুলো, <em>সংঘাত</em>, <em>স্টেজ করা</em>, <em>পরিবর্তন</em> ও <em>অনুসরণহীন</em>-এর অধীনে, প্রতিটি ফাইলের সঙ্গে সেই অক্ষর
+যা প্যানেল তাকে দেয়: <code>M</code> পরিবর্তিত, <code>A</code> যোগ করা, <code>D</code> মোছা, <code>R</code> নাম বদলানো, <code>?</code> অনুসরণহীন, <code>U</code> সংঘাতে। যে ফাইল
+স্টেজ করা অংশে এবং তার পরেও বদলেছে, সেটি দুবার তালিকাভুক্ত হয়।</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>কী</th>
+<th>যা করে</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Space</kbd>, <kbd>Ins</kbd></td>
+<td>কার্সরের নিচের ফাইলটি স্টেজ করা, বা স্টেজ করা থাকলে আনস্টেজ করা; কোনো গোষ্ঠীর শিরোনামে, পুরো গোষ্ঠী। সংঘাতে থাকা ফাইল স্টেজ করলে সেটি সমাধান হয়েছে বলে চিহ্নিত হয়</td>
+</tr>
+<tr>
+<td><kbd>Gray +</kbd>, <kbd>Gray -</kbd></td>
+<td>প্রতিটি পরিবর্তন স্টেজ করা, সবকিছু আনস্টেজ করা</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd>, <kbd>F3</kbd></td>
+<td>ফাইলটি তার অন্য সংস্করণের পাশে: স্টেজ করা ফাইল HEAD-এরটির পাশে, বাকিগুলো স্টেজ করাটির পাশে</td>
+</tr>
+<tr>
+<td><kbd>F4</kbd></td>
+<td>ফাইল সম্পাদনা</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Enter</kbd></td>
+<td>কমিট</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+R</kbd></td>
+<td>ওয়ার্ক ট্রি আবার পড়া</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>বার্তাটি <em>বার্তা</em> লাইনে লিখুন, অথবা পুরোটা Navigator-এর এডিটরে <em>বার্তা</em> বোতাম দিয়ে: সেখানে সেটি সংরক্ষণ করুন, আর
+উইন্ডো সেটি ফিরিয়ে নেয়। নতুন কমিট তৈরির বদলে শেষ কমিট বদলাতে <em>সংশোধন</em> টিক দিন; তখন খালি বার্তা শেষ কমিটের বার্তা
+দিয়ে পূরণ হয়। কিছু স্টেজ করা না হওয়া এবং বার্তা না থাকা পর্যন্ত <em>কমিট</em> ধূসর থাকে। <em>ফেরত</em> জিজ্ঞেস করার পর কার্সরের
+নিচের ফাইলের পরিবর্তন (বা শিরোনামের উপর থাকলে পুরো গোষ্ঠীর) ফিরিয়ে নেয়; git যে ফাইলগুলো অনুসরণ করে না সেগুলোতে
+হাত দেওয়া হয় না।</p>
+<p>Navigator যখনই কোনো ফাইল সংরক্ষণ করে বা কপি, সরানো বা মোছা শেষ করে, উইন্ডো ওয়ার্ক ট্রি আবার পড়ে।</p>
+<p>অন্য প্লাগইন উইন্ডোর <em>Git</em> মেনুতে বার্তা লেখার উপায় যোগ করতে পারে: assistant প্লাগইনের <em>বার্তা প্রস্তাব (সহকারী)</em>
+স্টেজ করা অংশ থেকে একটি বার্তা লেখে।</p>
+<h2 id="ব্রাঞ্চ">ব্রাঞ্চ<a class="anchor" href="#%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%9E%E0%A7%8D%E0%A6%9A" aria-hidden="true">§</a></h2>
+<p>ব্রাঞ্চের একটি বাক্স: চেকআউট করা ব্রাঞ্চটি তার শিরোনাম, তারপর <em>নতুন ব্রাঞ্চ</em>, <em>ট্যাগ বা রিভিশন চেকআউট</em>, স্থানীয়
+ব্রাঞ্চ ও রিমোট ব্রাঞ্চ। কোনো ব্রাঞ্চ বেছে নিলে তার উপর যা করা যায় তা খোলে:</p>
+<ul>
+<li><em>চেকআউট</em> সেটিতে চলে যায়। রিমোট ব্রাঞ্চ সেটিকে অনুসরণ করা একটি নতুন স্থানীয় ব্রাঞ্চ হিসেবে চেকআউট হয়।</li>
+<li><em>এখান থেকে নতুন ব্রাঞ্চ</em> সেখান থেকে শুরু হওয়া একটি ব্রাঞ্চ তৈরি করে ও সেটি চেকআউট করে।</li>
+<li><em>বর্তমানটিতে মার্জ</em> সেটিকে চেকআউট করা ব্রাঞ্চে মার্জ করে। মার্জ সংঘাতে থেমে গেলে একটি বাক্স তা জানায়: সেগুলো
+সমাধান করুন, কমিট উইন্ডোতে ফাইলগুলো স্টেজ করুন এবং কমিট করুন।</li>
+<li><em>নাম বদল</em> একটি স্থানীয় ব্রাঞ্চের নাম বদলায়।</li>
+<li><em>মুছুন</em> জিজ্ঞেস করার পর একটি স্থানীয় ব্রাঞ্চ মোছে। যে ব্রাঞ্চের কমিট অন্য কোনো ব্রাঞ্চে নেই, সেটি দ্বিতীয় প্রশ্নের
+পরেই কেবল মোছা হয়।</li>
+</ul>
+<p>git অস্বীকার করলে (যেমন, ওয়ার্ক ট্রিতে এমন পরিবর্তন যা চেকআউট মুছে লিখে দেবে), তার নিজের বার্তা দেখানো হয়। প্রতিটি
+পরিবর্তনের পরে প্যানেল ও প্লাগইনের খোলা উইন্ডোগুলো রিপোজিটরি আবার পড়ে।</p>
+<h2 id="প্যানেলে-অবস্থা">প্যানেলে অবস্থা<a class="anchor" href="#%E0%A6%AA%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B2%E0%A7%87-%E0%A6%85%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE" aria-hidden="true">§</a></h2>
+<p>git ওয়ার্ক ট্রিতে প্যানেলের তালিকাভুক্ত প্রতিটি ফাইল ও ডিরেক্টরির শেষে একটি অক্ষর থাকে, <code>বিকল্প &gt; রং</code>-এর <em>VCS</em>
+এন্ট্রিগুলোর রঙে:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>অক্ষর</th>
+<th>অর্থ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>M</code></td>
+<td>পরিবর্তিত</td>
+</tr>
+<tr>
+<td><code>A</code></td>
+<td>যোগ করা (স্টেজ করা)</td>
+</tr>
+<tr>
+<td><code>D</code></td>
+<td>মোছা</td>
+</tr>
+<tr>
+<td><code>R</code></td>
+<td>নাম বদলানো বা কপি করা</td>
+</tr>
+<tr>
+<td><code>?</code></td>
+<td>অনুসরণহীন</td>
+</tr>
+<tr>
+<td><code>!</code></td>
+<td>উপেক্ষিত</td>
+</tr>
+<tr>
+<td><code>U</code></td>
+<td>মার্জ হয়নি: সমাধান করার মতো একটি সংঘাত</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>ডিরেক্টরি তার নিচে যা বদলেছে তার সবচেয়ে জোরালো অক্ষরটি নেয় (<code>U</code>, তারপর <code>M</code>, <code>D</code>, <code>R</code>, <code>A</code>, <code>?</code>); উপেক্ষিত ফাইল
+তার ডিরেক্টরি সম্পর্কে কিছু বলে না। প্যানেলের শিরোনাম ব্রাঞ্চের নাম জানায়, সঙ্গে সেটি তার আপস্ট্রিম থেকে কতটা এগিয়ে ও
+পিছিয়ে (<code>main ↑2↓1</code>; বিচ্ছিন্ন HEAD তার কমিট দেখায়), আর শিরোনামের টুলটিপ একই কথা শব্দে বলে। পথ পড়ার অযোগ্য
+রকম ছোট করে কাটার আগেই ব্রাঞ্চের নাম জায়গা ছেড়ে দেয়।</p>
+<p>প্রতিটি তালিকার পরে git পড়া হয়, প্লাগইনের নিজস্ব থ্রেডে, তাই ধীর <code>git status</code> কখনো প্যানেল আটকে রাখে না।
+<em>প্যানেল স্বয়ং রিফ্রেশ</em> চালু থাকলে (<code>বিকল্প &gt; ফাইল ব্যবস্থাপক &gt; সেটআপ</code>), Navigator-এর বাইরে করা <code>git add</code> বা
+<code>git commit</code> সঙ্গে সঙ্গে দেখা যায়। কেবল স্থানীয় ডিস্ক পড়া হয়, কখনো আর্কাইভ বা <em>খুঁজুন:</em> তালিকা নয়।</p>
+<h2 id="সেটিংস">সেটিংস<a class="anchor" href="#%E0%A6%B8%E0%A7%87%E0%A6%9F%E0%A6%BF%E0%A6%82%E0%A6%B8" aria-hidden="true">§</a></h2>
+<p><code>বিকল্প &gt; সেটিংস &gt; Git</code>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>সেটিং</th>
+<th>যা করে</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>একবারে পড়া কমিট</em></td>
+<td>লগ কতগুলো কমিট পড়ে</td>
+</tr>
+<tr>
+<td><em>কমিট গ্রাফ আঁকুন</em></td>
+<td>বিষয়গুলোর পাশে গ্রাফ</td>
+</tr>
+<tr>
+<td><em>লগ সব ব্রাঞ্চে খুলুন</em></td>
+<td>লগ প্রতিটি ব্রাঞ্চের ইতিহাস দিয়ে শুরু হয়, নইলে চেকআউট করা ব্রাঞ্চ দিয়ে</td>
+</tr>
+<tr>
+<td><em>Git অবস্থা</em></td>
+<td>প্যানেলে প্রতিটি ফাইলের অক্ষর ও ব্রাঞ্চ (<a href="#%E0%A6%AA%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B2%E0%A7%87-%E0%A6%85%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE">প্যানেলে অবস্থা</a>)</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>সাহায্য</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>ইনস্টল</a>
+<a href="../plugin_ftp/index.html" data-key="F3" rel="previous"><span class="key">3</span>আগের</a>
+<a href="../plugin_httpindex/index.html" data-key="F4" rel="next"><span class="key">4</span>পরের</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/git/navigator_plugin_git/docs/bn/README.md" data-key="F8" rel="noopener"><span class="key">8</span>সোর্স কোড</a>
+</footer>
+</body>
+</html>

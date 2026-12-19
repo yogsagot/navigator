@@ -1,0 +1,3026 @@
+{
+ "generated": "2026-12-19T09:18:40Z",
+ "plugins": {
+  "api": {
+   "category": "development",
+   "description": "An HTTP API client in Bruno's manner: collections are folders of .bru files, requests sent with environments, auth and history; Postman, OpenAPI and cURL imported.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/api",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "API client",
+   "tags": [
+    "http",
+    "api",
+    "rest",
+    "bruno",
+    "postman",
+    "openapi",
+    "curl"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [
+        {
+         "name": "anyio",
+         "sha256": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026",
+         "url": "https://files.pythonhosted.org/packages/a9/16/7757fb84c819accc7d7e9af5291b261e4abb8627ee040f99e7d35ef2457a/anyio-4.16.0-py3-none-any.whl",
+         "version": "4.16.0"
+        },
+        {
+         "name": "certifi",
+         "sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+         "url": "https://files.pythonhosted.org/packages/6d/39/5eec3296860b94ac20bb8ed807725b88f6adfab3f343df592afd975f5f86/certifi-2026.11.20-py3-none-any.whl",
+         "version": "2026.11.20"
+        },
+        {
+         "name": "h11",
+         "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+         "url": "https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl",
+         "version": "0.16.0"
+        },
+        {
+         "name": "httpcore",
+         "sha256": "2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55",
+         "url": "https://files.pythonhosted.org/packages/7e/f5/f66802a942d491edb555dd61e3a9961140fd64c90bce1eafd741609d334d/httpcore-1.0.9-py3-none-any.whl",
+         "version": "1.0.9"
+        },
+        {
+         "name": "httpx",
+         "sha256": "6734dcf742ced6e8018e45d3f9f7728975b6b3e1085a24f3e2c056069d858bd1",
+         "url": "https://files.pythonhosted.org/packages/82/c6/dddba524648da23345e446e6413530474e19e44122dba752d34ae7c4ae57/httpx-0.29.0-py3-none-any.whl",
+         "version": "0.29.0"
+        },
+        {
+         "name": "idna",
+         "sha256": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4",
+         "url": "https://files.pythonhosted.org/packages/30/a7/caf58945e4b58d65a2e1600a58874c054186ed409c4ea39de423a0862dcb/idna-3.22-py3-none-any.whl",
+         "version": "3.22"
+        },
+        {
+         "name": "typing_extensions",
+         "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+         "url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+         "version": "4.16.0"
+        }
+       ],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [
+        {
+         "name": "anyio",
+         "sha256": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026",
+         "url": "https://files.pythonhosted.org/packages/a9/16/7757fb84c819accc7d7e9af5291b261e4abb8627ee040f99e7d35ef2457a/anyio-4.16.0-py3-none-any.whl",
+         "version": "4.16.0"
+        },
+        {
+         "name": "certifi",
+         "sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+         "url": "https://files.pythonhosted.org/packages/6d/39/5eec3296860b94ac20bb8ed807725b88f6adfab3f343df592afd975f5f86/certifi-2026.11.20-py3-none-any.whl",
+         "version": "2026.11.20"
+        },
+        {
+         "name": "h11",
+         "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+         "url": "https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl",
+         "version": "0.16.0"
+        },
+        {
+         "name": "httpcore",
+         "sha256": "2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55",
+         "url": "https://files.pythonhosted.org/packages/7e/f5/f66802a942d491edb555dd61e3a9961140fd64c90bce1eafd741609d334d/httpcore-1.0.9-py3-none-any.whl",
+         "version": "1.0.9"
+        },
+        {
+         "name": "httpx",
+         "sha256": "6734dcf742ced6e8018e45d3f9f7728975b6b3e1085a24f3e2c056069d858bd1",
+         "url": "https://files.pythonhosted.org/packages/82/c6/dddba524648da23345e446e6413530474e19e44122dba752d34ae7c4ae57/httpx-0.29.0-py3-none-any.whl",
+         "version": "0.29.0"
+        },
+        {
+         "name": "idna",
+         "sha256": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4",
+         "url": "https://files.pythonhosted.org/packages/30/a7/caf58945e4b58d65a2e1600a58874c054186ed409c4ea39de423a0862dcb/idna-3.22-py3-none-any.whl",
+         "version": "3.22"
+        },
+        {
+         "name": "typing_extensions",
+         "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+         "url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+         "version": "4.16.0"
+        }
+       ],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [
+        {
+         "name": "anyio",
+         "sha256": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026",
+         "url": "https://files.pythonhosted.org/packages/a9/16/7757fb84c819accc7d7e9af5291b261e4abb8627ee040f99e7d35ef2457a/anyio-4.16.0-py3-none-any.whl",
+         "version": "4.16.0"
+        },
+        {
+         "name": "certifi",
+         "sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+         "url": "https://files.pythonhosted.org/packages/6d/39/5eec3296860b94ac20bb8ed807725b88f6adfab3f343df592afd975f5f86/certifi-2026.11.20-py3-none-any.whl",
+         "version": "2026.11.20"
+        },
+        {
+         "name": "h11",
+         "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+         "url": "https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl",
+         "version": "0.16.0"
+        },
+        {
+         "name": "httpcore",
+         "sha256": "2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55",
+         "url": "https://files.pythonhosted.org/packages/7e/f5/f66802a942d491edb555dd61e3a9961140fd64c90bce1eafd741609d334d/httpcore-1.0.9-py3-none-any.whl",
+         "version": "1.0.9"
+        },
+        {
+         "name": "httpx",
+         "sha256": "6734dcf742ced6e8018e45d3f9f7728975b6b3e1085a24f3e2c056069d858bd1",
+         "url": "https://files.pythonhosted.org/packages/82/c6/dddba524648da23345e446e6413530474e19e44122dba752d34ae7c4ae57/httpx-0.29.0-py3-none-any.whl",
+         "version": "0.29.0"
+        },
+        {
+         "name": "idna",
+         "sha256": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4",
+         "url": "https://files.pythonhosted.org/packages/30/a7/caf58945e4b58d65a2e1600a58874c054186ed409c4ea39de423a0862dcb/idna-3.22-py3-none-any.whl",
+         "version": "3.22"
+        },
+        {
+         "name": "typing_extensions",
+         "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+         "url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+         "version": "4.16.0"
+        }
+       ],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.3",
+     "wheel": {
+      "sha256": "8264521757ca57eb81f374f4f1964f8ce6e2fdf0ad88a993f3bbbadbf5889de1",
+      "size": 539288,
+      "url": "wheels/navigator_plugin_api-0.1.3-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "assistant": {
+   "category": "ai",
+   "description": "Claude explains and summarises files, writes shell commands from a description and commit messages from staged changes -- only when asked.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/assistant",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Assistant",
+   "tags": [
+    "claude",
+    "anthropic",
+    "llm",
+    "explain",
+    "commit"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [
+        {
+         "name": "annotated-types",
+         "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0",
+         "url": "https://files.pythonhosted.org/packages/99/91/8acff4f5e50511b911bbccb72b8628a49c68ce14148cd9f6431094859a90/annotated_types-0.8.0-py3-none-any.whl",
+         "version": "0.8.0"
+        },
+        {
+         "name": "anthropic",
+         "sha256": "0c32bd48c16284937c6965780c13ae0a4116e87c68edb91fe95aad726135d062",
+         "url": "https://files.pythonhosted.org/packages/4c/05/20169d4d7813040299754fe2a63bbbf6f99c00507a4fd9dfb804738d80a6/anthropic-2.22.0-py3-none-any.whl",
+         "version": "2.22.0"
+        },
+        {
+         "name": "anyio",
+         "sha256": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026",
+         "url": "https://files.pythonhosted.org/packages/a9/16/7757fb84c819accc7d7e9af5291b261e4abb8627ee040f99e7d35ef2457a/anyio-4.16.0-py3-none-any.whl",
+         "version": "4.16.0"
+        },
+        {
+         "name": "docstring_parser",
+         "sha256": "b3fcbed555c47d8479be0796ef7e19c2670d428d72e96da63f3a40122860374b",
+         "url": "https://files.pythonhosted.org/packages/a7/5f/ed01f9a3cdffbd5a008556fc7b2a08ddb1cc6ace7effa7340604b1d16699/docstring_parser-0.18.0-py3-none-any.whl",
+         "version": "0.18.0"
+        },
+        {
+         "name": "h11",
+         "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+         "url": "https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl",
+         "version": "0.16.0"
+        },
+        {
+         "name": "httpcore2",
+         "sha256": "7efa2a2bb6ee1c499859276252e65083b7ac434f9781a96c9a6d7178b9eec252",
+         "url": "https://files.pythonhosted.org/packages/3a/99/f09b0debe5548a1c72bda118309d664b281d463670d7afc54094e21784ab/httpcore2-2.18.1-py3-none-any.whl",
+         "version": "2.18.1"
+        },
+        {
+         "name": "httpx2",
+         "sha256": "72412b3d2491b60287ed0d261b197e3b1b884212a2054925cc486a8f3d878372",
+         "url": "https://files.pythonhosted.org/packages/ec/bc/be583006efe6a5bd50d64d3bbbea90d2bd42a5541868eda4d13359e17d18/httpx2-2.18.1-py3-none-any.whl",
+         "version": "2.18.1"
+        },
+        {
+         "name": "idna",
+         "sha256": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4",
+         "url": "https://files.pythonhosted.org/packages/30/a7/caf58945e4b58d65a2e1600a58874c054186ed409c4ea39de423a0862dcb/idna-3.22-py3-none-any.whl",
+         "version": "3.22"
+        },
+        {
+         "name": "jiter",
+         "sha256": "3fcc29e0ed1e29888b5309ff1e36fa93214b3192dd6cc618bdc345057f198b85",
+         "url": "https://files.pythonhosted.org/packages/3d/c8/0ba82c5042dfdf1188819646dacfd8303adc17aab056076329727fba6422/jiter-0.21.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+         "version": "0.21.0"
+        },
+        {
+         "name": "opentelemetry-api",
+         "sha256": "fabde235081afc2c5a5203d5df75e15297720295c423a6258ac729b60d6ac15e",
+         "url": "https://files.pythonhosted.org/packages/df/7a/5fb1f2575720f2eede57a24fa0b30a44b12e38d3ca1ca1268a4df2b6475b/opentelemetry_api-1.46.2-py3-none-any.whl",
+         "version": "1.46.2"
+        },
+        {
+         "name": "pydantic",
+         "sha256": "653a2ad9f6d8858529c77c72717d0ea991d6c6837fe683246b2f4b2bbfc3fadc",
+         "url": "https://files.pythonhosted.org/packages/8a/8c/824a686c4ba815ddb0722f9e66272088bccd4e1ae1d2f7015375e4a4fc7f/pydantic-2.14.4-py3-none-any.whl",
+         "version": "2.14.4"
+        },
+        {
+         "name": "pydantic_core",
+         "sha256": "470bbc2495367f60d3ca849a8039e4c164701d10637e7743f4427d92651bdb6d",
+         "url": "https://files.pythonhosted.org/packages/be/5b/897bf2e3cc5f65dc01507d90323c13cab659c0432cc3c70b353e5be40f2f/pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+         "version": "2.50.5"
+        },
+        {
+         "name": "sniffio",
+         "sha256": "2f6da418d1f1e0fddd844478f41680e794e6051915791a034ff65e5f100525a2",
+         "url": "https://files.pythonhosted.org/packages/e9/44/75a9c9421471a6c4805dbf2356f7c181a29c1879239abab1ea2cc8f38b40/sniffio-1.3.1-py3-none-any.whl",
+         "version": "1.3.1"
+        },
+        {
+         "name": "truststore",
+         "sha256": "9aaaedaefaf06d8b206278cf8b5012bc897f485a874503501e12d776df78951c",
+         "url": "https://files.pythonhosted.org/packages/51/e9/3a7820be2bb0fe53b6bc9c3be26d3d1158004e4c3ab953aa6840b955b1e9/truststore-0.10.5-py3-none-any.whl",
+         "version": "0.10.5"
+        },
+        {
+         "name": "typing_extensions",
+         "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+         "url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+         "version": "4.16.0"
+        },
+        {
+         "name": "typing-inspection",
+         "sha256": "bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39",
+         "url": "https://files.pythonhosted.org/packages/de/0c/ea2544850a7c135e15033a5c7a8e7211136184b7ae63e2239d557c2b3019/typing_inspection-0.4.5-py3-none-any.whl",
+         "version": "0.4.5"
+        }
+       ],
+       "platform": "linux_x86_64",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [
+        {
+         "name": "annotated-types",
+         "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0",
+         "url": "https://files.pythonhosted.org/packages/99/91/8acff4f5e50511b911bbccb72b8628a49c68ce14148cd9f6431094859a90/annotated_types-0.8.0-py3-none-any.whl",
+         "version": "0.8.0"
+        },
+        {
+         "name": "anthropic",
+         "sha256": "0c32bd48c16284937c6965780c13ae0a4116e87c68edb91fe95aad726135d062",
+         "url": "https://files.pythonhosted.org/packages/4c/05/20169d4d7813040299754fe2a63bbbf6f99c00507a4fd9dfb804738d80a6/anthropic-2.22.0-py3-none-any.whl",
+         "version": "2.22.0"
+        },
+        {
+         "name": "anyio",
+         "sha256": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026",
+         "url": "https://files.pythonhosted.org/packages/a9/16/7757fb84c819accc7d7e9af5291b261e4abb8627ee040f99e7d35ef2457a/anyio-4.16.0-py3-none-any.whl",
+         "version": "4.16.0"
+        },
+        {
+         "name": "docstring_parser",
+         "sha256": "b3fcbed555c47d8479be0796ef7e19c2670d428d72e96da63f3a40122860374b",
+         "url": "https://files.pythonhosted.org/packages/a7/5f/ed01f9a3cdffbd5a008556fc7b2a08ddb1cc6ace7effa7340604b1d16699/docstring_parser-0.18.0-py3-none-any.whl",
+         "version": "0.18.0"
+        },
+        {
+         "name": "h11",
+         "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+         "url": "https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl",
+         "version": "0.16.0"
+        },
+        {
+         "name": "httpcore2",
+         "sha256": "7efa2a2bb6ee1c499859276252e65083b7ac434f9781a96c9a6d7178b9eec252",
+         "url": "https://files.pythonhosted.org/packages/3a/99/f09b0debe5548a1c72bda118309d664b281d463670d7afc54094e21784ab/httpcore2-2.18.1-py3-none-any.whl",
+         "version": "2.18.1"
+        },
+        {
+         "name": "httpx2",
+         "sha256": "72412b3d2491b60287ed0d261b197e3b1b884212a2054925cc486a8f3d878372",
+         "url": "https://files.pythonhosted.org/packages/ec/bc/be583006efe6a5bd50d64d3bbbea90d2bd42a5541868eda4d13359e17d18/httpx2-2.18.1-py3-none-any.whl",
+         "version": "2.18.1"
+        },
+        {
+         "name": "idna",
+         "sha256": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4",
+         "url": "https://files.pythonhosted.org/packages/30/a7/caf58945e4b58d65a2e1600a58874c054186ed409c4ea39de423a0862dcb/idna-3.22-py3-none-any.whl",
+         "version": "3.22"
+        },
+        {
+         "name": "jiter",
+         "sha256": "e53c0cc8bda95a9f1c2d501d9fc0cdee51780a537461725510892eb3f1b8a259",
+         "url": "https://files.pythonhosted.org/packages/36/8f/420422d864bcab7f45a95c19f918051ce9170e9cce5719bb76489717808f/jiter-0.21.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+         "version": "0.21.0"
+        },
+        {
+         "name": "opentelemetry-api",
+         "sha256": "fabde235081afc2c5a5203d5df75e15297720295c423a6258ac729b60d6ac15e",
+         "url": "https://files.pythonhosted.org/packages/df/7a/5fb1f2575720f2eede57a24fa0b30a44b12e38d3ca1ca1268a4df2b6475b/opentelemetry_api-1.46.2-py3-none-any.whl",
+         "version": "1.46.2"
+        },
+        {
+         "name": "pydantic",
+         "sha256": "653a2ad9f6d8858529c77c72717d0ea991d6c6837fe683246b2f4b2bbfc3fadc",
+         "url": "https://files.pythonhosted.org/packages/8a/8c/824a686c4ba815ddb0722f9e66272088bccd4e1ae1d2f7015375e4a4fc7f/pydantic-2.14.4-py3-none-any.whl",
+         "version": "2.14.4"
+        },
+        {
+         "name": "pydantic_core",
+         "sha256": "07a62d44515d674d750cfd86b7ce1dd93111be870f378d7c27b37aeb78d0cb4a",
+         "url": "https://files.pythonhosted.org/packages/5d/55/02aacb1a5294a227e44dfba6ae921d1ffe3fd296fad6caceef3ec685d10f/pydantic_core-2.50.5-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+         "version": "2.50.5"
+        },
+        {
+         "name": "sniffio",
+         "sha256": "2f6da418d1f1e0fddd844478f41680e794e6051915791a034ff65e5f100525a2",
+         "url": "https://files.pythonhosted.org/packages/e9/44/75a9c9421471a6c4805dbf2356f7c181a29c1879239abab1ea2cc8f38b40/sniffio-1.3.1-py3-none-any.whl",
+         "version": "1.3.1"
+        },
+        {
+         "name": "truststore",
+         "sha256": "9aaaedaefaf06d8b206278cf8b5012bc897f485a874503501e12d776df78951c",
+         "url": "https://files.pythonhosted.org/packages/51/e9/3a7820be2bb0fe53b6bc9c3be26d3d1158004e4c3ab953aa6840b955b1e9/truststore-0.10.5-py3-none-any.whl",
+         "version": "0.10.5"
+        },
+        {
+         "name": "typing_extensions",
+         "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+         "url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+         "version": "4.16.0"
+        },
+        {
+         "name": "typing-inspection",
+         "sha256": "bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39",
+         "url": "https://files.pythonhosted.org/packages/de/0c/ea2544850a7c135e15033a5c7a8e7211136184b7ae63e2239d557c2b3019/typing_inspection-0.4.5-py3-none-any.whl",
+         "version": "0.4.5"
+        }
+       ],
+       "platform": "linux_aarch64",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [
+        {
+         "name": "annotated-types",
+         "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0",
+         "url": "https://files.pythonhosted.org/packages/99/91/8acff4f5e50511b911bbccb72b8628a49c68ce14148cd9f6431094859a90/annotated_types-0.8.0-py3-none-any.whl",
+         "version": "0.8.0"
+        },
+        {
+         "name": "anthropic",
+         "sha256": "0c32bd48c16284937c6965780c13ae0a4116e87c68edb91fe95aad726135d062",
+         "url": "https://files.pythonhosted.org/packages/4c/05/20169d4d7813040299754fe2a63bbbf6f99c00507a4fd9dfb804738d80a6/anthropic-2.22.0-py3-none-any.whl",
+         "version": "2.22.0"
+        },
+        {
+         "name": "anyio",
+         "sha256": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026",
+         "url": "https://files.pythonhosted.org/packages/a9/16/7757fb84c819accc7d7e9af5291b261e4abb8627ee040f99e7d35ef2457a/anyio-4.16.0-py3-none-any.whl",
+         "version": "4.16.0"
+        },
+        {
+         "name": "docstring_parser",
+         "sha256": "b3fcbed555c47d8479be0796ef7e19c2670d428d72e96da63f3a40122860374b",
+         "url": "https://files.pythonhosted.org/packages/a7/5f/ed01f9a3cdffbd5a008556fc7b2a08ddb1cc6ace7effa7340604b1d16699/docstring_parser-0.18.0-py3-none-any.whl",
+         "version": "0.18.0"
+        },
+        {
+         "name": "h11",
+         "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+         "url": "https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl",
+         "version": "0.16.0"
+        },
+        {
+         "name": "httpcore2",
+         "sha256": "7efa2a2bb6ee1c499859276252e65083b7ac434f9781a96c9a6d7178b9eec252",
+         "url": "https://files.pythonhosted.org/packages/3a/99/f09b0debe5548a1c72bda118309d664b281d463670d7afc54094e21784ab/httpcore2-2.18.1-py3-none-any.whl",
+         "version": "2.18.1"
+        },
+        {
+         "name": "httpx2",
+         "sha256": "72412b3d2491b60287ed0d261b197e3b1b884212a2054925cc486a8f3d878372",
+         "url": "https://files.pythonhosted.org/packages/ec/bc/be583006efe6a5bd50d64d3bbbea90d2bd42a5541868eda4d13359e17d18/httpx2-2.18.1-py3-none-any.whl",
+         "version": "2.18.1"
+        },
+        {
+         "name": "idna",
+         "sha256": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4",
+         "url": "https://files.pythonhosted.org/packages/30/a7/caf58945e4b58d65a2e1600a58874c054186ed409c4ea39de423a0862dcb/idna-3.22-py3-none-any.whl",
+         "version": "3.22"
+        },
+        {
+         "name": "jiter",
+         "sha256": "509aab1b15f117ea350d908ed1c04d8907cb1a54e46a5668f0a03cc7aeec5570",
+         "url": "https://files.pythonhosted.org/packages/e9/62/dd16e09a80bffcbb069a6f22ef9df857f8b29dcfc658f52ecc4d856bdb73/jiter-0.21.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+         "version": "0.21.0"
+        },
+        {
+         "name": "opentelemetry-api",
+         "sha256": "fabde235081afc2c5a5203d5df75e15297720295c423a6258ac729b60d6ac15e",
+         "url": "https://files.pythonhosted.org/packages/df/7a/5fb1f2575720f2eede57a24fa0b30a44b12e38d3ca1ca1268a4df2b6475b/opentelemetry_api-1.46.2-py3-none-any.whl",
+         "version": "1.46.2"
+        },
+        {
+         "name": "pydantic",
+         "sha256": "653a2ad9f6d8858529c77c72717d0ea991d6c6837fe683246b2f4b2bbfc3fadc",
+         "url": "https://files.pythonhosted.org/packages/8a/8c/824a686c4ba815ddb0722f9e66272088bccd4e1ae1d2f7015375e4a4fc7f/pydantic-2.14.4-py3-none-any.whl",
+         "version": "2.14.4"
+        },
+        {
+         "name": "pydantic_core",
+         "sha256": "cbfde3ad127786f1dea1a6cd89a5eb824a16203f24743ad2b4e07506f43bc844",
+         "url": "https://files.pythonhosted.org/packages/13/c2/62015187d0e986dafc530ea4df390fce3d3379c744959148806668d40ab9/pydantic_core-2.50.5-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+         "version": "2.50.5"
+        },
+        {
+         "name": "sniffio",
+         "sha256": "2f6da418d1f1e0fddd844478f41680e794e6051915791a034ff65e5f100525a2",
+         "url": "https://files.pythonhosted.org/packages/e9/44/75a9c9421471a6c4805dbf2356f7c181a29c1879239abab1ea2cc8f38b40/sniffio-1.3.1-py3-none-any.whl",
+         "version": "1.3.1"
+        },
+        {
+         "name": "truststore",
+         "sha256": "9aaaedaefaf06d8b206278cf8b5012bc897f485a874503501e12d776df78951c",
+         "url": "https://files.pythonhosted.org/packages/51/e9/3a7820be2bb0fe53b6bc9c3be26d3d1158004e4c3ab953aa6840b955b1e9/truststore-0.10.5-py3-none-any.whl",
+         "version": "0.10.5"
+        },
+        {
+         "name": "typing_extensions",
+         "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+         "url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+         "version": "4.16.0"
+        },
+        {
+         "name": "typing-inspection",
+         "sha256": "bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39",
+         "url": "https://files.pythonhosted.org/packages/de/0c/ea2544850a7c135e15033a5c7a8e7211136184b7ae63e2239d557c2b3019/typing_inspection-0.4.5-py3-none-any.whl",
+         "version": "0.4.5"
+        }
+       ],
+       "platform": "linux_x86_64",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [
+        {
+         "name": "annotated-types",
+         "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0",
+         "url": "https://files.pythonhosted.org/packages/99/91/8acff4f5e50511b911bbccb72b8628a49c68ce14148cd9f6431094859a90/annotated_types-0.8.0-py3-none-any.whl",
+         "version": "0.8.0"
+        },
+        {
+         "name": "anthropic",
+         "sha256": "0c32bd48c16284937c6965780c13ae0a4116e87c68edb91fe95aad726135d062",
+         "url": "https://files.pythonhosted.org/packages/4c/05/20169d4d7813040299754fe2a63bbbf6f99c00507a4fd9dfb804738d80a6/anthropic-2.22.0-py3-none-any.whl",
+         "version": "2.22.0"
+        },
+        {
+         "name": "anyio",
+         "sha256": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026",
+         "url": "https://files.pythonhosted.org/packages/a9/16/7757fb84c819accc7d7e9af5291b261e4abb8627ee040f99e7d35ef2457a/anyio-4.16.0-py3-none-any.whl",
+         "version": "4.16.0"
+        },
+        {
+         "name": "docstring_parser",
+         "sha256": "b3fcbed555c47d8479be0796ef7e19c2670d428d72e96da63f3a40122860374b",
+         "url": "https://files.pythonhosted.org/packages/a7/5f/ed01f9a3cdffbd5a008556fc7b2a08ddb1cc6ace7effa7340604b1d16699/docstring_parser-0.18.0-py3-none-any.whl",
+         "version": "0.18.0"
+        },
+        {
+         "name": "h11",
+         "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+         "url": "https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl",
+         "version": "0.16.0"
+        },
+        {
+         "name": "httpcore2",
+         "sha256": "7efa2a2bb6ee1c499859276252e65083b7ac434f9781a96c9a6d7178b9eec252",
+         "url": "https://files.pythonhosted.org/packages/3a/99/f09b0debe5548a1c72bda118309d664b281d463670d7afc54094e21784ab/httpcore2-2.18.1-py3-none-any.whl",
+         "version": "2.18.1"
+        },
+        {
+         "name": "httpx2",
+         "sha256": "72412b3d2491b60287ed0d261b197e3b1b884212a2054925cc486a8f3d878372",
+         "url": "https://files.pythonhosted.org/packages/ec/bc/be583006efe6a5bd50d64d3bbbea90d2bd42a5541868eda4d13359e17d18/httpx2-2.18.1-py3-none-any.whl",
+         "version": "2.18.1"
+        },
+        {
+         "name": "idna",
+         "sha256": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4",
+         "url": "https://files.pythonhosted.org/packages/30/a7/caf58945e4b58d65a2e1600a58874c054186ed409c4ea39de423a0862dcb/idna-3.22-py3-none-any.whl",
+         "version": "3.22"
+        },
+        {
+         "name": "jiter",
+         "sha256": "541002decc8889d1005f97bf9a3441327fae893564464123debfcd0d13db1fe1",
+         "url": "https://files.pythonhosted.org/packages/cf/40/b506e15e2d3de67a21034616f523189803b4f2dad9ba551d7e3ae374a74c/jiter-0.21.0-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+         "version": "0.21.0"
+        },
+        {
+         "name": "opentelemetry-api",
+         "sha256": "fabde235081afc2c5a5203d5df75e15297720295c423a6258ac729b60d6ac15e",
+         "url": "https://files.pythonhosted.org/packages/df/7a/5fb1f2575720f2eede57a24fa0b30a44b12e38d3ca1ca1268a4df2b6475b/opentelemetry_api-1.46.2-py3-none-any.whl",
+         "version": "1.46.2"
+        },
+        {
+         "name": "pydantic",
+         "sha256": "653a2ad9f6d8858529c77c72717d0ea991d6c6837fe683246b2f4b2bbfc3fadc",
+         "url": "https://files.pythonhosted.org/packages/8a/8c/824a686c4ba815ddb0722f9e66272088bccd4e1ae1d2f7015375e4a4fc7f/pydantic-2.14.4-py3-none-any.whl",
+         "version": "2.14.4"
+        },
+        {
+         "name": "pydantic_core",
+         "sha256": "8bbe282e79dc71b24ba7be284eacf27c8ddff8f26911e2030a0dd123c6aed326",
+         "url": "https://files.pythonhosted.org/packages/e8/35/70928b77f724fa0f4824e0527891df02cf9b34101aab6e2ab348fd127f06/pydantic_core-2.50.5-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+         "version": "2.50.5"
+        },
+        {
+         "name": "sniffio",
+         "sha256": "2f6da418d1f1e0fddd844478f41680e794e6051915791a034ff65e5f100525a2",
+         "url": "https://files.pythonhosted.org/packages/e9/44/75a9c9421471a6c4805dbf2356f7c181a29c1879239abab1ea2cc8f38b40/sniffio-1.3.1-py3-none-any.whl",
+         "version": "1.3.1"
+        },
+        {
+         "name": "truststore",
+         "sha256": "9aaaedaefaf06d8b206278cf8b5012bc897f485a874503501e12d776df78951c",
+         "url": "https://files.pythonhosted.org/packages/51/e9/3a7820be2bb0fe53b6bc9c3be26d3d1158004e4c3ab953aa6840b955b1e9/truststore-0.10.5-py3-none-any.whl",
+         "version": "0.10.5"
+        },
+        {
+         "name": "typing_extensions",
+         "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+         "url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+         "version": "4.16.0"
+        },
+        {
+         "name": "typing-inspection",
+         "sha256": "bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39",
+         "url": "https://files.pythonhosted.org/packages/de/0c/ea2544850a7c135e15033a5c7a8e7211136184b7ae63e2239d557c2b3019/typing_inspection-0.4.5-py3-none-any.whl",
+         "version": "0.4.5"
+        }
+       ],
+       "platform": "linux_aarch64",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [
+        {
+         "name": "annotated-types",
+         "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0",
+         "url": "https://files.pythonhosted.org/packages/99/91/8acff4f5e50511b911bbccb72b8628a49c68ce14148cd9f6431094859a90/annotated_types-0.8.0-py3-none-any.whl",
+         "version": "0.8.0"
+        },
+        {
+         "name": "anthropic",
+         "sha256": "0c32bd48c16284937c6965780c13ae0a4116e87c68edb91fe95aad726135d062",
+         "url": "https://files.pythonhosted.org/packages/4c/05/20169d4d7813040299754fe2a63bbbf6f99c00507a4fd9dfb804738d80a6/anthropic-2.22.0-py3-none-any.whl",
+         "version": "2.22.0"
+        },
+        {
+         "name": "anyio",
+         "sha256": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026",
+         "url": "https://files.pythonhosted.org/packages/a9/16/7757fb84c819accc7d7e9af5291b261e4abb8627ee040f99e7d35ef2457a/anyio-4.16.0-py3-none-any.whl",
+         "version": "4.16.0"
+        },
+        {
+         "name": "docstring_parser",
+         "sha256": "b3fcbed555c47d8479be0796ef7e19c2670d428d72e96da63f3a40122860374b",
+         "url": "https://files.pythonhosted.org/packages/a7/5f/ed01f9a3cdffbd5a008556fc7b2a08ddb1cc6ace7effa7340604b1d16699/docstring_parser-0.18.0-py3-none-any.whl",
+         "version": "0.18.0"
+        },
+        {
+         "name": "h11",
+         "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+         "url": "https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl",
+         "version": "0.16.0"
+        },
+        {
+         "name": "httpcore2",
+         "sha256": "7efa2a2bb6ee1c499859276252e65083b7ac434f9781a96c9a6d7178b9eec252",
+         "url": "https://files.pythonhosted.org/packages/3a/99/f09b0debe5548a1c72bda118309d664b281d463670d7afc54094e21784ab/httpcore2-2.18.1-py3-none-any.whl",
+         "version": "2.18.1"
+        },
+        {
+         "name": "httpx2",
+         "sha256": "72412b3d2491b60287ed0d261b197e3b1b884212a2054925cc486a8f3d878372",
+         "url": "https://files.pythonhosted.org/packages/ec/bc/be583006efe6a5bd50d64d3bbbea90d2bd42a5541868eda4d13359e17d18/httpx2-2.18.1-py3-none-any.whl",
+         "version": "2.18.1"
+        },
+        {
+         "name": "idna",
+         "sha256": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4",
+         "url": "https://files.pythonhosted.org/packages/30/a7/caf58945e4b58d65a2e1600a58874c054186ed409c4ea39de423a0862dcb/idna-3.22-py3-none-any.whl",
+         "version": "3.22"
+        },
+        {
+         "name": "jiter",
+         "sha256": "60c07388a4a4222a42d8b3dc9f003ef051436f546a7674ab85163c9e771cea9e",
+         "url": "https://files.pythonhosted.org/packages/63/b2/00375e68615cbef1879f754fd659aa933e12c433e31718287017bea78692/jiter-0.21.0-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+         "version": "0.21.0"
+        },
+        {
+         "name": "opentelemetry-api",
+         "sha256": "fabde235081afc2c5a5203d5df75e15297720295c423a6258ac729b60d6ac15e",
+         "url": "https://files.pythonhosted.org/packages/df/7a/5fb1f2575720f2eede57a24fa0b30a44b12e38d3ca1ca1268a4df2b6475b/opentelemetry_api-1.46.2-py3-none-any.whl",
+         "version": "1.46.2"
+        },
+        {
+         "name": "pydantic",
+         "sha256": "653a2ad9f6d8858529c77c72717d0ea991d6c6837fe683246b2f4b2bbfc3fadc",
+         "url": "https://files.pythonhosted.org/packages/8a/8c/824a686c4ba815ddb0722f9e66272088bccd4e1ae1d2f7015375e4a4fc7f/pydantic-2.14.4-py3-none-any.whl",
+         "version": "2.14.4"
+        },
+        {
+         "name": "pydantic_core",
+         "sha256": "88b543705849d0c59343f97c38296dbf59eb7b3c9565bd4fe1ed638ba38da5ed",
+         "url": "https://files.pythonhosted.org/packages/79/e3/df03dc4e10c460d37dad8921ec9c6f177bc33d4f2da808d5ae4d8f11acfe/pydantic_core-2.50.5-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+         "version": "2.50.5"
+        },
+        {
+         "name": "sniffio",
+         "sha256": "2f6da418d1f1e0fddd844478f41680e794e6051915791a034ff65e5f100525a2",
+         "url": "https://files.pythonhosted.org/packages/e9/44/75a9c9421471a6c4805dbf2356f7c181a29c1879239abab1ea2cc8f38b40/sniffio-1.3.1-py3-none-any.whl",
+         "version": "1.3.1"
+        },
+        {
+         "name": "truststore",
+         "sha256": "9aaaedaefaf06d8b206278cf8b5012bc897f485a874503501e12d776df78951c",
+         "url": "https://files.pythonhosted.org/packages/51/e9/3a7820be2bb0fe53b6bc9c3be26d3d1158004e4c3ab953aa6840b955b1e9/truststore-0.10.5-py3-none-any.whl",
+         "version": "0.10.5"
+        },
+        {
+         "name": "typing_extensions",
+         "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+         "url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+         "version": "4.16.0"
+        },
+        {
+         "name": "typing-inspection",
+         "sha256": "bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39",
+         "url": "https://files.pythonhosted.org/packages/de/0c/ea2544850a7c135e15033a5c7a8e7211136184b7ae63e2239d557c2b3019/typing_inspection-0.4.5-py3-none-any.whl",
+         "version": "0.4.5"
+        }
+       ],
+       "platform": "linux_x86_64",
+       "python": "3.14"
+      },
+      {
+       "dependencies": [
+        {
+         "name": "annotated-types",
+         "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0",
+         "url": "https://files.pythonhosted.org/packages/99/91/8acff4f5e50511b911bbccb72b8628a49c68ce14148cd9f6431094859a90/annotated_types-0.8.0-py3-none-any.whl",
+         "version": "0.8.0"
+        },
+        {
+         "name": "anthropic",
+         "sha256": "0c32bd48c16284937c6965780c13ae0a4116e87c68edb91fe95aad726135d062",
+         "url": "https://files.pythonhosted.org/packages/4c/05/20169d4d7813040299754fe2a63bbbf6f99c00507a4fd9dfb804738d80a6/anthropic-2.22.0-py3-none-any.whl",
+         "version": "2.22.0"
+        },
+        {
+         "name": "anyio",
+         "sha256": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026",
+         "url": "https://files.pythonhosted.org/packages/a9/16/7757fb84c819accc7d7e9af5291b261e4abb8627ee040f99e7d35ef2457a/anyio-4.16.0-py3-none-any.whl",
+         "version": "4.16.0"
+        },
+        {
+         "name": "docstring_parser",
+         "sha256": "b3fcbed555c47d8479be0796ef7e19c2670d428d72e96da63f3a40122860374b",
+         "url": "https://files.pythonhosted.org/packages/a7/5f/ed01f9a3cdffbd5a008556fc7b2a08ddb1cc6ace7effa7340604b1d16699/docstring_parser-0.18.0-py3-none-any.whl",
+         "version": "0.18.0"
+        },
+        {
+         "name": "h11",
+         "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+         "url": "https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl",
+         "version": "0.16.0"
+        },
+        {
+         "name": "httpcore2",
+         "sha256": "7efa2a2bb6ee1c499859276252e65083b7ac434f9781a96c9a6d7178b9eec252",
+         "url": "https://files.pythonhosted.org/packages/3a/99/f09b0debe5548a1c72bda118309d664b281d463670d7afc54094e21784ab/httpcore2-2.18.1-py3-none-any.whl",
+         "version": "2.18.1"
+        },
+        {
+         "name": "httpx2",
+         "sha256": "72412b3d2491b60287ed0d261b197e3b1b884212a2054925cc486a8f3d878372",
+         "url": "https://files.pythonhosted.org/packages/ec/bc/be583006efe6a5bd50d64d3bbbea90d2bd42a5541868eda4d13359e17d18/httpx2-2.18.1-py3-none-any.whl",
+         "version": "2.18.1"
+        },
+        {
+         "name": "idna",
+         "sha256": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4",
+         "url": "https://files.pythonhosted.org/packages/30/a7/caf58945e4b58d65a2e1600a58874c054186ed409c4ea39de423a0862dcb/idna-3.22-py3-none-any.whl",
+         "version": "3.22"
+        },
+        {
+         "name": "jiter",
+         "sha256": "05a41dc6f2bc6c27d436384b9fd4f564e9ac411f0955d46fe3b3f3321319a061",
+         "url": "https://files.pythonhosted.org/packages/0b/ae/8fc2a613fbd59afe9606fb2775cddcd60a712942f75da42932f77c962f24/jiter-0.21.0-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+         "version": "0.21.0"
+        },
+        {
+         "name": "opentelemetry-api",
+         "sha256": "fabde235081afc2c5a5203d5df75e15297720295c423a6258ac729b60d6ac15e",
+         "url": "https://files.pythonhosted.org/packages/df/7a/5fb1f2575720f2eede57a24fa0b30a44b12e38d3ca1ca1268a4df2b6475b/opentelemetry_api-1.46.2-py3-none-any.whl",
+         "version": "1.46.2"
+        },
+        {
+         "name": "pydantic",
+         "sha256": "653a2ad9f6d8858529c77c72717d0ea991d6c6837fe683246b2f4b2bbfc3fadc",
+         "url": "https://files.pythonhosted.org/packages/8a/8c/824a686c4ba815ddb0722f9e66272088bccd4e1ae1d2f7015375e4a4fc7f/pydantic-2.14.4-py3-none-any.whl",
+         "version": "2.14.4"
+        },
+        {
+         "name": "pydantic_core",
+         "sha256": "27bc22dc8d50335bc62296261a7dc4c2572149910ba7c274ef0f945b5be0d570",
+         "url": "https://files.pythonhosted.org/packages/cc/13/099f19c4be6dbe10e327b17447e137ebd679cc64a3833a87f4597dcffc2a/pydantic_core-2.50.5-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+         "version": "2.50.5"
+        },
+        {
+         "name": "sniffio",
+         "sha256": "2f6da418d1f1e0fddd844478f41680e794e6051915791a034ff65e5f100525a2",
+         "url": "https://files.pythonhosted.org/packages/e9/44/75a9c9421471a6c4805dbf2356f7c181a29c1879239abab1ea2cc8f38b40/sniffio-1.3.1-py3-none-any.whl",
+         "version": "1.3.1"
+        },
+        {
+         "name": "truststore",
+         "sha256": "9aaaedaefaf06d8b206278cf8b5012bc897f485a874503501e12d776df78951c",
+         "url": "https://files.pythonhosted.org/packages/51/e9/3a7820be2bb0fe53b6bc9c3be26d3d1158004e4c3ab953aa6840b955b1e9/truststore-0.10.5-py3-none-any.whl",
+         "version": "0.10.5"
+        },
+        {
+         "name": "typing_extensions",
+         "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+         "url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+         "version": "4.16.0"
+        },
+        {
+         "name": "typing-inspection",
+         "sha256": "bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39",
+         "url": "https://files.pythonhosted.org/packages/de/0c/ea2544850a7c135e15033a5c7a8e7211136184b7ae63e2239d557c2b3019/typing_inspection-0.4.5-py3-none-any.whl",
+         "version": "0.4.5"
+        }
+       ],
+       "platform": "linux_aarch64",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.7",
+     "wheel": {
+      "sha256": "d0b6b0fce25eb3ec8680733d291189ff868c10d565080388fa62dfb8a9beca7e",
+      "size": 292240,
+      "url": "wheels/navigator_plugin_assistant-0.1.7-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "backups": {
+   "category": "files",
+   "description": "restic and borg repositories as read-only panels: browse snapshots, view files, copy them out.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/backups",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Backups",
+   "tags": [
+    "restic",
+    "borg",
+    "backup",
+    "snapshots",
+    "drive"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.5",
+     "wheel": {
+      "sha256": "cbd807d22de748c1fc1a8177dea6eea2cb7b48f77c85a597a845db6cf73fdea5",
+      "size": 166879,
+      "url": "wheels/navigator_plugin_backups-0.1.5-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "binaries": {
+   "category": "viewers",
+   "description": "F3 on an executable or library shows its headers, the libraries it needs, its symbols and strings.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/binaries",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Binaries",
+   "tags": [
+    "elf",
+    "pe",
+    "macho",
+    "exe",
+    "symbols",
+    "libraries"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.5",
+     "wheel": {
+      "sha256": "e8de3f1ea69a11c8689762a3b49f3dbda7bc004ecd0d056b08801df6293c5507",
+      "size": 246461,
+      "url": "wheels/navigator_plugin_binaries-0.1.5-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "containers": {
+   "category": "development",
+   "description": "A running Docker or Podman container's files, or an Android device's over adb, in a panel (docker://, podman://, adb://), and a shell there.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/containers",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Containers and Android",
+   "tags": [
+    "docker",
+    "podman",
+    "containers",
+    "android",
+    "adb",
+    "phone"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.1",
+     "wheel": {
+      "sha256": "0107fdf6e7815173ccabe74409a31bc85303ad6347e0f414a1ed16a64d9be2f8",
+      "size": 189105,
+      "url": "wheels/navigator_plugin_containers-0.1.1-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "cron": {
+   "category": "system",
+   "description": "Cron jobs and systemd timers in one window: when each runs next, editing the crontab, a timer's journal.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/cron",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Cron",
+   "tags": [
+    "cron",
+    "crontab",
+    "systemd",
+    "timers",
+    "schedule",
+    "jobs"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.7",
+     "wheel": {
+      "sha256": "065df9e09967ef9b086d028fa6876bcbd1fc83c0883b23c008915d158bfc2518",
+      "size": 200766,
+      "url": "wheels/navigator_plugin_cron-0.1.7-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "dirsizes": {
+   "category": "files",
+   "description": "Disk > Directory sizes: what takes the room under a directory, biggest first, as ncdu shows it.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/dirsizes",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Directory sizes",
+   "tags": [
+    "disk",
+    "usage",
+    "ncdu",
+    "sizes",
+    "space"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.1",
+     "wheel": {
+      "sha256": "680a73b0f58270d7b877957ad7ad6e2ff6e68bd3289984c8fb3bae97332df78a",
+      "size": 153301,
+      "url": "wheels/navigator_plugin_dirsizes-0.1.1-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "documents": {
+   "category": "viewers",
+   "description": "EPUB, Word, OpenDocument, FictionBook, Jupyter notebooks, reStructuredText and PDF read in F3's Markup view.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/documents",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Documents",
+   "tags": [
+    "epub",
+    "docx",
+    "odt",
+    "fb2",
+    "ipynb",
+    "ebook",
+    "rst",
+    "pdf"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [
+        {
+         "name": "docutils",
+         "sha256": "6a1fd7a2f948c0f79c004e7667a1e33a7bd201c3eacdcdede797bf5d5ac23d57",
+         "url": "https://files.pythonhosted.org/packages/47/c2/147f3302953496a8cd6e4ae53f51b8d1633e684f3bf2f298507a7e9cf5eb/docutils-0.23.2-py3-none-any.whl",
+         "version": "0.23.2"
+        },
+        {
+         "name": "pypdf",
+         "sha256": "0704ea479dc0c794e559dfc90fa0855abf13b92dc3a8c67ceef09b77b822391a",
+         "url": "https://files.pythonhosted.org/packages/98/7f/2652eb83be862f3486bbebd884f1a5418ee3cc8f771247348b3874548811/pypdf-7.4.1-py3-none-any.whl",
+         "version": "7.4.1"
+        }
+       ],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [
+        {
+         "name": "docutils",
+         "sha256": "6a1fd7a2f948c0f79c004e7667a1e33a7bd201c3eacdcdede797bf5d5ac23d57",
+         "url": "https://files.pythonhosted.org/packages/47/c2/147f3302953496a8cd6e4ae53f51b8d1633e684f3bf2f298507a7e9cf5eb/docutils-0.23.2-py3-none-any.whl",
+         "version": "0.23.2"
+        },
+        {
+         "name": "pypdf",
+         "sha256": "0704ea479dc0c794e559dfc90fa0855abf13b92dc3a8c67ceef09b77b822391a",
+         "url": "https://files.pythonhosted.org/packages/98/7f/2652eb83be862f3486bbebd884f1a5418ee3cc8f771247348b3874548811/pypdf-7.4.1-py3-none-any.whl",
+         "version": "7.4.1"
+        }
+       ],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [
+        {
+         "name": "docutils",
+         "sha256": "6a1fd7a2f948c0f79c004e7667a1e33a7bd201c3eacdcdede797bf5d5ac23d57",
+         "url": "https://files.pythonhosted.org/packages/47/c2/147f3302953496a8cd6e4ae53f51b8d1633e684f3bf2f298507a7e9cf5eb/docutils-0.23.2-py3-none-any.whl",
+         "version": "0.23.2"
+        },
+        {
+         "name": "pypdf",
+         "sha256": "0704ea479dc0c794e559dfc90fa0855abf13b92dc3a8c67ceef09b77b822391a",
+         "url": "https://files.pythonhosted.org/packages/98/7f/2652eb83be862f3486bbebd884f1a5418ee3cc8f771247348b3874548811/pypdf-7.4.1-py3-none-any.whl",
+         "version": "7.4.1"
+        }
+       ],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.2.1",
+     "wheel": {
+      "sha256": "7e2e6e7095468c33114b6153d7d5efa94458831ba71690c72723e8164d494405",
+      "size": 170338,
+      "url": "wheels/navigator_plugin_documents-0.2.1-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "encryption": {
+   "category": "files",
+   "description": "File > Encoding > Encryption: the tagged files encrypted and decrypted with GnuPG or age, each beside itself.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/encryption",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Encryption",
+   "tags": [
+    "encryption",
+    "gpg",
+    "gnupg",
+    "age",
+    "pgp",
+    "security"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.1",
+     "wheel": {
+      "sha256": "c7aaf7dc6661908c0e92a9e29b504bd093322fb50620be4d6ab2fd296b8a97b1",
+      "size": 193140,
+      "url": "wheels/navigator_plugin_encryption-0.1.1-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "fifteen": {
+   "category": "games",
+   "description": "The sliding tile puzzle, 3x3 to 6x6, in a window off the system menu, with the best games kept per size.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/fifteen",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Fifteen puzzle",
+   "tags": [
+    "puzzle",
+    "sliding",
+    "tiles"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.6",
+     "wheel": {
+      "sha256": "80ce4f3d250b39f9747ab0560c1cb9e8a8eece606d41b33b5c5b1a150aef9628",
+      "size": 129870,
+      "url": "wheels/navigator_plugin_fifteen-0.1.6-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "ftp": {
+   "category": "files",
+   "description": "An FTP or FTPS server's files in a panel (ftp://, ftps://), through the standard library.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/ftp",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "FTP",
+   "tags": [
+    "ftp",
+    "ftps",
+    "server",
+    "remote"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.1",
+     "wheel": {
+      "sha256": "90515e74d51c22070d6616e8adc10933f9cc7885fd7b655ed017274a5bdb591c",
+      "size": 100655,
+      "url": "wheels/navigator_plugin_ftp-0.1.1-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "git": {
+   "category": "development",
+   "description": "git Log, Commit window and Branches, in Navigator's windows.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/git",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Git",
+   "tags": [
+    "git",
+    "vcs",
+    "commit",
+    "branches",
+    "log",
+    "diff"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.2.8",
+     "wheel": {
+      "sha256": "b2a2ce033212bd7a85aa459bc71c7a5f66a48348c21e748e9914d568ed93f260",
+      "size": 446071,
+      "url": "wheels/navigator_plugin_git-0.2.8-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "httpindex": {
+   "category": "files",
+   "description": "A web server's directory listings (http://, https://) as a read-only panel: browse, view, copy out.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/httpindex",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "HTTP directories",
+   "tags": [
+    "http",
+    "https",
+    "web",
+    "listing",
+    "download",
+    "drive"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.4",
+     "wheel": {
+      "sha256": "c236aa41131c5706ab3b8fafeb0002811def5602ea6e886525276db6c51e77b6",
+      "size": 132754,
+      "url": "wheels/navigator_plugin_httpindex-0.1.4-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "irc": {
+   "category": "productivity",
+   "description": "An IRC client in mIRC's manner: a window per network with a tab per channel and query, a nick list, SASL and NickServ, logs, and DCC file transfers.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/irc",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "IRC client",
+   "tags": [
+    "irc",
+    "chat",
+    "mirc",
+    "dcc",
+    "sasl"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.1",
+     "wheel": {
+      "sha256": "a593f7123b6b6f3fd898c7a8ad05995c612979c5aa4b32f08128ab95ea244d25",
+      "size": 715969,
+      "url": "wheels/navigator_plugin_irc-0.1.1-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "k8s": {
+   "category": "development",
+   "description": "Kubernetes pods' files in a panel through kubectl exec (k8s://), and a shell in a pod.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/k8s",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Kubernetes",
+   "tags": [
+    "kubernetes",
+    "kubectl",
+    "k8s",
+    "pods",
+    "containers"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.4",
+     "wheel": {
+      "sha256": "93af7b9d1f41af9d1fd99e3f13527096c47cc7f76ddd3e5ded6fb48363c0c13a",
+      "size": 154854,
+      "url": "wheels/navigator_plugin_k8s-0.1.4-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "klondike": {
+   "category": "games",
+   "description": "Klondike patience in a window off the system menu: draw one or three, mouse or keyboard, undo, play off the rest, a record kept.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/klondike",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Klondike solitaire",
+   "tags": [
+    "cards",
+    "solitaire",
+    "patience"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.6",
+     "wheel": {
+      "sha256": "667650e53f6859647cc57d40e4692a1e39914f35cf54af36ffd51a018ab57a4a",
+      "size": 173947,
+      "url": "wheels/navigator_plugin_klondike-0.1.6-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "lsp": {
+   "category": "development",
+   "description": "The editor talks to language servers (pylsp, clangd, rust-analyzer...): problems underlined, go to definition, references, completion, signatures, formatting, rename, code actions.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/lsp",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Language servers",
+   "tags": [
+    "editor",
+    "lsp",
+    "completion",
+    "diagnostics",
+    "refactoring"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.1",
+     "wheel": {
+      "sha256": "16a3b9ccc4e6327d55887b788bed4b25d9dd04c30cfe5761678ed9f0f2dc2a18",
+      "size": 351555,
+      "url": "wheels/navigator_plugin_lsp-0.1.1-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "mail": {
+   "category": "viewers",
+   "description": ".eml and .mbox files opened like archives: messages, their text and attachments as files.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/mail",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Mail",
+   "tags": [
+    "eml",
+    "mbox",
+    "email",
+    "mail",
+    "archive"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.4",
+     "wheel": {
+      "sha256": "3cbf5660d2a49adc9f9cfd67802ca0e48e534d8326f816cfa12580f075012c8f",
+      "size": 98420,
+      "url": "wheels/navigator_plugin_mail-0.1.4-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "mines": {
+   "category": "games",
+   "description": "The minefield game in a window off the system menu: three fields and a custom one, mouse and keyboard, best times kept.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/mines",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Mines",
+   "tags": [
+    "puzzle",
+    "minesweeper",
+    "mines"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.7",
+     "wheel": {
+      "sha256": "fbb2b225ef1072830300b7b6636a8fbab50e3fc32a32c142801236a15e59d83f",
+      "size": 162771,
+      "url": "wheels/navigator_plugin_mines-0.1.7-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "music": {
+   "category": "multimedia",
+   "description": "Song tags (artist, album, title, track, length) as panel columns, renaming songs by their tags, and editing tags.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/music",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Music",
+   "tags": [
+    "id3",
+    "mp3",
+    "flac",
+    "ogg",
+    "music",
+    "tags",
+    "rename"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [
+        {
+         "name": "mutagen",
+         "sha256": "4f077fe87d3fc7fba259aa63d8c026b18382ca6a42ef37c61e16f1b1b5b82fe7",
+         "url": "https://files.pythonhosted.org/packages/47/d8/a29e4e3991765e7ce4ed1f7e4074fe1ba9da03e0048639734de60f9cadb9/mutagen-1.48.1-py3-none-any.whl",
+         "version": "1.48.1"
+        }
+       ],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [
+        {
+         "name": "mutagen",
+         "sha256": "4f077fe87d3fc7fba259aa63d8c026b18382ca6a42ef37c61e16f1b1b5b82fe7",
+         "url": "https://files.pythonhosted.org/packages/47/d8/a29e4e3991765e7ce4ed1f7e4074fe1ba9da03e0048639734de60f9cadb9/mutagen-1.48.1-py3-none-any.whl",
+         "version": "1.48.1"
+        }
+       ],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [
+        {
+         "name": "mutagen",
+         "sha256": "4f077fe87d3fc7fba259aa63d8c026b18382ca6a42ef37c61e16f1b1b5b82fe7",
+         "url": "https://files.pythonhosted.org/packages/47/d8/a29e4e3991765e7ce4ed1f7e4074fe1ba9da03e0048639734de60f9cadb9/mutagen-1.48.1-py3-none-any.whl",
+         "version": "1.48.1"
+        }
+       ],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.6",
+     "wheel": {
+      "sha256": "3d7a89239e500afaba5371adc1a7bf67d11a247cfa1fa4d72cc7b8b4a8141ad3",
+      "size": 178928,
+      "url": "wheels/navigator_plugin_music-0.1.6-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "packages": {
+   "category": "system",
+   "description": "Which installed package owns a file (a column, a right-click command), and installed packages as a pkg:// drive.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/packages",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Packages",
+   "tags": [
+    "dpkg",
+    "rpm",
+    "pacman",
+    "packages",
+    "owner"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.5",
+     "wheel": {
+      "sha256": "2c86fef1ab4994243fd41da3b0a98fe2a9845a902339210d5d9edc97fcaa87fc",
+      "size": 138826,
+      "url": "wheels/navigator_plugin_packages-0.1.5-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "pdftools": {
+   "category": "productivity",
+   "description": "Merge PDF files, split them into pages, extract and rotate pages, encrypt and decrypt.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/pdftools",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "PDF tools",
+   "tags": [
+    "pdf",
+    "merge",
+    "split",
+    "rotate",
+    "encrypt"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [
+        {
+         "name": "pypdf",
+         "sha256": "0704ea479dc0c794e559dfc90fa0855abf13b92dc3a8c67ceef09b77b822391a",
+         "url": "https://files.pythonhosted.org/packages/98/7f/2652eb83be862f3486bbebd884f1a5418ee3cc8f771247348b3874548811/pypdf-7.4.1-py3-none-any.whl",
+         "version": "7.4.1"
+        }
+       ],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [
+        {
+         "name": "pypdf",
+         "sha256": "0704ea479dc0c794e559dfc90fa0855abf13b92dc3a8c67ceef09b77b822391a",
+         "url": "https://files.pythonhosted.org/packages/98/7f/2652eb83be862f3486bbebd884f1a5418ee3cc8f771247348b3874548811/pypdf-7.4.1-py3-none-any.whl",
+         "version": "7.4.1"
+        }
+       ],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [
+        {
+         "name": "pypdf",
+         "sha256": "0704ea479dc0c794e559dfc90fa0855abf13b92dc3a8c67ceef09b77b822391a",
+         "url": "https://files.pythonhosted.org/packages/98/7f/2652eb83be862f3486bbebd884f1a5418ee3cc8f771247348b3874548811/pypdf-7.4.1-py3-none-any.whl",
+         "version": "7.4.1"
+        }
+       ],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.7",
+     "wheel": {
+      "sha256": "88058cf22ef10cbb2bfffd398ecd6e9714cb66b8dd02ea846bba144ea1e187ba",
+      "size": 219961,
+      "url": "wheels/navigator_plugin_pdftools-0.1.7-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "photos": {
+   "category": "multimedia",
+   "description": "Pictures' EXIF in the panels (date taken, camera, size), renaming by date taken, and transforming many pictures at once.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/photos",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Photos",
+   "tags": [
+    "exif",
+    "jpeg",
+    "photos",
+    "rename",
+    "resize",
+    "pillow"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [
+        {
+         "name": "pillow",
+         "sha256": "42d63be3af4f9b951b199b0a9d23365d37ab14687e6d77b74940432c8515c4ca",
+         "url": "https://files.pythonhosted.org/packages/e6/99/fdf65cc539e266ab93546c261bdf98411fe165c6e4e13f9dbf597097192b/pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+         "version": "13.0.0"
+        }
+       ],
+       "platform": "linux_x86_64",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [
+        {
+         "name": "pillow",
+         "sha256": "8bf295fe459343bc6093c8e5e0df60bfa189e0fcb775a22e2c2488fdeccc6c0d",
+         "url": "https://files.pythonhosted.org/packages/3b/bb/9e30e8ed18c20800ee327a12107d5249ad8dc444867b3adfcc21654e3c71/pillow-13.0.0-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+         "version": "13.0.0"
+        }
+       ],
+       "platform": "linux_aarch64",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [
+        {
+         "name": "pillow",
+         "sha256": "5f56499c1a74d2b862beb0c33b8016f99d095858455df9d21583bbbc1c15b582",
+         "url": "https://files.pythonhosted.org/packages/ef/fe/f5cdaa2d1c4086e757430f368c271a58ee29cfe7378e7ae7b9d964015c25/pillow-13.0.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+         "version": "13.0.0"
+        }
+       ],
+       "platform": "linux_x86_64",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [
+        {
+         "name": "pillow",
+         "sha256": "19b66ca0a4d25cc0200b381ce824c7ea090db61427315e73cfb05dbf1b35c369",
+         "url": "https://files.pythonhosted.org/packages/fb/3c/cd0770e96d20bfd990db024bcbd43897ff3e88da1f4782cf90ea231b1d4f/pillow-13.0.0-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+         "version": "13.0.0"
+        }
+       ],
+       "platform": "linux_aarch64",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [
+        {
+         "name": "pillow",
+         "sha256": "e91c2b1cbeae768c98752e67e717e283d68dae45717b41f2d91eaee648e37b7d",
+         "url": "https://files.pythonhosted.org/packages/1d/f2/1371707ce438ba9a43f9d24089828494ec6f9396e28cd7903aa704dd6306/pillow-13.0.0-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+         "version": "13.0.0"
+        }
+       ],
+       "platform": "linux_x86_64",
+       "python": "3.14"
+      },
+      {
+       "dependencies": [
+        {
+         "name": "pillow",
+         "sha256": "5933fcea5a5ba64c686f55c886a115cbfd92f2900460784a1e79909fdbafd7b6",
+         "url": "https://files.pythonhosted.org/packages/83/16/b603274617b3e6728da3a0133d4fba1ea8d7fbe0c4ea5fef9cbffa398b8b/pillow-13.0.0-cp314-cp314-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl",
+         "version": "13.0.0"
+        }
+       ],
+       "platform": "linux_aarch64",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.6",
+     "wheel": {
+      "sha256": "461f25e45a7468469e58998297f70eeb3cb67e478b155d1c80afc837e93e4d36",
+      "size": 228295,
+      "url": "wheels/navigator_plugin_photos-0.1.6-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "player": {
+   "category": "multimedia",
+   "description": "Play music in the background with mpv: play or queue the selected files, and a queue window with pause, next, seek and volume.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/player",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Player",
+   "tags": [
+    "mpv",
+    "music",
+    "audio",
+    "queue",
+    "player"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.6",
+     "wheel": {
+      "sha256": "39d8d6e304b28ecfb01b306581cabfbb7cf9641d704565b2a0068ad87bda4120",
+      "size": 181082,
+      "url": "wheels/navigator_plugin_player-0.1.6-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "preview": {
+   "category": "viewers",
+   "description": "Editor > Options > Split preview: a Markdown or HTML text rendered beside itself as you type, as F3 renders it.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/preview",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Split preview",
+   "tags": [
+    "editor",
+    "markdown",
+    "html",
+    "preview"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.1",
+     "wheel": {
+      "sha256": "129cfd462ab1fc6b0d556f98fbb71403b3c247632df8b78bc0f8ffea9dab8b62",
+      "size": 150280,
+      "url": "wheels/navigator_plugin_preview-0.1.1-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "processes": {
+   "category": "system",
+   "description": "Utilities > Plugins > Process list (sort, filter, tree, signals) and System monitor (processors, memory, temperatures, fans), read from /proc and /sys.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/processes",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Processes",
+   "tags": [
+    "processes",
+    "top",
+    "htop",
+    "kill",
+    "monitor",
+    "cpu",
+    "memory",
+    "sensors"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.2",
+     "wheel": {
+      "sha256": "ab3163432479f7e3e6a26eb774560f26e1b110624a78f506e779b85d5336304f",
+      "size": 294221,
+      "url": "wheels/navigator_plugin_processes-0.1.2-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "projects": {
+   "category": "development",
+   "description": "File > Projects: a folder opened as a project -- its tree beside the editor, its files in tabs, all kept between sessions.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/projects",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Projects",
+   "tags": [
+    "projects",
+    "ide",
+    "tabs",
+    "editor",
+    "workspace",
+    "folder"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.2",
+     "wheel": {
+      "sha256": "f6b70ff96cf7e7badaa5819a705fde3021ab3802ee6e253c924b85574d1ae9c2",
+      "size": 166318,
+      "url": "wheels/navigator_plugin_projects-0.1.2-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "rclone": {
+   "category": "files",
+   "description": "Any remote rclone config has set up -- Google Drive, OneDrive, Dropbox and some seventy more -- in a panel (rclone://).",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/rclone",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "rclone",
+   "tags": [
+    "rclone",
+    "cloud",
+    "google-drive",
+    "onedrive",
+    "dropbox",
+    "remote"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.1",
+     "wheel": {
+      "sha256": "be72b2738426b174266abbd601415077d1831bf0fd907aca117f5402986c7b14",
+      "size": 155196,
+      "url": "wheels/navigator_plugin_rclone-0.1.1-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "reversi": {
+   "category": "games",
+   "description": "Reversi in a window off the system menu: against the computer at three strengths, or two people at one keyboard.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/reversi",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Reversi",
+   "tags": [
+    "board",
+    "othello",
+    "reversi"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.6",
+     "wheel": {
+      "sha256": "6a35cb17ece633c77873ff1f63e5922e022694052e0a576acac34f0b597a32d9",
+      "size": 171312,
+      "url": "wheels/navigator_plugin_reversi-0.1.6-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "s3": {
+   "category": "files",
+   "description": "Amazon S3 and compatible endpoints (MinIO, Ceph, R2, B2, Wasabi) in a panel: s3:// and s3+http://, through boto3.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/s3",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Amazon S3",
+   "tags": [
+    "s3",
+    "aws",
+    "minio",
+    "cloud",
+    "storage",
+    "buckets"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [
+        {
+         "name": "boto3",
+         "sha256": "814c585630223140830d721bfcf989db9fa508392c72bf13238f9bf370131d26",
+         "url": "https://files.pythonhosted.org/packages/0c/5d/f67126dbd8d4792f6d99c1bb4cb74c0796b8a07dcb34da966aa10c595d8f/boto3-1.45.3-py3-none-any.whl",
+         "version": "1.45.3"
+        },
+        {
+         "name": "botocore",
+         "sha256": "b79df35b609a8452267bacc640665f7a6cfe70a40676320cdbad727ec8a0efda",
+         "url": "https://files.pythonhosted.org/packages/ff/02/bed074e76f64497ddc3f83399b40fd765e154b9c66610981b1083d341760/botocore-1.45.3-py3-none-any.whl",
+         "version": "1.45.3"
+        },
+        {
+         "name": "jmespath",
+         "sha256": "a5663118de4908c91729bea0acadca56526eb2698e83de10cd116ae0f4e97c64",
+         "url": "https://files.pythonhosted.org/packages/14/2f/967ba146e6d58cf6a652da73885f52fc68001525b4197effc174321d70b4/jmespath-1.1.0-py3-none-any.whl",
+         "version": "1.1.0"
+        },
+        {
+         "name": "python-dateutil",
+         "sha256": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c",
+         "url": "https://files.pythonhosted.org/packages/2f/a9/52b89563d154433d79b51ed1eb4842bf7334cb2696891a7fe135618853d7/python_dateutil-4.0.0-py3-none-any.whl",
+         "version": "4.0.0"
+        },
+        {
+         "name": "s3transfer",
+         "sha256": "9c2dbe1969cf080cbe1da01a99e96875c790dd4c98cfcc87b6f78a88b7b1d34b",
+         "url": "https://files.pythonhosted.org/packages/8a/ed/8594f59638e7c96391c6faa86ed7ff69c08ee18cc384af3cfcb374b711ab/s3transfer-0.19.4-py3-none-any.whl",
+         "version": "0.19.4"
+        },
+        {
+         "name": "tzdata",
+         "sha256": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec",
+         "url": "https://files.pythonhosted.org/packages/0a/66/9a06c2227fedfd4919f0eaaa8b94377d9730882a7e4f95823c9a331ab5e1/tzdata-2026.6-py2.py3-none-any.whl",
+         "version": "2026.6"
+        },
+        {
+         "name": "urllib3",
+         "sha256": "12e17a1ecf5a4b92c85b50e43c624b039033bf0ffadb98f77cd8e53fa57b0435",
+         "url": "https://files.pythonhosted.org/packages/2a/6c/4df62db7d535c9b55abf7dfc92f86f15234eb82f7f45ce9ffc2be9f70743/urllib3-2.8.1-py3-none-any.whl",
+         "version": "2.8.1"
+        }
+       ],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [
+        {
+         "name": "boto3",
+         "sha256": "814c585630223140830d721bfcf989db9fa508392c72bf13238f9bf370131d26",
+         "url": "https://files.pythonhosted.org/packages/0c/5d/f67126dbd8d4792f6d99c1bb4cb74c0796b8a07dcb34da966aa10c595d8f/boto3-1.45.3-py3-none-any.whl",
+         "version": "1.45.3"
+        },
+        {
+         "name": "botocore",
+         "sha256": "b79df35b609a8452267bacc640665f7a6cfe70a40676320cdbad727ec8a0efda",
+         "url": "https://files.pythonhosted.org/packages/ff/02/bed074e76f64497ddc3f83399b40fd765e154b9c66610981b1083d341760/botocore-1.45.3-py3-none-any.whl",
+         "version": "1.45.3"
+        },
+        {
+         "name": "jmespath",
+         "sha256": "a5663118de4908c91729bea0acadca56526eb2698e83de10cd116ae0f4e97c64",
+         "url": "https://files.pythonhosted.org/packages/14/2f/967ba146e6d58cf6a652da73885f52fc68001525b4197effc174321d70b4/jmespath-1.1.0-py3-none-any.whl",
+         "version": "1.1.0"
+        },
+        {
+         "name": "python-dateutil",
+         "sha256": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c",
+         "url": "https://files.pythonhosted.org/packages/2f/a9/52b89563d154433d79b51ed1eb4842bf7334cb2696891a7fe135618853d7/python_dateutil-4.0.0-py3-none-any.whl",
+         "version": "4.0.0"
+        },
+        {
+         "name": "s3transfer",
+         "sha256": "9c2dbe1969cf080cbe1da01a99e96875c790dd4c98cfcc87b6f78a88b7b1d34b",
+         "url": "https://files.pythonhosted.org/packages/8a/ed/8594f59638e7c96391c6faa86ed7ff69c08ee18cc384af3cfcb374b711ab/s3transfer-0.19.4-py3-none-any.whl",
+         "version": "0.19.4"
+        },
+        {
+         "name": "tzdata",
+         "sha256": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec",
+         "url": "https://files.pythonhosted.org/packages/0a/66/9a06c2227fedfd4919f0eaaa8b94377d9730882a7e4f95823c9a331ab5e1/tzdata-2026.6-py2.py3-none-any.whl",
+         "version": "2026.6"
+        },
+        {
+         "name": "urllib3",
+         "sha256": "12e17a1ecf5a4b92c85b50e43c624b039033bf0ffadb98f77cd8e53fa57b0435",
+         "url": "https://files.pythonhosted.org/packages/2a/6c/4df62db7d535c9b55abf7dfc92f86f15234eb82f7f45ce9ffc2be9f70743/urllib3-2.8.1-py3-none-any.whl",
+         "version": "2.8.1"
+        }
+       ],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [
+        {
+         "name": "boto3",
+         "sha256": "814c585630223140830d721bfcf989db9fa508392c72bf13238f9bf370131d26",
+         "url": "https://files.pythonhosted.org/packages/0c/5d/f67126dbd8d4792f6d99c1bb4cb74c0796b8a07dcb34da966aa10c595d8f/boto3-1.45.3-py3-none-any.whl",
+         "version": "1.45.3"
+        },
+        {
+         "name": "botocore",
+         "sha256": "b79df35b609a8452267bacc640665f7a6cfe70a40676320cdbad727ec8a0efda",
+         "url": "https://files.pythonhosted.org/packages/ff/02/bed074e76f64497ddc3f83399b40fd765e154b9c66610981b1083d341760/botocore-1.45.3-py3-none-any.whl",
+         "version": "1.45.3"
+        },
+        {
+         "name": "jmespath",
+         "sha256": "a5663118de4908c91729bea0acadca56526eb2698e83de10cd116ae0f4e97c64",
+         "url": "https://files.pythonhosted.org/packages/14/2f/967ba146e6d58cf6a652da73885f52fc68001525b4197effc174321d70b4/jmespath-1.1.0-py3-none-any.whl",
+         "version": "1.1.0"
+        },
+        {
+         "name": "python-dateutil",
+         "sha256": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c",
+         "url": "https://files.pythonhosted.org/packages/2f/a9/52b89563d154433d79b51ed1eb4842bf7334cb2696891a7fe135618853d7/python_dateutil-4.0.0-py3-none-any.whl",
+         "version": "4.0.0"
+        },
+        {
+         "name": "s3transfer",
+         "sha256": "9c2dbe1969cf080cbe1da01a99e96875c790dd4c98cfcc87b6f78a88b7b1d34b",
+         "url": "https://files.pythonhosted.org/packages/8a/ed/8594f59638e7c96391c6faa86ed7ff69c08ee18cc384af3cfcb374b711ab/s3transfer-0.19.4-py3-none-any.whl",
+         "version": "0.19.4"
+        },
+        {
+         "name": "tzdata",
+         "sha256": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec",
+         "url": "https://files.pythonhosted.org/packages/0a/66/9a06c2227fedfd4919f0eaaa8b94377d9730882a7e4f95823c9a331ab5e1/tzdata-2026.6-py2.py3-none-any.whl",
+         "version": "2026.6"
+        },
+        {
+         "name": "urllib3",
+         "sha256": "12e17a1ecf5a4b92c85b50e43c624b039033bf0ffadb98f77cd8e53fa57b0435",
+         "url": "https://files.pythonhosted.org/packages/2a/6c/4df62db7d535c9b55abf7dfc92f86f15234eb82f7f45ce9ffc2be9f70743/urllib3-2.8.1-py3-none-any.whl",
+         "version": "2.8.1"
+        }
+       ],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.1",
+     "wheel": {
+      "sha256": "87a1b9408ad979d79da57e9ebff52750f5ea6d459dd6900b3eada6c646e4dfaa",
+      "size": 163866,
+      "url": "wheels/navigator_plugin_s3-0.1.1-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "services": {
+   "category": "system",
+   "description": "Utilities > Plugins > Services: start, stop, enable and disable services, follow their journal or log, edit their unit file -- systemd, OpenRC, runit or SysVinit.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/services",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Services",
+   "tags": [
+    "services",
+    "systemd",
+    "openrc",
+    "runit",
+    "sysvinit",
+    "journal",
+    "daemons"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.2",
+     "wheel": {
+      "sha256": "b985294e45d72f5424be20d878c8f88214d64b6d2e34f637f128a88c58e270ad",
+      "size": 393732,
+      "url": "wheels/navigator_plugin_services-0.1.2-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "share": {
+   "category": "files",
+   "description": "Share the selected files on the local network for a while: an address with a QR code to scan with a phone.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/share",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Web share",
+   "tags": [
+    "http",
+    "qr",
+    "share",
+    "network",
+    "upload"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [
+        {
+         "name": "segno",
+         "sha256": "28c7d081ed0cf935e0411293a465efd4d500704072cdb039778a2ab8736190c7",
+         "url": "https://files.pythonhosted.org/packages/d6/02/12c73fd423eb9577b97fc1924966b929eff7074ae6b2e15dd3d30cb9e4ae/segno-1.6.6-py3-none-any.whl",
+         "version": "1.6.6"
+        }
+       ],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [
+        {
+         "name": "segno",
+         "sha256": "28c7d081ed0cf935e0411293a465efd4d500704072cdb039778a2ab8736190c7",
+         "url": "https://files.pythonhosted.org/packages/d6/02/12c73fd423eb9577b97fc1924966b929eff7074ae6b2e15dd3d30cb9e4ae/segno-1.6.6-py3-none-any.whl",
+         "version": "1.6.6"
+        }
+       ],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [
+        {
+         "name": "segno",
+         "sha256": "28c7d081ed0cf935e0411293a465efd4d500704072cdb039778a2ab8736190c7",
+         "url": "https://files.pythonhosted.org/packages/d6/02/12c73fd423eb9577b97fc1924966b929eff7074ae6b2e15dd3d30cb9e4ae/segno-1.6.6-py3-none-any.whl",
+         "version": "1.6.6"
+        }
+       ],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.5",
+     "wheel": {
+      "sha256": "06d1811b1dd44ea6b5939e144f990142faaa462ac28b717ce4ce86d7e7b94795",
+      "size": 171157,
+      "url": "wheels/navigator_plugin_share-0.1.5-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "smb": {
+   "category": "files",
+   "description": "A Windows or Samba share's files in a panel (smb://), through smbprotocol.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/smb",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "SMB (Windows shares)",
+   "tags": [
+    "smb",
+    "cifs",
+    "samba",
+    "windows",
+    "share",
+    "nas"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [
+        {
+         "name": "cffi",
+         "sha256": "c1453022f490d2459a11819d83ad1d586e9ff65a12ac3e705ffebd46d3685dcf",
+         "url": "https://files.pythonhosted.org/packages/b1/db/dceb9dd5b231e1da801793f8acc9f3c52a7e1afe40bb1aae37e02b0faad5/cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+         "version": "2.1.1"
+        },
+        {
+         "name": "cryptography",
+         "sha256": "da039a0be9bf0d9f45d9993dc73335791f254049fb0acedf83b8af86d6dd99d4",
+         "url": "https://files.pythonhosted.org/packages/80/8f/a699c0a3342b6768ea37952b741634fc60bf541ded9da81ab92daba1f41a/cryptography-51.0.1-cp311-abi3-manylinux_2_28_x86_64.whl",
+         "version": "51.0.1"
+        },
+        {
+         "name": "pycparser",
+         "sha256": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e",
+         "url": "https://files.pythonhosted.org/packages/b6/ae/315bbeee126a769cbde43cf4908acb4b40408d8bf8bbf334dd7368d8dadf/pycparser-3.12-py3-none-any.whl",
+         "version": "3.12"
+        },
+        {
+         "name": "pyspnego",
+         "sha256": "4a07cc2ad81db26518ba9e0103afd2564a99be51e3bf1b546d3a8095506fc53b",
+         "url": "https://files.pythonhosted.org/packages/46/0f/e56ff79456fbc447e97afb9dd4ba84181162e044008546cfca31cc4bd899/pyspnego-0.13.0-py3-none-any.whl",
+         "version": "0.13.0"
+        },
+        {
+         "name": "smbprotocol",
+         "sha256": "bd1abff5417f5af83ca516a64ab8e5acece3dbdcf58d4e5e23e47f5165a77349",
+         "url": "https://files.pythonhosted.org/packages/76/d3/250e13e7b3473a0f441f4d680d511ad30ce432d0180115dec9840d88fe89/smbprotocol-1.17.0-py3-none-any.whl",
+         "version": "1.17.0"
+        }
+       ],
+       "platform": "linux_x86_64",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [
+        {
+         "name": "cffi",
+         "sha256": "68e62fe11f30d5ca8289242866f0a5291402d8529ca2178ab8afc5c9694ae890",
+         "url": "https://files.pythonhosted.org/packages/44/de/f98430906df1545ffde0d543dd124a7a439bc2cd32b36b9c53f805df7333/cffi-2.1.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+         "version": "2.1.1"
+        },
+        {
+         "name": "cryptography",
+         "sha256": "ebbced27e4707c8871ba65533b3375a2686592f14a5e928d8006ecce8d548c95",
+         "url": "https://files.pythonhosted.org/packages/31/5f/e52f9ec2a834bf8ce6e33e186bed4fcfce784a62d2cdca8d6e7c297d71c9/cryptography-51.0.1-cp311-abi3-manylinux_2_28_aarch64.whl",
+         "version": "51.0.1"
+        },
+        {
+         "name": "pycparser",
+         "sha256": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e",
+         "url": "https://files.pythonhosted.org/packages/b6/ae/315bbeee126a769cbde43cf4908acb4b40408d8bf8bbf334dd7368d8dadf/pycparser-3.12-py3-none-any.whl",
+         "version": "3.12"
+        },
+        {
+         "name": "pyspnego",
+         "sha256": "4a07cc2ad81db26518ba9e0103afd2564a99be51e3bf1b546d3a8095506fc53b",
+         "url": "https://files.pythonhosted.org/packages/46/0f/e56ff79456fbc447e97afb9dd4ba84181162e044008546cfca31cc4bd899/pyspnego-0.13.0-py3-none-any.whl",
+         "version": "0.13.0"
+        },
+        {
+         "name": "smbprotocol",
+         "sha256": "bd1abff5417f5af83ca516a64ab8e5acece3dbdcf58d4e5e23e47f5165a77349",
+         "url": "https://files.pythonhosted.org/packages/76/d3/250e13e7b3473a0f441f4d680d511ad30ce432d0180115dec9840d88fe89/smbprotocol-1.17.0-py3-none-any.whl",
+         "version": "1.17.0"
+        }
+       ],
+       "platform": "linux_aarch64",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [
+        {
+         "name": "cffi",
+         "sha256": "a931079504ecc49efed7744c476a5c343a92fabf66dec2db95edb1b2fdc770e2",
+         "url": "https://files.pythonhosted.org/packages/95/95/86342356ff5953b3fb06f7ef7c5bee212d45e770abc7218d451b9148313c/cffi-2.1.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+         "version": "2.1.1"
+        },
+        {
+         "name": "cryptography",
+         "sha256": "da039a0be9bf0d9f45d9993dc73335791f254049fb0acedf83b8af86d6dd99d4",
+         "url": "https://files.pythonhosted.org/packages/80/8f/a699c0a3342b6768ea37952b741634fc60bf541ded9da81ab92daba1f41a/cryptography-51.0.1-cp311-abi3-manylinux_2_28_x86_64.whl",
+         "version": "51.0.1"
+        },
+        {
+         "name": "pycparser",
+         "sha256": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e",
+         "url": "https://files.pythonhosted.org/packages/b6/ae/315bbeee126a769cbde43cf4908acb4b40408d8bf8bbf334dd7368d8dadf/pycparser-3.12-py3-none-any.whl",
+         "version": "3.12"
+        },
+        {
+         "name": "pyspnego",
+         "sha256": "4a07cc2ad81db26518ba9e0103afd2564a99be51e3bf1b546d3a8095506fc53b",
+         "url": "https://files.pythonhosted.org/packages/46/0f/e56ff79456fbc447e97afb9dd4ba84181162e044008546cfca31cc4bd899/pyspnego-0.13.0-py3-none-any.whl",
+         "version": "0.13.0"
+        },
+        {
+         "name": "smbprotocol",
+         "sha256": "bd1abff5417f5af83ca516a64ab8e5acece3dbdcf58d4e5e23e47f5165a77349",
+         "url": "https://files.pythonhosted.org/packages/76/d3/250e13e7b3473a0f441f4d680d511ad30ce432d0180115dec9840d88fe89/smbprotocol-1.17.0-py3-none-any.whl",
+         "version": "1.17.0"
+        }
+       ],
+       "platform": "linux_x86_64",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [
+        {
+         "name": "cffi",
+         "sha256": "f16c709686a78c727bbbf059f92b0bf41c6fc60deec706d2dc19f529175a6125",
+         "url": "https://files.pythonhosted.org/packages/37/6f/3b5ce4c3b2192d250f04908f2bfd91ef34552ec8f7716a5d4abdb8d67bb2/cffi-2.1.1-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+         "version": "2.1.1"
+        },
+        {
+         "name": "cryptography",
+         "sha256": "ebbced27e4707c8871ba65533b3375a2686592f14a5e928d8006ecce8d548c95",
+         "url": "https://files.pythonhosted.org/packages/31/5f/e52f9ec2a834bf8ce6e33e186bed4fcfce784a62d2cdca8d6e7c297d71c9/cryptography-51.0.1-cp311-abi3-manylinux_2_28_aarch64.whl",
+         "version": "51.0.1"
+        },
+        {
+         "name": "pycparser",
+         "sha256": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e",
+         "url": "https://files.pythonhosted.org/packages/b6/ae/315bbeee126a769cbde43cf4908acb4b40408d8bf8bbf334dd7368d8dadf/pycparser-3.12-py3-none-any.whl",
+         "version": "3.12"
+        },
+        {
+         "name": "pyspnego",
+         "sha256": "4a07cc2ad81db26518ba9e0103afd2564a99be51e3bf1b546d3a8095506fc53b",
+         "url": "https://files.pythonhosted.org/packages/46/0f/e56ff79456fbc447e97afb9dd4ba84181162e044008546cfca31cc4bd899/pyspnego-0.13.0-py3-none-any.whl",
+         "version": "0.13.0"
+        },
+        {
+         "name": "smbprotocol",
+         "sha256": "bd1abff5417f5af83ca516a64ab8e5acece3dbdcf58d4e5e23e47f5165a77349",
+         "url": "https://files.pythonhosted.org/packages/76/d3/250e13e7b3473a0f441f4d680d511ad30ce432d0180115dec9840d88fe89/smbprotocol-1.17.0-py3-none-any.whl",
+         "version": "1.17.0"
+        }
+       ],
+       "platform": "linux_aarch64",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [
+        {
+         "name": "cffi",
+         "sha256": "b0431303acaea1089ad4b3e9ce4e6518193def1118d4073ca848635ee4ea2e96",
+         "url": "https://files.pythonhosted.org/packages/e9/02/4e7d553a7ac4b4238b38b3c1b80d486e9d4436f8d2acbf87a0997fe3f402/cffi-2.1.1-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+         "version": "2.1.1"
+        },
+        {
+         "name": "cryptography",
+         "sha256": "da039a0be9bf0d9f45d9993dc73335791f254049fb0acedf83b8af86d6dd99d4",
+         "url": "https://files.pythonhosted.org/packages/80/8f/a699c0a3342b6768ea37952b741634fc60bf541ded9da81ab92daba1f41a/cryptography-51.0.1-cp311-abi3-manylinux_2_28_x86_64.whl",
+         "version": "51.0.1"
+        },
+        {
+         "name": "pycparser",
+         "sha256": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e",
+         "url": "https://files.pythonhosted.org/packages/b6/ae/315bbeee126a769cbde43cf4908acb4b40408d8bf8bbf334dd7368d8dadf/pycparser-3.12-py3-none-any.whl",
+         "version": "3.12"
+        },
+        {
+         "name": "pyspnego",
+         "sha256": "4a07cc2ad81db26518ba9e0103afd2564a99be51e3bf1b546d3a8095506fc53b",
+         "url": "https://files.pythonhosted.org/packages/46/0f/e56ff79456fbc447e97afb9dd4ba84181162e044008546cfca31cc4bd899/pyspnego-0.13.0-py3-none-any.whl",
+         "version": "0.13.0"
+        },
+        {
+         "name": "smbprotocol",
+         "sha256": "bd1abff5417f5af83ca516a64ab8e5acece3dbdcf58d4e5e23e47f5165a77349",
+         "url": "https://files.pythonhosted.org/packages/76/d3/250e13e7b3473a0f441f4d680d511ad30ce432d0180115dec9840d88fe89/smbprotocol-1.17.0-py3-none-any.whl",
+         "version": "1.17.0"
+        }
+       ],
+       "platform": "linux_x86_64",
+       "python": "3.14"
+      },
+      {
+       "dependencies": [
+        {
+         "name": "cffi",
+         "sha256": "58acb8ab8e295e6c5ea12f888cbb13cf21511ef2a3303a23f4325c29d17fe5c1",
+         "url": "https://files.pythonhosted.org/packages/67/b8/b42132ca113dc567d37684437b46ca1dafc885902b02a110a02d5b511857/cffi-2.1.1-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.whl",
+         "version": "2.1.1"
+        },
+        {
+         "name": "cryptography",
+         "sha256": "ebbced27e4707c8871ba65533b3375a2686592f14a5e928d8006ecce8d548c95",
+         "url": "https://files.pythonhosted.org/packages/31/5f/e52f9ec2a834bf8ce6e33e186bed4fcfce784a62d2cdca8d6e7c297d71c9/cryptography-51.0.1-cp311-abi3-manylinux_2_28_aarch64.whl",
+         "version": "51.0.1"
+        },
+        {
+         "name": "pycparser",
+         "sha256": "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e",
+         "url": "https://files.pythonhosted.org/packages/b6/ae/315bbeee126a769cbde43cf4908acb4b40408d8bf8bbf334dd7368d8dadf/pycparser-3.12-py3-none-any.whl",
+         "version": "3.12"
+        },
+        {
+         "name": "pyspnego",
+         "sha256": "4a07cc2ad81db26518ba9e0103afd2564a99be51e3bf1b546d3a8095506fc53b",
+         "url": "https://files.pythonhosted.org/packages/46/0f/e56ff79456fbc447e97afb9dd4ba84181162e044008546cfca31cc4bd899/pyspnego-0.13.0-py3-none-any.whl",
+         "version": "0.13.0"
+        },
+        {
+         "name": "smbprotocol",
+         "sha256": "bd1abff5417f5af83ca516a64ab8e5acece3dbdcf58d4e5e23e47f5165a77349",
+         "url": "https://files.pythonhosted.org/packages/76/d3/250e13e7b3473a0f441f4d680d511ad30ce432d0180115dec9840d88fe89/smbprotocol-1.17.0-py3-none-any.whl",
+         "version": "1.17.0"
+        }
+       ],
+       "platform": "linux_aarch64",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.1",
+     "wheel": {
+      "sha256": "dfaa619e6d3082b04e838545ccddad516ed1446c669908797a3098287665b551",
+      "size": 98266,
+      "url": "wheels/navigator_plugin_smb-0.1.1-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "snake": {
+   "category": "games",
+   "description": "Steer a growing snake round a field to its food, in a window off the system menu; nine speeds, walls or none, best scores kept.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/snake",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Snake",
+   "tags": [
+    "arcade",
+    "snake"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.6",
+     "wheel": {
+      "sha256": "58f696b30ba7a853d96994398f4b0bac741b63cbd4546a3a07e34cb6220da08d",
+      "size": 152234,
+      "url": "wheels/navigator_plugin_snake-0.1.6-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "snapshots": {
+   "category": "files",
+   "description": "Previous versions of a directory or file from snapper, Timeshift, ZFS and NetApp snapshots: browse, compare, restore.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/snapshots",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Snapshots",
+   "tags": [
+    "snapper",
+    "timeshift",
+    "zfs",
+    "btrfs",
+    "versions",
+    "restore"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.5",
+     "wheel": {
+      "sha256": "ccae123c65b9b5d06dd409e2e38d166db79a5be009d53ffe3ecd432be2fec7c1",
+      "size": 158243,
+      "url": "wheels/navigator_plugin_snapshots-0.1.5-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "sudoku": {
+   "category": "games",
+   "description": "Sudoku in a window off the system menu: fresh puzzles at three difficulties, pencil notes, hints, undo, best times.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/sudoku",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Sudoku",
+   "tags": [
+    "puzzle",
+    "sudoku",
+    "numbers"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.6",
+     "wheel": {
+      "sha256": "8fba982e210279e18d48cb513a18ab6dd736bdf32d6e2b30065c096d3bc94962",
+      "size": 204822,
+      "url": "wheels/navigator_plugin_sudoku-0.1.6-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "tags": {
+   "category": "files",
+   "description": "File tags as KDE's Dolphin keeps them (user.xdg.tags): a mark, a column, an order, tagging and finding by tag.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/tags",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Tags",
+   "tags": [
+    "xdg",
+    "dolphin",
+    "labels",
+    "tags",
+    "search"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.7",
+     "wheel": {
+      "sha256": "38731f432f8d50cdf725722ff1a5f630acc881328de18276456dcaa16f9af2e6",
+      "size": 157090,
+      "url": "wheels/navigator_plugin_tags-0.1.7-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "vaults": {
+   "category": "files",
+   "description": "gocryptfs, CryFS and VeraCrypt vaults opened in a panel with their password, and locked again.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/vaults",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Vaults",
+   "tags": [
+    "gocryptfs",
+    "cryfs",
+    "veracrypt",
+    "encryption",
+    "vault"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.5",
+     "wheel": {
+      "sha256": "d7035d7e2479ef61ec31b4bbc31ca6aea4a80602502dbb6f6fd527a0915737de",
+      "size": 153422,
+      "url": "wheels/navigator_plugin_vaults-0.1.5-py3-none-any.whl"
+     }
+    }
+   ]
+  },
+  "vcs": {
+   "category": "development",
+   "description": "Mercurial, Subversion and Jujutsu status letters in the panels, as git's are.",
+   "homepage": "https://github.com/yogsagot/navigator/tree/master/plugins/vcs",
+   "license": "MIT",
+   "maintainers": [
+    "Navigator's maintainers"
+   ],
+   "name": "Version control",
+   "tags": [
+    "hg",
+    "mercurial",
+    "svn",
+    "subversion",
+    "jj",
+    "vcs",
+    "status"
+   ],
+   "versions": [
+    {
+     "api": 1,
+     "locks": [
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.12"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.13"
+      },
+      {
+       "dependencies": [],
+       "platform": "any",
+       "python": "3.14"
+      }
+     ],
+     "navigator": "",
+     "version": "0.1.5",
+     "wheel": {
+      "sha256": "00c111699fb9d6d1aee3383b80ea0cb3a443330aa82d3d881250fb7ecf40b9b0",
+      "size": 111454,
+      "url": "wheels/navigator_plugin_vcs-0.1.5-py3-none-any.whl"
+     }
+    }
+   ]
+  }
+ },
+ "schema": 1
+}

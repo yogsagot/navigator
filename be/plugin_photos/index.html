@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="be" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Фота - Navigator</title>
+<meta name="description" content="Плагін photos паказвае ў панэлях, што кажуць пра малюнак яго звесткі EXIF, перайменоўвае малюнкі паводле часу здымкі і пераўтварае шмат малюнкаў адразу. Яму патрэбна Pillow, бібліятэка Python для...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/be/plugin_photos/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin_photos/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin_photos/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin_photos/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin_photos/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin_photos/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin_photos/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin_photos/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin_photos/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin_photos/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin_photos/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin_photos/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin_photos/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin_photos/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugin_photos/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin_photos/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin_photos/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin_photos/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin_photos/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin_photos/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin_photos/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin_photos/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin_photos/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin_photos/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin_photos/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin_photos/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin_photos/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin_photos/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin_photos/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin_photos/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin_photos/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin_photos/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin_photos/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin_photos/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin_photos/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin_photos/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin_photos/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin_photos/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin_photos/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin_photos/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin_photos/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin_photos/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin_photos/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin_photos/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin_photos/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin_photos/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin_photos/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin_photos/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin_photos/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin_photos/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin_photos/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin_photos/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin_photos/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin_photos/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin_photos/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin_photos/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin_photos/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin_photos/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin_photos/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin_photos/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin_photos/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin_photos/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugin_photos/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin_photos/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Фота</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">З</span>мест</a>
+    <a href="../../install/index.html"><span class="hot">У</span>сталяванне</a>
+    <a href="../themes/index.html"><span class="hot">Т</span>эмы</a>
+    <a href="../../dev/guides/be/index.html"><span class="hot">К</span>іраўніцтвы</a>
+    <a href="../../dev/reference/index.html"><span class="hot">Д</span>аведнік</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">М</span>ова</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin_photos/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin_photos/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin_photos/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin_photos/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin_photos/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin_photos/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin_photos/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin_photos/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin_photos/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin_photos/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin_photos/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin_photos/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin_photos/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh_TW/plugin_photos/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin_photos/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin_photos/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin_photos/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin_photos/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin_photos/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin_photos/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin_photos/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin_photos/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin_photos/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin_photos/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin_photos/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin_photos/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin_photos/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin_photos/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin_photos/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin_photos/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin_photos/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin_photos/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin_photos/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin_photos/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin_photos/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin_photos/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin_photos/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin_photos/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin_photos/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin_photos/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin_photos/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin_photos/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin_photos/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin_photos/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin_photos/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin_photos/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin_photos/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin_photos/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin_photos/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="index.html" lang="be" aria-current="true">Беларуская</a></li>
+<li><a href="../../gl/plugin_photos/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin_photos/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin_photos/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin_photos/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin_photos/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin_photos/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin_photos/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin_photos/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin_photos/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin_photos/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin_photos/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa_AF/plugin_photos/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin_photos/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">Ш</span>рыфт</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Сістэмны монашырынны шрыфт</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Змест</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Змест">
+    <div class="frame">
+      <p class="caption">Змест</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Даведка Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Файлы і тэчкі</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Панэлі</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Файлавыя аперацыі</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Архівы</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Параўнанне</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Дрэвы тэчак</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Месцы, апрача дыска</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Праца як root</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Злучэнні</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Закладкі</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Прагляд файлаў і іх змена</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Праглядальнік</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Рэдактар</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Макрасы</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Праца з Navigator</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Камандны радок і кансоль</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Запуск Navigator</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Вокны</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Дыялогавыя вокны</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Капіяванне і ўстаўка</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Налады</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Клавішы і колеры</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Меню карыстальніка і суаднясенні файлаў</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Плагіны</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Прылады</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Калькулятар</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Утыліты</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Гульня</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Дапамога па дапамозе</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Плагіны</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_api/index.html">API-кліент</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_git/index.html">Git</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_irc/index.html">IRC-кліент</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_smb/index.html">SMB (рэсурс Windows)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_assistant/index.html">Асістэнт</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_binaries/index.html">Бінарнікі</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_share/index.html">Вэб-доступ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_documents/index.html">Дакументы</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snapshots/index.html">Здымкі</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snake/index.html">Змейка</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vcs/index.html">Кантроль версій</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_containers/index.html">Кантэйнеры і Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_lsp/index.html">Моўныя серверы</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_music/index.html">Музыка</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_packages/index.html">Пакеты</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_dirsizes/index.html">Памеры тэчак</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_klondike/index.html">Пасьянс «Касынка»</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_preview/index.html">Перадпрагляд побач</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_player/index.html">Плэер</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mail/index.html">Пошта</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_projects/index.html">Праекты</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_fifteen/index.html">Пятнаццаць</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_reversi/index.html">Рэверсі</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_backups/index.html">Рэзервовыя копіі</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mines/index.html">Сапёр</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vaults/index.html">Сейфы</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_processes/index.html">Спіс працэсаў</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_sudoku/index.html">Судоку</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_services/index.html">Сэрвісы</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_tags/index.html">Тэгі</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_httpindex/index.html">Тэчкі HTTP</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Фота</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%D1%83-%D0%BF%D0%B0%D0%BD%D1%8D%D0%BB%D1%8F%D1%85">У панэлях</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%D0%BF%D0%B5%D1%80%D0%B0%D0%B9%D0%BC%D0%B5%D0%BD%D0%B0%D0%B2%D0%B0%D0%BD%D0%BD%D0%B5-%D0%BF%D0%B0-%D0%B4%D0%B0%D1%86%D0%B5-%D0%B7%D0%B4%D1%8B%D0%BC%D0%BA%D1%96">Перайменаванне па даце здымкі</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#%D0%BF%D0%B5%D1%80%D0%B0%D1%9E%D1%82%D0%B2%D0%B0%D1%80%D1%8D%D0%BD%D0%BD%D0%B5-%D0%BC%D0%B0%D0%BB%D1%8E%D0%BD%D0%BA%D0%B0%D1%9E">Пераўтварэнне малюнкаў</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_encryption/index.html">Шыфраванне</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin_pdftools/index.html">Інструменты PDF</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="be" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Фота</h1>
+<article>
+<p>Плагін photos паказвае ў панэлях, што кажуць пра малюнак яго звесткі EXIF, перайменоўвае малюнкі паводле часу здымкі і пераўтварае шмат малюнкаў адразу. Яму патрэбна Pillow, бібліятэка Python для работы з выявамі (<code>pip install Pillow</code>); без яе каманды шэрыя і паведамляюць пра гэта.</p>
+<h2 id="у-панэлях">У панэлях<a class="anchor" href="#%D1%83-%D0%BF%D0%B0%D0%BD%D1%8D%D0%BB%D1%8F%D1%85" aria-hidden="true">§</a></h2>
+<p>Акно <em>Налады слупкоў</em> (<kbd>Alt+K</kbd>) мае для падрабязнага выгляду тры слупкі, спачатку выключаныя:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Слупок</th>
+<th>Што ён паказвае</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Зняты</em></td>
+<td>Калі малюнак быў зняты, як запісала камера</td>
+</tr>
+<tr>
+<td><em>Камера</em></td>
+<td>Вытворцу і мадэль камеры</td>
+</tr>
+<tr>
+<td><em>Пікселі</em></td>
+<td>Яго шырыню і вышыню такімі, якім ён бачыцца (малюнак, які камера запісала павернутым, паказваецца павернутым)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><kbd>Alt+B</kbd> (парадак сартавання) мае <em>па даце здымкі</em>: малюнкі ад самага старога, потым файлы, якія не кажуць, калі былі зняты.</p>
+<p>Малюнкі чытаюцца толькі тады, калі паказаны адзін з гэтых слупкоў або панэль адсартавана па даце здымкі, таму ў тэчцы, дзе вы імі не карыстаецеся, плагін нічога не каштуе. Чытаюцца малюнкі JPEG, TIFF, PNG, WebP і (з плагінамі Pillow для іх) HEIC і AVIF.</p>
+<h2 id="перайменаванне-па-даце-здымкі">Перайменаванне па даце здымкі<a class="anchor" href="#%D0%BF%D0%B5%D1%80%D0%B0%D0%B9%D0%BC%D0%B5%D0%BD%D0%B0%D0%B2%D0%B0%D0%BD%D0%BD%D0%B5-%D0%BF%D0%B0-%D0%B4%D0%B0%D1%86%D0%B5-%D0%B7%D0%B4%D1%8B%D0%BC%D0%BA%D1%96" aria-hidden="true">§</a></h2>
+<p>Пазначце малюнкі і выберыце <code>Утыліты &gt; Плагіны &gt; Фота (EXIF) &gt; Перайменаваць па даце здымкі...</code> або той жа пункт у кантэкстным меню малюнка (правая кнопка мышы, у <em>Плагіны</em>). Адкрываецца акно масавага перайменавання (<kbd>Alt+A</kbd>) з датай здымкі кожнага малюнка як яго часам і маскай імя <code>[Y]-[M]-[D]_[h][m][s]</code>, так што <code>IMG_4021.jpg</code> становіцца <code>2026-07-14_183302.jpg</code>. Усё, што ўмее акно, тут ёсць: змяніце маску (<code>[Y][M][D]_[C:3]</code>, <code>[N]_[Y]</code>...), паглядзіце кожнае новае імя, перш чым што-небудзь будзе перайменавана, і адмяніце перайменаванне праз <kbd>Ctrl+Z</kbd>. Малюнак, які не кажа, калі быў зняты, выкарыстоўвае час свайго файла.</p>
+<p>Маска, з якой вы пачалі тут, не захоўваецца як уласная маска акна: наступны <kbd>Alt+A</kbd> пачынаецца з таго, чым вы карысталіся там апошні раз.</p>
+<h2 id="пераўтварэнне-малюнкаў">Пераўтварэнне малюнкаў<a class="anchor" href="#%D0%BF%D0%B5%D1%80%D0%B0%D1%9E%D1%82%D0%B2%D0%B0%D1%80%D1%8D%D0%BD%D0%BD%D0%B5-%D0%BC%D0%B0%D0%BB%D1%8E%D0%BD%D0%BA%D0%B0%D1%9E" aria-hidden="true">§</a></h2>
+<p>Пазначце малюнкі і выберыце <code>Утыліты &gt; Плагіны &gt; Фота (EXIF) &gt; Пераўтварыць малюнкі...</code>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Выбар</th>
+<th>Што ён робіць</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Павярнуць</em></td>
+<td>Паварочвае кожны малюнак так, як, паводле запісу камеры, яе трымалі, каб ён усюды паказваўся правільна</td>
+</tr>
+<tr>
+<td><em>Зменшыць</em></td>
+<td>Памяншае малюнак, доўгі бок якога большы за зададзеную колькасць пікселяў; меншы застаецца як ёсць</td>
+</tr>
+<tr>
+<td><em>Выдаліць метаданыя</em></td>
+<td>Пакідае без EXIF (камера, налады, месца здымкі) і каляровага профілю. Рабіце гэта, перш чым дзяліцца малюнкамі</td>
+</tr>
+<tr>
+<td><em>Захаваць час файлаў</em></td>
+<td>Новыя файлы захоўваюць час змянення арыгіналаў</td>
+</tr>
+<tr>
+<td><em>Фармат файла</em></td>
+<td>Захоўвае ў JPEG, PNG, WebP або TIFF ці кожны ў яго ўласным фармаце</td>
+</tr>
+<tr>
+<td><em>Якасць</em></td>
+<td>Для JPEG і WebP: 95 ледзь адрозніш ад арыгінала, ніжэй — меншы файл</td>
+</tr>
+<tr>
+<td><em>Запісаць</em></td>
+<td>Па-над арыгіналамі або як новыя файлы, да імёнаў якіх дададзены суфікс (<code>photo_edited.jpg</code>)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Кожнае паўторнае захаванне JPEG крыху пагаршае якасць, што б ні было выбрана. Пераўтварэнне ў іншы фармат запісвае новы файл (<code>photo.png</code>) і пакідае арыгінал. Кожны малюнак запісваецца цалкам або не запісваецца зусім: той, што не атрымаўся, пералічваецца ў канцы, а астатнія апрацоўваюцца.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Дапамога</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Усталяванне</a>
+<a href="../plugin_httpindex/index.html" data-key="F3" rel="previous"><span class="key">3</span>Папярэдняя</a>
+<a href="../plugin_encryption/index.html" data-key="F4" rel="next"><span class="key">4</span>Наступная</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/photos/navigator_plugin_photos/docs/be/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Зыходны код</a>
+</footer>
+</body>
+</html>

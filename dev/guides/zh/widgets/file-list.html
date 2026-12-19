@@ -1,0 +1,1141 @@
+<!doctype html>
+<html lang="zh" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FileList - Navigator</title>
+<meta name="description" content="文件对话框中的一个列表，列出它的文件或它的目录：即 DOS Navigator 的 TFileList 和 TDirectoryList。它是一个由 FileItem 记录组成的 ListViewer，目录名以 / 结尾，输入文字即可在其中搜索。与它配套的是 FileInfoPane，即文件对话框列表下方的两行，说明列表所在的位置以及光标所在的条目。">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/zh/widgets/file-list.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/widgets/file-list.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/widgets/file-list.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/widgets/file-list.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/widgets/file-list.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/widgets/file-list.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/widgets/file-list.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/widgets/file-list.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/widgets/file-list.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/widgets/file-list.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/widgets/file-list.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/widgets/file-list.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/widgets/file-list.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/widgets/file-list.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/widgets/file-list.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/widgets/file-list.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/widgets/file-list.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/widgets/file-list.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/widgets/file-list.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/widgets/file-list.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/widgets/file-list.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/widgets/file-list.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/widgets/file-list.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/widgets/file-list.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/widgets/file-list.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/widgets/file-list.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/widgets/file-list.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/widgets/file-list.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/widgets/file-list.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/widgets/file-list.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/widgets/file-list.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/widgets/file-list.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/widgets/file-list.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/widgets/file-list.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/widgets/file-list.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/widgets/file-list.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/widgets/file-list.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/widgets/file-list.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/widgets/file-list.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/widgets/file-list.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/widgets/file-list.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/widgets/file-list.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/widgets/file-list.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/widgets/file-list.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/widgets/file-list.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/widgets/file-list.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/widgets/file-list.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/widgets/file-list.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/widgets/file-list.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/widgets/file-list.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/widgets/file-list.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/widgets/file-list.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/widgets/file-list.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/widgets/file-list.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/widgets/file-list.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/widgets/file-list.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/widgets/file-list.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/widgets/file-list.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/widgets/file-list.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/widgets/file-list.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/widgets/file-list.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/widgets/file-list.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/widgets/file-list.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/widgets/file-list.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../assets/site.css">
+<script src="../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">FileList</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../zh/index.html"><span class="hot">目</span>录</a>
+    <a href="../../../../install/index.html"><span class="hot">安</span>装</a>
+    <a href="../../../../zh/themes/index.html"><span class="hot">主</span>题</a>
+    <a href="../index.html"><span class="hot">指</span>南</a>
+    <a href="../../../reference/index.html"><span class="hot">参</span>考</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">语</span>言</summary>
+      <ul class="menubox">
+<li><a href="../../en/widgets/file-list.html" lang="en">English</a></li>
+<li><a href="../../lv/widgets/file-list.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/widgets/file-list.html" lang="ru">Русский</a></li>
+<li><a href="../../he/widgets/file-list.html" lang="he">עברית</a></li>
+<li><a href="../../ar/widgets/file-list.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/widgets/file-list.html" lang="ja">日本語</a></li>
+<li><a href="file-list.html" lang="zh" aria-current="true">中文</a></li>
+<li><a href="../../de/widgets/file-list.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/widgets/file-list.html" lang="fr">Français</a></li>
+<li><a href="../../es/widgets/file-list.html" lang="es">Español</a></li>
+<li><a href="../../pt/widgets/file-list.html" lang="pt">Português</a></li>
+<li><a href="../../it/widgets/file-list.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/widgets/file-list.html" lang="ko">한국어</a></li>
+<li><a href="../../zh_TW/widgets/file-list.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/widgets/file-list.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/widgets/file-list.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/widgets/file-list.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/widgets/file-list.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/widgets/file-list.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/widgets/file-list.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/widgets/file-list.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/widgets/file-list.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/widgets/file-list.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/widgets/file-list.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/widgets/file-list.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/widgets/file-list.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/widgets/file-list.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/widgets/file-list.html" lang="ro">Română</a></li>
+<li><a href="../../hu/widgets/file-list.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/widgets/file-list.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/widgets/file-list.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/widgets/file-list.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/widgets/file-list.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/widgets/file-list.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/widgets/file-list.html" lang="bg">Български</a></li>
+<li><a href="../../hr/widgets/file-list.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/widgets/file-list.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/widgets/file-list.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/widgets/file-list.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/widgets/file-list.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/widgets/file-list.html" lang="ca">Català</a></li>
+<li><a href="../../ms/widgets/file-list.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/widgets/file-list.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/widgets/file-list.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/widgets/file-list.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/widgets/file-list.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/widgets/file-list.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/widgets/file-list.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/widgets/file-list.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/widgets/file-list.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/widgets/file-list.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/widgets/file-list.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/widgets/file-list.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/widgets/file-list.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/widgets/file-list.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/widgets/file-list.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/widgets/file-list.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/widgets/file-list.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/widgets/file-list.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/widgets/file-list.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/widgets/file-list.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa_AF/widgets/file-list.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/widgets/file-list.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">字</span>体</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> 系统等宽字体</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ 目录</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="目录">
+    <div class="frame">
+      <p class="caption">目录</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../index.html">开发者</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../index.html">编程指南</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../01-overview.html">概述</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../02-event-loop.html">事件循环</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../03-widgets.html">控件</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../04-reactive.html">响应式值</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../05-events-commands-keys.html">事件、命令和按键</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../06-stylesheets.html">样式表</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../07-nml-syntax.html">.nml 语言</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../08-components.html">组件</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../09-dialogs-and-controls.html">对话框和控件</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../10-windows-and-menus.html">窗口和菜单</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../11-widgets-from-python.html">从 Python 使用控件</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../12-database.html">数据库</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../13-i18n.html">翻译与从右到左的文本</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../14-navigator-app.html">Navigator 的内部</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../15-plugins.html">编写插件</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../16-testing.html">测试</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="index.html">控件展示厅</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-0"><span class="mark">[-]</span> 文本和按钮</button></li>
+<li class="page" data-in="showroom-0"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="static-text.html">StaticText</a></li>
+<li class="page" data-in="showroom-0"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="label.html">Label</a></li>
+<li class="page" data-in="showroom-0"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="button.html">Button</a></li>
+<li class="page" data-in="showroom-0"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="button-row.html">ButtonRow</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-1"><span class="mark">[-]</span> 输入</button></li>
+<li class="page" data-in="showroom-1"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="input-line.html">InputLine</a></li>
+<li class="page" data-in="showroom-1"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="field.html">Field</a></li>
+<li class="page" data-in="showroom-1"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="masked-line.html">MaskedLine</a></li>
+<li class="page" data-in="showroom-1"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="masked-field.html">MaskedField</a></li>
+<li class="page" data-in="showroom-1"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="hex-line.html">HexLine</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-2"><span class="mark">[-]</span> 选择</button></li>
+<li class="page" data-in="showroom-2"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="check-boxes.html">CheckBoxes</a></li>
+<li class="page" data-in="showroom-2"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="radio-buttons.html">RadioButtons</a></li>
+<li class="page" data-in="showroom-2"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="choice-line.html">ChoiceLine</a></li>
+<li class="page" data-in="showroom-2"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="choice-field.html">ChoiceField</a></li>
+<li class="page" data-in="showroom-2"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="drop-down.html">DropDown</a></li>
+<li class="page" data-in="showroom-2"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="color-selector.html">ColorSelector</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-3"><span class="mark">[-]</span> 列表和树</button></li>
+<li class="page" data-in="showroom-3"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="list-viewer.html">ListViewer</a></li>
+<li class="page" data-in="showroom-3"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="tree-view.html">TreeView</a></li>
+<li class="page" data-in="showroom-3"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="history-list.html">HistoryList</a></li>
+<li class="page selected" data-in="showroom-3"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="file-list.html" aria-current="page">FileList</a></li>
+<li class="section" data-in="showroom-3"><span class="lines" aria-hidden="true">│   │ │ ├─</span><a class="label" href="#%E5%9C%A8%E6%A0%87%E8%AE%B0%E4%B8%AD">在标记中</a></li>
+<li class="section" data-in="showroom-3"><span class="lines" aria-hidden="true">│   │ │ ├─</span><a class="label" href="#%E5%9C%A8-python-%E4%B8%AD">在 Python 中</a></li>
+<li class="section" data-in="showroom-3"><span class="lines" aria-hidden="true">│   │ │ ├─</span><a class="label" href="#%E5%B1%9E%E6%80%A7">属性</a></li>
+<li class="section" data-in="showroom-3"><span class="lines" aria-hidden="true">│   │ │ ├─</span><a class="label" href="#%E4%BA%8B%E4%BB%B6%E5%92%8C%E6%8C%89%E9%94%AE">事件和按键</a></li>
+<li class="section" data-in="showroom-3"><span class="lines" aria-hidden="true">│   │ │ └─</span><a class="label" href="#%E5%8F%A6%E8%AF%B7%E5%8F%82%E9%98%85">另请参阅</a></li>
+<li class="page" data-in="showroom-3"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="file-dialog.html">FileDialog</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-4"><span class="mark">[-]</span> 日期和时间</button></li>
+<li class="page" data-in="showroom-4"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="date-field.html">DateField</a></li>
+<li class="page" data-in="showroom-4"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="date-button.html">DateButton</a></li>
+<li class="page" data-in="showroom-4"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="time-field.html">TimeField</a></li>
+<li class="page" data-in="showroom-4"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="time-button.html">TimeButton</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-5"><span class="mark">[-]</span> 对话框和分组</button></li>
+<li class="page" data-in="showroom-5"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="modal.html">Modal</a></li>
+<li class="page" data-in="showroom-5"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="dialog.html">Dialog</a></li>
+<li class="page" data-in="showroom-5"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="group-box.html">GroupBox</a></li>
+<li class="page" data-in="showroom-5"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="scroll-bar.html">ScrollBar</a></li>
+<li class="page" data-in="showroom-5"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="tab-view.html">TabView</a></li>
+<li class="page" data-in="showroom-5"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="tab-strip.html">TabStrip</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-6"><span class="mark">[-]</span> 布局</button></li>
+<li class="page" data-in="showroom-6"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="horizontal-layout.html">HorizontalLayout</a></li>
+<li class="page" data-in="showroom-6"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="vertical-layout.html">VerticalLayout</a></li>
+<li class="page" data-in="showroom-6"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="grid-layout.html">GridLayout</a></li>
+<li class="page" data-in="showroom-6"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="dock-layout.html">DockLayout</a></li>
+<li class="page" data-in="showroom-6"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="stack-layout.html">StackLayout</a></li>
+<li class="page" data-in="showroom-6"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="spacer.html">Spacer</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-7"><span class="mark">[-]</span> 窗口</button></li>
+<li class="page" data-in="showroom-7"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="desktop.html">Desktop</a></li>
+<li class="page" data-in="showroom-7"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="window.html">Window</a></li>
+<li class="page" data-in="showroom-7"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="window-list.html">WindowList</a></li>
+<li class="page" data-in="showroom-7"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="window-strip.html">WindowStrip</a></li>
+<li class="page" data-in="showroom-7"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="window-manager-dialog.html">WindowManagerDialog</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-8"><span class="mark">[-]</span> 菜单</button></li>
+<li class="page" data-in="showroom-8"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="menu-bar.html">MenuBar</a></li>
+<li class="page" data-in="showroom-8"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="menu-box.html">MenuBox</a></li>
+<li class="page" data-in="showroom-8"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="popup-menu.html">PopupMenu</a></li>
+<li class="page" data-in="showroom-8"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="context-menu.html">ContextMenu</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-9"><span class="mark">[-]</span> 反馈和时间</button></li>
+<li class="page" data-in="showroom-9"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="progress-bar.html">ProgressBar</a></li>
+<li class="page" data-in="showroom-9"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="spinner.html">Spinner</a></li>
+<li class="page" data-in="showroom-9"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="toast.html">Toast</a></li>
+<li class="page" data-in="showroom-9"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="timer.html">Timer</a></li>
+<li class="page" data-in="showroom-9"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="option-strip.html">OptionStrip</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   └─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-10"><span class="mark">[-]</span> 构建你自己的控件</button></li>
+<li class="page" data-in="showroom-10"><span class="lines" aria-hidden="true">│     ├─</span><a class="label" href="control.html">Control</a></li>
+<li class="page" data-in="showroom-10"><span class="lines" aria-hidden="true">│     ├─</span><a class="label" href="cluster.html">Cluster</a></li>
+<li class="page" data-in="showroom-10"><span class="lines" aria-hidden="true">│     ├─</span><a class="label" href="widget.html">Widget</a></li>
+<li class="page" data-in="showroom-10"><span class="lines" aria-hidden="true">│     └─</span><a class="label" href="tooltip.html">Tooltip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../reference/index.html">库参考</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../reference/navkit/index.html"><span class="mark">[+]</span> navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../reference/navml/index.html"><span class="mark">[+]</span> navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../reference/navigator/index.html"><span class="mark">[+]</span> navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../reference/tools/index.html"><span class="mark">[+]</span> tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="zh" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">FileList</h1>
+<article>
+<p>文件对话框中的一个列表，列出它的文件或它的目录：即 DOS Navigator 的 <code>TFileList</code> 和 <code>TDirectoryList</code>。它是一个由 <code>FileItem</code> 记录组成的 <a href="list-viewer.html">ListViewer</a>，目录名以 <code>/</code> 结尾，输入文字即可在其中搜索。与它配套的是 <code>FileInfoPane</code>，即文件对话框列表下方的两行，说明列表所在的位置以及光标所在的条目。</p>
+<p><svg xmlns="http://www.w3.org/2000/svg" width="544" height="364" viewBox="0 0 544 364" class="shot" role="img" aria-label="两个列表中的目录和文件，下方的信息窗格描述 &quot;notes.md&quot;" style="--w: 544" preserveAspectRatio="xMinYMin meet"><title>两个列表中的目录和文件，下方的信息窗格描述 &quot;notes.md&quot;</title>
+
+<rect width="100%" height="100%" rx="8" fill="#000000"/>
+<g transform="translate(12 12)">
+<g shape-rendering="crispEdges">
+<rect x="0" y="0" width="520" height="20" fill="#aaaaaa"/>
+<rect x="0" y="20" width="500" height="20" fill="#aaaaaa"/>
+<rect x="500" y="20" width="20" height="20" fill="#000000"/>
+<rect x="0" y="40" width="500" height="20" fill="#aaaaaa"/>
+<rect x="500" y="40" width="20" height="20" fill="#000000"/>
+<rect x="0" y="60" width="30" height="20" fill="#aaaaaa"/>
+<rect x="30" y="60" width="130" height="20" fill="#00aaaa"/>
+<rect x="160" y="60" width="40" height="20" fill="#aaaaaa"/>
+<rect x="200" y="60" width="260" height="20" fill="#00aaaa"/>
+<rect x="460" y="60" width="40" height="20" fill="#aaaaaa"/>
+<rect x="500" y="60" width="20" height="20" fill="#000000"/>
+<rect x="0" y="80" width="30" height="20" fill="#aaaaaa"/>
+<rect x="30" y="80" width="130" height="20" fill="#00aaaa"/>
+<rect x="160" y="80" width="40" height="20" fill="#aaaaaa"/>
+<rect x="200" y="80" width="260" height="20" fill="#00aaaa"/>
+<rect x="460" y="80" width="40" height="20" fill="#aaaaaa"/>
+<rect x="500" y="80" width="20" height="20" fill="#000000"/>
+<rect x="0" y="100" width="30" height="20" fill="#aaaaaa"/>
+<rect x="30" y="100" width="130" height="20" fill="#00aaaa"/>
+<rect x="160" y="100" width="40" height="20" fill="#aaaaaa"/>
+<rect x="200" y="100" width="260" height="20" fill="#555555"/>
+<rect x="460" y="100" width="40" height="20" fill="#aaaaaa"/>
+<rect x="500" y="100" width="20" height="20" fill="#000000"/>
+<rect x="0" y="120" width="30" height="20" fill="#aaaaaa"/>
+<rect x="30" y="120" width="130" height="20" fill="#00aaaa"/>
+<rect x="160" y="120" width="40" height="20" fill="#aaaaaa"/>
+<rect x="200" y="120" width="260" height="20" fill="#00aaaa"/>
+<rect x="460" y="120" width="40" height="20" fill="#aaaaaa"/>
+<rect x="500" y="120" width="20" height="20" fill="#000000"/>
+<rect x="0" y="140" width="30" height="20" fill="#aaaaaa"/>
+<rect x="30" y="140" width="130" height="20" fill="#00aaaa"/>
+<rect x="160" y="140" width="40" height="20" fill="#aaaaaa"/>
+<rect x="200" y="140" width="260" height="20" fill="#00aaaa"/>
+<rect x="460" y="140" width="40" height="20" fill="#aaaaaa"/>
+<rect x="500" y="140" width="20" height="20" fill="#000000"/>
+<rect x="0" y="160" width="30" height="20" fill="#aaaaaa"/>
+<rect x="30" y="160" width="130" height="20" fill="#00aaaa"/>
+<rect x="160" y="160" width="40" height="20" fill="#aaaaaa"/>
+<rect x="200" y="160" width="260" height="20" fill="#00aaaa"/>
+<rect x="460" y="160" width="40" height="20" fill="#aaaaaa"/>
+<rect x="500" y="160" width="20" height="20" fill="#000000"/>
+<rect x="0" y="180" width="10" height="20" fill="#aaaaaa"/>
+<rect x="10" y="180" width="480" height="20" fill="#555555"/>
+<rect x="490" y="180" width="10" height="20" fill="#aaaaaa"/>
+<rect x="500" y="180" width="20" height="20" fill="#000000"/>
+<rect x="0" y="200" width="10" height="20" fill="#aaaaaa"/>
+<rect x="10" y="200" width="480" height="20" fill="#555555"/>
+<rect x="490" y="200" width="10" height="20" fill="#aaaaaa"/>
+<rect x="500" y="200" width="20" height="20" fill="#000000"/>
+<rect x="0" y="220" width="500" height="20" fill="#aaaaaa"/>
+<rect x="500" y="220" width="20" height="20" fill="#000000"/>
+<rect x="0" y="240" width="130" height="20" fill="#aaaaaa"/>
+<rect x="130" y="240" width="100" height="20" fill="#555555"/>
+<rect x="230" y="240" width="30" height="20" fill="#aaaaaa"/>
+<rect x="260" y="240" width="100" height="20" fill="#555555"/>
+<rect x="360" y="240" width="140" height="20" fill="#aaaaaa"/>
+<rect x="500" y="240" width="20" height="20" fill="#000000"/>
+<rect x="0" y="260" width="500" height="20" fill="#aaaaaa"/>
+<rect x="500" y="260" width="20" height="20" fill="#000000"/>
+<rect x="0" y="280" width="500" height="20" fill="#aaaaaa"/>
+<rect x="500" y="280" width="20" height="20" fill="#000000"/>
+<rect x="0" y="300" width="500" height="20" fill="#aaaaaa"/>
+<rect x="500" y="300" width="20" height="20" fill="#000000"/>
+<rect x="0" y="320" width="20" height="20" fill="#aaaaaa"/>
+<rect x="20" y="320" width="500" height="20" fill="#000000"/>
+</g>
+<g font-family="&#x27;DejaVu Sans Mono&#x27;, &#x27;Cascadia Mono&#x27;, Menlo, Consolas, &#x27;Liberation Mono&#x27;, monospace" font-size="16.5">
+<text x="20" y="15" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#0000aa">[■]</text>
+<text x="190" y="15" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#ffffff">Pick</text>
+<text x="240" y="15" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffffff">a</text>
+<text x="260" y="15" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#ffffff">file</text>
+<text x="20" y="55" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffff55">D</text>
+<text x="30" y="55" textLength="100" lengthAdjust="spacingAndGlyphs" fill="#000000">irectories</text>
+<text x="190" y="55" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffff55">F</text>
+<text x="200" y="55" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#ffffff">iles</text>
+<text x="40" y="75" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#000000">../</text>
+<text x="210" y="75" textLength="120" lengthAdjust="spacingAndGlyphs" fill="#000000">chapter-1.md</text>
+<text x="40" y="95" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#000000">drafts/</text>
+<text x="210" y="95" textLength="120" lengthAdjust="spacingAndGlyphs" fill="#000000">chapter-2.md</text>
+<text x="40" y="115" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#000000">images/</text>
+<text x="210" y="115" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#ffffff">notes.md</text>
+<text x="210" y="135" textLength="110" lengthAdjust="spacingAndGlyphs" fill="#000000">outline.txt</text>
+<text x="20" y="195" textLength="160" lengthAdjust="spacingAndGlyphs" fill="#ffffff">/home/ann/book/*</text>
+<text x="20" y="215" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#ffffff">notes.md</text>
+<text x="150" y="215" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#ffffff">3412</text>
+<text x="270" y="215" textLength="80" lengthAdjust="spacingAndGlyphs" fill="#ffffff">03-11-26</text>
+<text x="360" y="215" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#ffffff">14:20</text>
+<text x="130" y="255" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#55ffff">▶</text>
+<text x="170" y="255" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#55ffff">O</text>
+<text x="180" y="255" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffff55">K</text>
+<text x="220" y="255" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#55ffff">◀</text>
+<text x="280" y="255" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#ffff55">C</text>
+<text x="290" y="255" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#ffffff">ancel</text>
+</g>
+<g stroke-width="1.25" stroke-linecap="square">
+<line x1="3" y1="8" x2="3" y2="20" stroke="#ffffff"/>
+<line x1="7" y1="12" x2="7" y2="20" stroke="#ffffff"/>
+<line x1="3" y1="8" x2="10" y2="8" stroke="#ffffff"/>
+<line x1="7" y1="12" x2="10" y2="12" stroke="#ffffff"/>
+<line x1="17" y1="8" x2="10" y2="8" stroke="#ffffff"/>
+<line x1="17" y1="12" x2="10" y2="12" stroke="#ffffff"/>
+<line x1="13" y1="8" x2="20" y2="8" stroke="#ffffff"/>
+<line x1="13" y1="12" x2="20" y2="12" stroke="#ffffff"/>
+<line x1="57" y1="8" x2="50" y2="8" stroke="#ffffff"/>
+<line x1="57" y1="12" x2="50" y2="12" stroke="#ffffff"/>
+<line x1="53" y1="8" x2="60" y2="8" stroke="#ffffff"/>
+<line x1="53" y1="12" x2="60" y2="12" stroke="#ffffff"/>
+<line x1="67" y1="8" x2="60" y2="8" stroke="#ffffff"/>
+<line x1="67" y1="12" x2="60" y2="12" stroke="#ffffff"/>
+<line x1="63" y1="8" x2="70" y2="8" stroke="#ffffff"/>
+<line x1="63" y1="12" x2="70" y2="12" stroke="#ffffff"/>
+<line x1="77" y1="8" x2="70" y2="8" stroke="#ffffff"/>
+<line x1="77" y1="12" x2="70" y2="12" stroke="#ffffff"/>
+<line x1="73" y1="8" x2="80" y2="8" stroke="#ffffff"/>
+<line x1="73" y1="12" x2="80" y2="12" stroke="#ffffff"/>
+<line x1="87" y1="8" x2="80" y2="8" stroke="#ffffff"/>
+<line x1="87" y1="12" x2="80" y2="12" stroke="#ffffff"/>
+<line x1="83" y1="8" x2="90" y2="8" stroke="#ffffff"/>
+<line x1="83" y1="12" x2="90" y2="12" stroke="#ffffff"/>
+<line x1="97" y1="8" x2="90" y2="8" stroke="#ffffff"/>
+<line x1="97" y1="12" x2="90" y2="12" stroke="#ffffff"/>
+<line x1="93" y1="8" x2="100" y2="8" stroke="#ffffff"/>
+<line x1="93" y1="12" x2="100" y2="12" stroke="#ffffff"/>
+<line x1="107" y1="8" x2="100" y2="8" stroke="#ffffff"/>
+<line x1="107" y1="12" x2="100" y2="12" stroke="#ffffff"/>
+<line x1="103" y1="8" x2="110" y2="8" stroke="#ffffff"/>
+<line x1="103" y1="12" x2="110" y2="12" stroke="#ffffff"/>
+<line x1="117" y1="8" x2="110" y2="8" stroke="#ffffff"/>
+<line x1="117" y1="12" x2="110" y2="12" stroke="#ffffff"/>
+<line x1="113" y1="8" x2="120" y2="8" stroke="#ffffff"/>
+<line x1="113" y1="12" x2="120" y2="12" stroke="#ffffff"/>
+<line x1="127" y1="8" x2="120" y2="8" stroke="#ffffff"/>
+<line x1="127" y1="12" x2="120" y2="12" stroke="#ffffff"/>
+<line x1="123" y1="8" x2="130" y2="8" stroke="#ffffff"/>
+<line x1="123" y1="12" x2="130" y2="12" stroke="#ffffff"/>
+<line x1="137" y1="8" x2="130" y2="8" stroke="#ffffff"/>
+<line x1="137" y1="12" x2="130" y2="12" stroke="#ffffff"/>
+<line x1="133" y1="8" x2="140" y2="8" stroke="#ffffff"/>
+<line x1="133" y1="12" x2="140" y2="12" stroke="#ffffff"/>
+<line x1="147" y1="8" x2="140" y2="8" stroke="#ffffff"/>
+<line x1="147" y1="12" x2="140" y2="12" stroke="#ffffff"/>
+<line x1="143" y1="8" x2="150" y2="8" stroke="#ffffff"/>
+<line x1="143" y1="12" x2="150" y2="12" stroke="#ffffff"/>
+<line x1="157" y1="8" x2="150" y2="8" stroke="#ffffff"/>
+<line x1="157" y1="12" x2="150" y2="12" stroke="#ffffff"/>
+<line x1="153" y1="8" x2="160" y2="8" stroke="#ffffff"/>
+<line x1="153" y1="12" x2="160" y2="12" stroke="#ffffff"/>
+<line x1="167" y1="8" x2="160" y2="8" stroke="#ffffff"/>
+<line x1="167" y1="12" x2="160" y2="12" stroke="#ffffff"/>
+<line x1="163" y1="8" x2="170" y2="8" stroke="#ffffff"/>
+<line x1="163" y1="12" x2="170" y2="12" stroke="#ffffff"/>
+<line x1="177" y1="8" x2="170" y2="8" stroke="#ffffff"/>
+<line x1="177" y1="12" x2="170" y2="12" stroke="#ffffff"/>
+<line x1="173" y1="8" x2="180" y2="8" stroke="#ffffff"/>
+<line x1="173" y1="12" x2="180" y2="12" stroke="#ffffff"/>
+<line x1="317" y1="8" x2="310" y2="8" stroke="#ffffff"/>
+<line x1="317" y1="12" x2="310" y2="12" stroke="#ffffff"/>
+<line x1="313" y1="8" x2="320" y2="8" stroke="#ffffff"/>
+<line x1="313" y1="12" x2="320" y2="12" stroke="#ffffff"/>
+<line x1="327" y1="8" x2="320" y2="8" stroke="#ffffff"/>
+<line x1="327" y1="12" x2="320" y2="12" stroke="#ffffff"/>
+<line x1="323" y1="8" x2="330" y2="8" stroke="#ffffff"/>
+<line x1="323" y1="12" x2="330" y2="12" stroke="#ffffff"/>
+<line x1="337" y1="8" x2="330" y2="8" stroke="#ffffff"/>
+<line x1="337" y1="12" x2="330" y2="12" stroke="#ffffff"/>
+<line x1="333" y1="8" x2="340" y2="8" stroke="#ffffff"/>
+<line x1="333" y1="12" x2="340" y2="12" stroke="#ffffff"/>
+<line x1="347" y1="8" x2="340" y2="8" stroke="#ffffff"/>
+<line x1="347" y1="12" x2="340" y2="12" stroke="#ffffff"/>
+<line x1="343" y1="8" x2="350" y2="8" stroke="#ffffff"/>
+<line x1="343" y1="12" x2="350" y2="12" stroke="#ffffff"/>
+<line x1="357" y1="8" x2="350" y2="8" stroke="#ffffff"/>
+<line x1="357" y1="12" x2="350" y2="12" stroke="#ffffff"/>
+<line x1="353" y1="8" x2="360" y2="8" stroke="#ffffff"/>
+<line x1="353" y1="12" x2="360" y2="12" stroke="#ffffff"/>
+<line x1="367" y1="8" x2="360" y2="8" stroke="#ffffff"/>
+<line x1="367" y1="12" x2="360" y2="12" stroke="#ffffff"/>
+<line x1="363" y1="8" x2="370" y2="8" stroke="#ffffff"/>
+<line x1="363" y1="12" x2="370" y2="12" stroke="#ffffff"/>
+<line x1="377" y1="8" x2="370" y2="8" stroke="#ffffff"/>
+<line x1="377" y1="12" x2="370" y2="12" stroke="#ffffff"/>
+<line x1="373" y1="8" x2="380" y2="8" stroke="#ffffff"/>
+<line x1="373" y1="12" x2="380" y2="12" stroke="#ffffff"/>
+<line x1="387" y1="8" x2="380" y2="8" stroke="#ffffff"/>
+<line x1="387" y1="12" x2="380" y2="12" stroke="#ffffff"/>
+<line x1="383" y1="8" x2="390" y2="8" stroke="#ffffff"/>
+<line x1="383" y1="12" x2="390" y2="12" stroke="#ffffff"/>
+<line x1="397" y1="8" x2="390" y2="8" stroke="#ffffff"/>
+<line x1="397" y1="12" x2="390" y2="12" stroke="#ffffff"/>
+<line x1="393" y1="8" x2="400" y2="8" stroke="#ffffff"/>
+<line x1="393" y1="12" x2="400" y2="12" stroke="#ffffff"/>
+<line x1="407" y1="8" x2="400" y2="8" stroke="#ffffff"/>
+<line x1="407" y1="12" x2="400" y2="12" stroke="#ffffff"/>
+<line x1="403" y1="8" x2="410" y2="8" stroke="#ffffff"/>
+<line x1="403" y1="12" x2="410" y2="12" stroke="#ffffff"/>
+<line x1="417" y1="8" x2="410" y2="8" stroke="#ffffff"/>
+<line x1="417" y1="12" x2="410" y2="12" stroke="#ffffff"/>
+<line x1="413" y1="8" x2="420" y2="8" stroke="#ffffff"/>
+<line x1="413" y1="12" x2="420" y2="12" stroke="#ffffff"/>
+<line x1="427" y1="8" x2="420" y2="8" stroke="#ffffff"/>
+<line x1="427" y1="12" x2="420" y2="12" stroke="#ffffff"/>
+<line x1="423" y1="8" x2="430" y2="8" stroke="#ffffff"/>
+<line x1="423" y1="12" x2="430" y2="12" stroke="#ffffff"/>
+<line x1="437" y1="8" x2="430" y2="8" stroke="#ffffff"/>
+<line x1="437" y1="12" x2="430" y2="12" stroke="#ffffff"/>
+<line x1="433" y1="8" x2="440" y2="8" stroke="#ffffff"/>
+<line x1="433" y1="12" x2="440" y2="12" stroke="#ffffff"/>
+<line x1="447" y1="8" x2="440" y2="8" stroke="#ffffff"/>
+<line x1="447" y1="12" x2="440" y2="12" stroke="#ffffff"/>
+<line x1="443" y1="8" x2="450" y2="8" stroke="#ffffff"/>
+<line x1="443" y1="12" x2="450" y2="12" stroke="#ffffff"/>
+<line x1="457" y1="8" x2="450" y2="8" stroke="#ffffff"/>
+<line x1="457" y1="12" x2="450" y2="12" stroke="#ffffff"/>
+<line x1="453" y1="8" x2="460" y2="8" stroke="#ffffff"/>
+<line x1="453" y1="12" x2="460" y2="12" stroke="#ffffff"/>
+<line x1="467" y1="8" x2="460" y2="8" stroke="#ffffff"/>
+<line x1="467" y1="12" x2="460" y2="12" stroke="#ffffff"/>
+<line x1="463" y1="8" x2="470" y2="8" stroke="#ffffff"/>
+<line x1="463" y1="12" x2="470" y2="12" stroke="#ffffff"/>
+<line x1="477" y1="8" x2="470" y2="8" stroke="#ffffff"/>
+<line x1="477" y1="12" x2="470" y2="12" stroke="#ffffff"/>
+<line x1="473" y1="8" x2="480" y2="8" stroke="#ffffff"/>
+<line x1="473" y1="12" x2="480" y2="12" stroke="#ffffff"/>
+<line x1="487" y1="8" x2="480" y2="8" stroke="#ffffff"/>
+<line x1="487" y1="12" x2="480" y2="12" stroke="#ffffff"/>
+<line x1="483" y1="8" x2="490" y2="8" stroke="#ffffff"/>
+<line x1="483" y1="12" x2="490" y2="12" stroke="#ffffff"/>
+<line x1="493" y1="12" x2="493" y2="20" stroke="#ffffff"/>
+<line x1="497" y1="8" x2="497" y2="20" stroke="#ffffff"/>
+<line x1="497" y1="8" x2="490" y2="8" stroke="#ffffff"/>
+<line x1="493" y1="12" x2="490" y2="12" stroke="#ffffff"/>
+<rect x="500" y="0" width="10" height="20" fill="#0000aa" fill-opacity="0.25"/>
+<rect x="510" y="0" width="10" height="20" fill="#0000aa" fill-opacity="0.25"/>
+<line x1="3" y1="32" x2="3" y2="20" stroke="#ffffff"/>
+<line x1="7" y1="32" x2="7" y2="20" stroke="#ffffff"/>
+<line x1="3" y1="28" x2="3" y2="40" stroke="#ffffff"/>
+<line x1="7" y1="28" x2="7" y2="40" stroke="#ffffff"/>
+<line x1="493" y1="32" x2="493" y2="20" stroke="#ffffff"/>
+<line x1="497" y1="32" x2="497" y2="20" stroke="#ffffff"/>
+<line x1="493" y1="28" x2="493" y2="40" stroke="#ffffff"/>
+<line x1="497" y1="28" x2="497" y2="40" stroke="#ffffff"/>
+<rect x="500" y="20" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="510" y="20" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<line x1="3" y1="52" x2="3" y2="40" stroke="#ffffff"/>
+<line x1="7" y1="52" x2="7" y2="40" stroke="#ffffff"/>
+<line x1="3" y1="48" x2="3" y2="60" stroke="#ffffff"/>
+<line x1="7" y1="48" x2="7" y2="60" stroke="#ffffff"/>
+<line x1="493" y1="52" x2="493" y2="40" stroke="#ffffff"/>
+<line x1="497" y1="52" x2="497" y2="40" stroke="#ffffff"/>
+<line x1="493" y1="48" x2="493" y2="60" stroke="#ffffff"/>
+<line x1="497" y1="48" x2="497" y2="60" stroke="#ffffff"/>
+<rect x="500" y="40" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="510" y="40" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<line x1="3" y1="72" x2="3" y2="60" stroke="#ffffff"/>
+<line x1="7" y1="72" x2="7" y2="60" stroke="#ffffff"/>
+<line x1="3" y1="68" x2="3" y2="80" stroke="#ffffff"/>
+<line x1="7" y1="68" x2="7" y2="80" stroke="#ffffff"/>
+<line x1="493" y1="72" x2="493" y2="60" stroke="#ffffff"/>
+<line x1="497" y1="72" x2="497" y2="60" stroke="#ffffff"/>
+<line x1="493" y1="68" x2="493" y2="80" stroke="#ffffff"/>
+<line x1="497" y1="68" x2="497" y2="80" stroke="#ffffff"/>
+<rect x="500" y="60" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="510" y="60" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<line x1="3" y1="92" x2="3" y2="80" stroke="#ffffff"/>
+<line x1="7" y1="92" x2="7" y2="80" stroke="#ffffff"/>
+<line x1="3" y1="88" x2="3" y2="100" stroke="#ffffff"/>
+<line x1="7" y1="88" x2="7" y2="100" stroke="#ffffff"/>
+<line x1="493" y1="92" x2="493" y2="80" stroke="#ffffff"/>
+<line x1="497" y1="92" x2="497" y2="80" stroke="#ffffff"/>
+<line x1="493" y1="88" x2="493" y2="100" stroke="#ffffff"/>
+<line x1="497" y1="88" x2="497" y2="100" stroke="#ffffff"/>
+<rect x="500" y="80" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="510" y="80" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<line x1="3" y1="112" x2="3" y2="100" stroke="#ffffff"/>
+<line x1="7" y1="112" x2="7" y2="100" stroke="#ffffff"/>
+<line x1="3" y1="108" x2="3" y2="120" stroke="#ffffff"/>
+<line x1="7" y1="108" x2="7" y2="120" stroke="#ffffff"/>
+<line x1="493" y1="112" x2="493" y2="100" stroke="#ffffff"/>
+<line x1="497" y1="112" x2="497" y2="100" stroke="#ffffff"/>
+<line x1="493" y1="108" x2="493" y2="120" stroke="#ffffff"/>
+<line x1="497" y1="108" x2="497" y2="120" stroke="#ffffff"/>
+<rect x="500" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="510" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<line x1="3" y1="132" x2="3" y2="120" stroke="#ffffff"/>
+<line x1="7" y1="132" x2="7" y2="120" stroke="#ffffff"/>
+<line x1="3" y1="128" x2="3" y2="140" stroke="#ffffff"/>
+<line x1="7" y1="128" x2="7" y2="140" stroke="#ffffff"/>
+<line x1="493" y1="132" x2="493" y2="120" stroke="#ffffff"/>
+<line x1="497" y1="132" x2="497" y2="120" stroke="#ffffff"/>
+<line x1="493" y1="128" x2="493" y2="140" stroke="#ffffff"/>
+<line x1="497" y1="128" x2="497" y2="140" stroke="#ffffff"/>
+<rect x="500" y="120" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="510" y="120" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<line x1="3" y1="152" x2="3" y2="140" stroke="#ffffff"/>
+<line x1="7" y1="152" x2="7" y2="140" stroke="#ffffff"/>
+<line x1="3" y1="148" x2="3" y2="160" stroke="#ffffff"/>
+<line x1="7" y1="148" x2="7" y2="160" stroke="#ffffff"/>
+<line x1="493" y1="152" x2="493" y2="140" stroke="#ffffff"/>
+<line x1="497" y1="152" x2="497" y2="140" stroke="#ffffff"/>
+<line x1="493" y1="148" x2="493" y2="160" stroke="#ffffff"/>
+<line x1="497" y1="148" x2="497" y2="160" stroke="#ffffff"/>
+<rect x="500" y="140" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="510" y="140" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<line x1="3" y1="172" x2="3" y2="160" stroke="#ffffff"/>
+<line x1="7" y1="172" x2="7" y2="160" stroke="#ffffff"/>
+<line x1="3" y1="168" x2="3" y2="180" stroke="#ffffff"/>
+<line x1="7" y1="168" x2="7" y2="180" stroke="#ffffff"/>
+<line x1="493" y1="172" x2="493" y2="160" stroke="#ffffff"/>
+<line x1="497" y1="172" x2="497" y2="160" stroke="#ffffff"/>
+<line x1="493" y1="168" x2="493" y2="180" stroke="#ffffff"/>
+<line x1="497" y1="168" x2="497" y2="180" stroke="#ffffff"/>
+<rect x="500" y="160" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="510" y="160" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<line x1="3" y1="192" x2="3" y2="180" stroke="#ffffff"/>
+<line x1="7" y1="192" x2="7" y2="180" stroke="#ffffff"/>
+<line x1="3" y1="188" x2="3" y2="200" stroke="#ffffff"/>
+<line x1="7" y1="188" x2="7" y2="200" stroke="#ffffff"/>
+<line x1="493" y1="192" x2="493" y2="180" stroke="#ffffff"/>
+<line x1="497" y1="192" x2="497" y2="180" stroke="#ffffff"/>
+<line x1="493" y1="188" x2="493" y2="200" stroke="#ffffff"/>
+<line x1="497" y1="188" x2="497" y2="200" stroke="#ffffff"/>
+<rect x="500" y="180" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="510" y="180" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<line x1="3" y1="212" x2="3" y2="200" stroke="#ffffff"/>
+<line x1="7" y1="212" x2="7" y2="200" stroke="#ffffff"/>
+<line x1="3" y1="208" x2="3" y2="220" stroke="#ffffff"/>
+<line x1="7" y1="208" x2="7" y2="220" stroke="#ffffff"/>
+<line x1="493" y1="212" x2="493" y2="200" stroke="#ffffff"/>
+<line x1="497" y1="212" x2="497" y2="200" stroke="#ffffff"/>
+<line x1="493" y1="208" x2="493" y2="220" stroke="#ffffff"/>
+<line x1="497" y1="208" x2="497" y2="220" stroke="#ffffff"/>
+<rect x="500" y="200" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="510" y="200" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<line x1="3" y1="232" x2="3" y2="220" stroke="#ffffff"/>
+<line x1="7" y1="232" x2="7" y2="220" stroke="#ffffff"/>
+<line x1="3" y1="228" x2="3" y2="240" stroke="#ffffff"/>
+<line x1="7" y1="228" x2="7" y2="240" stroke="#ffffff"/>
+<line x1="493" y1="232" x2="493" y2="220" stroke="#ffffff"/>
+<line x1="497" y1="232" x2="497" y2="220" stroke="#ffffff"/>
+<line x1="493" y1="228" x2="493" y2="240" stroke="#ffffff"/>
+<line x1="497" y1="228" x2="497" y2="240" stroke="#ffffff"/>
+<rect x="500" y="220" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="510" y="220" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<line x1="3" y1="252" x2="3" y2="240" stroke="#ffffff"/>
+<line x1="7" y1="252" x2="7" y2="240" stroke="#ffffff"/>
+<line x1="3" y1="248" x2="3" y2="260" stroke="#ffffff"/>
+<line x1="7" y1="248" x2="7" y2="260" stroke="#ffffff"/>
+<rect x="230" y="250" width="10" height="10" fill="#000000"/>
+<rect x="360" y="250" width="10" height="10" fill="#000000"/>
+<line x1="493" y1="252" x2="493" y2="240" stroke="#ffffff"/>
+<line x1="497" y1="252" x2="497" y2="240" stroke="#ffffff"/>
+<line x1="493" y1="248" x2="493" y2="260" stroke="#ffffff"/>
+<line x1="497" y1="248" x2="497" y2="260" stroke="#ffffff"/>
+<rect x="500" y="240" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="510" y="240" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<line x1="3" y1="272" x2="3" y2="260" stroke="#ffffff"/>
+<line x1="7" y1="272" x2="7" y2="260" stroke="#ffffff"/>
+<line x1="3" y1="268" x2="3" y2="280" stroke="#ffffff"/>
+<line x1="7" y1="268" x2="7" y2="280" stroke="#ffffff"/>
+<rect x="140" y="260" width="10" height="10" fill="#000000"/>
+<rect x="150" y="260" width="10" height="10" fill="#000000"/>
+<rect x="160" y="260" width="10" height="10" fill="#000000"/>
+<rect x="170" y="260" width="10" height="10" fill="#000000"/>
+<rect x="180" y="260" width="10" height="10" fill="#000000"/>
+<rect x="190" y="260" width="10" height="10" fill="#000000"/>
+<rect x="200" y="260" width="10" height="10" fill="#000000"/>
+<rect x="210" y="260" width="10" height="10" fill="#000000"/>
+<rect x="220" y="260" width="10" height="10" fill="#000000"/>
+<rect x="230" y="260" width="10" height="10" fill="#000000"/>
+<rect x="270" y="260" width="10" height="10" fill="#000000"/>
+<rect x="280" y="260" width="10" height="10" fill="#000000"/>
+<rect x="290" y="260" width="10" height="10" fill="#000000"/>
+<rect x="300" y="260" width="10" height="10" fill="#000000"/>
+<rect x="310" y="260" width="10" height="10" fill="#000000"/>
+<rect x="320" y="260" width="10" height="10" fill="#000000"/>
+<rect x="330" y="260" width="10" height="10" fill="#000000"/>
+<rect x="340" y="260" width="10" height="10" fill="#000000"/>
+<rect x="350" y="260" width="10" height="10" fill="#000000"/>
+<rect x="360" y="260" width="10" height="10" fill="#000000"/>
+<line x1="493" y1="272" x2="493" y2="260" stroke="#ffffff"/>
+<line x1="497" y1="272" x2="497" y2="260" stroke="#ffffff"/>
+<line x1="493" y1="268" x2="493" y2="280" stroke="#ffffff"/>
+<line x1="497" y1="268" x2="497" y2="280" stroke="#ffffff"/>
+<rect x="500" y="260" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="510" y="260" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<line x1="3" y1="292" x2="3" y2="280" stroke="#ffffff"/>
+<line x1="7" y1="292" x2="7" y2="280" stroke="#ffffff"/>
+<line x1="3" y1="288" x2="3" y2="300" stroke="#ffffff"/>
+<line x1="7" y1="288" x2="7" y2="300" stroke="#ffffff"/>
+<line x1="493" y1="292" x2="493" y2="280" stroke="#ffffff"/>
+<line x1="497" y1="292" x2="497" y2="280" stroke="#ffffff"/>
+<line x1="493" y1="288" x2="493" y2="300" stroke="#ffffff"/>
+<line x1="497" y1="288" x2="497" y2="300" stroke="#ffffff"/>
+<rect x="500" y="280" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="510" y="280" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<line x1="3" y1="312" x2="3" y2="300" stroke="#ffffff"/>
+<line x1="7" y1="308" x2="7" y2="300" stroke="#ffffff"/>
+<line x1="7" y1="308" x2="10" y2="308" stroke="#ffffff"/>
+<line x1="3" y1="312" x2="10" y2="312" stroke="#ffffff"/>
+<line x1="17" y1="308" x2="10" y2="308" stroke="#ffffff"/>
+<line x1="17" y1="312" x2="10" y2="312" stroke="#ffffff"/>
+<line x1="13" y1="308" x2="20" y2="308" stroke="#ffffff"/>
+<line x1="13" y1="312" x2="20" y2="312" stroke="#ffffff"/>
+<line x1="27" y1="308" x2="20" y2="308" stroke="#ffffff"/>
+<line x1="27" y1="312" x2="20" y2="312" stroke="#ffffff"/>
+<line x1="23" y1="308" x2="30" y2="308" stroke="#ffffff"/>
+<line x1="23" y1="312" x2="30" y2="312" stroke="#ffffff"/>
+<line x1="37" y1="308" x2="30" y2="308" stroke="#ffffff"/>
+<line x1="37" y1="312" x2="30" y2="312" stroke="#ffffff"/>
+<line x1="33" y1="308" x2="40" y2="308" stroke="#ffffff"/>
+<line x1="33" y1="312" x2="40" y2="312" stroke="#ffffff"/>
+<line x1="47" y1="308" x2="40" y2="308" stroke="#ffffff"/>
+<line x1="47" y1="312" x2="40" y2="312" stroke="#ffffff"/>
+<line x1="43" y1="308" x2="50" y2="308" stroke="#ffffff"/>
+<line x1="43" y1="312" x2="50" y2="312" stroke="#ffffff"/>
+<line x1="57" y1="308" x2="50" y2="308" stroke="#ffffff"/>
+<line x1="57" y1="312" x2="50" y2="312" stroke="#ffffff"/>
+<line x1="53" y1="308" x2="60" y2="308" stroke="#ffffff"/>
+<line x1="53" y1="312" x2="60" y2="312" stroke="#ffffff"/>
+<line x1="67" y1="308" x2="60" y2="308" stroke="#ffffff"/>
+<line x1="67" y1="312" x2="60" y2="312" stroke="#ffffff"/>
+<line x1="63" y1="308" x2="70" y2="308" stroke="#ffffff"/>
+<line x1="63" y1="312" x2="70" y2="312" stroke="#ffffff"/>
+<line x1="77" y1="308" x2="70" y2="308" stroke="#ffffff"/>
+<line x1="77" y1="312" x2="70" y2="312" stroke="#ffffff"/>
+<line x1="73" y1="308" x2="80" y2="308" stroke="#ffffff"/>
+<line x1="73" y1="312" x2="80" y2="312" stroke="#ffffff"/>
+<line x1="87" y1="308" x2="80" y2="308" stroke="#ffffff"/>
+<line x1="87" y1="312" x2="80" y2="312" stroke="#ffffff"/>
+<line x1="83" y1="308" x2="90" y2="308" stroke="#ffffff"/>
+<line x1="83" y1="312" x2="90" y2="312" stroke="#ffffff"/>
+<line x1="97" y1="308" x2="90" y2="308" stroke="#ffffff"/>
+<line x1="97" y1="312" x2="90" y2="312" stroke="#ffffff"/>
+<line x1="93" y1="308" x2="100" y2="308" stroke="#ffffff"/>
+<line x1="93" y1="312" x2="100" y2="312" stroke="#ffffff"/>
+<line x1="107" y1="308" x2="100" y2="308" stroke="#ffffff"/>
+<line x1="107" y1="312" x2="100" y2="312" stroke="#ffffff"/>
+<line x1="103" y1="308" x2="110" y2="308" stroke="#ffffff"/>
+<line x1="103" y1="312" x2="110" y2="312" stroke="#ffffff"/>
+<line x1="117" y1="308" x2="110" y2="308" stroke="#ffffff"/>
+<line x1="117" y1="312" x2="110" y2="312" stroke="#ffffff"/>
+<line x1="113" y1="308" x2="120" y2="308" stroke="#ffffff"/>
+<line x1="113" y1="312" x2="120" y2="312" stroke="#ffffff"/>
+<line x1="127" y1="308" x2="120" y2="308" stroke="#ffffff"/>
+<line x1="127" y1="312" x2="120" y2="312" stroke="#ffffff"/>
+<line x1="123" y1="308" x2="130" y2="308" stroke="#ffffff"/>
+<line x1="123" y1="312" x2="130" y2="312" stroke="#ffffff"/>
+<line x1="137" y1="308" x2="130" y2="308" stroke="#ffffff"/>
+<line x1="137" y1="312" x2="130" y2="312" stroke="#ffffff"/>
+<line x1="133" y1="308" x2="140" y2="308" stroke="#ffffff"/>
+<line x1="133" y1="312" x2="140" y2="312" stroke="#ffffff"/>
+<line x1="147" y1="308" x2="140" y2="308" stroke="#ffffff"/>
+<line x1="147" y1="312" x2="140" y2="312" stroke="#ffffff"/>
+<line x1="143" y1="308" x2="150" y2="308" stroke="#ffffff"/>
+<line x1="143" y1="312" x2="150" y2="312" stroke="#ffffff"/>
+<line x1="157" y1="308" x2="150" y2="308" stroke="#ffffff"/>
+<line x1="157" y1="312" x2="150" y2="312" stroke="#ffffff"/>
+<line x1="153" y1="308" x2="160" y2="308" stroke="#ffffff"/>
+<line x1="153" y1="312" x2="160" y2="312" stroke="#ffffff"/>
+<line x1="167" y1="308" x2="160" y2="308" stroke="#ffffff"/>
+<line x1="167" y1="312" x2="160" y2="312" stroke="#ffffff"/>
+<line x1="163" y1="308" x2="170" y2="308" stroke="#ffffff"/>
+<line x1="163" y1="312" x2="170" y2="312" stroke="#ffffff"/>
+<line x1="177" y1="308" x2="170" y2="308" stroke="#ffffff"/>
+<line x1="177" y1="312" x2="170" y2="312" stroke="#ffffff"/>
+<line x1="173" y1="308" x2="180" y2="308" stroke="#ffffff"/>
+<line x1="173" y1="312" x2="180" y2="312" stroke="#ffffff"/>
+<line x1="187" y1="308" x2="180" y2="308" stroke="#ffffff"/>
+<line x1="187" y1="312" x2="180" y2="312" stroke="#ffffff"/>
+<line x1="183" y1="308" x2="190" y2="308" stroke="#ffffff"/>
+<line x1="183" y1="312" x2="190" y2="312" stroke="#ffffff"/>
+<line x1="197" y1="308" x2="190" y2="308" stroke="#ffffff"/>
+<line x1="197" y1="312" x2="190" y2="312" stroke="#ffffff"/>
+<line x1="193" y1="308" x2="200" y2="308" stroke="#ffffff"/>
+<line x1="193" y1="312" x2="200" y2="312" stroke="#ffffff"/>
+<line x1="207" y1="308" x2="200" y2="308" stroke="#ffffff"/>
+<line x1="207" y1="312" x2="200" y2="312" stroke="#ffffff"/>
+<line x1="203" y1="308" x2="210" y2="308" stroke="#ffffff"/>
+<line x1="203" y1="312" x2="210" y2="312" stroke="#ffffff"/>
+<line x1="217" y1="308" x2="210" y2="308" stroke="#ffffff"/>
+<line x1="217" y1="312" x2="210" y2="312" stroke="#ffffff"/>
+<line x1="213" y1="308" x2="220" y2="308" stroke="#ffffff"/>
+<line x1="213" y1="312" x2="220" y2="312" stroke="#ffffff"/>
+<line x1="227" y1="308" x2="220" y2="308" stroke="#ffffff"/>
+<line x1="227" y1="312" x2="220" y2="312" stroke="#ffffff"/>
+<line x1="223" y1="308" x2="230" y2="308" stroke="#ffffff"/>
+<line x1="223" y1="312" x2="230" y2="312" stroke="#ffffff"/>
+<line x1="237" y1="308" x2="230" y2="308" stroke="#ffffff"/>
+<line x1="237" y1="312" x2="230" y2="312" stroke="#ffffff"/>
+<line x1="233" y1="308" x2="240" y2="308" stroke="#ffffff"/>
+<line x1="233" y1="312" x2="240" y2="312" stroke="#ffffff"/>
+<line x1="247" y1="308" x2="240" y2="308" stroke="#ffffff"/>
+<line x1="247" y1="312" x2="240" y2="312" stroke="#ffffff"/>
+<line x1="243" y1="308" x2="250" y2="308" stroke="#ffffff"/>
+<line x1="243" y1="312" x2="250" y2="312" stroke="#ffffff"/>
+<line x1="257" y1="308" x2="250" y2="308" stroke="#ffffff"/>
+<line x1="257" y1="312" x2="250" y2="312" stroke="#ffffff"/>
+<line x1="253" y1="308" x2="260" y2="308" stroke="#ffffff"/>
+<line x1="253" y1="312" x2="260" y2="312" stroke="#ffffff"/>
+<line x1="267" y1="308" x2="260" y2="308" stroke="#ffffff"/>
+<line x1="267" y1="312" x2="260" y2="312" stroke="#ffffff"/>
+<line x1="263" y1="308" x2="270" y2="308" stroke="#ffffff"/>
+<line x1="263" y1="312" x2="270" y2="312" stroke="#ffffff"/>
+<line x1="277" y1="308" x2="270" y2="308" stroke="#ffffff"/>
+<line x1="277" y1="312" x2="270" y2="312" stroke="#ffffff"/>
+<line x1="273" y1="308" x2="280" y2="308" stroke="#ffffff"/>
+<line x1="273" y1="312" x2="280" y2="312" stroke="#ffffff"/>
+<line x1="287" y1="308" x2="280" y2="308" stroke="#ffffff"/>
+<line x1="287" y1="312" x2="280" y2="312" stroke="#ffffff"/>
+<line x1="283" y1="308" x2="290" y2="308" stroke="#ffffff"/>
+<line x1="283" y1="312" x2="290" y2="312" stroke="#ffffff"/>
+<line x1="297" y1="308" x2="290" y2="308" stroke="#ffffff"/>
+<line x1="297" y1="312" x2="290" y2="312" stroke="#ffffff"/>
+<line x1="293" y1="308" x2="300" y2="308" stroke="#ffffff"/>
+<line x1="293" y1="312" x2="300" y2="312" stroke="#ffffff"/>
+<line x1="307" y1="308" x2="300" y2="308" stroke="#ffffff"/>
+<line x1="307" y1="312" x2="300" y2="312" stroke="#ffffff"/>
+<line x1="303" y1="308" x2="310" y2="308" stroke="#ffffff"/>
+<line x1="303" y1="312" x2="310" y2="312" stroke="#ffffff"/>
+<line x1="317" y1="308" x2="310" y2="308" stroke="#ffffff"/>
+<line x1="317" y1="312" x2="310" y2="312" stroke="#ffffff"/>
+<line x1="313" y1="308" x2="320" y2="308" stroke="#ffffff"/>
+<line x1="313" y1="312" x2="320" y2="312" stroke="#ffffff"/>
+<line x1="327" y1="308" x2="320" y2="308" stroke="#ffffff"/>
+<line x1="327" y1="312" x2="320" y2="312" stroke="#ffffff"/>
+<line x1="323" y1="308" x2="330" y2="308" stroke="#ffffff"/>
+<line x1="323" y1="312" x2="330" y2="312" stroke="#ffffff"/>
+<line x1="337" y1="308" x2="330" y2="308" stroke="#ffffff"/>
+<line x1="337" y1="312" x2="330" y2="312" stroke="#ffffff"/>
+<line x1="333" y1="308" x2="340" y2="308" stroke="#ffffff"/>
+<line x1="333" y1="312" x2="340" y2="312" stroke="#ffffff"/>
+<line x1="347" y1="308" x2="340" y2="308" stroke="#ffffff"/>
+<line x1="347" y1="312" x2="340" y2="312" stroke="#ffffff"/>
+<line x1="343" y1="308" x2="350" y2="308" stroke="#ffffff"/>
+<line x1="343" y1="312" x2="350" y2="312" stroke="#ffffff"/>
+<line x1="357" y1="308" x2="350" y2="308" stroke="#ffffff"/>
+<line x1="357" y1="312" x2="350" y2="312" stroke="#ffffff"/>
+<line x1="353" y1="308" x2="360" y2="308" stroke="#ffffff"/>
+<line x1="353" y1="312" x2="360" y2="312" stroke="#ffffff"/>
+<line x1="367" y1="308" x2="360" y2="308" stroke="#ffffff"/>
+<line x1="367" y1="312" x2="360" y2="312" stroke="#ffffff"/>
+<line x1="363" y1="308" x2="370" y2="308" stroke="#ffffff"/>
+<line x1="363" y1="312" x2="370" y2="312" stroke="#ffffff"/>
+<line x1="377" y1="308" x2="370" y2="308" stroke="#ffffff"/>
+<line x1="377" y1="312" x2="370" y2="312" stroke="#ffffff"/>
+<line x1="373" y1="308" x2="380" y2="308" stroke="#ffffff"/>
+<line x1="373" y1="312" x2="380" y2="312" stroke="#ffffff"/>
+<line x1="387" y1="308" x2="380" y2="308" stroke="#ffffff"/>
+<line x1="387" y1="312" x2="380" y2="312" stroke="#ffffff"/>
+<line x1="383" y1="308" x2="390" y2="308" stroke="#ffffff"/>
+<line x1="383" y1="312" x2="390" y2="312" stroke="#ffffff"/>
+<line x1="397" y1="308" x2="390" y2="308" stroke="#ffffff"/>
+<line x1="397" y1="312" x2="390" y2="312" stroke="#ffffff"/>
+<line x1="393" y1="308" x2="400" y2="308" stroke="#ffffff"/>
+<line x1="393" y1="312" x2="400" y2="312" stroke="#ffffff"/>
+<line x1="407" y1="308" x2="400" y2="308" stroke="#ffffff"/>
+<line x1="407" y1="312" x2="400" y2="312" stroke="#ffffff"/>
+<line x1="403" y1="308" x2="410" y2="308" stroke="#ffffff"/>
+<line x1="403" y1="312" x2="410" y2="312" stroke="#ffffff"/>
+<line x1="417" y1="308" x2="410" y2="308" stroke="#ffffff"/>
+<line x1="417" y1="312" x2="410" y2="312" stroke="#ffffff"/>
+<line x1="413" y1="308" x2="420" y2="308" stroke="#ffffff"/>
+<line x1="413" y1="312" x2="420" y2="312" stroke="#ffffff"/>
+<line x1="427" y1="308" x2="420" y2="308" stroke="#ffffff"/>
+<line x1="427" y1="312" x2="420" y2="312" stroke="#ffffff"/>
+<line x1="423" y1="308" x2="430" y2="308" stroke="#ffffff"/>
+<line x1="423" y1="312" x2="430" y2="312" stroke="#ffffff"/>
+<line x1="437" y1="308" x2="430" y2="308" stroke="#ffffff"/>
+<line x1="437" y1="312" x2="430" y2="312" stroke="#ffffff"/>
+<line x1="433" y1="308" x2="440" y2="308" stroke="#ffffff"/>
+<line x1="433" y1="312" x2="440" y2="312" stroke="#ffffff"/>
+<line x1="447" y1="308" x2="440" y2="308" stroke="#ffffff"/>
+<line x1="447" y1="312" x2="440" y2="312" stroke="#ffffff"/>
+<line x1="443" y1="308" x2="450" y2="308" stroke="#ffffff"/>
+<line x1="443" y1="312" x2="450" y2="312" stroke="#ffffff"/>
+<line x1="457" y1="308" x2="450" y2="308" stroke="#ffffff"/>
+<line x1="457" y1="312" x2="450" y2="312" stroke="#ffffff"/>
+<line x1="453" y1="308" x2="460" y2="308" stroke="#ffffff"/>
+<line x1="453" y1="312" x2="460" y2="312" stroke="#ffffff"/>
+<line x1="467" y1="308" x2="460" y2="308" stroke="#ffffff"/>
+<line x1="467" y1="312" x2="460" y2="312" stroke="#ffffff"/>
+<line x1="463" y1="308" x2="470" y2="308" stroke="#ffffff"/>
+<line x1="463" y1="312" x2="470" y2="312" stroke="#ffffff"/>
+<line x1="477" y1="308" x2="470" y2="308" stroke="#ffffff"/>
+<line x1="477" y1="312" x2="470" y2="312" stroke="#ffffff"/>
+<line x1="473" y1="308" x2="480" y2="308" stroke="#ffffff"/>
+<line x1="473" y1="312" x2="480" y2="312" stroke="#ffffff"/>
+<line x1="487" y1="308" x2="480" y2="308" stroke="#ffffff"/>
+<line x1="487" y1="312" x2="480" y2="312" stroke="#ffffff"/>
+<line x1="483" y1="308" x2="490" y2="308" stroke="#ffffff"/>
+<line x1="483" y1="312" x2="490" y2="312" stroke="#ffffff"/>
+<line x1="493" y1="308" x2="493" y2="300" stroke="#ffffff"/>
+<line x1="497" y1="312" x2="497" y2="300" stroke="#ffffff"/>
+<line x1="493" y1="308" x2="490" y2="308" stroke="#ffffff"/>
+<line x1="497" y1="312" x2="490" y2="312" stroke="#ffffff"/>
+<rect x="500" y="300" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="510" y="300" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="0" y="320" width="10" height="20" fill="#0000aa" fill-opacity="0.25"/>
+<rect x="10" y="320" width="10" height="20" fill="#0000aa" fill-opacity="0.25"/>
+<rect x="20" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="30" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="40" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="50" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="60" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="70" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="80" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="90" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="100" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="110" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="120" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="130" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="140" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="150" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="160" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="170" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="180" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="190" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="200" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="210" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="220" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="230" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="240" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="250" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="260" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="270" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="280" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="290" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="300" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="310" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="320" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="330" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="340" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="350" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="360" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="370" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="380" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="390" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="400" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="410" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="420" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="430" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="440" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="450" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="460" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="470" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="480" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="490" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="500" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="510" y="320" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+</g>
+</g>
+</svg>
+</p>
+<h2 id="在标记中">在标记中<a class="anchor" href="#%E5%9C%A8%E6%A0%87%E8%AE%B0%E4%B8%AD" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.file_list</span><span class="w"> </span><span class="kn">import</span> <span class="n">FileInfoPane</span><span class="p">,</span> <span class="n">FileList</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.label</span><span class="w"> </span><span class="kn">import</span> <span class="n">Label</span>
+
+<span class="cs">#: Pick a file from one directory.</span>
+<span class="nc">PickDialog</span><span class="p">(</span><span class="nc">Dialog</span><span class="p">):</span>
+<span class="w">    </span><span class="na">modal_width</span><span class="p">:</span><span class="w"> </span><span class="mi">50</span>
+<span class="w">    </span><span class="na">modal_height</span><span class="p">:</span><span class="w"> </span><span class="mi">16</span>
+<span class="w">    </span><span class="na">title</span><span class="p">:</span><span class="w"> </span><span class="s2">"Pick a file"</span>
+
+<span class="w">    </span><span class="nc">Label</span><span class="p">:</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="n">dirs</span><span class="o">.</span><span class="n">width</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~D~irectories"</span>
+<span class="w">        </span><span class="na">link</span><span class="p">:</span><span class="w"> </span><span class="n">dirs</span>
+
+<span class="w">    </span><span class="nc">FileList</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">dirs</span>
+<span class="w">        </span><span class="na">framed</span><span class="p">:</span><span class="w"> </span><span class="kc">False</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">14</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">6</span>
+
+<span class="w">    </span><span class="nc">Label</span><span class="p">:</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">19</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="n">files</span><span class="o">.</span><span class="n">width</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"~F~iles"</span>
+<span class="w">        </span><span class="na">link</span><span class="p">:</span><span class="w"> </span><span class="n">files</span>
+
+<span class="w">    </span><span class="nc">FileList</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">files</span>
+<span class="w">        </span><span class="na">framed</span><span class="p">:</span><span class="w"> </span><span class="kc">False</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">20</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">6</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">3</span>
+
+<span class="w">    </span><span class="nc">FileInfoPane</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">info</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">9</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="nc">anchors</span><span class="p">:</span>
+<span class="w">            </span><span class="na">left</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">            </span><span class="na">right</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+</code></pre>
+<p>列表从 Python 中用 <code>show(items)</code> 填充，它从顶部开始列出，并重新开始搜索。Enter 或双击会发出带有该条目的 <code>ChosenEvent</code>，以 <code>on_files_chosen</code> 和 <code>on_dirs_chosen</code> 到达 Python 一半。窗格跟随程序放入其 <code>item</code> 的内容。<a href="file-dialog.html">FileDialog</a> 就是把这一切连接好的结果。</p>
+<h2 id="在-python-中">在 Python 中<a class="anchor" href="#%E5%9C%A8-python-%E4%B8%AD" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="kn">import</span><span class="w"> </span><span class="nn">time</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.file_list</span><span class="w"> </span><span class="kn">import</span> <span class="n">FileInfoPane</span><span class="p">,</span> <span class="n">FileItem</span><span class="p">,</span> <span class="n">FileList</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.label</span><span class="w"> </span><span class="kn">import</span> <span class="n">Label</span>
+
+<span class="n">WHEN</span> <span class="o">=</span> <span class="n">time</span><span class="o">.</span><span class="n">mktime</span><span class="p">((</span><span class="mi">2026</span><span class="p">,</span> <span class="mi">11</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">14</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="o">-</span><span class="mi">1</span><span class="p">))</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">example</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Dialog</span><span class="p">:</span>
+    <span class="n">dialog</span> <span class="o">=</span> <span class="n">Dialog</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">"Pick a file"</span><span class="p">,</span> <span class="n">modal_width</span><span class="o">=</span><span class="mi">50</span><span class="p">,</span> <span class="n">modal_height</span><span class="o">=</span><span class="mi">16</span><span class="p">)</span>
+    <span class="n">dirs</span> <span class="o">=</span> <span class="n">FileList</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">dialog</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">14</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">6</span><span class="p">,</span> <span class="n">framed</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="n">files</span> <span class="o">=</span> <span class="n">FileList</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">dialog</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">27</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">6</span><span class="p">,</span> <span class="n">framed</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="n">Label</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">dialog</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">14</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">"~D~irectories"</span><span class="p">,</span> <span class="n">link</span><span class="o">=</span><span class="n">dirs</span><span class="p">)</span>
+    <span class="n">Label</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">dialog</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">19</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">27</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">"~F~iles"</span><span class="p">,</span> <span class="n">link</span><span class="o">=</span><span class="n">files</span><span class="p">)</span>
+    <span class="n">info</span> <span class="o">=</span> <span class="n">FileInfoPane</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">dialog</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">9</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">48</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+
+    <span class="n">dirs</span><span class="o">.</span><span class="n">show</span><span class="p">([</span><span class="n">FileItem</span><span class="p">(</span><span class="s2">".."</span><span class="p">,</span> <span class="kc">True</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">WHEN</span><span class="p">),</span> <span class="n">FileItem</span><span class="p">(</span><span class="s2">"drafts"</span><span class="p">,</span> <span class="kc">True</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">WHEN</span><span class="p">),</span> <span class="n">FileItem</span><span class="p">(</span><span class="s2">"images"</span><span class="p">,</span> <span class="kc">True</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">WHEN</span><span class="p">)])</span>
+    <span class="n">files</span><span class="o">.</span><span class="n">show</span><span class="p">([</span>
+        <span class="n">FileItem</span><span class="p">(</span><span class="s2">"chapter-1.md"</span><span class="p">,</span> <span class="kc">False</span><span class="p">,</span> <span class="mi">18_204</span><span class="p">,</span> <span class="n">WHEN</span><span class="p">),</span>
+        <span class="n">FileItem</span><span class="p">(</span><span class="s2">"chapter-2.md"</span><span class="p">,</span> <span class="kc">False</span><span class="p">,</span> <span class="mi">21_977</span><span class="p">,</span> <span class="n">WHEN</span><span class="p">),</span>
+        <span class="n">FileItem</span><span class="p">(</span><span class="s2">"notes.md"</span><span class="p">,</span> <span class="kc">False</span><span class="p">,</span> <span class="mi">3_412</span><span class="p">,</span> <span class="n">WHEN</span><span class="p">),</span>
+        <span class="n">FileItem</span><span class="p">(</span><span class="s2">"outline.txt"</span><span class="p">,</span> <span class="kc">False</span><span class="p">,</span> <span class="mi">960</span><span class="p">,</span> <span class="n">WHEN</span><span class="p">),</span>
+    <span class="p">])</span>
+    <span class="n">files</span><span class="o">.</span><span class="n">cursor</span> <span class="o">=</span> <span class="mi">2</span>
+    <span class="n">info</span><span class="o">.</span><span class="n">path</span> <span class="o">=</span> <span class="s2">"/home/ann/book/*"</span>
+    <span class="n">info</span><span class="o">.</span><span class="n">item</span> <span class="o">=</span> <span class="n">files</span><span class="o">.</span><span class="n">selected</span>
+    <span class="k">return</span> <span class="n">dialog</span>
+</code></pre>
+<p>程序通常用 <code>scan(directory, wildcard, hidden)</code> 读取一个真实目录，它返回两部分：按名称排列的匹配通配符的文件，以及以 <code>..</code> 开头的目录。它要等待磁盘，所以要在线程中读取，就像 <code>FileDialog</code> 通过 <a href="../../../reference/navml/background.html#background"><code>Background</code></a> 所做的那样：</p>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.file_list</span><span class="w"> </span><span class="kn">import</span> <span class="n">scan</span>
+
+<span class="n">files</span><span class="p">,</span> <span class="n">dirs</span> <span class="o">=</span> <span class="n">scan</span><span class="p">(</span><span class="n">Path</span><span class="o">.</span><span class="n">home</span><span class="p">(),</span> <span class="s2">"*.md"</span><span class="p">,</span> <span class="n">hidden</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+</code></pre>
+<h2 id="属性">属性<a class="anchor" href="#%E5%B1%9E%E6%80%A7" aria-hidden="true">§</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>属性</th>
+<th>默认值</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>items</code></td>
+<td><code>[]</code></td>
+<td>列出的 <code>FileItem</code>；用 <code>show()</code> 填充。</td>
+</tr>
+<tr>
+<td><code>search</code></td>
+<td><code>&quot;&quot;</code></td>
+<td>为在列表中搜索而输入的内容。</td>
+</tr>
+<tr>
+<td><code>framed</code>、<code>cursor</code>、<code>page_keys</code></td>
+<td></td>
+<td>与 <a href="list-viewer.html">ListViewer</a> 的相同。</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><code>FileItem(name, is_dir, size=0, mtime=0.0)</code> 是列表保存、窗格显示的内容。</p>
+<p><code>FileInfoPane</code>：</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>属性</th>
+<th>默认值</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>path</code></td>
+<td><code>&quot;&quot;</code></td>
+<td>第一行：列出的目录和通配符。</td>
+</tr>
+<tr>
+<td><code>item</code></td>
+<td><code>None</code></td>
+<td>第二行描述的条目：名称、大小或<em>目录</em>、日期。</td>
+</tr>
+<tr>
+<td><code>name_width</code></td>
+<td><code>12</code></td>
+<td>名称列的宽度：列出的最长名称，至少十二。</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>窗格如何书写日期由 <code>FileInfoPane.stamp</code> 决定，它是一个以秒数为参数的函数（除非应用程序在类上替换它，否则为 <code>DD-MM-YY HH:MM</code>）。</p>
+<h2 id="事件和按键">事件和按键<a class="anchor" href="#%E4%BA%8B%E4%BB%B6%E5%92%8C%E6%8C%89%E9%94%AE" aria-hidden="true">§</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>按键</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>输入文字</td>
+<td>移到第一个以此开头的条目，不区分大小写；没有条目以之开头的字母被忽略</td>
+</tr>
+<tr>
+<td>Backspace</td>
+<td>撤回搜索的最后一个字母</td>
+</tr>
+<tr>
+<td>Up, Down, PgUp, PgDn, Home, End</td>
+<td>像在列表中一样移动，并重新开始搜索</td>
+</tr>
+<tr>
+<td>Enter、双击</td>
+<td>发出 <code>ChosenEvent(item)</code>（<code>on_chosen</code>，或父控件上的 <code>on_&lt;id&gt;_chosen</code>）</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="另请参阅">另请参阅<a class="anchor" href="#%E5%8F%A6%E8%AF%B7%E5%8F%82%E9%98%85" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="../../../reference/navml/widgets/dialog/file_list/file_list.html#filelist">库参考中的 <code>FileList</code></a></li>
+<li><a href="file-dialog.html">FileDialog</a>、<a href="list-viewer.html">ListViewer</a></li>
+<li><a href="../09-dialogs-and-controls.html">对话框和控件</a></li>
+</ul>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../zh/index.html" data-key="F1"><span class="key">1</span>帮助</a>
+<a href="../../../../install/index.html" data-key="F2"><span class="key">2</span>安装</a>
+<a href="history-list.html" data-key="F3" rel="previous"><span class="key">3</span>上一页</a>
+<a href="file-dialog.html" data-key="F4" rel="next"><span class="key">4</span>下一页</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/zh/widgets/file-list.md" data-key="F8" rel="noopener"><span class="key">8</span>源代码</a>
+</footer>
+</body>
+</html>

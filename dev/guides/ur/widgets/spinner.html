@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="ur" dir="rtl" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spinner - Navigator</title>
+<meta name="description" content="ایک خانہ جو کام جاری رہنے تک گھومتا رہتا ہے: ایسے کام کے لیے جس کا اختتام بتایا نہ جا سکے، تاکہ فائل پڑھی جا رہی ہے کہنے والا باکس اٹکے ہوئے پروگرام جیسا نہ لگے۔ اسکرین پر رہنے تک یہ ہر interval...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/ur/widgets/spinner.html">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/widgets/spinner.html">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/widgets/spinner.html">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/widgets/spinner.html">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/widgets/spinner.html">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/widgets/spinner.html">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/widgets/spinner.html">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/widgets/spinner.html">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/widgets/spinner.html">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/widgets/spinner.html">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/widgets/spinner.html">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/widgets/spinner.html">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/widgets/spinner.html">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/widgets/spinner.html">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/widgets/spinner.html">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/widgets/spinner.html">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/widgets/spinner.html">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/widgets/spinner.html">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/widgets/spinner.html">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/widgets/spinner.html">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/widgets/spinner.html">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/widgets/spinner.html">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/widgets/spinner.html">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/widgets/spinner.html">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/widgets/spinner.html">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/widgets/spinner.html">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/widgets/spinner.html">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/widgets/spinner.html">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/widgets/spinner.html">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/widgets/spinner.html">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/widgets/spinner.html">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/widgets/spinner.html">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/widgets/spinner.html">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/widgets/spinner.html">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/widgets/spinner.html">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/widgets/spinner.html">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/widgets/spinner.html">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/widgets/spinner.html">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/widgets/spinner.html">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/widgets/spinner.html">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/widgets/spinner.html">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/widgets/spinner.html">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/widgets/spinner.html">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/widgets/spinner.html">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/widgets/spinner.html">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/widgets/spinner.html">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/widgets/spinner.html">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/widgets/spinner.html">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/widgets/spinner.html">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/widgets/spinner.html">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/widgets/spinner.html">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/widgets/spinner.html">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/widgets/spinner.html">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/widgets/spinner.html">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/widgets/spinner.html">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/widgets/spinner.html">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/widgets/spinner.html">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/widgets/spinner.html">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/widgets/spinner.html">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/widgets/spinner.html">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/widgets/spinner.html">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/widgets/spinner.html">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/widgets/spinner.html">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/widgets/spinner.html">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../assets/site.css">
+<script src="../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Spinner</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../ur/index.html"><span class="hot">ف</span>ہرست</a>
+    <a href="../../../../install/index.html"><span class="hot">ت</span>نصیب</a>
+    <a href="../../../../ur/themes/index.html"><span class="hot">ت</span>ھیمز</a>
+    <a href="../index.html"><span class="hot">گ</span>ائیڈز</a>
+    <a href="../../../reference/index.html"><span class="hot">ح</span>والہ</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">ز</span>بان</summary>
+      <ul class="menubox">
+<li><a href="../../en/widgets/spinner.html" lang="en">English</a></li>
+<li><a href="../../lv/widgets/spinner.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/widgets/spinner.html" lang="ru">Русский</a></li>
+<li><a href="../../he/widgets/spinner.html" lang="he">עברית</a></li>
+<li><a href="../../ar/widgets/spinner.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/widgets/spinner.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/widgets/spinner.html" lang="zh">中文</a></li>
+<li><a href="../../de/widgets/spinner.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/widgets/spinner.html" lang="fr">Français</a></li>
+<li><a href="../../es/widgets/spinner.html" lang="es">Español</a></li>
+<li><a href="../../pt/widgets/spinner.html" lang="pt">Português</a></li>
+<li><a href="../../it/widgets/spinner.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/widgets/spinner.html" lang="ko">한국어</a></li>
+<li><a href="../../zh_TW/widgets/spinner.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/widgets/spinner.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/widgets/spinner.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/widgets/spinner.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/widgets/spinner.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/widgets/spinner.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/widgets/spinner.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/widgets/spinner.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/widgets/spinner.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/widgets/spinner.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/widgets/spinner.html" lang="fa">فارسی</a></li>
+<li><a href="spinner.html" lang="ur" aria-current="true">اردو</a></li>
+<li><a href="../../cs/widgets/spinner.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/widgets/spinner.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/widgets/spinner.html" lang="ro">Română</a></li>
+<li><a href="../../hu/widgets/spinner.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/widgets/spinner.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/widgets/spinner.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/widgets/spinner.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/widgets/spinner.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/widgets/spinner.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/widgets/spinner.html" lang="bg">Български</a></li>
+<li><a href="../../hr/widgets/spinner.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/widgets/spinner.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/widgets/spinner.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/widgets/spinner.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/widgets/spinner.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/widgets/spinner.html" lang="ca">Català</a></li>
+<li><a href="../../ms/widgets/spinner.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/widgets/spinner.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/widgets/spinner.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/widgets/spinner.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/widgets/spinner.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/widgets/spinner.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/widgets/spinner.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/widgets/spinner.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/widgets/spinner.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/widgets/spinner.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/widgets/spinner.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/widgets/spinner.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/widgets/spinner.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/widgets/spinner.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/widgets/spinner.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/widgets/spinner.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/widgets/spinner.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/widgets/spinner.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/widgets/spinner.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/widgets/spinner.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa_AF/widgets/spinner.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/widgets/spinner.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">ف</span>ونٹ</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> سسٹم کا یکساں چوڑائی والا فونٹ</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ فہرست</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="فہرست">
+    <div class="frame">
+      <p class="caption">فہرست</p>
+      <div class="scroll">
+      <ul class="tree" dir="rtl">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../index.html">ڈویلپرز کے لیے</a></li>
+<li class="page"><span class="lines" aria-hidden="true">┤─</span><a class="label" href="../index.html">پروگرامنگ گائیڈز</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../01-overview.html">جائزہ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../02-event-loop.html">ایونٹ لوپ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../03-widgets.html">ویجٹس</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../04-reactive.html">ری ایکٹو ویلیوز</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../05-events-commands-keys.html">ایونٹس، کمانڈز اور کلیدیں</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../06-stylesheets.html">اسٹائل شیٹس</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../07-nml-syntax.html">.nml لینگویج</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../08-components.html">کمپوننٹس</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../09-dialogs-and-controls.html">ڈائیلاگ باکس اور کنٹرول</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../10-windows-and-menus.html">ونڈوز اور مینو</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../11-widgets-from-python.html">Python سے ویجٹس</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../12-database.html">ڈیٹا بیس</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../13-i18n.html">ترجمہ اور دائیں سے بائیں متن</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../14-navigator-app.html">Navigator کے اندر</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../15-plugins.html">پلگ ان لکھنا</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../16-testing.html">ٹیسٹنگ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ┘─</span><a class="label" href="index.html">ویجٹ شوروم</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ┤─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-0"><span class="mark">[-]</span> متن اور بٹن</button></li>
+<li class="page" data-in="showroom-0"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="static-text.html">StaticText</a></li>
+<li class="page" data-in="showroom-0"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="label.html">Label</a></li>
+<li class="page" data-in="showroom-0"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="button.html">Button</a></li>
+<li class="page" data-in="showroom-0"><span class="lines" aria-hidden="true">│   │ ┘─</span><a class="label" href="button-row.html">ButtonRow</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ┤─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-1"><span class="mark">[-]</span> ان پٹ</button></li>
+<li class="page" data-in="showroom-1"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="input-line.html">InputLine</a></li>
+<li class="page" data-in="showroom-1"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="field.html">Field</a></li>
+<li class="page" data-in="showroom-1"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="masked-line.html">MaskedLine</a></li>
+<li class="page" data-in="showroom-1"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="masked-field.html">MaskedField</a></li>
+<li class="page" data-in="showroom-1"><span class="lines" aria-hidden="true">│   │ ┘─</span><a class="label" href="hex-line.html">HexLine</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ┤─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-2"><span class="mark">[-]</span> انتخاب</button></li>
+<li class="page" data-in="showroom-2"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="check-boxes.html">CheckBoxes</a></li>
+<li class="page" data-in="showroom-2"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="radio-buttons.html">RadioButtons</a></li>
+<li class="page" data-in="showroom-2"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="choice-line.html">ChoiceLine</a></li>
+<li class="page" data-in="showroom-2"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="choice-field.html">ChoiceField</a></li>
+<li class="page" data-in="showroom-2"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="drop-down.html">DropDown</a></li>
+<li class="page" data-in="showroom-2"><span class="lines" aria-hidden="true">│   │ ┘─</span><a class="label" href="color-selector.html">ColorSelector</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ┤─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-3"><span class="mark">[-]</span> فہرستیں اور درخت</button></li>
+<li class="page" data-in="showroom-3"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="list-viewer.html">ListViewer</a></li>
+<li class="page" data-in="showroom-3"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="tree-view.html">TreeView</a></li>
+<li class="page" data-in="showroom-3"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="history-list.html">HistoryList</a></li>
+<li class="page" data-in="showroom-3"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="file-list.html">FileList</a></li>
+<li class="page" data-in="showroom-3"><span class="lines" aria-hidden="true">│   │ ┘─</span><a class="label" href="file-dialog.html">FileDialog</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ┤─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-4"><span class="mark">[-]</span> تاریخیں اور اوقات</button></li>
+<li class="page" data-in="showroom-4"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="date-field.html">DateField</a></li>
+<li class="page" data-in="showroom-4"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="date-button.html">DateButton</a></li>
+<li class="page" data-in="showroom-4"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="time-field.html">TimeField</a></li>
+<li class="page" data-in="showroom-4"><span class="lines" aria-hidden="true">│   │ ┘─</span><a class="label" href="time-button.html">TimeButton</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ┤─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-5"><span class="mark">[-]</span> ڈائیلاگ باکس اور گروپ بندی</button></li>
+<li class="page" data-in="showroom-5"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="modal.html">Modal</a></li>
+<li class="page" data-in="showroom-5"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="dialog.html">Dialog</a></li>
+<li class="page" data-in="showroom-5"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="group-box.html">GroupBox</a></li>
+<li class="page" data-in="showroom-5"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="scroll-bar.html">ScrollBar</a></li>
+<li class="page" data-in="showroom-5"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="tab-view.html">TabView</a></li>
+<li class="page" data-in="showroom-5"><span class="lines" aria-hidden="true">│   │ ┘─</span><a class="label" href="tab-strip.html">TabStrip</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ┤─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-6"><span class="mark">[-]</span> لے آؤٹس</button></li>
+<li class="page" data-in="showroom-6"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="horizontal-layout.html">HorizontalLayout</a></li>
+<li class="page" data-in="showroom-6"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="vertical-layout.html">VerticalLayout</a></li>
+<li class="page" data-in="showroom-6"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="grid-layout.html">GridLayout</a></li>
+<li class="page" data-in="showroom-6"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="dock-layout.html">DockLayout</a></li>
+<li class="page" data-in="showroom-6"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="stack-layout.html">StackLayout</a></li>
+<li class="page" data-in="showroom-6"><span class="lines" aria-hidden="true">│   │ ┘─</span><a class="label" href="spacer.html">Spacer</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ┤─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-7"><span class="mark">[-]</span> ونڈوز</button></li>
+<li class="page" data-in="showroom-7"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="desktop.html">Desktop</a></li>
+<li class="page" data-in="showroom-7"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="window.html">Window</a></li>
+<li class="page" data-in="showroom-7"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="window-list.html">WindowList</a></li>
+<li class="page" data-in="showroom-7"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="window-strip.html">WindowStrip</a></li>
+<li class="page" data-in="showroom-7"><span class="lines" aria-hidden="true">│   │ ┘─</span><a class="label" href="window-manager-dialog.html">WindowManagerDialog</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ┤─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-8"><span class="mark">[-]</span> مینو</button></li>
+<li class="page" data-in="showroom-8"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="menu-bar.html">MenuBar</a></li>
+<li class="page" data-in="showroom-8"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="menu-box.html">MenuBox</a></li>
+<li class="page" data-in="showroom-8"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="popup-menu.html">PopupMenu</a></li>
+<li class="page" data-in="showroom-8"><span class="lines" aria-hidden="true">│   │ ┘─</span><a class="label" href="context-menu.html">ContextMenu</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ┤─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-9"><span class="mark">[-]</span> فیڈ بیک اور وقت</button></li>
+<li class="page" data-in="showroom-9"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="progress-bar.html">ProgressBar</a></li>
+<li class="page selected" data-in="showroom-9"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="spinner.html" aria-current="page">Spinner</a></li>
+<li class="section" data-in="showroom-9"><span class="lines" aria-hidden="true">│   │ │ ┤─</span><a class="label" href="#%D9%85%D8%A7%D8%B1%DA%A9-%D8%A7%D9%BE-%D9%85%DB%8C%DA%BA">مارک اپ میں</a></li>
+<li class="section" data-in="showroom-9"><span class="lines" aria-hidden="true">│   │ │ ┤─</span><a class="label" href="#python-%D9%85%DB%8C%DA%BA">Python میں</a></li>
+<li class="section" data-in="showroom-9"><span class="lines" aria-hidden="true">│   │ │ ┤─</span><a class="label" href="#%D9%BE%D8%B1%D8%A7%D9%BE%D8%B1%D9%B9%DB%8C%D8%B2">پراپرٹیز</a></li>
+<li class="section" data-in="showroom-9"><span class="lines" aria-hidden="true">│   │ │ ┘─</span><a class="label" href="#%DB%8C%DB%81-%D8%A8%DA%BE%DB%8C-%D8%AF%DB%8C%DA%A9%DA%BE%DB%8C%DA%BA">یہ بھی دیکھیں</a></li>
+<li class="page" data-in="showroom-9"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="toast.html">Toast</a></li>
+<li class="page" data-in="showroom-9"><span class="lines" aria-hidden="true">│   │ ┤─</span><a class="label" href="timer.html">Timer</a></li>
+<li class="page" data-in="showroom-9"><span class="lines" aria-hidden="true">│   │ ┘─</span><a class="label" href="option-strip.html">OptionStrip</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ┘─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-10"><span class="mark">[-]</span> اپنا ویجٹ بنانا</button></li>
+<li class="page" data-in="showroom-10"><span class="lines" aria-hidden="true">│     ┤─</span><a class="label" href="control.html">Control</a></li>
+<li class="page" data-in="showroom-10"><span class="lines" aria-hidden="true">│     ┤─</span><a class="label" href="cluster.html">Cluster</a></li>
+<li class="page" data-in="showroom-10"><span class="lines" aria-hidden="true">│     ┤─</span><a class="label" href="widget.html">Widget</a></li>
+<li class="page" data-in="showroom-10"><span class="lines" aria-hidden="true">│     ┘─</span><a class="label" href="tooltip.html">Tooltip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">┘─</span><a class="label" href="../../../reference/index.html">لائبریری حوالہ</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../../../reference/navkit/index.html"><span class="mark">[+]</span> navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../../../reference/navml/index.html"><span class="mark">[+]</span> navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../../../reference/navigator/index.html"><span class="mark">[+]</span> navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ┘─</span><a class="label" href="../../../reference/tools/index.html"><span class="mark">[+]</span> tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ur" dir="rtl">
+    <div class="frame">
+      <h1 class="caption">Spinner</h1>
+<article>
+<p>ایک خانہ جو کام جاری رہنے تک گھومتا رہتا ہے: ایسے کام کے لیے جس کا اختتام بتایا نہ جا سکے، تاکہ <em>فائل پڑھی جا رہی ہے</em> کہنے والا باکس اٹکے ہوئے پروگرام جیسا نہ لگے۔ اسکرین پر رہنے تک یہ ہر <code>interval</code> ملی سیکنڈ بعد خود آگے بڑھتا ہے۔</p>
+<p><svg xmlns="http://www.w3.org/2000/svg" width="384" height="144" viewBox="0 0 384 144" class="shot" role="img" aria-label="ایک فائل پڑھتا ہوا باکس، اس کے پیغام کے ساتھ ایک اسپنر گھومتا ہوا" style="--w: 384" preserveAspectRatio="xMinYMin meet"><title>ایک فائل پڑھتا ہوا باکس، اس کے پیغام کے ساتھ ایک اسپنر گھومتا ہوا</title>
+
+<rect width="100%" height="100%" rx="8" fill="#000000"/>
+<g transform="translate(12 12)">
+<g shape-rendering="crispEdges">
+<rect x="0" y="0" width="360" height="20" fill="#aaaaaa"/>
+<rect x="0" y="20" width="340" height="20" fill="#aaaaaa"/>
+<rect x="340" y="20" width="20" height="20" fill="#000000"/>
+<rect x="0" y="40" width="340" height="20" fill="#aaaaaa"/>
+<rect x="340" y="40" width="20" height="20" fill="#000000"/>
+<rect x="0" y="60" width="340" height="20" fill="#aaaaaa"/>
+<rect x="340" y="60" width="20" height="20" fill="#000000"/>
+<rect x="0" y="80" width="340" height="20" fill="#aaaaaa"/>
+<rect x="340" y="80" width="20" height="20" fill="#000000"/>
+<rect x="0" y="100" width="20" height="20" fill="#aaaaaa"/>
+<rect x="20" y="100" width="340" height="20" fill="#000000"/>
+</g>
+<g font-family="&#x27;DejaVu Sans Mono&#x27;, &#x27;Cascadia Mono&#x27;, Menlo, Consolas, &#x27;Liberation Mono&#x27;, monospace" font-size="16.5">
+<text x="20" y="15" textLength="30" lengthAdjust="spacingAndGlyphs" fill="#0000aa">[■]</text>
+<text x="90" y="55" textLength="10" lengthAdjust="spacingAndGlyphs" fill="#000000">⠙</text>
+<text x="110" y="55" textLength="70" lengthAdjust="spacingAndGlyphs" fill="#000000">Reading</text>
+<text x="190" y="55" textLength="40" lengthAdjust="spacingAndGlyphs" fill="#000000">file</text>
+</g>
+<g stroke-width="1.25" stroke-linecap="square">
+<line x1="3" y1="8" x2="3" y2="20" stroke="#ffffff"/>
+<line x1="7" y1="12" x2="7" y2="20" stroke="#ffffff"/>
+<line x1="3" y1="8" x2="10" y2="8" stroke="#ffffff"/>
+<line x1="7" y1="12" x2="10" y2="12" stroke="#ffffff"/>
+<line x1="17" y1="8" x2="10" y2="8" stroke="#ffffff"/>
+<line x1="17" y1="12" x2="10" y2="12" stroke="#ffffff"/>
+<line x1="13" y1="8" x2="20" y2="8" stroke="#ffffff"/>
+<line x1="13" y1="12" x2="20" y2="12" stroke="#ffffff"/>
+<line x1="57" y1="8" x2="50" y2="8" stroke="#ffffff"/>
+<line x1="57" y1="12" x2="50" y2="12" stroke="#ffffff"/>
+<line x1="53" y1="8" x2="60" y2="8" stroke="#ffffff"/>
+<line x1="53" y1="12" x2="60" y2="12" stroke="#ffffff"/>
+<line x1="67" y1="8" x2="60" y2="8" stroke="#ffffff"/>
+<line x1="67" y1="12" x2="60" y2="12" stroke="#ffffff"/>
+<line x1="63" y1="8" x2="70" y2="8" stroke="#ffffff"/>
+<line x1="63" y1="12" x2="70" y2="12" stroke="#ffffff"/>
+<line x1="77" y1="8" x2="70" y2="8" stroke="#ffffff"/>
+<line x1="77" y1="12" x2="70" y2="12" stroke="#ffffff"/>
+<line x1="73" y1="8" x2="80" y2="8" stroke="#ffffff"/>
+<line x1="73" y1="12" x2="80" y2="12" stroke="#ffffff"/>
+<line x1="87" y1="8" x2="80" y2="8" stroke="#ffffff"/>
+<line x1="87" y1="12" x2="80" y2="12" stroke="#ffffff"/>
+<line x1="83" y1="8" x2="90" y2="8" stroke="#ffffff"/>
+<line x1="83" y1="12" x2="90" y2="12" stroke="#ffffff"/>
+<line x1="97" y1="8" x2="90" y2="8" stroke="#ffffff"/>
+<line x1="97" y1="12" x2="90" y2="12" stroke="#ffffff"/>
+<line x1="93" y1="8" x2="100" y2="8" stroke="#ffffff"/>
+<line x1="93" y1="12" x2="100" y2="12" stroke="#ffffff"/>
+<line x1="107" y1="8" x2="100" y2="8" stroke="#ffffff"/>
+<line x1="107" y1="12" x2="100" y2="12" stroke="#ffffff"/>
+<line x1="103" y1="8" x2="110" y2="8" stroke="#ffffff"/>
+<line x1="103" y1="12" x2="110" y2="12" stroke="#ffffff"/>
+<line x1="117" y1="8" x2="110" y2="8" stroke="#ffffff"/>
+<line x1="117" y1="12" x2="110" y2="12" stroke="#ffffff"/>
+<line x1="113" y1="8" x2="120" y2="8" stroke="#ffffff"/>
+<line x1="113" y1="12" x2="120" y2="12" stroke="#ffffff"/>
+<line x1="127" y1="8" x2="120" y2="8" stroke="#ffffff"/>
+<line x1="127" y1="12" x2="120" y2="12" stroke="#ffffff"/>
+<line x1="123" y1="8" x2="130" y2="8" stroke="#ffffff"/>
+<line x1="123" y1="12" x2="130" y2="12" stroke="#ffffff"/>
+<line x1="137" y1="8" x2="130" y2="8" stroke="#ffffff"/>
+<line x1="137" y1="12" x2="130" y2="12" stroke="#ffffff"/>
+<line x1="133" y1="8" x2="140" y2="8" stroke="#ffffff"/>
+<line x1="133" y1="12" x2="140" y2="12" stroke="#ffffff"/>
+<line x1="147" y1="8" x2="140" y2="8" stroke="#ffffff"/>
+<line x1="147" y1="12" x2="140" y2="12" stroke="#ffffff"/>
+<line x1="143" y1="8" x2="150" y2="8" stroke="#ffffff"/>
+<line x1="143" y1="12" x2="150" y2="12" stroke="#ffffff"/>
+<line x1="157" y1="8" x2="150" y2="8" stroke="#ffffff"/>
+<line x1="157" y1="12" x2="150" y2="12" stroke="#ffffff"/>
+<line x1="153" y1="8" x2="160" y2="8" stroke="#ffffff"/>
+<line x1="153" y1="12" x2="160" y2="12" stroke="#ffffff"/>
+<line x1="167" y1="8" x2="160" y2="8" stroke="#ffffff"/>
+<line x1="167" y1="12" x2="160" y2="12" stroke="#ffffff"/>
+<line x1="163" y1="8" x2="170" y2="8" stroke="#ffffff"/>
+<line x1="163" y1="12" x2="170" y2="12" stroke="#ffffff"/>
+<line x1="177" y1="8" x2="170" y2="8" stroke="#ffffff"/>
+<line x1="177" y1="12" x2="170" y2="12" stroke="#ffffff"/>
+<line x1="173" y1="8" x2="180" y2="8" stroke="#ffffff"/>
+<line x1="173" y1="12" x2="180" y2="12" stroke="#ffffff"/>
+<line x1="187" y1="8" x2="180" y2="8" stroke="#ffffff"/>
+<line x1="187" y1="12" x2="180" y2="12" stroke="#ffffff"/>
+<line x1="183" y1="8" x2="190" y2="8" stroke="#ffffff"/>
+<line x1="183" y1="12" x2="190" y2="12" stroke="#ffffff"/>
+<line x1="197" y1="8" x2="190" y2="8" stroke="#ffffff"/>
+<line x1="197" y1="12" x2="190" y2="12" stroke="#ffffff"/>
+<line x1="193" y1="8" x2="200" y2="8" stroke="#ffffff"/>
+<line x1="193" y1="12" x2="200" y2="12" stroke="#ffffff"/>
+<line x1="207" y1="8" x2="200" y2="8" stroke="#ffffff"/>
+<line x1="207" y1="12" x2="200" y2="12" stroke="#ffffff"/>
+<line x1="203" y1="8" x2="210" y2="8" stroke="#ffffff"/>
+<line x1="203" y1="12" x2="210" y2="12" stroke="#ffffff"/>
+<line x1="217" y1="8" x2="210" y2="8" stroke="#ffffff"/>
+<line x1="217" y1="12" x2="210" y2="12" stroke="#ffffff"/>
+<line x1="213" y1="8" x2="220" y2="8" stroke="#ffffff"/>
+<line x1="213" y1="12" x2="220" y2="12" stroke="#ffffff"/>
+<line x1="227" y1="8" x2="220" y2="8" stroke="#ffffff"/>
+<line x1="227" y1="12" x2="220" y2="12" stroke="#ffffff"/>
+<line x1="223" y1="8" x2="230" y2="8" stroke="#ffffff"/>
+<line x1="223" y1="12" x2="230" y2="12" stroke="#ffffff"/>
+<line x1="237" y1="8" x2="230" y2="8" stroke="#ffffff"/>
+<line x1="237" y1="12" x2="230" y2="12" stroke="#ffffff"/>
+<line x1="233" y1="8" x2="240" y2="8" stroke="#ffffff"/>
+<line x1="233" y1="12" x2="240" y2="12" stroke="#ffffff"/>
+<line x1="247" y1="8" x2="240" y2="8" stroke="#ffffff"/>
+<line x1="247" y1="12" x2="240" y2="12" stroke="#ffffff"/>
+<line x1="243" y1="8" x2="250" y2="8" stroke="#ffffff"/>
+<line x1="243" y1="12" x2="250" y2="12" stroke="#ffffff"/>
+<line x1="257" y1="8" x2="250" y2="8" stroke="#ffffff"/>
+<line x1="257" y1="12" x2="250" y2="12" stroke="#ffffff"/>
+<line x1="253" y1="8" x2="260" y2="8" stroke="#ffffff"/>
+<line x1="253" y1="12" x2="260" y2="12" stroke="#ffffff"/>
+<line x1="267" y1="8" x2="260" y2="8" stroke="#ffffff"/>
+<line x1="267" y1="12" x2="260" y2="12" stroke="#ffffff"/>
+<line x1="263" y1="8" x2="270" y2="8" stroke="#ffffff"/>
+<line x1="263" y1="12" x2="270" y2="12" stroke="#ffffff"/>
+<line x1="277" y1="8" x2="270" y2="8" stroke="#ffffff"/>
+<line x1="277" y1="12" x2="270" y2="12" stroke="#ffffff"/>
+<line x1="273" y1="8" x2="280" y2="8" stroke="#ffffff"/>
+<line x1="273" y1="12" x2="280" y2="12" stroke="#ffffff"/>
+<line x1="287" y1="8" x2="280" y2="8" stroke="#ffffff"/>
+<line x1="287" y1="12" x2="280" y2="12" stroke="#ffffff"/>
+<line x1="283" y1="8" x2="290" y2="8" stroke="#ffffff"/>
+<line x1="283" y1="12" x2="290" y2="12" stroke="#ffffff"/>
+<line x1="297" y1="8" x2="290" y2="8" stroke="#ffffff"/>
+<line x1="297" y1="12" x2="290" y2="12" stroke="#ffffff"/>
+<line x1="293" y1="8" x2="300" y2="8" stroke="#ffffff"/>
+<line x1="293" y1="12" x2="300" y2="12" stroke="#ffffff"/>
+<line x1="307" y1="8" x2="300" y2="8" stroke="#ffffff"/>
+<line x1="307" y1="12" x2="300" y2="12" stroke="#ffffff"/>
+<line x1="303" y1="8" x2="310" y2="8" stroke="#ffffff"/>
+<line x1="303" y1="12" x2="310" y2="12" stroke="#ffffff"/>
+<line x1="317" y1="8" x2="310" y2="8" stroke="#ffffff"/>
+<line x1="317" y1="12" x2="310" y2="12" stroke="#ffffff"/>
+<line x1="313" y1="8" x2="320" y2="8" stroke="#ffffff"/>
+<line x1="313" y1="12" x2="320" y2="12" stroke="#ffffff"/>
+<line x1="327" y1="8" x2="320" y2="8" stroke="#ffffff"/>
+<line x1="327" y1="12" x2="320" y2="12" stroke="#ffffff"/>
+<line x1="323" y1="8" x2="330" y2="8" stroke="#ffffff"/>
+<line x1="323" y1="12" x2="330" y2="12" stroke="#ffffff"/>
+<line x1="333" y1="12" x2="333" y2="20" stroke="#ffffff"/>
+<line x1="337" y1="8" x2="337" y2="20" stroke="#ffffff"/>
+<line x1="337" y1="8" x2="330" y2="8" stroke="#ffffff"/>
+<line x1="333" y1="12" x2="330" y2="12" stroke="#ffffff"/>
+<rect x="340" y="0" width="10" height="20" fill="#0000aa" fill-opacity="0.25"/>
+<rect x="350" y="0" width="10" height="20" fill="#0000aa" fill-opacity="0.25"/>
+<line x1="3" y1="32" x2="3" y2="20" stroke="#ffffff"/>
+<line x1="7" y1="32" x2="7" y2="20" stroke="#ffffff"/>
+<line x1="3" y1="28" x2="3" y2="40" stroke="#ffffff"/>
+<line x1="7" y1="28" x2="7" y2="40" stroke="#ffffff"/>
+<line x1="333" y1="32" x2="333" y2="20" stroke="#ffffff"/>
+<line x1="337" y1="32" x2="337" y2="20" stroke="#ffffff"/>
+<line x1="333" y1="28" x2="333" y2="40" stroke="#ffffff"/>
+<line x1="337" y1="28" x2="337" y2="40" stroke="#ffffff"/>
+<rect x="340" y="20" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="350" y="20" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<line x1="3" y1="52" x2="3" y2="40" stroke="#ffffff"/>
+<line x1="7" y1="52" x2="7" y2="40" stroke="#ffffff"/>
+<line x1="3" y1="48" x2="3" y2="60" stroke="#ffffff"/>
+<line x1="7" y1="48" x2="7" y2="60" stroke="#ffffff"/>
+<line x1="333" y1="52" x2="333" y2="40" stroke="#ffffff"/>
+<line x1="337" y1="52" x2="337" y2="40" stroke="#ffffff"/>
+<line x1="333" y1="48" x2="333" y2="60" stroke="#ffffff"/>
+<line x1="337" y1="48" x2="337" y2="60" stroke="#ffffff"/>
+<rect x="340" y="40" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="350" y="40" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<line x1="3" y1="72" x2="3" y2="60" stroke="#ffffff"/>
+<line x1="7" y1="72" x2="7" y2="60" stroke="#ffffff"/>
+<line x1="3" y1="68" x2="3" y2="80" stroke="#ffffff"/>
+<line x1="7" y1="68" x2="7" y2="80" stroke="#ffffff"/>
+<line x1="333" y1="72" x2="333" y2="60" stroke="#ffffff"/>
+<line x1="337" y1="72" x2="337" y2="60" stroke="#ffffff"/>
+<line x1="333" y1="68" x2="333" y2="80" stroke="#ffffff"/>
+<line x1="337" y1="68" x2="337" y2="80" stroke="#ffffff"/>
+<rect x="340" y="60" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="350" y="60" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<line x1="3" y1="92" x2="3" y2="80" stroke="#ffffff"/>
+<line x1="7" y1="88" x2="7" y2="80" stroke="#ffffff"/>
+<line x1="7" y1="88" x2="10" y2="88" stroke="#ffffff"/>
+<line x1="3" y1="92" x2="10" y2="92" stroke="#ffffff"/>
+<line x1="17" y1="88" x2="10" y2="88" stroke="#ffffff"/>
+<line x1="17" y1="92" x2="10" y2="92" stroke="#ffffff"/>
+<line x1="13" y1="88" x2="20" y2="88" stroke="#ffffff"/>
+<line x1="13" y1="92" x2="20" y2="92" stroke="#ffffff"/>
+<line x1="27" y1="88" x2="20" y2="88" stroke="#ffffff"/>
+<line x1="27" y1="92" x2="20" y2="92" stroke="#ffffff"/>
+<line x1="23" y1="88" x2="30" y2="88" stroke="#ffffff"/>
+<line x1="23" y1="92" x2="30" y2="92" stroke="#ffffff"/>
+<line x1="37" y1="88" x2="30" y2="88" stroke="#ffffff"/>
+<line x1="37" y1="92" x2="30" y2="92" stroke="#ffffff"/>
+<line x1="33" y1="88" x2="40" y2="88" stroke="#ffffff"/>
+<line x1="33" y1="92" x2="40" y2="92" stroke="#ffffff"/>
+<line x1="47" y1="88" x2="40" y2="88" stroke="#ffffff"/>
+<line x1="47" y1="92" x2="40" y2="92" stroke="#ffffff"/>
+<line x1="43" y1="88" x2="50" y2="88" stroke="#ffffff"/>
+<line x1="43" y1="92" x2="50" y2="92" stroke="#ffffff"/>
+<line x1="57" y1="88" x2="50" y2="88" stroke="#ffffff"/>
+<line x1="57" y1="92" x2="50" y2="92" stroke="#ffffff"/>
+<line x1="53" y1="88" x2="60" y2="88" stroke="#ffffff"/>
+<line x1="53" y1="92" x2="60" y2="92" stroke="#ffffff"/>
+<line x1="67" y1="88" x2="60" y2="88" stroke="#ffffff"/>
+<line x1="67" y1="92" x2="60" y2="92" stroke="#ffffff"/>
+<line x1="63" y1="88" x2="70" y2="88" stroke="#ffffff"/>
+<line x1="63" y1="92" x2="70" y2="92" stroke="#ffffff"/>
+<line x1="77" y1="88" x2="70" y2="88" stroke="#ffffff"/>
+<line x1="77" y1="92" x2="70" y2="92" stroke="#ffffff"/>
+<line x1="73" y1="88" x2="80" y2="88" stroke="#ffffff"/>
+<line x1="73" y1="92" x2="80" y2="92" stroke="#ffffff"/>
+<line x1="87" y1="88" x2="80" y2="88" stroke="#ffffff"/>
+<line x1="87" y1="92" x2="80" y2="92" stroke="#ffffff"/>
+<line x1="83" y1="88" x2="90" y2="88" stroke="#ffffff"/>
+<line x1="83" y1="92" x2="90" y2="92" stroke="#ffffff"/>
+<line x1="97" y1="88" x2="90" y2="88" stroke="#ffffff"/>
+<line x1="97" y1="92" x2="90" y2="92" stroke="#ffffff"/>
+<line x1="93" y1="88" x2="100" y2="88" stroke="#ffffff"/>
+<line x1="93" y1="92" x2="100" y2="92" stroke="#ffffff"/>
+<line x1="107" y1="88" x2="100" y2="88" stroke="#ffffff"/>
+<line x1="107" y1="92" x2="100" y2="92" stroke="#ffffff"/>
+<line x1="103" y1="88" x2="110" y2="88" stroke="#ffffff"/>
+<line x1="103" y1="92" x2="110" y2="92" stroke="#ffffff"/>
+<line x1="117" y1="88" x2="110" y2="88" stroke="#ffffff"/>
+<line x1="117" y1="92" x2="110" y2="92" stroke="#ffffff"/>
+<line x1="113" y1="88" x2="120" y2="88" stroke="#ffffff"/>
+<line x1="113" y1="92" x2="120" y2="92" stroke="#ffffff"/>
+<line x1="127" y1="88" x2="120" y2="88" stroke="#ffffff"/>
+<line x1="127" y1="92" x2="120" y2="92" stroke="#ffffff"/>
+<line x1="123" y1="88" x2="130" y2="88" stroke="#ffffff"/>
+<line x1="123" y1="92" x2="130" y2="92" stroke="#ffffff"/>
+<line x1="137" y1="88" x2="130" y2="88" stroke="#ffffff"/>
+<line x1="137" y1="92" x2="130" y2="92" stroke="#ffffff"/>
+<line x1="133" y1="88" x2="140" y2="88" stroke="#ffffff"/>
+<line x1="133" y1="92" x2="140" y2="92" stroke="#ffffff"/>
+<line x1="147" y1="88" x2="140" y2="88" stroke="#ffffff"/>
+<line x1="147" y1="92" x2="140" y2="92" stroke="#ffffff"/>
+<line x1="143" y1="88" x2="150" y2="88" stroke="#ffffff"/>
+<line x1="143" y1="92" x2="150" y2="92" stroke="#ffffff"/>
+<line x1="157" y1="88" x2="150" y2="88" stroke="#ffffff"/>
+<line x1="157" y1="92" x2="150" y2="92" stroke="#ffffff"/>
+<line x1="153" y1="88" x2="160" y2="88" stroke="#ffffff"/>
+<line x1="153" y1="92" x2="160" y2="92" stroke="#ffffff"/>
+<line x1="167" y1="88" x2="160" y2="88" stroke="#ffffff"/>
+<line x1="167" y1="92" x2="160" y2="92" stroke="#ffffff"/>
+<line x1="163" y1="88" x2="170" y2="88" stroke="#ffffff"/>
+<line x1="163" y1="92" x2="170" y2="92" stroke="#ffffff"/>
+<line x1="177" y1="88" x2="170" y2="88" stroke="#ffffff"/>
+<line x1="177" y1="92" x2="170" y2="92" stroke="#ffffff"/>
+<line x1="173" y1="88" x2="180" y2="88" stroke="#ffffff"/>
+<line x1="173" y1="92" x2="180" y2="92" stroke="#ffffff"/>
+<line x1="187" y1="88" x2="180" y2="88" stroke="#ffffff"/>
+<line x1="187" y1="92" x2="180" y2="92" stroke="#ffffff"/>
+<line x1="183" y1="88" x2="190" y2="88" stroke="#ffffff"/>
+<line x1="183" y1="92" x2="190" y2="92" stroke="#ffffff"/>
+<line x1="197" y1="88" x2="190" y2="88" stroke="#ffffff"/>
+<line x1="197" y1="92" x2="190" y2="92" stroke="#ffffff"/>
+<line x1="193" y1="88" x2="200" y2="88" stroke="#ffffff"/>
+<line x1="193" y1="92" x2="200" y2="92" stroke="#ffffff"/>
+<line x1="207" y1="88" x2="200" y2="88" stroke="#ffffff"/>
+<line x1="207" y1="92" x2="200" y2="92" stroke="#ffffff"/>
+<line x1="203" y1="88" x2="210" y2="88" stroke="#ffffff"/>
+<line x1="203" y1="92" x2="210" y2="92" stroke="#ffffff"/>
+<line x1="217" y1="88" x2="210" y2="88" stroke="#ffffff"/>
+<line x1="217" y1="92" x2="210" y2="92" stroke="#ffffff"/>
+<line x1="213" y1="88" x2="220" y2="88" stroke="#ffffff"/>
+<line x1="213" y1="92" x2="220" y2="92" stroke="#ffffff"/>
+<line x1="227" y1="88" x2="220" y2="88" stroke="#ffffff"/>
+<line x1="227" y1="92" x2="220" y2="92" stroke="#ffffff"/>
+<line x1="223" y1="88" x2="230" y2="88" stroke="#ffffff"/>
+<line x1="223" y1="92" x2="230" y2="92" stroke="#ffffff"/>
+<line x1="237" y1="88" x2="230" y2="88" stroke="#ffffff"/>
+<line x1="237" y1="92" x2="230" y2="92" stroke="#ffffff"/>
+<line x1="233" y1="88" x2="240" y2="88" stroke="#ffffff"/>
+<line x1="233" y1="92" x2="240" y2="92" stroke="#ffffff"/>
+<line x1="247" y1="88" x2="240" y2="88" stroke="#ffffff"/>
+<line x1="247" y1="92" x2="240" y2="92" stroke="#ffffff"/>
+<line x1="243" y1="88" x2="250" y2="88" stroke="#ffffff"/>
+<line x1="243" y1="92" x2="250" y2="92" stroke="#ffffff"/>
+<line x1="257" y1="88" x2="250" y2="88" stroke="#ffffff"/>
+<line x1="257" y1="92" x2="250" y2="92" stroke="#ffffff"/>
+<line x1="253" y1="88" x2="260" y2="88" stroke="#ffffff"/>
+<line x1="253" y1="92" x2="260" y2="92" stroke="#ffffff"/>
+<line x1="267" y1="88" x2="260" y2="88" stroke="#ffffff"/>
+<line x1="267" y1="92" x2="260" y2="92" stroke="#ffffff"/>
+<line x1="263" y1="88" x2="270" y2="88" stroke="#ffffff"/>
+<line x1="263" y1="92" x2="270" y2="92" stroke="#ffffff"/>
+<line x1="277" y1="88" x2="270" y2="88" stroke="#ffffff"/>
+<line x1="277" y1="92" x2="270" y2="92" stroke="#ffffff"/>
+<line x1="273" y1="88" x2="280" y2="88" stroke="#ffffff"/>
+<line x1="273" y1="92" x2="280" y2="92" stroke="#ffffff"/>
+<line x1="287" y1="88" x2="280" y2="88" stroke="#ffffff"/>
+<line x1="287" y1="92" x2="280" y2="92" stroke="#ffffff"/>
+<line x1="283" y1="88" x2="290" y2="88" stroke="#ffffff"/>
+<line x1="283" y1="92" x2="290" y2="92" stroke="#ffffff"/>
+<line x1="297" y1="88" x2="290" y2="88" stroke="#ffffff"/>
+<line x1="297" y1="92" x2="290" y2="92" stroke="#ffffff"/>
+<line x1="293" y1="88" x2="300" y2="88" stroke="#ffffff"/>
+<line x1="293" y1="92" x2="300" y2="92" stroke="#ffffff"/>
+<line x1="307" y1="88" x2="300" y2="88" stroke="#ffffff"/>
+<line x1="307" y1="92" x2="300" y2="92" stroke="#ffffff"/>
+<line x1="303" y1="88" x2="310" y2="88" stroke="#ffffff"/>
+<line x1="303" y1="92" x2="310" y2="92" stroke="#ffffff"/>
+<line x1="317" y1="88" x2="310" y2="88" stroke="#ffffff"/>
+<line x1="317" y1="92" x2="310" y2="92" stroke="#ffffff"/>
+<line x1="313" y1="88" x2="320" y2="88" stroke="#ffffff"/>
+<line x1="313" y1="92" x2="320" y2="92" stroke="#ffffff"/>
+<line x1="327" y1="88" x2="320" y2="88" stroke="#ffffff"/>
+<line x1="327" y1="92" x2="320" y2="92" stroke="#ffffff"/>
+<line x1="323" y1="88" x2="330" y2="88" stroke="#ffffff"/>
+<line x1="323" y1="92" x2="330" y2="92" stroke="#ffffff"/>
+<line x1="333" y1="88" x2="333" y2="80" stroke="#ffffff"/>
+<line x1="337" y1="92" x2="337" y2="80" stroke="#ffffff"/>
+<line x1="333" y1="88" x2="330" y2="88" stroke="#ffffff"/>
+<line x1="337" y1="92" x2="330" y2="92" stroke="#ffffff"/>
+<rect x="340" y="80" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="350" y="80" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="0" y="100" width="10" height="20" fill="#0000aa" fill-opacity="0.25"/>
+<rect x="10" y="100" width="10" height="20" fill="#0000aa" fill-opacity="0.25"/>
+<rect x="20" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="30" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="40" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="50" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="60" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="70" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="80" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="90" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="100" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="110" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="120" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="130" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="140" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="150" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="160" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="170" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="180" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="190" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="200" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="210" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="220" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="230" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="240" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="250" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="260" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="270" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="280" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="290" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="300" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="310" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="320" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="330" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="340" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+<rect x="350" y="100" width="10" height="20" fill="#555555" fill-opacity="0.25"/>
+</g>
+</g>
+</svg>
+</p>
+<h2 id="مارک-اپ-میں">مارک اپ میں<a class="anchor" href="#%D9%85%D8%A7%D8%B1%DA%A9-%D8%A7%D9%BE-%D9%85%DB%8C%DA%BA" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.static_text</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaticText</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.spinner</span><span class="w"> </span><span class="kn">import</span> <span class="n">Spinner</span>
+
+<span class="cs">#: Work of unknown length.</span>
+<span class="nc">ReadingBox</span><span class="p">(</span><span class="nc">Dialog</span><span class="p">):</span>
+<span class="w">    </span><span class="na">modal_width</span><span class="p">:</span><span class="w"> </span><span class="mi">34</span>
+<span class="w">    </span><span class="na">modal_height</span><span class="p">:</span><span class="w"> </span><span class="mi">5</span>
+<span class="w">    </span><span class="na">title</span><span class="p">:</span><span class="w"> </span><span class="s2">""</span>
+<span class="w">    </span><span class="na">buttons</span><span class="p">:</span><span class="w"> </span><span class="s2">"none"</span>
+
+<span class="w">    </span><span class="nc">Spinner</span><span class="p">:</span>
+<span class="w">        </span><span class="k">id</span><span class="p">:</span><span class="w"> </span><span class="nv">spinner</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">9</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+<span class="w">        </span><span class="na">height</span><span class="p">:</span><span class="w"> </span><span class="mi">1</span>
+
+<span class="w">    </span><span class="nc">StaticText</span><span class="p">:</span>
+<span class="w">        </span><span class="na">x</span><span class="p">:</span><span class="w"> </span><span class="mi">11</span>
+<span class="w">        </span><span class="na">y</span><span class="p">:</span><span class="w"> </span><span class="mi">2</span>
+<span class="w">        </span><span class="na">width</span><span class="p">:</span><span class="w"> </span><span class="mi">20</span>
+<span class="w">        </span><span class="na">text</span><span class="p">:</span><span class="w"> </span><span class="s2">"Reading file"</span>
+</code></pre>
+<h2 id="python-میں">Python میں<a class="anchor" href="#python-%D9%85%DB%8C%DA%BA" aria-hidden="true">§</a></h2>
+<pre class="code" dir="ltr"><code><span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.dialog</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dialog</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.dialog.static_text</span><span class="w"> </span><span class="kn">import</span> <span class="n">StaticText</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">navml.widgets.spinner</span><span class="w"> </span><span class="kn">import</span> <span class="n">Spinner</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">example</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n">Dialog</span><span class="p">:</span>
+    <span class="n">dialog</span> <span class="o">=</span> <span class="n">Dialog</span><span class="p">(</span><span class="n">title</span><span class="o">=</span><span class="s2">""</span><span class="p">,</span> <span class="n">buttons</span><span class="o">=</span><span class="s2">"none"</span><span class="p">,</span> <span class="n">modal_width</span><span class="o">=</span><span class="mi">34</span><span class="p">,</span> <span class="n">modal_height</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
+    <span class="n">Spinner</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">dialog</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">9</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+    <span class="n">StaticText</span><span class="p">(</span><span class="n">parent</span><span class="o">=</span><span class="n">dialog</span><span class="p">,</span> <span class="n">x</span><span class="o">=</span><span class="mi">11</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span> <span class="n">text</span><span class="o">=</span><span class="s2">"Reading file"</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">dialog</span>
+</code></pre>
+<p>یہ ماؤنٹ ہونے پر گھومنا شروع کرتا ہے اور ہٹائے جانے پر رک جاتا ہے: ہاتھ سے شروع یا بند کرنے کو کچھ نہیں۔ اسے ساکن کرنے کے لیے <code>interval</code> کو <code>0</code> کریں، یا کام ختم ہونے پر اسے چھپا دیں (<code>visible</code>)۔</p>
+<h2 id="پراپرٹیز">پراپرٹیز<a class="anchor" href="#%D9%BE%D8%B1%D8%A7%D9%BE%D8%B1%D9%B9%DB%8C%D8%B2" aria-hidden="true">§</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>پراپرٹی</th>
+<th>ڈیفالٹ</th>
+<th>یہ کیا ہے</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>interval</code></td>
+<td><code>100</code></td>
+<td>فریموں کے درمیان ملی سیکنڈ؛ <code>0</code> یا اس سے کم اسے ساکن کر دیتا ہے۔</td>
+</tr>
+<tr>
+<td><code>frame</code></td>
+<td><code>0</code></td>
+<td>کون سا فریم دکھائی دے رہا ہے؛ یہ ہمیشہ بڑھتا رہتا ہے، خانہ اسے سیٹ کی لمبائی کے modulo دکھاتا ہے۔</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="table"><table>
+<thead>
+<tr>
+<th>اسٹائل پراپرٹی</th>
+<th>ڈیفالٹ</th>
+<th>یہ کیا ہے</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>frames</code></td>
+<td><code>auto</code></td>
+<td>وہ حروف جن سے یہ گھومتا ہے: <code>auto</code> اور <code>dos</code> (<code>▌▀▐▄</code>)، <code>braille</code> (<code>⠋⠙⠹…</code>) یا <code>ascii</code>۔</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>اس کی اپنی ویلیوز بننے کے بعد دی جاتی ہیں (<code>spinner.interval = 0</code>)، کی ورڈز کے طور پر نہیں۔</p>
+<h2 id="یہ-بھی-دیکھیں">یہ بھی دیکھیں<a class="anchor" href="#%DB%8C%DB%81-%D8%A8%DA%BE%DB%8C-%D8%AF%DB%8C%DA%A9%DA%BE%DB%8C%DA%BA" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="../../../reference/navml/widgets/spinner/spinner.html#spinner">لائبریری حوالہ میں <code>Spinner</code></a></li>
+<li><a href="progress-bar.html">ProgressBar</a> اس کام کے لیے جس کی لمبائی معلوم ہو</li>
+<li><a href="timer.html">Timer</a>، جو اسی گھڑی پر چلتا ہے</li>
+</ul>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../ur/index.html" data-key="F1"><span class="key">1</span>مدد</a>
+<a href="../../../../install/index.html" data-key="F2"><span class="key">2</span>تنصیب</a>
+<a href="progress-bar.html" data-key="F3" rel="previous"><span class="key">3</span>پچھلا</a>
+<a href="toast.html" data-key="F4" rel="next"><span class="key">4</span>اگلا</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/ur/widgets/spinner.md" data-key="F8" rel="noopener"><span class="key">8</span>سورس کوڈ</a>
+</footer>
+</body>
+</html>

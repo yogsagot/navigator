@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="sw" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Git - Navigator</title>
+<meta name="description" content="Programu-jalizi ya git inaleta git kwenye Navigator: hali ya kila faili na tawi kwenye paneli, na zana za git za PyCharm -- historia ya hazina pamoja na matawi yake, dirisha la kuweka stage na...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/sw/plugin_git/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin_git/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin_git/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin_git/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin_git/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin_git/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin_git/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin_git/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin_git/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin_git/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin_git/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin_git/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin_git/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin_git/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugin_git/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin_git/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin_git/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin_git/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin_git/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin_git/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin_git/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin_git/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin_git/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin_git/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin_git/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin_git/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin_git/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin_git/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin_git/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin_git/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin_git/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin_git/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin_git/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin_git/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin_git/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin_git/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin_git/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin_git/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin_git/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin_git/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin_git/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin_git/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin_git/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin_git/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin_git/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin_git/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin_git/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin_git/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin_git/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin_git/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin_git/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin_git/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin_git/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin_git/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin_git/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin_git/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin_git/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin_git/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin_git/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin_git/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin_git/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin_git/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugin_git/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin_git/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Git</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">Y</span>aliyomo</a>
+    <a href="../../install/index.html"><span class="hot">U</span>sakinishaji</a>
+    <a href="../themes/index.html"><span class="hot">M</span>andhari</a>
+    <a href="../../dev/guides/sw/index.html"><span class="hot">M</span>iongozo</a>
+    <a href="../../dev/reference/index.html"><span class="hot">M</span>arejeo</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>ugha</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin_git/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin_git/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin_git/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin_git/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin_git/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin_git/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin_git/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin_git/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin_git/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin_git/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin_git/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin_git/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin_git/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh_TW/plugin_git/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin_git/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin_git/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin_git/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin_git/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin_git/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin_git/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin_git/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin_git/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin_git/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin_git/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin_git/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin_git/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin_git/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin_git/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin_git/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin_git/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin_git/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin_git/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin_git/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin_git/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin_git/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin_git/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin_git/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin_git/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin_git/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin_git/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin_git/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin_git/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin_git/index.html" lang="fil">Filipino</a></li>
+<li><a href="index.html" lang="sw" aria-current="true">Kiswahili</a></li>
+<li><a href="../../az/plugin_git/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin_git/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin_git/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin_git/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin_git/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin_git/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin_git/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin_git/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin_git/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin_git/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin_git/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin_git/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin_git/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin_git/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin_git/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin_git/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin_git/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa_AF/plugin_git/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin_git/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>onti</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Fonti ya mfumo yenye upana usiobadilika</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Yaliyomo</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Yaliyomo">
+    <div class="frame">
+      <p class="caption">Yaliyomo</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Usaidizi wa Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Faili na folda</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Paneli</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Operesheni za faili</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Majalada</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Kulinganisha</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Miti ya folda</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Mahali pengine zaidi ya diski</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Kufanya kazi kama root</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Miunganisho</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Alamisho</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Kutazama faili na kuzibadilisha</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Kitazamaji</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Kihariri</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Makro</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Kufanya kazi na Navigator</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Mstari wa amri na kiweko</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Kuanzisha Navigator</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Madirisha</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Visanduku vya mazungumzo</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Nakili na bandika</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Mipangilio</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Vitufe na rangi</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Menyu ya mtumiaji na uhusiano wa faili</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Programu-jalizi</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Zana</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Kikokotoo</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Vifaa</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Mchezo</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Usaidizi kuhusu usaidizi</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Programu-jalizi</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mail/index.html">Barua pepe</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_binaries/index.html">Binari</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_httpindex/index.html">Folda za HTTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_fifteen/index.html">Fumbo la kumi na tano</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Git</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#log">Log</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#dirisha-la-commit">Dirisha la Commit</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#matawi">Matawi</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#hali-kwenye-paneli">Hali kwenye paneli</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#mipangilio">Mipangilio</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_documents/index.html">Hati</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_services/index.html">Huduma</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_player/index.html">Kicheza</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_containers/index.html">Kontena na Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_share/index.html">Kushiriki wavuti</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_tags/index.html">Lebo</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mines/index.html">Mabomu</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_projects/index.html">Miradi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_assistant/index.html">Msaidizi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_api/index.html">Mteja wa API</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_irc/index.html">Mteja wa IRC</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_music/index.html">Muziki</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_backups/index.html">Nakala rudufu</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snake/index.html">Nyoka</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_preview/index.html">Onyesho la kugawanya</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_processes/index.html">Orodha ya michakato</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_photos/index.html">Picha</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_reversi/index.html">Reversi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vaults/index.html">Sefu</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_lsp/index.html">Seva za lugha</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_smb/index.html">SMB (kushiriki kwa Windows)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snapshots/index.html">Snapshot</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_klondike/index.html">Solitaire ya Klondike</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vcs/index.html">Udhibiti wa matoleo</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_dirsizes/index.html">Ukubwa wa folda</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_encryption/index.html">Usimbaji fiche</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_packages/index.html">Vifurushi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin_pdftools/index.html">Zana za PDF</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="sw" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Git</h1>
+<article>
+<p>Programu-jalizi ya git inaleta git kwenye Navigator: hali ya kila faili na tawi kwenye paneli, na zana za git za
+PyCharm -- historia ya hazina pamoja na matawi yake, dirisha la kuweka stage na kufanya commit ya mabadiliko, na
+kisanduku cha matawi. Inafanya kazi kwenye hazina ambamo paneli inayotumika iko, na inaendesha amri ya <code>git</code> yenyewe,
+kwa hiyo inahitaji git iliyosakinishwa tu.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Amri</th>
+<th>Kitufe</th>
+<th>Inachofungua</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Vifaa &gt; Programu-jalizi &gt; Git &gt; Log</code></td>
+<td><kbd>Ctrl+Shift+G</kbd></td>
+<td><a href="#log">Log</a></td>
+</tr>
+<tr>
+<td><code>Vifaa &gt; Programu-jalizi &gt; Git &gt; Commit...</code></td>
+<td><kbd>Alt+Shift+G</kbd></td>
+<td><a href="#dirisha-la-commit">Dirisha la Commit</a></td>
+</tr>
+<tr>
+<td><code>Vifaa &gt; Programu-jalizi &gt; Git &gt; Matawi...</code></td>
+<td><kbd>Ctrl+Shift+B</kbd></td>
+<td><a href="#matawi">Matawi</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Kitufe ambacho programu-jalizi nyingine au njia zako za mkato tayari zinatumia kinaachwa huru;
+<code>Chaguo &gt; Usanidi &gt; Njia za mkato</code> inaorodhesha vitufe vya madirisha chini ya <em>Git log</em> na <em>Git commit</em>. Nje ya hazina amri zimefifia, na menyu
+inasema kwa nini. Menyu ya kubofya kulia ya faili kwenye paneli (chini ya <em>Programu-jalizi</em>) ina <em>Git: historia ya
+faili hii</em>, inayofungua Log ya faili hiyo peke yake.</p>
+<h2 id="log">Log<a class="anchor" href="#log" aria-hidden="true">§</a></h2>
+<p>Matawi yako upande wa kushoto: <em>Matawi yote</em>, lile lililo checkout (<em>HEAD</em>), ya ndani, ya mbali kulingana na remote,
+na tagi. <kbd>Enter</kbd> kwenye moja huonyesha historia yake.</p>
+<p>Commit ziko upande wa kulia, mpya zaidi kwanza, kila moja na grafu ya commit, matawi na tagi zilizo kwake, mada yake,
+mwandishi, tarehe na hash fupi. Unachoandika huenda kwenye mstari wa <em>Chuja</em> ulio juu yake, unaobakiza commit ambazo
+mada, mwandishi au hash yake ina kila neno lililoandikwa. Log husoma commit nyingi kama <code>Chaguo &gt; Mipangilio &gt; Git</code>
+inavyosema (1000 mwanzoni).</p>
+<p>Chini ya commit kuna ile iliyo chini ya kielekezi (hash yake, mwandishi, tarehe na ujumbe wake wote) na faili ilizobadilisha.
+<kbd>Enter</kbd> au <kbd>F3</kbd> kwenye faili huionyesha kando ya toleo lake kabla ya commit.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Kitufe</th>
+<th>Kinachofanya</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Tab</kbd>, <kbd>Shift+Tab</kbd></td>
+<td>Kusogea kati ya matawi, commit na faili</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd></td>
+<td>Kwenye tawi, onyesha historia yake; kwenye commit, nenda kwenye faili zake; kwenye faili, onyesha mabadiliko yake</td>
+</tr>
+<tr>
+<td><kbd>F3</kbd></td>
+<td>Faili iliyo chini ya kielekezi kando ya toleo lake kabla ya commit</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+A</kbd></td>
+<td>Historia ya kila tawi</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+R</kbd></td>
+<td>Soma hazina tena</td>
+</tr>
+<tr>
+<td><kbd>Esc</kbd></td>
+<td>Funga dirisha</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="dirisha-la-commit">Dirisha la Commit<a class="anchor" href="#dirisha-la-commit" aria-hidden="true">§</a></h2>
+<p>Mabadiliko kwenye mti wa kazi, chini ya <em>Migongano</em>, <em>Zimewekwa stage</em>, <em>Mabadiliko</em> na <em>Hazifuatiliwi</em>, kila faili
+na herufi ambayo paneli huipa: <code>M</code> imebadilishwa, <code>A</code> imeongezwa, <code>D</code> imefutwa, <code>R</code> imebadilishwa jina, <code>?</code>
+haifuatiliwi, <code>U</code> iko kwenye mgongano. Faili iliyobadilishwa katika kilichowekwa stage na pia baada yake huorodheshwa
+mara mbili.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Kitufe</th>
+<th>Kinachofanya</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Space</kbd>, <kbd>Ins</kbd></td>
+<td>Weka stage faili iliyo chini ya kielekezi, au iondoe kwenye stage ikiwa imewekwa; kwenye kichwa cha kikundi, kikundi kizima. Kuweka stage faili iliyo kwenye mgongano huiwekea alama ya kutatuliwa</td>
+</tr>
+<tr>
+<td><kbd>Gray +</kbd>, <kbd>Gray -</kbd></td>
+<td>Weka stage kila badiliko, ondoa kila kitu kwenye stage</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd>, <kbd>F3</kbd></td>
+<td>Faili kando ya toleo lake lingine: faili iliyowekwa stage kando ya ile ya HEAD, nyingine kando ya kilichowekwa stage</td>
+</tr>
+<tr>
+<td><kbd>F4</kbd></td>
+<td>Hariri faili</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Enter</kbd></td>
+<td>Fanya commit</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+R</kbd></td>
+<td>Soma mti wa kazi tena</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Andika ujumbe kwenye mstari wa <em>Ujumbe</em>, au wote katika kihariri cha Navigator kwa <em>Ujumbe...</em>: uhifadhi hapo, na
+dirisha linauchukua tena. Weka alama kwenye <em>Rekebisha</em> ili kubadilisha commit ya mwisho badala ya kufanya mpya; ujumbe
+mtupu basi hujazwa na ule wa commit ya mwisho. <em>Commit</em> imefifia hadi kitu kiwekwe stage na kuwe na ujumbe.
+<em>Rudisha...</em> hurudisha nyuma mabadiliko ya faili iliyo chini ya kielekezi (au ya kikundi kizima, kwenye kichwa chake)
+baada ya kuuliza; faili ambazo git haifuatilii huachwa.</p>
+<p>Dirisha husoma mti wa kazi tena kila mara Navigator inapohifadhi faili au inapomaliza kunakili, kuhamisha au kufuta.</p>
+<p>Programu-jalizi nyingine zinaweza kuongeza njia za kuandika ujumbe kwenye menyu ya <em>Git</em> ya dirisha: <em>Pendekeza ujumbe
+(Msaidizi)...</em> ya programu-jalizi ya assistant huandika ujumbe kutokana na kilichowekwa stage.</p>
+<h2 id="matawi">Matawi<a class="anchor" href="#matawi" aria-hidden="true">§</a></h2>
+<p>Kisanduku cha matawi: lile lililo checkout ndilo kichwa chake, kisha <em>Tawi jipya...</em>, <em>Checkout tagi au toleo...</em>,
+matawi ya ndani na yale ya mbali. Kuchagua tawi hufungua kinachoweza kufanywa nalo:</p>
+<ul>
+<li><em>Checkout</em> hubadilisha kwenda kwake. Tawi la mbali huwekwa checkout kama tawi jipya la ndani linalolifuata.</li>
+<li><em>Tawi jipya kutoka...</em> huunda tawi linaloanzia hapo na kuliweka checkout.</li>
+<li><em>Unganisha na la sasa</em> huliunganisha kwenye tawi lililo checkout. Unganisho likisimama kwa sababu ya migongano,
+kisanduku husema hivyo: itatue, weka stage faili kwenye dirisha la Commit na ufanye commit.</li>
+<li><em>Badilisha jina...</em> hubadilisha jina la tawi la ndani.</li>
+<li><em>Futa</em> hufuta tawi la ndani baada ya kuuliza. Tawi ambalo commit zake haziko kwenye tawi lingine lolote hufutwa tu
+baada ya swali la pili.</li>
+</ul>
+<p>Git inapokataa (kwa mfano, mabadiliko kwenye mti wa kazi ambayo checkout ingeyaandika juu), ujumbe wake yenyewe
+huonyeshwa. Baada ya kila badiliko, paneli na madirisha ya programu-jalizi yaliyo wazi husoma hazina tena.</p>
+<h2 id="hali-kwenye-paneli">Hali kwenye paneli<a class="anchor" href="#hali-kwenye-paneli" aria-hidden="true">§</a></h2>
+<p>Katika mti wa kazi wa git, kila faili na saraka ambayo paneli inaorodhesha huishia kwa herufi, katika rangi za vipengee
+vya <em>VCS</em> vya <code>Chaguo &gt; Rangi</code>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Herufi</th>
+<th>Maana</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>M</code></td>
+<td>Imebadilishwa</td>
+</tr>
+<tr>
+<td><code>A</code></td>
+<td>Imeongezwa (imewekwa stage)</td>
+</tr>
+<tr>
+<td><code>D</code></td>
+<td>Imefutwa</td>
+</tr>
+<tr>
+<td><code>R</code></td>
+<td>Imebadilishwa jina au imenakiliwa</td>
+</tr>
+<tr>
+<td><code>?</code></td>
+<td>Haifuatiliwi</td>
+</tr>
+<tr>
+<td><code>!</code></td>
+<td>Inapuuzwa</td>
+</tr>
+<tr>
+<td><code>U</code></td>
+<td>Haijaunganishwa: mgongano wa kutatua</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Saraka huchukua herufi yenye nguvu zaidi ya kilichobadilika chini yake (<code>U</code>, kisha <code>M</code>, <code>D</code>, <code>R</code>, <code>A</code>, <code>?</code>); faili
+inayopuuzwa haisemi chochote kuhusu saraka yake. Kichwa cha paneli hutaja tawi, pamoja na jinsi lilivyo mbele na nyuma
+ya upstream yake (<code>main ↑2↓1</code>; HEAD iliyotenganishwa huonyesha commit yake), na kidokezo cha kichwa husema vivyo hivyo
+kwa maneno. Tawi hupisha kabla njia haijakatwa fupi mno kusomeka.</p>
+<p>Git husomwa baada ya kila orodha, kwenye uzi wa programu-jalizi yenyewe, kwa hiyo <code>git status</code> ya polepole kamwe
+haizuii paneli. <em>Onyesha upya paneli otomatiki</em> ikiwa imewashwa (<code>Chaguo &gt; Kidhibiti faili &gt; Usanidi</code>), <code>git add</code> au
+<code>git commit</code> iliyofanywa nje ya Navigator huonekana mara moja. Diski ya ndani pekee ndiyo husomwa, kamwe si jalada wala
+orodha ya <em>Tafuta:</em>.</p>
+<h2 id="mipangilio">Mipangilio<a class="anchor" href="#mipangilio" aria-hidden="true">§</a></h2>
+<p><code>Chaguo &gt; Mipangilio &gt; Git</code>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Mpangilio</th>
+<th>Kinachofanya</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Commit zinazosomwa kwa mara moja</em></td>
+<td>Ni commit ngapi Log husoma</td>
+</tr>
+<tr>
+<td><em>Chora grafu ya commit</em></td>
+<td>Grafu kando ya mada</td>
+</tr>
+<tr>
+<td><em>Fungua Log kwenye matawi yote</em></td>
+<td>Log huanza kwenye historia ya kila tawi, vinginevyo kwenye tawi lililo checkout</td>
+</tr>
+<tr>
+<td><em>Hali ya Git</em></td>
+<td>Herufi ya kila faili na tawi kwenye paneli (<a href="#hali-kwenye-paneli">Hali kwenye paneli</a>)</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Usaidizi</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Usakinishaji</a>
+<a href="../plugin_fifteen/index.html" data-key="F3" rel="previous"><span class="key">3</span>Iliyotangulia</a>
+<a href="../plugin_documents/index.html" data-key="F4" rel="next"><span class="key">4</span>Inayofuata</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/git/navigator_plugin_git/docs/sw/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Msimbo chanzo</a>
+</footer>
+</body>
+</html>

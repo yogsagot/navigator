@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="ltg" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Git - Navigator</title>
+<meta name="description" content="Git spraudnis atnas Navigator git: kotra faila statusu i zoru paneļūs, i PyCharm git reikus -- repozitoreja viesturi ar juos zorim, lūgu izmainu pīvīnuošonai i īsyuteišonai i zoru lūgu. Tys...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/ltg/plugin_git/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin_git/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin_git/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin_git/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin_git/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin_git/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin_git/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin_git/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin_git/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin_git/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin_git/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin_git/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin_git/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin_git/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugin_git/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin_git/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin_git/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin_git/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin_git/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin_git/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin_git/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin_git/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin_git/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin_git/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin_git/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin_git/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin_git/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin_git/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin_git/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin_git/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin_git/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin_git/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin_git/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin_git/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin_git/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin_git/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin_git/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin_git/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin_git/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin_git/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin_git/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin_git/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin_git/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin_git/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin_git/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin_git/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin_git/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin_git/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin_git/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin_git/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin_git/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin_git/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin_git/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin_git/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin_git/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin_git/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin_git/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin_git/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin_git/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin_git/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin_git/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin_git/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugin_git/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin_git/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Git</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">S</span>aturs</a>
+    <a href="../../install/index.html"><span class="hot">I</span>nstalešona</a>
+    <a href="../themes/index.html"><span class="hot">T</span>emys</a>
+    <a href="../../dev/guides/ltg/index.html"><span class="hot">C</span>eļveži</a>
+    <a href="../../dev/reference/index.html"><span class="hot">R</span>ūkysgruomota</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">V</span>olūda</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin_git/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin_git/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin_git/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin_git/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin_git/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin_git/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin_git/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin_git/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin_git/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin_git/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin_git/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin_git/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin_git/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh_TW/plugin_git/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin_git/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin_git/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin_git/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin_git/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin_git/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin_git/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin_git/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin_git/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin_git/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin_git/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin_git/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin_git/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin_git/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin_git/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin_git/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin_git/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin_git/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin_git/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin_git/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin_git/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin_git/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin_git/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin_git/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin_git/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin_git/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin_git/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin_git/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin_git/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin_git/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin_git/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin_git/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin_git/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin_git/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin_git/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin_git/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin_git/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin_git/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin_git/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin_git/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin_git/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin_git/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin_git/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin_git/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin_git/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin_git/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin_git/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin_git/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa_AF/plugin_git/index.html" lang="fa-AF">دری</a></li>
+<li><a href="index.html" lang="ltg" aria-current="true">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>onts</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Sistēmys vīnplatuma fonts</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Saturs</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Saturs">
+    <div class="frame">
+      <p class="caption">Saturs</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigator paleigs</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Faili i direktorejis</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Paneli</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Failu operaceji</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Arhivi</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Saleidzynuošona</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Direktoreju kūki</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Vītys, kas nav disks</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Dorbs kai root</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Savīnuojumi</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Gruomotzeimis</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Failu skotēšona i maiņa</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Skotuojs</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Redaktors</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Makro</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Dorbs ar Navigatoru</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Komandrinda i konsule</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Navigatora paleišona</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Lūgi</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Dialoga lūgi</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Kopiešona i īlīkšona</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Īstatejumi</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Tausteni i kruosys</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Lītuotuoja izvieļnis i failu asociacejis</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Spraudni</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Reiki</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Kalkulators</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Reiki</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Spēle</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Paleigs par paleigu</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Spraudni</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_api/index.html">API klients</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_assistant/index.html">Asistents</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_player/index.html">Atskanuotuojs</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_binaries/index.html">Binarī faili</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_tags/index.html">Birkys</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_preview/index.html">Dalāts prīkšskots</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_dirsizes/index.html">Direktoreju lelumi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_documents/index.html">Dokumenti</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_photos/index.html">Foto</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_ftp/index.html">FTP</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Git</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%C5%BEurnals">Žurnals</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%C4%ABsyutei%C5%A1onys-l%C5%ABgs">Īsyuteišonys lūgs</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#zori">Zori</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#statuss-pane%C4%BC%C5%ABs">Statuss paneļūs</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#%C4%ABstatejumi">Īstatejumi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_httpindex/index.html">HTTP direktorejis</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_irc/index.html">IRC klients</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_klondike/index.html">Klondaikys pasjanss</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_containers/index.html">Konteineri i Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snapshots/index.html">Momentuzjāmumi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_music/index.html">Muzika</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mines/index.html">Mīnys</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_services/index.html">Pakolpuojumi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_packages/index.html">Pakotnis</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_pdftools/index.html">PDF reiki</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mail/index.html">Posts</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_processes/index.html">Procesu saroksts</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_projects/index.html">Projekti</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_fifteen/index.html">Pīcpadsmit</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_reversi/index.html">Reversi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_backups/index.html">Rezervis kopejis</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vaults/index.html">Seifi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_smb/index.html">SMB (Windows kūplītuojums)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_share/index.html">Teiklavītys kūplītuošona</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vcs/index.html">Verseju kontrole</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_lsp/index.html">Volūdys serveri</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snake/index.html">Čyuska</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin_encryption/index.html">Šifriešona</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ltg" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Git</h1>
+<article>
+<p>Git spraudnis atnas Navigator git: kotra faila statusu i zoru paneļūs, i PyCharm git reikus -- repozitoreja viesturi ar
+juos zorim, lūgu izmainu pīvīnuošonai i īsyuteišonai i zoru lūgu. Tys stroboj ar repozitoreju, kurā atsarūn aktivais
+paneļs, i pats palaiž komandu <code>git</code>, tod jam vajag tik instalātu git.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Komanda</th>
+<th>Tausteņs</th>
+<th>Kū tei attaisa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Reiki &gt; Spraudni &gt; Git &gt; Žurnals</code></td>
+<td><kbd>Ctrl+Shift+G</kbd></td>
+<td><a href="#%C5%BEurnals">Žurnals</a></td>
+</tr>
+<tr>
+<td><code>Reiki &gt; Spraudni &gt; Git &gt; Īsyuteit...</code></td>
+<td><kbd>Alt+Shift+G</kbd></td>
+<td><a href="#%C4%ABsyutei%C5%A1onys-l%C5%ABgs">Īsyuteišonys lūgs</a></td>
+</tr>
+<tr>
+<td><code>Reiki &gt; Spraudni &gt; Git &gt; Zori...</code></td>
+<td><kbd>Ctrl+Shift+B</kbd></td>
+<td><a href="#zori">Zori</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Tausteņs, kū jau izmontoj cyts spraudnis voi jiusu taustenu pīsaiste, palīk breivs; <code>Īstatejumi &gt; Konfiguraceja &gt; Taustenu pīsaiste</code> lūgu taustenus ruoda sadaļuos <em>Git viesture</em> i <em>Git īsyuteišona</em>. Uorpus repozitoreja komandys ir
+pelākys, i izvieļne pasoka, kuo deļ. Paneļa faila konteksta izvieļnē (zam <em>Spraudni</em>) ir <em>Git: faila viesture</em>, kas
+attaisa tik ituo faila Žurnalu.</p>
+<h2 id="žurnals">Žurnals<a class="anchor" href="#%C5%BEurnals" aria-hidden="true">§</a></h2>
+<p>Kreisajā pusē ir zori: <em>Vysi zori</em>, teikušais (<em>HEAD</em>), lokalī, attuolī (piec attuoluo repozitoreja) i birkys.
+<kbd>Enter</kbd> iz zora ruoda juo viesturi.</p>
+<p>Lobajā pusē ir īsyuteijumi, jaunuokī augšā, kotram īsyuteijumu grafs, zori i birkys pi juo, tema, autors, datums i
+eisais kods. Raksteitais tik iz <em>Filtrs</em> rindu vērs jim, kas atstuoj tik tūs īsyuteijumus, kuru temā, autorā voi kodā
+ir kotrs īraksteitais vuords. Žurnals nūlosa tik daudz īsyuteijumu, cik pasoka <code>Īstatejumi &gt; Parametri &gt; Git</code> (sōkumā
+1000).</p>
+<p>Zam īsyuteijumim ir tys, kas zam kursora (kods, autors, datums i vyss ziņuojums), i faili, kurus tys maineja. <kbd>Enter</kbd>
+voi <kbd>F3</kbd> iz faila ruoda jū blokus juo versejai pyrma īsyuteijuma.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Tausteņs</th>
+<th>Kū tys dora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Tab</kbd>, <kbd>Shift+Tab</kbd></td>
+<td>Puorvītuotīs storp zorim, īsyuteijumim i failim</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd></td>
+<td>Iz zora: juo viesture; iz īsyuteijuma: pi juo failim; iz faila: juo izmainis</td>
+</tr>
+<tr>
+<td><kbd>F3</kbd></td>
+<td>Fails zam kursora blokus juo versejai pyrma īsyuteijuma</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+A</kbd></td>
+<td>Vysu zoru viesture</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+R</kbd></td>
+<td>Nūlaseit repozitoreju vēļreiz</td>
+</tr>
+<tr>
+<td><kbd>Esc</kbd></td>
+<td>Aiztaiseit lūgu</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="īsyuteišonys-lūgs">Īsyuteišonys lūgs<a class="anchor" href="#%C4%ABsyutei%C5%A1onys-l%C5%ABgs" aria-hidden="true">§</a></h2>
+<p>Dorba kūka izmainis grupuos <em>Konflikti</em>, <em>Pīvīnuotī</em>, <em>Izmainis</em> i <em>Naizsekuotī</em>, kotram failam tys burts, kū jam dūd
+paneli: <code>M</code> maineits, <code>A</code> pīvīnuots, <code>D</code> dzāsts, <code>R</code> puorsaukts, <code>?</code> naizsekuots, <code>U</code> konfliktā. Fails, kas maineits i
+pīvīnuotajā, i piec tuo, pasaruoda divreiz.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Tausteņs</th>
+<th>Kū tys dora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Space</kbd>, <kbd>Ins</kbd></td>
+<td>Pīvīnuot failu zam kursora voi izjimt, jo tys jau pīvīnuots; iz grupys viersroksta: vysu grupu. Konfliktā asuoša faila pīvīnuošona atzeimej jū kai atrisynuotu</td>
+</tr>
+<tr>
+<td><kbd>Gray +</kbd>, <kbd>Gray -</kbd></td>
+<td>Pīvīnuot vysys izmainis, izjimt vysu pīvīnuotū</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd>, <kbd>F3</kbd></td>
+<td>Fails blokus ūtrai juo versejai: pīvīnuots fails blokus HEAD versejai, cyti blokus pīvīnuotajai</td>
+</tr>
+<tr>
+<td><kbd>F4</kbd></td>
+<td>Lobuot failu</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Enter</kbd></td>
+<td>Īsyuteit</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+R</kbd></td>
+<td>Nūlaseit dorba kūku vēļreiz</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Ziņuojumu rakstit rindā <em>Ziņuojums</em> voi vysu Navigator redaktorā ar <em>Ziņuojums</em>: saglobojit jū tī, i lūgs jū pajem
+atpakaļ. Atzeimejit <em>Lobuot pādejū</em>, kab mainātu pādejū īsyuteijumu, nu tuo vītā taiseit jaunu; tukšs ziņuojums tod
+tik aizpiļdeits ar pādejuo īsyuteijuma ziņuojumu. <em>Īsyuteit</em> ir pelāks, cikom kaut kas nav pīvīnuots i nav ziņuojuma.
+<em>Atsaukt</em> piec vaicuojuma atsauc izmainis failā zam kursora (voi vysā grupā, iz juos viersroksta); faili, kurus git
+naizsek, palīk naaizskarti.</p>
+<p>Lūgs nūlosa dorba kūku vēļreiz kotru reizi, kod Navigator sagloboj failu voi pabeidz kopiešonu, puorvītuošonu voi
+dzēšonu.</p>
+<p>Cyti spraudni var pīlikt lūga <em>Git</em> izvieļnei veidus, kai rakstit ziņuojumu: asistenta spraudņa
+<em>Īteikt ziņuojumu (Asistents)</em> uzroksta ziņuojumu nu tuo, kas pīvīnuots.</p>
+<h2 id="zori">Zori<a class="anchor" href="#zori" aria-hidden="true">§</a></h2>
+<p>Zoru lūgs: juo viersroksts ir teikušais zors, tod <em>Jauns zors</em>, <em>Puorīt iz birku voi verseju</em>, lokalī zori i attuolī.
+Izavielejūt zoru, attaisuos tys, kū ar jū var dareit:</p>
+<ul>
+<li><em>Puorīt</em> puorīt iz jū. Attuols zors tik izveiduots kai jauns lokals zors, kas jam sekoj.</li>
+<li><em>Jauns zors nu ituo</em> izveidoj zoru, kas suokās tī, i puorīt iz jū.</li>
+<li><em>Apvīnuot ar teikušū</em> apvīnoj jū ar teikušū zoru. Jo apvīnuošona apsastuoj pi konfliktim, lūgs tū pasoka:
+atrisynojit tūs, pīvīnojit failus īsyuteišonys lūgā i īsyuteit.</li>
+<li><em>Puorsaukt</em> puorsauc lokalu zoru.</li>
+<li><em>Dzēst</em> piec vaicuojuma dzēš lokalu zoru. Zoru, kura īsyuteijumi nav nivīnā cytā zorā, dzēš tik piec ūtra
+vaicuojuma.</li>
+</ul>
+<p>Jo git atsasoka (pīvadumam, dorba kūkā ir izmainis, kuras puorīšona puorraksteitu), tik parodeits juo poša ziņuojums.
+Piec kotras izmainis paneli i attaiseitī spraudņa lūgi nūlosa repozitoreju vēļreiz.</p>
+<h2 id="statuss-paneļūs">Statuss paneļūs<a class="anchor" href="#statuss-pane%C4%BC%C5%ABs" aria-hidden="true">§</a></h2>
+<p>Git dorba kūkā kotrs faila i direktorejis nūsaukums paneļā beidzās ar burtu, <code>Īstatejumi &gt; Kruosys</code> <em>VCS</em> kruosuos:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Burts</th>
+<th>Nūzeime</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>M</code></td>
+<td>Maineits</td>
+</tr>
+<tr>
+<td><code>A</code></td>
+<td>Pīvīnuots (sagataveits īsyuteišonai)</td>
+</tr>
+<tr>
+<td><code>D</code></td>
+<td>Dzāsts</td>
+</tr>
+<tr>
+<td><code>R</code></td>
+<td>Puorsaukts voi kopāts</td>
+</tr>
+<tr>
+<td><code>?</code></td>
+<td>Naizsekuots</td>
+</tr>
+<tr>
+<td><code>!</code></td>
+<td>Ignorāts</td>
+</tr>
+<tr>
+<td><code>U</code></td>
+<td>Naapvīnuots: konflikts, kū vajag atrisynuot</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Direktoreja daboj stypruokū burtu nu tuo, kas tymā maineits (<code>U</code>, tod <code>M</code>, <code>D</code>, <code>R</code>, <code>A</code>, <code>?</code>); ignorāts fails par sovu
+direktoreju nikuo naposoka. Paneļa viersroksts nūsauc zoru i cik tys apsteidz voi atpalīk nu augšteces (<code>main ↑2↓1</code>;
+atvīnuots HEAD ruoda sovu īsyuteijumu), i viersroksta padūms soka tū pošu vuordūs. Zors atsakuopj, pyrma ceļš tyktu
+saeisynuots par daudz.</p>
+<p>Git tik nūlaseits piec kotra saroksta, spraudņa poša pavedīnī, tod lāns <code>git status</code> paneli naaizkavej. Ar īslāgtu
+<em>Automatiski atjaunuot paneļus</em> (<code>Īstatejumi &gt; Failu puorvaldnīks &gt; Īstateišona</code>) ari uorpus Navigator izdareits <code>git add</code> voi
+<code>git commit</code> ir radzams iz reizis. Nūlosa vīneigi lokalū disku, nikod arhivu voi <em>Meklēt:</em> sarokstu.</p>
+<h2 id="īstatejumi">Īstatejumi<a class="anchor" href="#%C4%ABstatejumi" aria-hidden="true">§</a></h2>
+<p><code>Īstatejumi &gt; Parametri &gt; Git</code>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Īstatejums</th>
+<th>Kū tys dora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Īsyuteijumi vīnā nūlaseišonā</em></td>
+<td>Cik īsyuteijumu nūlosa Žurnals</td>
+</tr>
+<tr>
+<td><em>Zeimēt īsyuteijumu grafu</em></td>
+<td>Grafs blokus temom</td>
+</tr>
+<tr>
+<td><em>Attaiseit viesturi ar vysim zorim</em></td>
+<td>Žurnals suokās ar vysu zoru viesturi, cytaiž ar teikušū zoru</td>
+</tr>
+<tr>
+<td><em>Git marķiejums</em></td>
+<td>Kotra faila burts i zors paneļūs (<a href="#statuss-pane%C4%BC%C5%ABs">Statuss paneļūs</a>)</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Paleigs</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Instalešona</a>
+<a href="../plugin_ftp/index.html" data-key="F3" rel="previous"><span class="key">3</span>Īprīkšejais</a>
+<a href="../plugin_httpindex/index.html" data-key="F4" rel="next"><span class="key">4</span>Nuokamais</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/git/navigator_plugin_git/docs/ltg/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Pyrmkods</a>
+</footer>
+</body>
+</html>

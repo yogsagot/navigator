@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="kk" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Git - Navigator</title>
+<meta name="description" content="Git плагині Navigator-ға git-ті әкеледі: панельдерде әр файлдың күйі мен тармақ, және PyCharm-ның git құралдары -- қойманың тармақтарымен бірге тарихы, өзгерістерді индекске қосып, commit жасайтын...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/kk/plugin_git/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin_git/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin_git/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin_git/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin_git/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin_git/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin_git/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin_git/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin_git/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin_git/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin_git/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin_git/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin_git/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin_git/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugin_git/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin_git/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin_git/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin_git/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin_git/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin_git/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin_git/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin_git/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin_git/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin_git/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin_git/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin_git/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin_git/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin_git/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin_git/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin_git/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin_git/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin_git/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin_git/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin_git/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin_git/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin_git/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin_git/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin_git/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin_git/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin_git/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin_git/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin_git/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin_git/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin_git/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin_git/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin_git/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin_git/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin_git/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin_git/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin_git/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin_git/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin_git/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin_git/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin_git/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin_git/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin_git/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin_git/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin_git/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin_git/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin_git/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin_git/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin_git/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugin_git/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin_git/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Git</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">М</span>азмұны</a>
+    <a href="../../install/index.html"><span class="hot">О</span>рнату</a>
+    <a href="../themes/index.html"><span class="hot">Т</span>ақырыптар</a>
+    <a href="../../dev/guides/kk/index.html"><span class="hot">Н</span>ұсқаулықтар</a>
+    <a href="../../dev/reference/index.html"><span class="hot">А</span>нықтамалық</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">Т</span>іл</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin_git/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin_git/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin_git/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin_git/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin_git/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin_git/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin_git/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin_git/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin_git/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin_git/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin_git/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin_git/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin_git/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh_TW/plugin_git/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin_git/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin_git/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin_git/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin_git/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin_git/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin_git/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin_git/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin_git/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin_git/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin_git/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin_git/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin_git/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin_git/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin_git/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin_git/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin_git/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin_git/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin_git/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin_git/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin_git/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin_git/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin_git/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin_git/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin_git/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin_git/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin_git/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin_git/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin_git/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin_git/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin_git/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin_git/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin_git/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="index.html" lang="kk" aria-current="true">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin_git/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin_git/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin_git/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin_git/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin_git/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin_git/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin_git/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin_git/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin_git/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin_git/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin_git/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin_git/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin_git/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin_git/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa_AF/plugin_git/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin_git/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">Қ</span>аріп</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Жүйенің моноенді қарпі</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Мазмұны</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Мазмұны">
+    <div class="frame">
+      <p class="caption">Мазмұны</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigator анықтамасы</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Файлдар мен бумалар</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Панельдер</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Файл операциялары</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Мұрағаттар</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Салыстыру</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Бумалар ағаштары</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Дискіден басқа орындар</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">root ретінде жұмыс істеу</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Байланыстар</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Бетбелгілер</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Файлдарды қарау және өзгерту</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Қарау құралы</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Редактор</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Макростар</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Navigator-мен жұмыс істеу</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Пәрмен жолы және консоль</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Navigator-ды іске қосу</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Терезелер</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Диалог терезелері</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Көшіру және қою</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Баптаулар</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Пернелер және түстер</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Пайдаланушы мәзірі және файл ассоциациялары</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Плагиндер</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Құралдар</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Калькулятор</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Утилиталар</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Ойын</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Анықтама туралы анықтама</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Плагиндер</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_api/index.html">API клиенті</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_ftp/index.html">FTP</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Git</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB">Журнал</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#commit-%D1%82%D0%B5%D1%80%D0%B5%D0%B7%D0%B5%D1%81%D1%96">Commit терезесі</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%D1%82%D0%B0%D1%80%D0%BC%D0%B0%D2%9B%D1%82%D0%B0%D1%80">Тармақтар</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D1%8C%D0%B4%D0%B5%D1%80%D0%B4%D0%B5%D0%B3%D1%96-%D0%BA%D2%AF%D0%B9">Панельдердегі күй</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#%D0%B1%D0%B0%D0%BF%D1%82%D0%B0%D1%83%D0%BB%D0%B0%D1%80">Баптаулар</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_httpindex/index.html">HTTP бумалары</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_irc/index.html">IRC клиенті</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_pdftools/index.html">PDF құралдары</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_smb/index.html">SMB (Windows ортақ бумасы)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_binaries/index.html">Бинарлық файлдар</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_dirsizes/index.html">Бума өлшемдері</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_preview/index.html">Бөлінген алдын ала көру</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_share/index.html">Веб-бөлісу</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_projects/index.html">Жобалар</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snake/index.html">Жылан</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_klondike/index.html">Клондайк пасьянсы</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_containers/index.html">Контейнерлер және Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_assistant/index.html">Көмекші</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snapshots/index.html">Лездік көшірмелер</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mines/index.html">Миналар</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_music/index.html">Музыка</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vcs/index.html">Нұсқаларды басқару</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_player/index.html">Ойнатқыш</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_fifteen/index.html">Он бес</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_packages/index.html">Пакеттер</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mail/index.html">Пошта</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_processes/index.html">Процестер тізімі</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_reversi/index.html">Реверси</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_backups/index.html">Сақтық көшірмелер</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vaults/index.html">Сейфтер</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_sudoku/index.html">Судоку</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_tags/index.html">Тегтер</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_lsp/index.html">Тіл серверлері</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_photos/index.html">Фотолар</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_encryption/index.html">Шифрлау</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_services/index.html">Қызметтер</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin_documents/index.html">Құжаттар</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="kk" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Git</h1>
+<article>
+<p>Git плагині Navigator-ға git-ті әкеледі: панельдерде әр файлдың күйі мен тармақ, және PyCharm-ның git құралдары --
+қойманың тармақтарымен бірге тарихы, өзгерістерді индекске қосып, commit жасайтын терезе және тармақтар терезесі. Ол
+белсенді панель тұрған қоймамен жұмыс істейді және <code>git</code> пәрменін өзі іске қосады, сондықтан оған тек орнатылған git
+керек.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Пәрмен</th>
+<th>Перне</th>
+<th>Не ашады</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Утилиталар &gt; Плагиндер &gt; Git &gt; Журнал</code></td>
+<td><kbd>Ctrl+Shift+G</kbd></td>
+<td><a href="#%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB">Журнал</a></td>
+</tr>
+<tr>
+<td><code>Утилиталар &gt; Плагиндер &gt; Git &gt; Commit...</code></td>
+<td><kbd>Alt+Shift+G</kbd></td>
+<td><a href="#commit-%D1%82%D0%B5%D1%80%D0%B5%D0%B7%D0%B5%D1%81%D1%96">Commit терезесі</a></td>
+</tr>
+<tr>
+<td><code>Утилиталар &gt; Плагиндер &gt; Git &gt; Тармақтар...</code></td>
+<td><kbd>Ctrl+Shift+B</kbd></td>
+<td><a href="#%D1%82%D0%B0%D1%80%D0%BC%D0%B0%D2%9B%D1%82%D0%B0%D1%80">Тармақтар</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Басқа плагин немесе сіздің перне тағайындауларыңыз бұрыннан пайдаланатын перне бос қалдырылады;
+<code>Параметрлер &gt; Конфигурация &gt; Перне тағайындаулары</code> терезелердің пернелерін <em>Git журналы</em> және <em>Git commit</em>
+бөлімдерінде көрсетеді. Қоймадан тыс пәрмендер сұрланады, ал мәзір себебін айтады. Панельдегі файлдың тінтуірдің оң
+жақ батырмасымен ашылатын мәзірінде (<em>Плагиндер</em> ішінде) <em>Git: файл тарихы</em> бар, ол тек сол файлдың журналын ашады.</p>
+<h2 id="журнал">Журнал<a class="anchor" href="#%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB" aria-hidden="true">§</a></h2>
+<p>Сол жақта тармақтар: <em>Барлық тармақтар</em>, ауысып тұрған тармақ (<em>HEAD</em>), жергілікті тармақтар, қашықтағылары
+қашықтағы қойма бойынша, және тегтер. Біреуінде <kbd>Enter</kbd> оның тарихын көрсетеді.</p>
+<p>Оң жақта commit-тер, ең жаңасы жоғарыда, әрқайсысында commit графы, оған тиесілі тармақтар мен тегтер, тақырыбы,
+авторы, күні және қысқа хэші. Терілген мәтін олардың үстіндегі <em>Сүзгі</em> жолына түседі, ол тақырыбында, авторында не
+хэшінде терілген әр сөз бар commit-терді ғана қалдырады. Журнал <code>Параметрлер &gt; Баптаулар &gt; Git</code> көрсеткен санда
+commit оқиды (бастапқыда 1000).</p>
+<p>Commit-тердің астында меңзердегі commit (хэші, авторы, күні және толық хабары) және ол өзгерткен файлдар тұр. Файлда
+<kbd>Enter</kbd> немесе <kbd>F3</kbd> оны commit алдындағы нұсқасымен қатар көрсетеді.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Перне</th>
+<th>Не істейді</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Tab</kbd>, <kbd>Shift+Tab</kbd></td>
+<td>Тармақтар, commit-тер және файлдар арасында ауысу</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd></td>
+<td>Тармақта оның тарихын көрсету; commit-те оның файлдарына өту; файлда оның өзгерістерін көрсету</td>
+</tr>
+<tr>
+<td><kbd>F3</kbd></td>
+<td>Меңзердегі файл оның commit алдындағы нұсқасымен қатар</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+A</kbd></td>
+<td>Барлық тармақтың тарихы</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+R</kbd></td>
+<td>Қойманы қайта оқу</td>
+</tr>
+<tr>
+<td><kbd>Esc</kbd></td>
+<td>Терезені жабу</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="commit-терезесі">Commit терезесі<a class="anchor" href="#commit-%D1%82%D0%B5%D1%80%D0%B5%D0%B7%D0%B5%D1%81%D1%96" aria-hidden="true">§</a></h2>
+<p>Жұмыс ағашының өзгерістері <em>Қақтығыстар</em>, <em>Индекстелген</em>, <em>Өзгерістер</em> және <em>Бақыланбайтын</em> топтарында, әр файл
+панельдер беретін әріппен: <code>M</code> өзгертілген, <code>A</code> қосылған, <code>D</code> жойылған, <code>R</code> қайта аталған, <code>?</code> бақыланбайтын, <code>U</code>
+қақтығыста. Индекстелген күйінде де, одан кейін де өзгертілген файл екі рет көрсетіледі.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Перне</th>
+<th>Не істейді</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Space</kbd>, <kbd>Ins</kbd></td>
+<td>Меңзердегі файлды индекске қосу, ал индекстелген болса, индекстен алу; топ тақырыбында бүкіл топты. Қақтығыстағы файлды индекске қосу оны шешілген деп белгілейді</td>
+</tr>
+<tr>
+<td><kbd>Gray +</kbd>, <kbd>Gray -</kbd></td>
+<td>Барлық өзгерісті индекске қосу, барлығын индекстен алу</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd>, <kbd>F3</kbd></td>
+<td>Файл оның басқа нұсқасымен қатар: индекстелген файл HEAD нұсқасымен, қалғандары индекстегімен</td>
+</tr>
+<tr>
+<td><kbd>F4</kbd></td>
+<td>Файлды түзету</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Enter</kbd></td>
+<td>Commit жасау</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+R</kbd></td>
+<td>Жұмыс ағашын қайта оқу</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Хабарды <em>Хабар</em> жолына жазыңыз немесе оны толығымен Navigator редакторында <em>Хабар...</em> арқылы жазыңыз: оны сонда
+сақтаңыз, сонда терезе оны қайта алады. Жаңа commit жасаудың орнына соңғысын өзгерту үшін <em>Толықтыру</em> жалаушасын
+қойыңыз; онда бос хабар соңғы commit-тің хабарымен толтырылады. Бірдеңе индекстелмейінше және хабар болмайынша
+<em>Commit</em> сұр болып тұрады. <em>Қайтару...</em> сұрағаннан кейін меңзердегі файлдың (не топ тақырыбында бүкіл топтың)
+өзгерістерін қайтарады; git бақыламайтын файлдарға тиіспейді.</p>
+<p>Navigator файлды сақтаған сайын немесе көшіруді, жылжытуды не жоюды аяқтаған сайын терезе жұмыс ағашын қайта оқиды.</p>
+<p>Басқа плагиндер терезенің <em>Git</em> мәзіріне хабар жазудың басқа тәсілдерін қоса алады: assistant плагинінің
+<em>Хабар ұсыну (Көмекші)...</em> тармағы индекстелгенге қарап хабар жазады.</p>
+<h2 id="тармақтар">Тармақтар<a class="anchor" href="#%D1%82%D0%B0%D1%80%D0%BC%D0%B0%D2%9B%D1%82%D0%B0%D1%80" aria-hidden="true">§</a></h2>
+<p>Тармақтар терезесі: оның тақырыбы — ауысып тұрған тармақ, содан кейін <em>Жаңа тармақ...</em>, <em>Тегке не нұсқаға ауысу...</em>,
+жергілікті тармақтар және қашықтағылары. Тармақты таңдағанда онымен не істеуге болатыны ашылады:</p>
+<ul>
+<li><em>Ауысу</em> оған ауысады. Қашықтағы тармақ оны қадағалайтын жаңа жергілікті тармақ ретінде алынады.</li>
+<li><em>Осыдан жаңа тармақ...</em> сол жерден басталатын тармақ жасайды және оған ауысады.</li>
+<li><em>Ағымдағыға біріктіру</em> оны ауысып тұрған тармаққа біріктіреді. Біріктіру қақтығыстарда тоқтаса, терезе соны айтады:
+оларды шешіп, Commit терезесінде файлдарды индекске қосыңыз да, commit жасаңыз.</li>
+<li><em>Қайта атау...</em> жергілікті тармақты қайта атайды.</li>
+<li><em>Жою</em> сұрағаннан кейін жергілікті тармақты жояды. Commit-тері ешбір басқа тармақта жоқ тармақ екінші сұрақтан кейін
+ғана жойылады.</li>
+</ul>
+<p>Git бас тартқанда (мысалы, жұмыс ағашында ауысу қайта жазып жіберетін өзгерістер болса), оның өз хабары көрсетіледі.
+Әр өзгерістен кейін панельдер мен плагиннің ашық терезелері қойманы қайта оқиды.</p>
+<h2 id="панельдердегі-күй">Панельдердегі күй<a class="anchor" href="#%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D1%8C%D0%B4%D0%B5%D1%80%D0%B4%D0%B5%D0%B3%D1%96-%D0%BA%D2%AF%D0%B9" aria-hidden="true">§</a></h2>
+<p>Git жұмыс ағашында панель тізімдеген әр файл мен буманың соңында <code>Параметрлер &gt; Түстер</code> ішіндегі <em>VCS</em>
+жазбаларының түстерімен бір әріп тұрады:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Әріп</th>
+<th>Мағынасы</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>M</code></td>
+<td>Өзгертілген</td>
+</tr>
+<tr>
+<td><code>A</code></td>
+<td>Қосылған (индекстелген)</td>
+</tr>
+<tr>
+<td><code>D</code></td>
+<td>Жойылған</td>
+</tr>
+<tr>
+<td><code>R</code></td>
+<td>Қайта аталған немесе көшірілген</td>
+</tr>
+<tr>
+<td><code>?</code></td>
+<td>Бақыланбайтын</td>
+</tr>
+<tr>
+<td><code>!</code></td>
+<td>Елемейтін</td>
+</tr>
+<tr>
+<td><code>U</code></td>
+<td>Біріктірілмеген: шешілуі керек қақтығыс</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Бума өзінің ішіндегі өзгерістердің ең күшті әрпін алады (<code>U</code>, содан кейін <code>M</code>, <code>D</code>, <code>R</code>, <code>A</code>, <code>?</code>); елемейтін файл
+өз бумасы туралы ештеңе айтпайды. Панельдің тақырыбы тармақты атайды, оның upstream-нан қаншалықты алда және артта
+екенін қоса (<code>main ↑2↓1</code>; ажыратылған HEAD өз commit-ін көрсетеді), ал тақырыптың қалқымалы кеңесі соны сөзбен
+айтады. Жол оқуға болмайтындай қысқарып кетпес бұрын, тармақ орын береді.</p>
+<p>Git әр тізімнен кейін, плагиннің өз ағынында оқылады, сондықтан баяу <code>git status</code> панельді ешқашан ұстап қалмайды.
+<em>Панельдерді авто жаңарту</em> қосулы болса (<code>Параметрлер &gt; Файл басқарушысы &gt; Баптау</code>), Navigator-дан тыс жасалған
+<code>git add</code> немесе <code>git commit</code> бірден көрінеді. Тек жергілікті диск оқылады, мұрағат немесе <em>Табу:</em> тізімі ешқашан.</p>
+<h2 id="баптаулар">Баптаулар<a class="anchor" href="#%D0%B1%D0%B0%D0%BF%D1%82%D0%B0%D1%83%D0%BB%D0%B0%D1%80" aria-hidden="true">§</a></h2>
+<p><code>Параметрлер &gt; Баптаулар &gt; Git</code>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Баптау</th>
+<th>Не істейді</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Бір рет оқылатын commit саны</em></td>
+<td>Журнал қанша commit оқиды</td>
+</tr>
+<tr>
+<td><em>Commit графын салу</em></td>
+<td>Тақырыптардың жанындағы граф</td>
+</tr>
+<tr>
+<td><em>Журналды барлық тармақтармен ашу</em></td>
+<td>Журнал барлық тармақтың тарихымен ашылады, әйтпесе ауысып тұрған тармақпен</td>
+</tr>
+<tr>
+<td><em>Git күйі</em></td>
+<td>Панельдерде әр файлдың әрпі мен тармақ (<a href="#%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D1%8C%D0%B4%D0%B5%D1%80%D0%B4%D0%B5%D0%B3%D1%96-%D0%BA%D2%AF%D0%B9">Панельдердегі күй</a>)</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Анықтама</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Орнату</a>
+<a href="../plugin_ftp/index.html" data-key="F3" rel="previous"><span class="key">3</span>Алдыңғы</a>
+<a href="../plugin_httpindex/index.html" data-key="F4" rel="next"><span class="key">4</span>Келесі</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/git/navigator_plugin_git/docs/kk/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Бастапқы код</a>
+</footer>
+</body>
+</html>

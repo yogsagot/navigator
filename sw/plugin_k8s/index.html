@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="sw" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kubernetes - Navigator</title>
+<meta name="description" content="Programu-jalizi ya Kubernetes hufungua faili zilizo ndani ya kontena za pod zako kwenye paneli, kama Navigator inavyofungua za kontena la Docker: zivinjari, zionyeshe na uzihariri, na unakili...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/sw/plugin_k8s/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin_k8s/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin_k8s/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin_k8s/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin_k8s/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin_k8s/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin_k8s/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin_k8s/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin_k8s/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin_k8s/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin_k8s/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin_k8s/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin_k8s/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin_k8s/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugin_k8s/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin_k8s/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin_k8s/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin_k8s/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin_k8s/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin_k8s/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin_k8s/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin_k8s/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin_k8s/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin_k8s/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin_k8s/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin_k8s/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin_k8s/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin_k8s/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin_k8s/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin_k8s/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin_k8s/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin_k8s/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin_k8s/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin_k8s/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin_k8s/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin_k8s/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin_k8s/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin_k8s/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin_k8s/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin_k8s/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin_k8s/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin_k8s/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin_k8s/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin_k8s/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin_k8s/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin_k8s/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin_k8s/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin_k8s/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin_k8s/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin_k8s/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin_k8s/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin_k8s/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin_k8s/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin_k8s/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin_k8s/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin_k8s/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin_k8s/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin_k8s/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin_k8s/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin_k8s/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin_k8s/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin_k8s/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugin_k8s/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin_k8s/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Kubernetes</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">Y</span>aliyomo</a>
+    <a href="../../install/index.html"><span class="hot">U</span>sakinishaji</a>
+    <a href="../themes/index.html"><span class="hot">M</span>andhari</a>
+    <a href="../../dev/guides/sw/index.html"><span class="hot">M</span>iongozo</a>
+    <a href="../../dev/reference/index.html"><span class="hot">M</span>arejeo</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>ugha</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin_k8s/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin_k8s/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin_k8s/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin_k8s/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin_k8s/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin_k8s/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin_k8s/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin_k8s/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin_k8s/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin_k8s/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin_k8s/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin_k8s/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin_k8s/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh_TW/plugin_k8s/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin_k8s/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin_k8s/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin_k8s/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin_k8s/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin_k8s/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin_k8s/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin_k8s/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin_k8s/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin_k8s/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin_k8s/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin_k8s/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin_k8s/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin_k8s/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin_k8s/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin_k8s/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin_k8s/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin_k8s/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin_k8s/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin_k8s/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin_k8s/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin_k8s/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin_k8s/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin_k8s/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin_k8s/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin_k8s/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin_k8s/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin_k8s/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin_k8s/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin_k8s/index.html" lang="fil">Filipino</a></li>
+<li><a href="index.html" lang="sw" aria-current="true">Kiswahili</a></li>
+<li><a href="../../az/plugin_k8s/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin_k8s/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin_k8s/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin_k8s/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin_k8s/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin_k8s/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin_k8s/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin_k8s/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin_k8s/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin_k8s/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin_k8s/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin_k8s/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin_k8s/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin_k8s/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin_k8s/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin_k8s/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin_k8s/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa_AF/plugin_k8s/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin_k8s/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>onti</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Fonti ya mfumo yenye upana usiobadilika</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Yaliyomo</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Yaliyomo">
+    <div class="frame">
+      <p class="caption">Yaliyomo</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Usaidizi wa Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Faili na folda</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Paneli</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Operesheni za faili</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Majalada</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Kulinganisha</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Miti ya folda</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Mahali pengine zaidi ya diski</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Kufanya kazi kama root</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Miunganisho</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Alamisho</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Kutazama faili na kuzibadilisha</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Kitazamaji</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Kihariri</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Makro</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Kufanya kazi na Navigator</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Mstari wa amri na kiweko</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Kuanzisha Navigator</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Madirisha</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Visanduku vya mazungumzo</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Nakili na bandika</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Mipangilio</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Vitufe na rangi</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Menyu ya mtumiaji na uhusiano wa faili</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Programu-jalizi</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Zana</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Kikokotoo</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Vifaa</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Mchezo</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Usaidizi kuhusu usaidizi</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Programu-jalizi</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mail/index.html">Barua pepe</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_binaries/index.html">Binari</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_httpindex/index.html">Folda za HTTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_fifteen/index.html">Fumbo la kumi na tano</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_git/index.html">Git</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_documents/index.html">Hati</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_services/index.html">Huduma</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_player/index.html">Kicheza</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_containers/index.html">Kontena na Android</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Kubernetes</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#kufungua-pod">Kufungua pod</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#kinachoonyeshwa">Kinachoonyeshwa</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#ganda-ndani-ya-kontena">Ganda ndani ya kontena</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#context">Context</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_share/index.html">Kushiriki wavuti</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_tags/index.html">Lebo</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mines/index.html">Mabomu</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_projects/index.html">Miradi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_assistant/index.html">Msaidizi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_api/index.html">Mteja wa API</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_irc/index.html">Mteja wa IRC</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_music/index.html">Muziki</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_backups/index.html">Nakala rudufu</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snake/index.html">Nyoka</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_preview/index.html">Onyesho la kugawanya</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_processes/index.html">Orodha ya michakato</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_photos/index.html">Picha</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_reversi/index.html">Reversi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vaults/index.html">Sefu</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_lsp/index.html">Seva za lugha</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_smb/index.html">SMB (kushiriki kwa Windows)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snapshots/index.html">Snapshot</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_klondike/index.html">Solitaire ya Klondike</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vcs/index.html">Udhibiti wa matoleo</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_dirsizes/index.html">Ukubwa wa folda</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_encryption/index.html">Usimbaji fiche</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_packages/index.html">Vifurushi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin_pdftools/index.html">Zana za PDF</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="sw" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Kubernetes</h1>
+<article>
+<p>Programu-jalizi ya Kubernetes hufungua faili zilizo ndani ya kontena za pod zako kwenye paneli, kama Navigator
+inavyofungua za kontena la Docker: zivinjari, zionyeshe na uzihariri, na unakili faili kuingia na kutoka kwa <kbd>F5</kbd>.
+Pia hufungua ganda ndani ya kontena. Huendesha <code>kubectl</code> kwa kila hatua, kwa hivyo <code>kubectl</code> lazima iwe imesakinishwa
+na kusanidiwa kwa klasta yako (<code>kubectl get pods</code> hufanya kazi).</p>
+<h2 id="kufungua-pod">Kufungua pod<a class="anchor" href="#kufungua-pod" aria-hidden="true">§</a></h2>
+<p><code>Vifaa &gt; Kiungo &gt; Pod ya Kubernetes...</code> (au <em>Pod ya Kubernetes...</em> chini ya <em>Kiungo</em> katika orodha ya
+<kbd>Alt+F1</kbd>/<kbd>Alt+F2</kbd>) hufungua kidhibiti cha viungo. Chini ya viungo vyako vilivyohifadhiwa huorodhesha kila kontena
+linaloendeshwa katika pod za context ya sasa, kama <code>namespace/pod/container</code>; chagua moja na bonyeza <em>Unganisha</em>.
+<kbd>Ctrl+R</kbd> husoma orodha tena. <em>Mpya</em> huhifadhi lililochaguliwa kama kiungo kilichohifadhiwa.</p>
+<p>Kutoka kwenye mstari wa amri: <code>nav k8s://CONTEXT/NAMESPACE/POD/CONTAINER/path</code>, au <code>nav k8s:///default/</code> kwa
+namespace <code>default</code> ya context ya sasa.</p>
+<h2 id="kinachoonyeshwa">Kinachoonyeshwa<a class="anchor" href="#kinachoonyeshwa" aria-hidden="true">§</a></h2>
+<p>Ngazi tatu za kwanza ni za klasta:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Wapi</th>
+<th>Kinachoorodheshwa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mzizi</td>
+<td>Namespace za context</td>
+</tr>
+<tr>
+<td>Namespace</td>
+<td>Pod zake, kila moja na wakati ilipoanza. Pod isiyoendeshwa huorodheshwa, na kuingia ndani yake husema kwa nini</td>
+</tr>
+<tr>
+<td>Pod</td>
+<td>Kontena zake</td>
+</tr>
+<tr>
+<td>Kontena</td>
+<td>Faili zake, kuanzia <code>/</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Ndani ya kontena kila kitu hufanya kazi kama katika kontena la Docker: kuonyesha, kuhariri, kunakili kuingia na
+kutoka, kuunda folda, kubadilisha majina, kufuta, sifa, viungo. Namespace, pod na kontena zenyewe haziwezi
+kubadilishwa kutoka hapa, na faili haliwezi kuhamishwa kutoka kontena moja hadi jingine kwa hatua moja (badala yake
+hunakiliwa na la asili kufutwa).</p>
+<p>Kontena linahitaji ganda (<code>sh</code>) na zana za kawaida (<code>ls</code>, <code>stat</code>, <code>cat</code>) ili faili zake zisomwe. Kontena la
+distroless (lililojengwa bila distribusheni) halina chochote kati ya hivyo, na Navigator husema hivyo.</p>
+<h2 id="ganda-ndani-ya-kontena">Ganda ndani ya kontena<a class="anchor" href="#ganda-ndani-ya-kontena" aria-hidden="true">§</a></h2>
+<p><code>Vifaa &gt; Ganda la mbali &gt; Pod ya Kubernetes...</code> huchagua kontena katika kidhibiti hicho hicho cha viungo na kufungua
+ganda humo (<code>kubectl exec -it</code>), katika folda iliyochaguliwa, kwa <code>bash</code> kontena likiwa nalo. Dirisha hufungwa
+unapoondoka kwenye ganda; hubaki wazi <code>kubectl</code> yenyewe ikishindwa, ili uweze kusoma sababu.</p>
+<h2 id="context">Context<a class="anchor" href="#context" aria-hidden="true">§</a></h2>
+<p>Context ni mwenyeji (host) wa anwani: <code>k8s://prod/...</code> hutumia context <code>prod</code> ya <code>kubectl</code>, na tupu (<code>k8s:///...</code>)
+hutumia context ya sasa. Jina la context lenye nukta mbili au mikwaju, kama la klasta ya EKS, huandikwa likiwa
+limesimbwa katika anwani.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Usaidizi</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Usakinishaji</a>
+<a href="../plugin_containers/index.html" data-key="F3" rel="previous"><span class="key">3</span>Iliyotangulia</a>
+<a href="../plugin_share/index.html" data-key="F4" rel="next"><span class="key">4</span>Inayofuata</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/k8s/navigator_plugin_k8s/docs/sw/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Msimbo chanzo</a>
+</footer>
+</body>
+</html>

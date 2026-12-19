@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="sr" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Git - Navigator</title>
+<meta name="description" content="Прикључак git доноси git у Navigator: стање сваке датотеке и грану у панелима, и PyCharm-ове git алатке -- историју репозиторијума са његовим гранама, прозор за припрему и комитовање измена, и...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/sr/plugin_git/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin_git/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin_git/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin_git/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin_git/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin_git/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin_git/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin_git/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin_git/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin_git/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin_git/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin_git/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin_git/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin_git/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugin_git/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin_git/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin_git/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin_git/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin_git/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin_git/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin_git/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin_git/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin_git/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin_git/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin_git/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin_git/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin_git/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin_git/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin_git/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin_git/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin_git/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin_git/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin_git/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin_git/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin_git/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin_git/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin_git/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin_git/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin_git/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin_git/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin_git/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin_git/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin_git/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin_git/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin_git/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin_git/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin_git/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin_git/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin_git/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin_git/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin_git/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin_git/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin_git/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin_git/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin_git/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin_git/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin_git/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin_git/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin_git/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin_git/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin_git/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin_git/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugin_git/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin_git/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Git</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">С</span>адржај</a>
+    <a href="../../install/index.html"><span class="hot">И</span>нсталација</a>
+    <a href="../themes/index.html"><span class="hot">Т</span>еме</a>
+    <a href="../../dev/guides/sr/index.html"><span class="hot">В</span>одичи</a>
+    <a href="../../dev/reference/index.html"><span class="hot">Р</span>еференца</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">Ј</span>език</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin_git/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin_git/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin_git/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin_git/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin_git/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin_git/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin_git/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin_git/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin_git/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin_git/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin_git/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin_git/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin_git/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh_TW/plugin_git/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin_git/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin_git/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin_git/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin_git/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin_git/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin_git/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin_git/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin_git/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin_git/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin_git/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin_git/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin_git/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin_git/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin_git/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin_git/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin_git/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin_git/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin_git/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin_git/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin_git/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin_git/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin_git/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="index.html" lang="sr" aria-current="true">Српски</a></li>
+<li><a href="../../sl/plugin_git/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin_git/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin_git/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin_git/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin_git/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin_git/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin_git/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin_git/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin_git/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin_git/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin_git/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin_git/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin_git/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin_git/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin_git/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin_git/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin_git/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin_git/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin_git/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin_git/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin_git/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin_git/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin_git/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin_git/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa_AF/plugin_git/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin_git/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">Ф</span>онт</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Системски фонт сталне ширине</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Садржај</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Садржај">
+    <div class="frame">
+      <p class="caption">Садржај</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigator помоћ</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Датотеке и фасцикле</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Панели</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Рад са датотекама</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Архиве</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Упоређивање</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Стабла фасцикли</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Места осим диска</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Рад као root</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Везе</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Обележивачи</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Гледање датотека и њихова измена</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Прегледач</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Уређивач</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Макрои</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Рад са програмом Navigator</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Наредбени ред и конзола</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Покретање програма Navigator</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Прозори</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Дијалози</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Копирање и налепљивање</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Подешавања</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Тастери и боје</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Кориснички мени и придруживање датотека</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Прикључци</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Алатке</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Калкулатор</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Алатке</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Игра</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Помоћ о помоћи</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Прикључци</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_api/index.html">API клијент</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_ftp/index.html">FTP</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Git</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA">Дневник</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%D0%BF%D1%80%D0%BE%D0%B7%D0%BE%D1%80-%D0%B7%D0%B0-%D0%BA%D0%BE%D0%BC%D0%B8%D1%82">Прозор за комит</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%D0%B3%D1%80%D0%B0%D0%BD%D0%B5">Гране</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%D1%81%D1%82%D0%B0%D1%9A%D0%B5-%D1%83-%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D0%B8%D0%BC%D0%B0">Стање у панелима</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#%D0%BF%D0%BE%D0%B4%D0%B5%D1%88%D0%B0%D0%B2%D0%B0%D1%9A%D0%B0">Подешавања</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_irc/index.html">IRC клијент</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_pdftools/index.html">PDF алатке</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_smb/index.html">SMB (Windows дељење)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_assistant/index.html">Асистент</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_binaries/index.html">Бинарне датотеке</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_share/index.html">Веб дељење</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_dirsizes/index.html">Величине фасцикли</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_documents/index.html">Документи</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snake/index.html">Змија</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_containers/index.html">Контејнери и Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vcs/index.html">Контрола верзија</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mines/index.html">Мине</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_music/index.html">Музика</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_tags/index.html">Ознаке</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_packages/index.html">Пакети</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_klondike/index.html">Пасијанс Клондајк</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_fifteen/index.html">Петнаест</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_player/index.html">Плејер</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mail/index.html">Пошта</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_preview/index.html">Преглед поред</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_projects/index.html">Пројекти</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_reversi/index.html">Реверси</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_backups/index.html">Резервне копије</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vaults/index.html">Сефови</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snapshots/index.html">Снимци</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_processes/index.html">Списак процеса</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_sudoku/index.html">Судоку</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_services/index.html">Услуге</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_httpindex/index.html">Фасцикле преко HTTP-а</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_photos/index.html">Фотографије</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_encryption/index.html">Шифровање</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin_lsp/index.html">Језички сервери</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="sr" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Git</h1>
+<article>
+<p>Прикључак git доноси git у Navigator: стање сваке датотеке и грану у панелима, и PyCharm-ове git алатке -- историју
+репозиторијума са његовим гранама, прозор за припрему и комитовање измена, и оквир са гранама. Ради са репозиторијумом у
+којем је активни панел и сам покреће наредбу <code>git</code>, па му треба само инсталиран git.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Наредба</th>
+<th>Тастер</th>
+<th>Шта отвара</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Алатке &gt; Прикључци &gt; Git &gt; Дневник</code></td>
+<td><kbd>Ctrl+Shift+G</kbd></td>
+<td><a href="#%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA">Дневник</a></td>
+</tr>
+<tr>
+<td><code>Алатке &gt; Прикључци &gt; Git &gt; Комит...</code></td>
+<td><kbd>Alt+Shift+G</kbd></td>
+<td><a href="#%D0%BF%D1%80%D0%BE%D0%B7%D0%BE%D1%80-%D0%B7%D0%B0-%D0%BA%D0%BE%D0%BC%D0%B8%D1%82">Прозор за комит</a></td>
+</tr>
+<tr>
+<td><code>Алатке &gt; Прикључци &gt; Git &gt; Гране...</code></td>
+<td><kbd>Ctrl+Shift+B</kbd></td>
+<td><a href="#%D0%B3%D1%80%D0%B0%D0%BD%D0%B5">Гране</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Тастер који већ користи други прикључак или ваше сопствене пречице остаје слободан;
+<code>Опције &gt; Конфигурација &gt; Пречице тастатуре</code> наводи тастере прозора под <em>Git дневник</em> и <em>Git комит</em>. Изван
+репозиторијума наредбе су сиве, а мени каже зашто. Мени десног клика датотеке у панелу (под <em>Прикључци</em>) садржи
+<em>Git: историја ове датотеке</em>, која отвара Дневник само за ту датотеку.</p>
+<h2 id="дневник">Дневник<a class="anchor" href="#%D0%B4%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA" aria-hidden="true">§</a></h2>
+<p>Гране су лево: <em>Све гране</em>, тренутно активна (<em>HEAD</em>), локалне, удаљене по удаљеном репозиторијуму и ознаке. <kbd>Enter</kbd> на
+грани приказује њену историју.</p>
+<p>Комитови су десно, најновији први, сваки са графом комитова, гранама и ознакама које показују на њега, насловом,
+аутором, датумом и кратким хешом. Укуцано иде у ред <em>Филтер</em> изнад њих, који задржава комитове чији наслов, аутор или хеш
+садржи сваку укуцану реч. Дневник чита онолико комитова колико каже <code>Опције &gt; Подешавања &gt; Git</code> (на почетку 1000).</p>
+<p>Испод комитова налази се комит под курсором (његов хеш, аутор, датум и цела порука) и датотеке које је изменио. <kbd>Enter</kbd>
+или <kbd>F3</kbd> на датотеци приказује је поред њене верзије пре комита.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Тастер</th>
+<th>Шта ради</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Tab</kbd>, <kbd>Shift+Tab</kbd></td>
+<td>Прелазак између грана, комитова и датотека</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd></td>
+<td>На грани приказује њену историју; на комиту прелази на његове датотеке; на датотеци приказује њене измене</td>
+</tr>
+<tr>
+<td><kbd>F3</kbd></td>
+<td>Датотека под курсором поред њене верзије пре комита</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+A</kbd></td>
+<td>Историја свих грана</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+R</kbd></td>
+<td>Поновно читање репозиторијума</td>
+</tr>
+<tr>
+<td><kbd>Esc</kbd></td>
+<td>Затварање прозора</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="прозор-за-комит">Прозор за комит<a class="anchor" href="#%D0%BF%D1%80%D0%BE%D0%B7%D0%BE%D1%80-%D0%B7%D0%B0-%D0%BA%D0%BE%D0%BC%D0%B8%D1%82" aria-hidden="true">§</a></h2>
+<p>Измене у радном стаблу, под <em>Конфликти</em>, <em>У индексу</em>, <em>Измене</em> и <em>Непраћене</em>, свака датотека са словом које јој дају
+панели: <code>M</code> измењена, <code>A</code> додата, <code>D</code> обрисана, <code>R</code> преименована, <code>?</code> непраћена, <code>U</code> у конфликту. Датотека измењена и у
+индексу и после њега наведена је двапут.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Тастер</th>
+<th>Шта ради</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Space</kbd>, <kbd>Ins</kbd></td>
+<td>Додаје датотеку под курсором у индекс или је уклања из њега ако је већ у њему; на наслову групе целу групу. Додавање датотеке у конфликту означава је као решену</td>
+</tr>
+<tr>
+<td><kbd>Gray +</kbd>, <kbd>Gray -</kbd></td>
+<td>Додавање свих измена у индекс, уклањање свега из индекса</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd>, <kbd>F3</kbd></td>
+<td>Датотека поред њене друге верзије: датотека у индексу поред оне из HEAD-а, остале поред оне у индексу</td>
+</tr>
+<tr>
+<td><kbd>F4</kbd></td>
+<td>Уређивање датотеке</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Enter</kbd></td>
+<td>Комит</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+R</kbd></td>
+<td>Поновно читање радног стабла</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Напишите поруку у реду <em>Текст</em> или целу у Navigator-овом уређивачу дугметом <em>Уређивач</em>: сачувајте је тамо и прозор ће је
+преузети. Означите <em>Исправи</em> да бисте изменили последњи комит уместо да правите нови; празна порука се тада попуњава
+поруком последњег комита. <em>Комит</em> је сив док ништа није у индексу и док нема поруке. <em>Врати</em> после питања поништава
+измене датотеке под курсором (или целе групе, на њеном наслову); датотеке које git не прати остају нетакнуте.</p>
+<p>Прозор поново чита радно стабло кад год Navigator сачува датотеку или заврши копирање, премештање или брисање.</p>
+<p>Други прикључци могу у мени <em>Git</em> прозора додати начине писања поруке: <em>Предложи поруку (Асистент)</em> прикључка assistant
+пише поруку на основу онога што је у индексу.</p>
+<h2 id="гране">Гране<a class="anchor" href="#%D0%B3%D1%80%D0%B0%D0%BD%D0%B5" aria-hidden="true">§</a></h2>
+<p>Оквир са гранама: наслов му је тренутно активна грана, затим <em>Нова грана</em>, <em>Пређи на ознаку или ревизију</em>, локалне гране
+и удаљене. Избор гране отвара оно што се са њом може урадити:</p>
+<ul>
+<li><em>Пређи</em> прелази на њу. Удаљена грана се преузима као нова локална грана која је прати.</li>
+<li><em>Нова грана од</em> прави грану која почиње ту и прелази на њу.</li>
+<li><em>Спој у тренутну</em> спаја је у тренутно активну грану. Кад се спајање заустави на конфликтима, оквир то јавља: решите
+их, додајте датотеке у индекс у прозору за комит и направите комит.</li>
+<li><em>Преименуј</em> преименује локалну грану.</li>
+<li><em>Обриши</em> брише локалну грану после питања. Грана чији комитови нису ни на једној другој грани брише се тек после
+другог питања.</li>
+</ul>
+<p>Кад git одбије (на пример због измена у радном стаблу које би прелазак преписао), приказује се његова сопствена порука.
+После сваке измене панели и отворени прозори прикључка поново читају репозиторијум.</p>
+<h2 id="стање-у-панелима">Стање у панелима<a class="anchor" href="#%D1%81%D1%82%D0%B0%D1%9A%D0%B5-%D1%83-%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D0%B8%D0%BC%D0%B0" aria-hidden="true">§</a></h2>
+<p>У git радном стаблу свака датотека и фасцикла коју панел приказује завршава се словом, у бојама ставки <em>VCS</em> из
+<code>Опције &gt; Боје</code>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Слово</th>
+<th>Значење</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>M</code></td>
+<td>Измењено</td>
+</tr>
+<tr>
+<td><code>A</code></td>
+<td>Додато (у индексу)</td>
+</tr>
+<tr>
+<td><code>D</code></td>
+<td>Обрисано</td>
+</tr>
+<tr>
+<td><code>R</code></td>
+<td>Преименовано или копирано</td>
+</tr>
+<tr>
+<td><code>?</code></td>
+<td>Непраћено</td>
+</tr>
+<tr>
+<td><code>!</code></td>
+<td>Занемарено</td>
+</tr>
+<tr>
+<td><code>U</code></td>
+<td>Неспојено: конфликт који треба решити</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Фасцикла добија најјаче слово од онога што је измењено испод ње (<code>U</code>, затим <code>M</code>, <code>D</code>, <code>R</code>, <code>A</code>, <code>?</code>); занемарена
+датотека не говори ништа о својој фасцикли. Наслов панела наводи грану и колико је испред и иза своје upstream гране
+(<code>main ↑2↓1</code>; одвојени HEAD приказује свој комит), а облачић наслова каже исто речима. Грана се повлачи пре него што би
+путања била скраћена толико да се не може прочитати.</p>
+<p>Git се чита после сваког исписа, у сопственој нити прикључка, па спори <code>git status</code> никад не задржава панел. Кад је
+укључено <em>Аутоматски освежи панеле</em> (<code>Опције &gt; Управник датотека &gt; Подешавање</code>), <code>git add</code> или <code>git commit</code> направљен
+изван Navigator-а види се одмах. Чита се само локални диск, никад архива или списак <em>Тражи:</em>.</p>
+<h2 id="подешавања">Подешавања<a class="anchor" href="#%D0%BF%D0%BE%D0%B4%D0%B5%D1%88%D0%B0%D0%B2%D0%B0%D1%9A%D0%B0" aria-hidden="true">§</a></h2>
+<p><code>Опције &gt; Подешавања &gt; Git</code>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Подешавање</th>
+<th>Шта ради</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Комита по читању</em></td>
+<td>Колико комитова Дневник чита</td>
+</tr>
+<tr>
+<td><em>Цртај граф комита</em></td>
+<td>Граф поред наслова</td>
+</tr>
+<tr>
+<td><em>Отварај дневник за све гране</em></td>
+<td>Дневник почиње историјом свих грана, иначе тренутно активном граном</td>
+</tr>
+<tr>
+<td><em>Стање Git-а</em></td>
+<td>Слово сваке датотеке и грана у панелима (<a href="#%D1%81%D1%82%D0%B0%D1%9A%D0%B5-%D1%83-%D0%BF%D0%B0%D0%BD%D0%B5%D0%BB%D0%B8%D0%BC%D0%B0">Стање у панелима</a>)</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Помоћ</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Инсталација</a>
+<a href="../plugin_ftp/index.html" data-key="F3" rel="previous"><span class="key">3</span>Претходна</a>
+<a href="../plugin_irc/index.html" data-key="F4" rel="next"><span class="key">4</span>Следећа</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/git/navigator_plugin_git/docs/sr/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Изворни код</a>
+</footer>
+</body>
+</html>

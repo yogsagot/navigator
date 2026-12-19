@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="mn" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Виджетийн үзэсгэлэн - Navigator</title>
+<meta name="description" content="navkit ба navml-ийн хуваалцдаг виджет бүрд нэг хуудас: хэрхэн харагддаг, .nml-д хэрхэн зарлах, Python-д хэрхэн бүтээх, мөн түүний шинж чанарууд, үйл явдлууд ба товчнууд. Зургуудыг хуудас бүрийн...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/mn/widgets/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/widgets/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/widgets/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/widgets/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/widgets/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/widgets/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/widgets/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/widgets/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/widgets/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/widgets/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/widgets/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/widgets/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/widgets/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/widgets/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/widgets/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/widgets/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/widgets/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/widgets/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/widgets/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/widgets/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/widgets/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/widgets/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/widgets/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/widgets/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/widgets/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/widgets/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/widgets/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/widgets/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/widgets/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/widgets/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/widgets/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/widgets/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/widgets/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/widgets/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/widgets/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/widgets/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/widgets/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/widgets/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/widgets/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/widgets/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/widgets/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/widgets/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/widgets/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/widgets/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/widgets/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/widgets/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/widgets/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/widgets/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/widgets/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/widgets/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/widgets/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/widgets/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/widgets/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/widgets/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/widgets/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/widgets/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/widgets/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/widgets/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/widgets/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/widgets/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/widgets/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/widgets/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/widgets/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/widgets/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../assets/site.css">
+<script src="../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Виджетийн үзэсгэлэн</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../mn/index.html"><span class="hot">А</span>гуулга</a>
+    <a href="../../../../install/index.html"><span class="hot">С</span>уулгах</a>
+    <a href="../../../../mn/themes/index.html"><span class="hot">З</span>агварууд</a>
+    <a href="../index.html"><span class="hot">Г</span>арын авлага</a>
+    <a href="../../../reference/index.html"><span class="hot">Л</span>авлах</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">Х</span>эл</summary>
+      <ul class="menubox">
+<li><a href="../../en/widgets/index.html" lang="en">English</a></li>
+<li><a href="../../lv/widgets/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/widgets/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/widgets/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/widgets/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/widgets/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/widgets/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/widgets/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/widgets/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/widgets/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/widgets/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/widgets/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/widgets/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh_TW/widgets/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/widgets/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/widgets/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/widgets/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/widgets/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/widgets/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/widgets/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/widgets/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/widgets/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/widgets/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/widgets/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/widgets/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/widgets/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/widgets/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/widgets/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/widgets/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/widgets/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/widgets/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/widgets/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/widgets/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/widgets/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/widgets/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/widgets/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/widgets/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/widgets/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/widgets/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/widgets/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/widgets/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/widgets/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/widgets/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/widgets/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/widgets/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/widgets/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/widgets/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/widgets/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/widgets/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/widgets/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/widgets/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/widgets/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/widgets/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/widgets/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/widgets/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/widgets/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/widgets/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/widgets/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="index.html" lang="mn" aria-current="true">Монгол</a></li>
+<li><a href="../../ku/widgets/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/widgets/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa_AF/widgets/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/widgets/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">Ф</span>онт</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Системийн тогтмол өргөнтэй фонт</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Агуулга</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Агуулга">
+    <div class="frame">
+      <p class="caption">Агуулга</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../index.html">Хөгжүүлэгчдэд</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../index.html">Програмчлалын гарын авлага</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../01-overview.html">Тойм</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../02-event-loop.html">Үйл явдлын давталт</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../03-widgets.html">Виджетүүд</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../04-reactive.html">Реактив утгууд</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../05-events-commands-keys.html">Үйл явдал, тушаал ба товч</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../06-stylesheets.html">Загварын хүснэгт</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../07-nml-syntax.html">.nml хэл</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../08-components.html">Компонентууд</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../09-dialogs-and-controls.html">Харилцах цонх ба удирдлагын элементүүд</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../10-windows-and-menus.html">Цонх ба цэс</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../11-widgets-from-python.html">Python-оос виджет ашиглах</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../12-database.html">Өгөгдлийн сан</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../13-i18n.html">Орчуулга ба баруунаас зүүн тийш бичигдэх текст</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../14-navigator-app.html">Navigator-ийн дотор</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../15-plugins.html">Плагин бичих</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../16-testing.html">Тестлэх</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="index.html" aria-current="page">Виджетийн үзэсгэлэн</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-0"><span class="mark">[-]</span> Текст ба товчнууд</button></li>
+<li class="page" data-in="showroom-0"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="static-text.html">StaticText</a></li>
+<li class="page" data-in="showroom-0"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="label.html">Label</a></li>
+<li class="page" data-in="showroom-0"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="button.html">Button</a></li>
+<li class="page" data-in="showroom-0"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="button-row.html">ButtonRow</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-1"><span class="mark">[-]</span> Оролт</button></li>
+<li class="page" data-in="showroom-1"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="input-line.html">InputLine</a></li>
+<li class="page" data-in="showroom-1"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="field.html">Field</a></li>
+<li class="page" data-in="showroom-1"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="masked-line.html">MaskedLine</a></li>
+<li class="page" data-in="showroom-1"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="masked-field.html">MaskedField</a></li>
+<li class="page" data-in="showroom-1"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="hex-line.html">HexLine</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-2"><span class="mark">[-]</span> Сонголтууд</button></li>
+<li class="page" data-in="showroom-2"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="check-boxes.html">CheckBoxes</a></li>
+<li class="page" data-in="showroom-2"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="radio-buttons.html">RadioButtons</a></li>
+<li class="page" data-in="showroom-2"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="choice-line.html">ChoiceLine</a></li>
+<li class="page" data-in="showroom-2"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="choice-field.html">ChoiceField</a></li>
+<li class="page" data-in="showroom-2"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="drop-down.html">DropDown</a></li>
+<li class="page" data-in="showroom-2"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="color-selector.html">ColorSelector</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-3"><span class="mark">[-]</span> Жагсаалт ба мод</button></li>
+<li class="page" data-in="showroom-3"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="list-viewer.html">ListViewer</a></li>
+<li class="page" data-in="showroom-3"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="tree-view.html">TreeView</a></li>
+<li class="page" data-in="showroom-3"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="history-list.html">HistoryList</a></li>
+<li class="page" data-in="showroom-3"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="file-list.html">FileList</a></li>
+<li class="page" data-in="showroom-3"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="file-dialog.html">FileDialog</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-4"><span class="mark">[-]</span> Огноо ба цаг</button></li>
+<li class="page" data-in="showroom-4"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="date-field.html">DateField</a></li>
+<li class="page" data-in="showroom-4"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="date-button.html">DateButton</a></li>
+<li class="page" data-in="showroom-4"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="time-field.html">TimeField</a></li>
+<li class="page" data-in="showroom-4"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="time-button.html">TimeButton</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-5"><span class="mark">[-]</span> Харилцах цонх ба бүлэглэх</button></li>
+<li class="page" data-in="showroom-5"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="modal.html">Modal</a></li>
+<li class="page" data-in="showroom-5"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="dialog.html">Dialog</a></li>
+<li class="page" data-in="showroom-5"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="group-box.html">GroupBox</a></li>
+<li class="page" data-in="showroom-5"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="scroll-bar.html">ScrollBar</a></li>
+<li class="page" data-in="showroom-5"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="tab-view.html">TabView</a></li>
+<li class="page" data-in="showroom-5"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="tab-strip.html">TabStrip</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-6"><span class="mark">[-]</span> Байрлалууд</button></li>
+<li class="page" data-in="showroom-6"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="horizontal-layout.html">HorizontalLayout</a></li>
+<li class="page" data-in="showroom-6"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="vertical-layout.html">VerticalLayout</a></li>
+<li class="page" data-in="showroom-6"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="grid-layout.html">GridLayout</a></li>
+<li class="page" data-in="showroom-6"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="dock-layout.html">DockLayout</a></li>
+<li class="page" data-in="showroom-6"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="stack-layout.html">StackLayout</a></li>
+<li class="page" data-in="showroom-6"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="spacer.html">Spacer</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-7"><span class="mark">[-]</span> Цонхнууд</button></li>
+<li class="page" data-in="showroom-7"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="desktop.html">Desktop</a></li>
+<li class="page" data-in="showroom-7"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="window.html">Window</a></li>
+<li class="page" data-in="showroom-7"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="window-list.html">WindowList</a></li>
+<li class="page" data-in="showroom-7"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="window-strip.html">WindowStrip</a></li>
+<li class="page" data-in="showroom-7"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="window-manager-dialog.html">WindowManagerDialog</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-8"><span class="mark">[-]</span> Цэсүүд</button></li>
+<li class="page" data-in="showroom-8"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="menu-bar.html">MenuBar</a></li>
+<li class="page" data-in="showroom-8"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="menu-box.html">MenuBox</a></li>
+<li class="page" data-in="showroom-8"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="popup-menu.html">PopupMenu</a></li>
+<li class="page" data-in="showroom-8"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="context-menu.html">ContextMenu</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-9"><span class="mark">[-]</span> Хариу мэдээлэл ба цаг хугацаа</button></li>
+<li class="page" data-in="showroom-9"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="progress-bar.html">ProgressBar</a></li>
+<li class="page" data-in="showroom-9"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="spinner.html">Spinner</a></li>
+<li class="page" data-in="showroom-9"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="toast.html">Toast</a></li>
+<li class="page" data-in="showroom-9"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="timer.html">Timer</a></li>
+<li class="page" data-in="showroom-9"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="option-strip.html">OptionStrip</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   └─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-10"><span class="mark">[-]</span> Өөрийнхөө виджетийг бүтээх</button></li>
+<li class="page" data-in="showroom-10"><span class="lines" aria-hidden="true">│     ├─</span><a class="label" href="control.html">Control</a></li>
+<li class="page" data-in="showroom-10"><span class="lines" aria-hidden="true">│     ├─</span><a class="label" href="cluster.html">Cluster</a></li>
+<li class="page" data-in="showroom-10"><span class="lines" aria-hidden="true">│     ├─</span><a class="label" href="widget.html">Widget</a></li>
+<li class="page" data-in="showroom-10"><span class="lines" aria-hidden="true">│     └─</span><a class="label" href="tooltip.html">Tooltip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../reference/index.html">Сангийн лавлах</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../reference/navkit/index.html"><span class="mark">[+]</span> navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../reference/navml/index.html"><span class="mark">[+]</span> navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../reference/navigator/index.html"><span class="mark">[+]</span> navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../reference/tools/index.html"><span class="mark">[+]</span> tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="mn" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Виджетийн үзэсгэлэн</h1>
+<article>
+<p>navkit ба navml-ийн хуваалцдаг виджет бүрд нэг хуудас: хэрхэн харагддаг, <code>.nml</code>-д хэрхэн зарлах, Python-д хэрхэн бүтээх, мөн түүний шинж чанарууд, үйл явдлууд ба товчнууд. Зургуудыг хуудас бүрийн өөрийн Python жишээнээс Navigator-ийн анхдагч загвараар <code>tools/widget_shots.py</code> зурдаг.</p>
+<p>Эдгээр нь хоорондоо хэрхэн уялддагийг мэдэхийн тулд эхлээд <a href="../09-dialogs-and-controls.html">Харилцах цонх ба удирдлагын элементүүд</a> ба <a href="../11-widgets-from-python.html">Python-оос виджет ашиглах</a> гарын авлагуудыг уншина уу.</p>
+<h2 id="текст-ба-товчнууд">Текст ба товчнууд<a class="anchor" href="#%D1%82%D0%B5%D0%BA%D1%81%D1%82-%D0%B1%D0%B0-%D1%82%D0%BE%D0%B2%D1%87%D0%BD%D1%83%D1%83%D0%B4" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="static-text.html">StaticText</a> -- хэзээ ч фокус авдаггүй текст, мөр шилжүүлсэн эсвэл шилжүүлээгүй</li>
+<li><a href="label.html">Label</a> -- тэмдэглэсэн үсэг нь өөр удирдлагын элементэд фокус өгдөг бичвэр</li>
+<li><a href="button.html">Button</a> -- дарах товч: тушаал, эсвэл боловсруулах дарал</li>
+<li><a href="button-row.html">ButtonRow</a> -- харилцах цонхны өөрийн товчнууд, нэг эгнээнд төвд</li>
+</ul>
+<h2 id="оролт">Оролт<a class="anchor" href="#%D0%BE%D1%80%D0%BE%D0%BB%D1%82" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="input-line.html">InputLine</a> -- засварлаж болох нэг мөр текст</li>
+<li><a href="field.html">Field</a> -- бичвэр, оруулах мөр ба түүхийн товч нэг эгнээнд</li>
+<li><a href="masked-line.html">MaskedLine</a> -- зөвхөн маскийн зөвшөөрснийг авдаг мөр</li>
+<li><a href="masked-field.html">MaskedField</a> -- бичвэртэйгээ маскласан мөр</li>
+<li><a href="hex-line.html">HexLine</a> -- арван зургаатын тооллоор бичсэн байтууд</li>
+</ul>
+<h2 id="сонголтууд">Сонголтууд<a class="anchor" href="#%D1%81%D0%BE%D0%BD%D0%B3%D0%BE%D0%BB%D1%82%D1%83%D1%83%D0%B4" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="check-boxes.html">CheckBoxes</a> -- хэд хэдэн асаах/унтраах сэлгүүр, битүүдийн нэг утга</li>
+<li><a href="radio-buttons.html">RadioButtons</a> -- хэд хэдэн хувилбараас нэг сонголт</li>
+<li><a href="choice-line.html">ChoiceLine</a> -- хэд хэдэн хувилбараас нэг сонголт, нэг мөрөнд харуулсан</li>
+<li><a href="choice-field.html">ChoiceField</a> -- бичвэртэйгээ сонголтын мөр</li>
+<li><a href="drop-down.html">DropDown</a> -- мөрийн доор унждаг жагсаалт</li>
+<li><a href="color-selector.html">ColorSelector</a> -- арван зургаан өнгөөс сонгосон урд талын ба арын өнгө</li>
+</ul>
+<h2 id="жагсаалт-ба-мод">Жагсаалт ба мод<a class="anchor" href="#%D0%B6%D0%B0%D0%B3%D1%81%D0%B0%D0%B0%D0%BB%D1%82-%D0%B1%D0%B0-%D0%BC%D0%BE%D0%B4" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="list-viewer.html">ListViewer</a> -- заагчтай гүйлгэдэг жагсаалт</li>
+<li><a href="tree-view.html">TreeView</a> -- салбаруудаа нээж хаадаг мод</li>
+<li><a href="history-list.html">HistoryList</a> -- өмнө бичсэн мөрүүд, тэдгээрийн ард байгаа <code>History</code></li>
+<li><a href="file-list.html">FileList</a> -- файл сонгох харилцах цонхонд зориулсан хавтасны файлууд</li>
+<li><a href="file-dialog.html">FileDialog</a> -- файл нээх эсвэл хадгалах</li>
+</ul>
+<h2 id="огноо-ба-цаг">Огноо ба цаг<a class="anchor" href="#%D0%BE%D0%B3%D0%BD%D0%BE%D0%BE-%D0%B1%D0%B0-%D1%86%D0%B0%D0%B3" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="date-field.html">DateField</a> -- хэсэг хэсгээр нь бичдэг огноо, хуанлийн товчтой</li>
+<li><a href="date-button.html">DateButton</a> -- хуанли унжуулдаг товч, мөн түүн доторх <code>Calendar</code></li>
+<li><a href="time-field.html">TimeField</a> -- хэсэг хэсгээр нь бичдэг цаг, сонгогчийн товчтой</li>
+<li><a href="time-button.html">TimeButton</a> -- цаг сонгогч унжуулдаг товч</li>
+</ul>
+<h2 id="харилцах-цонх-ба-бүлэглэх">Харилцах цонх ба бүлэглэх<a class="anchor" href="#%D1%85%D0%B0%D1%80%D0%B8%D0%BB%D1%86%D0%B0%D1%85-%D1%86%D0%BE%D0%BD%D1%85-%D0%B1%D0%B0-%D0%B1%D2%AF%D0%BB%D1%8D%D0%B3%D0%BB%D1%8D%D1%85" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="modal.html">Modal</a> -- хаагдах хүртлээ гарыг барьдаг хүрээтэй цонх</li>
+<li><a href="dialog.html">Dialog</a> -- нэг эгнээ товчтой, хариу буцаадаг модал цонх</li>
+<li><a href="group-box.html">GroupBox</a> -- холбоотой удирдлагын элементүүдийг тойрсон бичвэртэй хүрээ</li>
+<li><a href="scroll-bar.html">ScrollBar</a> -- сумтай, гулсагчтай мөр</li>
+<li><a href="tab-view.html">TabView</a> -- табуудын ард байгаа хуудсууд, мөн тэдгээрийн нэг болох <code>TabPage</code></li>
+<li><a href="tab-strip.html">TabStrip</a> -- дангаараа байгаа нэг эгнээ таб</li>
+</ul>
+<h2 id="байрлалууд">Байрлалууд<a class="anchor" href="#%D0%B1%D0%B0%D0%B9%D1%80%D0%BB%D0%B0%D0%BB%D1%83%D1%83%D0%B4" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="horizontal-layout.html">HorizontalLayout</a> -- хүүхдүүд зэрэгцээ</li>
+<li><a href="vertical-layout.html">VerticalLayout</a> -- хүүхдүүд нэг нэгнийхээ доор</li>
+<li><a href="grid-layout.html">GridLayout</a> -- хүүхдүүд мөр ба баганаар</li>
+<li><a href="dock-layout.html">DockLayout</a> -- ирмэгүүдэд наалдсан хүүхдүүд, нэг нь үлдсэнийг дүүргэнэ</li>
+<li><a href="stack-layout.html">StackLayout</a> -- бие биенийхээ дээр давхарласан хүүхдүүд, нэг нь харагдана</li>
+<li><a href="spacer.html">Spacer</a> -- байрлалын сунгадаг хоосон зай</li>
+</ul>
+<h2 id="цонхнууд">Цонхнууд<a class="anchor" href="#%D1%86%D0%BE%D0%BD%D1%85%D0%BD%D1%83%D1%83%D0%B4" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="desktop.html">Desktop</a> -- цонхнуудын байрладаг давхарга</li>
+<li><a href="window.html">Window</a> -- зөөгддөг, хэмжээ нь өөрчлөгддөг, томруулагддаг хүрээтэй цонх</li>
+<li><a href="window-list.html">WindowList</a> -- нээлттэй цонхнууд жагсаалтаар</li>
+<li><a href="window-strip.html">WindowStrip</a> -- нээлттэй цонхнууд нэг эгнээ табаар</li>
+<li><a href="window-manager-dialog.html">WindowManagerDialog</a> -- цонхнуудыг жагсааж, сэлгэж, хаадаг харилцах цонх</li>
+</ul>
+<h2 id="цэсүүд">Цэсүүд<a class="anchor" href="#%D1%86%D1%8D%D1%81%D2%AF%D2%AF%D0%B4" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="menu-bar.html">MenuBar</a> -- цэсүүдийн мөр, <code>SubMenu</code>, <code>MenuItem</code> ба <code>MenuLine</code>-тай</li>
+<li><a href="menu-box.html">MenuBox</a> -- цэсийн доош нээгддэг хайрцаг</li>
+<li><a href="popup-menu.html">PopupMenu</a> -- хаана ч харуулж, сонгосон зүйлээ хариу болгон буцаадаг цэс</li>
+<li><a href="context-menu.html">ContextMenu</a> -- баруун товчоор дарахад гарч ирэх цэс</li>
+</ul>
+<h2 id="хариу-мэдээлэл-ба-цаг-хугацаа">Хариу мэдээлэл ба цаг хугацаа<a class="anchor" href="#%D1%85%D0%B0%D1%80%D0%B8%D1%83-%D0%BC%D1%8D%D0%B4%D1%8D%D1%8D%D0%BB%D1%8D%D0%BB-%D0%B1%D0%B0-%D1%86%D0%B0%D0%B3-%D1%85%D1%83%D0%B3%D0%B0%D1%86%D0%B0%D0%B0" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="progress-bar.html">ProgressBar</a> -- ажлын хэдий хэмжээ хийгдсэн</li>
+<li><a href="spinner.html">Spinner</a> -- үргэлжлэх хугацаа нь үл мэдэгдэх, явагдаж буй ажил</li>
+<li><a href="toast.html">Toast</a> -- өөрөө алга болдог богино мэдэгдэл</li>
+<li><a href="timer.html">Timer</a> -- тэмдэглэгээнд зарласан, тодорхой хугацаа тутамд цохилт</li>
+<li><a href="option-strip.html">OptionStrip</a> -- хүрээний ирмэгийн дагуух сэлгүүрүүд</li>
+</ul>
+<h2 id="өөрийнхөө-виджетийг-бүтээх">Өөрийнхөө виджетийг бүтээх<a class="anchor" href="#%D3%A9%D3%A9%D1%80%D0%B8%D0%B9%D0%BD%D1%85%D3%A9%D3%A9-%D0%B2%D0%B8%D0%B4%D0%B6%D0%B5%D1%82%D0%B8%D0%B9%D0%B3-%D0%B1%D2%AF%D1%82%D1%8D%D1%8D%D1%85" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="control.html">Control</a> -- харилцах цонхны гар хүрдэг удирдлагын элемент бүрийн үндсэн класс</li>
+<li><a href="cluster.html">Cluster</a> -- сонгох нүд ба радио товчнуудын үндсэн класс</li>
+<li><a href="widget.html">Widget</a> -- дэлгэц дээрх бүх зүйлийн navkit дахь үндсэн класс</li>
+<li><a href="tooltip.html">Tooltip</a> -- виджетийн дээр харагддаг зөвлөмж</li>
+</ul>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../mn/index.html" data-key="F1"><span class="key">1</span>Тусламж</a>
+<a href="../../../../install/index.html" data-key="F2"><span class="key">2</span>Суулгах</a>
+<a href="static-text.html" data-key="F4" rel="next"><span class="key">4</span>Дараах</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/mn/widgets/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Эх код</a>
+</footer>
+</body>
+</html>

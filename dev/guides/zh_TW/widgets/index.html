@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="zh-TW" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>控制項展示 - Navigator</title>
+<meta name="description" content="navkit 與 navml 共用的每一個控制項，各佔一頁：它的外觀、如何在 .nml 中宣告、如何在 Python 中建立，以及它的屬性、事件與按鍵。圖片由 tools/widget_shots.py 依各頁自己的 Python 範例，以 Navigator 的預設主題繪製。">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/zh_TW/widgets/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/widgets/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/widgets/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/widgets/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/widgets/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/widgets/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/widgets/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/widgets/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/widgets/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/widgets/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/widgets/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/widgets/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/widgets/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/widgets/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/widgets/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/widgets/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/widgets/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/widgets/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/widgets/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/widgets/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/widgets/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/widgets/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/widgets/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/widgets/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/widgets/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/widgets/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/widgets/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/widgets/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/widgets/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/widgets/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/widgets/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/widgets/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/widgets/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/widgets/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/widgets/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/widgets/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/widgets/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/widgets/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/widgets/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/widgets/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/widgets/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/widgets/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/widgets/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/widgets/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/widgets/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/widgets/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/widgets/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/widgets/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/widgets/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/widgets/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/widgets/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/widgets/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/widgets/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/widgets/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/widgets/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/widgets/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/widgets/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/widgets/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/widgets/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/widgets/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/widgets/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/widgets/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/widgets/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/widgets/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../assets/site.css">
+<script src="../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">控制項展示</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../zh_TW/index.html"><span class="hot">目</span>錄</a>
+    <a href="../../../../install/index.html"><span class="hot">安</span>裝</a>
+    <a href="../../../../zh_TW/themes/index.html"><span class="hot">主</span>題</a>
+    <a href="../index.html"><span class="hot">指</span>南</a>
+    <a href="../../../reference/index.html"><span class="hot">參</span>考</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">語</span>言</summary>
+      <ul class="menubox">
+<li><a href="../../en/widgets/index.html" lang="en">English</a></li>
+<li><a href="../../lv/widgets/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/widgets/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/widgets/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/widgets/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/widgets/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/widgets/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/widgets/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/widgets/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/widgets/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/widgets/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/widgets/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/widgets/index.html" lang="ko">한국어</a></li>
+<li><a href="index.html" lang="zh-TW" aria-current="true">繁體中文</a></li>
+<li><a href="../../uk/widgets/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/widgets/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/widgets/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/widgets/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/widgets/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/widgets/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/widgets/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/widgets/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/widgets/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/widgets/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/widgets/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/widgets/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/widgets/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/widgets/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/widgets/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/widgets/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/widgets/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/widgets/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/widgets/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/widgets/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/widgets/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/widgets/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/widgets/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/widgets/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/widgets/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/widgets/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/widgets/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/widgets/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/widgets/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/widgets/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/widgets/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/widgets/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/widgets/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/widgets/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/widgets/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/widgets/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/widgets/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/widgets/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/widgets/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/widgets/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/widgets/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/widgets/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/widgets/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/widgets/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/widgets/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/widgets/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/widgets/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa_AF/widgets/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/widgets/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">字</span>型</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> 系統等寬字型</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ 目錄</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="目錄">
+    <div class="frame">
+      <p class="caption">目錄</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../index.html">開發人員</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../index.html">程式設計指南</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../01-overview.html">概觀</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../02-event-loop.html">事件迴圈</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../03-widgets.html">控制項</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../04-reactive.html">反應式值</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../05-events-commands-keys.html">事件、命令與按鍵</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../06-stylesheets.html">樣式表</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../07-nml-syntax.html">.nml 語言</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../08-components.html">元件</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../09-dialogs-and-controls.html">對話方塊與控制項</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../10-windows-and-menus.html">視窗與選單</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../11-widgets-from-python.html">從 Python 使用控制項</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../12-database.html">資料庫</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../13-i18n.html">翻譯與從右到左的文字</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../14-navigator-app.html">Navigator 的內部</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../15-plugins.html">撰寫外掛程式</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../16-testing.html">測試</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="index.html" aria-current="page">控制項展示</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-0"><span class="mark">[-]</span> 文字與按鈕</button></li>
+<li class="page" data-in="showroom-0"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="static-text.html">StaticText</a></li>
+<li class="page" data-in="showroom-0"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="label.html">Label</a></li>
+<li class="page" data-in="showroom-0"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="button.html">Button</a></li>
+<li class="page" data-in="showroom-0"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="button-row.html">ButtonRow</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-1"><span class="mark">[-]</span> 輸入</button></li>
+<li class="page" data-in="showroom-1"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="input-line.html">InputLine</a></li>
+<li class="page" data-in="showroom-1"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="field.html">Field</a></li>
+<li class="page" data-in="showroom-1"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="masked-line.html">MaskedLine</a></li>
+<li class="page" data-in="showroom-1"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="masked-field.html">MaskedField</a></li>
+<li class="page" data-in="showroom-1"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="hex-line.html">HexLine</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-2"><span class="mark">[-]</span> 選擇</button></li>
+<li class="page" data-in="showroom-2"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="check-boxes.html">CheckBoxes</a></li>
+<li class="page" data-in="showroom-2"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="radio-buttons.html">RadioButtons</a></li>
+<li class="page" data-in="showroom-2"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="choice-line.html">ChoiceLine</a></li>
+<li class="page" data-in="showroom-2"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="choice-field.html">ChoiceField</a></li>
+<li class="page" data-in="showroom-2"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="drop-down.html">DropDown</a></li>
+<li class="page" data-in="showroom-2"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="color-selector.html">ColorSelector</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-3"><span class="mark">[-]</span> 清單與樹狀結構</button></li>
+<li class="page" data-in="showroom-3"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="list-viewer.html">ListViewer</a></li>
+<li class="page" data-in="showroom-3"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="tree-view.html">TreeView</a></li>
+<li class="page" data-in="showroom-3"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="history-list.html">HistoryList</a></li>
+<li class="page" data-in="showroom-3"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="file-list.html">FileList</a></li>
+<li class="page" data-in="showroom-3"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="file-dialog.html">FileDialog</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-4"><span class="mark">[-]</span> 日期與時間</button></li>
+<li class="page" data-in="showroom-4"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="date-field.html">DateField</a></li>
+<li class="page" data-in="showroom-4"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="date-button.html">DateButton</a></li>
+<li class="page" data-in="showroom-4"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="time-field.html">TimeField</a></li>
+<li class="page" data-in="showroom-4"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="time-button.html">TimeButton</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-5"><span class="mark">[-]</span> 對話方塊與分組</button></li>
+<li class="page" data-in="showroom-5"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="modal.html">Modal</a></li>
+<li class="page" data-in="showroom-5"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="dialog.html">Dialog</a></li>
+<li class="page" data-in="showroom-5"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="group-box.html">GroupBox</a></li>
+<li class="page" data-in="showroom-5"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="scroll-bar.html">ScrollBar</a></li>
+<li class="page" data-in="showroom-5"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="tab-view.html">TabView</a></li>
+<li class="page" data-in="showroom-5"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="tab-strip.html">TabStrip</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-6"><span class="mark">[-]</span> 版面配置</button></li>
+<li class="page" data-in="showroom-6"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="horizontal-layout.html">HorizontalLayout</a></li>
+<li class="page" data-in="showroom-6"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="vertical-layout.html">VerticalLayout</a></li>
+<li class="page" data-in="showroom-6"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="grid-layout.html">GridLayout</a></li>
+<li class="page" data-in="showroom-6"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="dock-layout.html">DockLayout</a></li>
+<li class="page" data-in="showroom-6"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="stack-layout.html">StackLayout</a></li>
+<li class="page" data-in="showroom-6"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="spacer.html">Spacer</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-7"><span class="mark">[-]</span> 視窗</button></li>
+<li class="page" data-in="showroom-7"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="desktop.html">Desktop</a></li>
+<li class="page" data-in="showroom-7"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="window.html">Window</a></li>
+<li class="page" data-in="showroom-7"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="window-list.html">WindowList</a></li>
+<li class="page" data-in="showroom-7"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="window-strip.html">WindowStrip</a></li>
+<li class="page" data-in="showroom-7"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="window-manager-dialog.html">WindowManagerDialog</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-8"><span class="mark">[-]</span> 選單</button></li>
+<li class="page" data-in="showroom-8"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="menu-bar.html">MenuBar</a></li>
+<li class="page" data-in="showroom-8"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="menu-box.html">MenuBox</a></li>
+<li class="page" data-in="showroom-8"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="popup-menu.html">PopupMenu</a></li>
+<li class="page" data-in="showroom-8"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="context-menu.html">ContextMenu</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-9"><span class="mark">[-]</span> 回饋與時間</button></li>
+<li class="page" data-in="showroom-9"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="progress-bar.html">ProgressBar</a></li>
+<li class="page" data-in="showroom-9"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="spinner.html">Spinner</a></li>
+<li class="page" data-in="showroom-9"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="toast.html">Toast</a></li>
+<li class="page" data-in="showroom-9"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="timer.html">Timer</a></li>
+<li class="page" data-in="showroom-9"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="option-strip.html">OptionStrip</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   └─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-10"><span class="mark">[-]</span> 打造自己的控制項</button></li>
+<li class="page" data-in="showroom-10"><span class="lines" aria-hidden="true">│     ├─</span><a class="label" href="control.html">Control</a></li>
+<li class="page" data-in="showroom-10"><span class="lines" aria-hidden="true">│     ├─</span><a class="label" href="cluster.html">Cluster</a></li>
+<li class="page" data-in="showroom-10"><span class="lines" aria-hidden="true">│     ├─</span><a class="label" href="widget.html">Widget</a></li>
+<li class="page" data-in="showroom-10"><span class="lines" aria-hidden="true">│     └─</span><a class="label" href="tooltip.html">Tooltip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../reference/index.html">程式庫參考</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../reference/navkit/index.html"><span class="mark">[+]</span> navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../reference/navml/index.html"><span class="mark">[+]</span> navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../reference/navigator/index.html"><span class="mark">[+]</span> navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../reference/tools/index.html"><span class="mark">[+]</span> tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="zh-TW" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">控制項展示</h1>
+<article>
+<p>navkit 與 navml 共用的每一個控制項，各佔一頁：它的外觀、如何在 <code>.nml</code> 中宣告、如何在 Python 中建立，以及它的屬性、事件與按鍵。圖片由 <code>tools/widget_shots.py</code> 依各頁自己的 Python 範例，以 Navigator 的預設主題繪製。</p>
+<p>請先閱讀<a href="../09-dialogs-and-controls.html">對話方塊與控制項</a>與<a href="../11-widgets-from-python.html">從 Python 使用控制項</a>，了解這些控制項如何組合在一起。</p>
+<h2 id="文字與按鈕">文字與按鈕<a class="anchor" href="#%E6%96%87%E5%AD%97%E8%88%87%E6%8C%89%E9%88%95" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="static-text.html">StaticText</a> -- 永遠不會取得焦點的文字，可自動換行或不換行</li>
+<li><a href="label.html">Label</a> -- 一個標題，其中標出的字母會把焦點交給另一個控制項</li>
+<li><a href="button.html">Button</a> -- 一個按鈕：一個命令，或一次要處理的點按</li>
+<li><a href="button-row.html">ButtonRow</a> -- 對話方塊自己的按鈕，在一列中置中</li>
+</ul>
+<h2 id="輸入">輸入<a class="anchor" href="#%E8%BC%B8%E5%85%A5" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="input-line.html">InputLine</a> -- 一行可編輯的文字</li>
+<li><a href="field.html">Field</a> -- 一列中的標題、輸入列與歷程記錄按鈕</li>
+<li><a href="masked-line.html">MaskedLine</a> -- 只接受遮罩所允許內容的輸入列</li>
+<li><a href="masked-field.html">MaskedField</a> -- 附有標題的遮罩輸入列</li>
+<li><a href="hex-line.html">HexLine</a> -- 以十六進位輸入的位元組</li>
+</ul>
+<h2 id="選擇">選擇<a class="anchor" href="#%E9%81%B8%E6%93%87" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="check-boxes.html">CheckBoxes</a> -- 數個開關，合成一個由位元組成的值</li>
+<li><a href="radio-buttons.html">RadioButtons</a> -- 從數個選項中選一個</li>
+<li><a href="choice-line.html">ChoiceLine</a> -- 從數個選項中選一個，顯示在一行中</li>
+<li><a href="choice-field.html">ChoiceField</a> -- 附有標題的選擇列</li>
+<li><a href="drop-down.html">DropDown</a> -- 在輸入列下方展開的清單</li>
+<li><a href="color-selector.html">ColorSelector</a> -- 從十六種顏色中挑選的前景色與背景色</li>
+</ul>
+<h2 id="清單與樹狀結構">清單與樹狀結構<a class="anchor" href="#%E6%B8%85%E5%96%AE%E8%88%87%E6%A8%B9%E7%8B%80%E7%B5%90%E6%A7%8B" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="list-viewer.html">ListViewer</a> -- 有游標的捲動清單</li>
+<li><a href="tree-view.html">TreeView</a> -- 可展開與摺疊分支的樹狀結構</li>
+<li><a href="history-list.html">HistoryList</a> -- 先前輸入過的各行，以及其背後的 <code>History</code></li>
+<li><a href="file-list.html">FileList</a> -- 目錄中的檔案，供檔案對話方塊使用</li>
+<li><a href="file-dialog.html">FileDialog</a> -- 開啟或儲存檔案</li>
+</ul>
+<h2 id="日期與時間">日期與時間<a class="anchor" href="#%E6%97%A5%E6%9C%9F%E8%88%87%E6%99%82%E9%96%93" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="date-field.html">DateField</a> -- 依各部分輸入的日期，附有日曆按鈕</li>
+<li><a href="date-button.html">DateButton</a> -- 展開日曆的按鈕，以及其中的 <code>Calendar</code></li>
+<li><a href="time-field.html">TimeField</a> -- 依各部分輸入的時間，附有挑選器按鈕</li>
+<li><a href="time-button.html">TimeButton</a> -- 展開時間挑選器的按鈕</li>
+</ul>
+<h2 id="對話方塊與分組">對話方塊與分組<a class="anchor" href="#%E5%B0%8D%E8%A9%B1%E6%96%B9%E5%A1%8A%E8%88%87%E5%88%86%E7%B5%84" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="modal.html">Modal</a> -- 有外框的方塊，在關閉之前一直佔用鍵盤</li>
+<li><a href="dialog.html">Dialog</a> -- 帶有一列按鈕並會傳回回答的強制回應方塊</li>
+<li><a href="group-box.html">GroupBox</a> -- 圍繞相關控制項、附有標題的外框</li>
+<li><a href="scroll-bar.html">ScrollBar</a> -- 有箭頭與捲動方塊的長條</li>
+<li><a href="tab-view.html">TabView</a> -- 位於標籤頁後方的頁面，以及代表其中一頁的 <code>TabPage</code></li>
+<li><a href="tab-strip.html">TabStrip</a> -- 單獨的一列標籤頁</li>
+</ul>
+<h2 id="版面配置">版面配置<a class="anchor" href="#%E7%89%88%E9%9D%A2%E9%85%8D%E7%BD%AE" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="horizontal-layout.html">HorizontalLayout</a> -- 子項並排</li>
+<li><a href="vertical-layout.html">VerticalLayout</a> -- 子項上下排列</li>
+<li><a href="grid-layout.html">GridLayout</a> -- 子項排成列與欄</li>
+<li><a href="dock-layout.html">DockLayout</a> -- 子項停靠在邊緣，其中一個填滿其餘空間</li>
+<li><a href="stack-layout.html">StackLayout</a> -- 子項彼此疊放，只顯示其中一個</li>
+<li><a href="spacer.html">Spacer</a> -- 由版面配置伸展的空白空間</li>
+</ul>
+<h2 id="視窗">視窗<a class="anchor" href="#%E8%A6%96%E7%AA%97" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="desktop.html">Desktop</a> -- 視窗所在的圖層</li>
+<li><a href="window.html">Window</a> -- 可移動、調整大小與縮放的有框視窗</li>
+<li><a href="window-list.html">WindowList</a> -- 以清單列出開啟的視窗</li>
+<li><a href="window-strip.html">WindowStrip</a> -- 以一列標籤頁列出開啟的視窗</li>
+<li><a href="window-manager-dialog.html">WindowManagerDialog</a> -- 列出、切換與關閉視窗的對話方塊</li>
+</ul>
+<h2 id="選單">選單<a class="anchor" href="#%E9%81%B8%E5%96%AE" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="menu-bar.html">MenuBar</a> -- 一列選單，以及 <code>SubMenu</code>、<code>MenuItem</code> 與 <code>MenuLine</code></li>
+<li><a href="menu-box.html">MenuBox</a> -- 選單拉下的方塊</li>
+<li><a href="popup-menu.html">PopupMenu</a> -- 可在任何地方顯示、並傳回所選項目的選單</li>
+<li><a href="context-menu.html">ContextMenu</a> -- 按右鍵出現的選單</li>
+</ul>
+<h2 id="回饋與時間">回饋與時間<a class="anchor" href="#%E5%9B%9E%E9%A5%8B%E8%88%87%E6%99%82%E9%96%93" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="progress-bar.html">ProgressBar</a> -- 工作完成了多少</li>
+<li><a href="spinner.html">Spinner</a> -- 正在進行、長度未知的工作</li>
+<li><a href="toast.html">Toast</a> -- 會自行消失的簡短訊息</li>
+<li><a href="timer.html">Timer</a> -- 每隔一段時間觸發一次，在標記中宣告</li>
+<li><a href="option-strip.html">OptionStrip</a> -- 沿著框線邊緣排列的開關</li>
+</ul>
+<h2 id="打造自己的控制項">打造自己的控制項<a class="anchor" href="#%E6%89%93%E9%80%A0%E8%87%AA%E5%B7%B1%E7%9A%84%E6%8E%A7%E5%88%B6%E9%A0%85" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="control.html">Control</a> -- 對話方塊的鍵盤所能到達的每個控制項的基底</li>
+<li><a href="cluster.html">Cluster</a> -- 核取方塊與選項按鈕的基底</li>
+<li><a href="widget.html">Widget</a> -- navkit 中螢幕上一切事物的基底</li>
+<li><a href="tooltip.html">Tooltip</a> -- 顯示在控制項上方的提示</li>
+</ul>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../zh_TW/index.html" data-key="F1"><span class="key">1</span>說明</a>
+<a href="../../../../install/index.html" data-key="F2"><span class="key">2</span>安裝</a>
+<a href="static-text.html" data-key="F4" rel="next"><span class="key">4</span>下一頁</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/zh_TW/widgets/README.md" data-key="F8" rel="noopener"><span class="key">8</span>原始碼</a>
+</footer>
+</body>
+</html>

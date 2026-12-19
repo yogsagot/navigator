@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="cs" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amazon S3 - Navigator</title>
+<meta name="description" content="Zásuvný modul S3 otevírá v panelu buckety: na Amazon S3 nebo na jakékoli službě, která mluví jeho protokolem, například MinIO, Ceph, Cloudflare R2, Backblaze B2, Wasabi nebo DigitalOcean Spaces....">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/cs/plugin_s3/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin_s3/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin_s3/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin_s3/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin_s3/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin_s3/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin_s3/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin_s3/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin_s3/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin_s3/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin_s3/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin_s3/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin_s3/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin_s3/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugin_s3/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin_s3/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin_s3/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin_s3/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin_s3/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin_s3/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin_s3/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin_s3/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin_s3/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin_s3/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin_s3/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin_s3/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin_s3/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin_s3/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin_s3/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin_s3/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin_s3/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin_s3/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin_s3/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin_s3/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin_s3/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin_s3/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin_s3/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin_s3/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin_s3/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin_s3/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin_s3/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin_s3/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin_s3/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin_s3/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin_s3/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin_s3/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin_s3/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin_s3/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin_s3/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin_s3/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin_s3/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin_s3/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin_s3/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin_s3/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin_s3/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin_s3/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin_s3/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin_s3/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin_s3/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin_s3/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin_s3/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin_s3/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugin_s3/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin_s3/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Amazon S3</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">O</span>bsah</a>
+    <a href="../../install/index.html"><span class="hot">I</span>nstalace</a>
+    <a href="../themes/index.html"><span class="hot">M</span>otivy</a>
+    <a href="../../dev/guides/cs/index.html"><span class="hot">P</span>říručky</a>
+    <a href="../../dev/reference/index.html"><span class="hot">R</span>eference</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">J</span>azyk</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin_s3/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin_s3/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin_s3/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin_s3/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin_s3/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin_s3/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin_s3/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin_s3/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin_s3/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin_s3/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin_s3/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin_s3/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin_s3/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh_TW/plugin_s3/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin_s3/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin_s3/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin_s3/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin_s3/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin_s3/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin_s3/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin_s3/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin_s3/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin_s3/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin_s3/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin_s3/index.html" lang="ur">اردو</a></li>
+<li><a href="index.html" lang="cs" aria-current="true">Čeština</a></li>
+<li><a href="../../sv/plugin_s3/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin_s3/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin_s3/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin_s3/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin_s3/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin_s3/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin_s3/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin_s3/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin_s3/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin_s3/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin_s3/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin_s3/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin_s3/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin_s3/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin_s3/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin_s3/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin_s3/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin_s3/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin_s3/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin_s3/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin_s3/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin_s3/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin_s3/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin_s3/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin_s3/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin_s3/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin_s3/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin_s3/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin_s3/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin_s3/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin_s3/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin_s3/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin_s3/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin_s3/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin_s3/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa_AF/plugin_s3/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin_s3/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">P</span>ísmo</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Systémové neproporcionální písmo</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Obsah</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Obsah">
+    <div class="frame">
+      <p class="caption">Obsah</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Nápověda k Navigatoru</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Soubory a adresáře</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Panely</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Operace se soubory</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Archivy</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Porovnávání</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Stromy adresářů</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Jiná místa než disk</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Práce jako root</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Spojení</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Záložky</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Prohlížení a úpravy souborů</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Prohlížeč</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Editor</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Makra</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Práce s Navigatorem</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Příkazový řádek a konzole</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Spuštění Navigatoru</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Okna</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Dialogová okna</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Kopírování a vkládání</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Nastavení</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Klávesy a barvy</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Uživatelská nabídka a přiřazení souborů</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Zásuvné moduly</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Nástroje</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Kalkulačka</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Nástroje</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Hra</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Nápověda k nápovědě</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Zásuvné moduly</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_httpindex/index.html">Adresáře HTTP</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Amazon S3</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#otev%C5%99en%C3%AD-bucketu">Otevření bucketu</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#co-se-zobrazuje">Co se zobrazuje</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#kdy%C5%BE-to-sel%C5%BEe">Když to selže</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_assistant/index.html">Asistent</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_packages/index.html">Balíčky</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_binaries/index.html">Binární soubory</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_documents/index.html">Dokumenty</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_photos/index.html">Fotky</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_git/index.html">Git</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snake/index.html">Had</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_music/index.html">Hudba</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_lsp/index.html">Jazykové servery</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_api/index.html">Klient API</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_irc/index.html">Klient IRC</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_containers/index.html">Kontejnery a Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mines/index.html">Miny</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_fifteen/index.html">Patnáctka</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mail/index.html">Pošta</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_projects/index.html">Projekty</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_pdftools/index.html">Práce s PDF</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_player/index.html">Přehrávač</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_reversi/index.html">Reversi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_preview/index.html">Rozdělený náhled</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_share/index.html">Sdílení přes web</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_processes/index.html">Seznam procesů</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_services/index.html">Služby</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_smb/index.html">SMB (sdílení Windows)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snapshots/index.html">Snímky</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_klondike/index.html">Solitaire Klondike</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vcs/index.html">Správa verzí</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vaults/index.html">Trezory</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_dirsizes/index.html">Velikosti adresářů</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_backups/index.html">Zálohy</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_encryption/index.html">Šifrování</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin_tags/index.html">Štítky</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="cs" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Amazon S3</h1>
+<article>
+<p>Zásuvný modul S3 otevírá v panelu buckety: na Amazon S3 nebo na jakékoli službě, která mluví jeho protokolem, například
+MinIO, Ceph, Cloudflare R2, Backblaze B2, Wasabi nebo DigitalOcean Spaces. Můžete je procházet, zobrazovat a upravovat
+soubory a pomocí <kbd>F5</kbd> kopírovat soubory dovnitř i ven. Potřebuje balíček Pythonu <code>boto3</code>, který se nainstaluje spolu
+se zásuvným modulem.</p>
+<h2 id="otevření-bucketu">Otevření bucketu<a class="anchor" href="#otev%C5%99en%C3%AD-bucketu" aria-hidden="true">§</a></h2>
+<p><code>Nástroje &gt; Spojení &gt; S3 (Amazon S3)...</code> (nebo <em>S3</em> pod <em>Spojení</em> v seznamu <kbd>Alt+F1</kbd>/<kbd>Alt+F2</kbd>) otevře správce spojení
+jako u ostatních protokolů (stránka <em>Spojení</em> v Nápovědě), s těmito řádky:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Řádek</th>
+<th>Co to je</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Koncový bod</em></td>
+<td>Adresa služby. Nové spojení začíná adresou Amazonu, <code>s3.amazonaws.com</code>; funguje i regionální, například <code>s3.eu-west-1.amazonaws.com</code>. Jakákoli jiná adresa, například <code>minio.lan:9000</code>, je samostatná služba</td>
+</tr>
+<tr>
+<td><em>Přístupový klíč</em></td>
+<td>Kdo jste. Prázdný použije už nastavené přihlašovací údaje AWS (prostředí, <code>~/.aws</code>, roli instance); název profilu z <code>~/.aws</code> použije tento profil; cokoli jiného je ID přístupového klíče a jeho tajný klíč se vyžádá jako heslo</td>
+</tr>
+<tr>
+<td><em>Bucket/adresář</em></td>
+<td>Bucket a adresář v něm, kde panel začíná. Prázdný vypíše buckety</td>
+</tr>
+<tr>
+<td><em>Šifrovat TLS (HTTPS)</em></td>
+<td>Zaškrtnuto, služba se dosahuje přes HTTPS (<code>s3://</code>); nezaškrtnuto, přes prosté HTTP (<code>s3+http://</code>), jak tomu často bývá u MinIO na vedlejším počítači</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Tajný klíč lze při vyžádání uchovat v klíčence pracovní plochy; nikam jinam se nikdy nezapisuje.</p>
+<p>Z příkazového řádku: <code>nav s3://s3.amazonaws.com/bucket/dir</code> nebo <code>nav s3+http://KEY@minio.lan:9000/bucket</code>.</p>
+<h2 id="co-se-zobrazuje">Co se zobrazuje<a class="anchor" href="#co-se-zobrazuje" aria-hidden="true">§</a></h2>
+<p>Kořen vypisuje buckety účtu. Klíč, který je vypisovat nesmí, může přesto otevřít bucket podle názvu. Uvnitř bucketu
+jsou adresáře prefixy objektů až po <code>/</code>.</p>
+<ul>
+<li>Soubor se při kopírování dovnitř nahraje celý: velký se nahrává po částech, jak se čte.</li>
+<li>Přejmenování souboru ho zkopíruje na serveru a smaže originál. Adresář se zkopíruje a pak smaže.</li>
+<li>Objekty nemají oprávnění, vlastníky ani odkazy, které by šlo nastavit, a jejich čas je čas nahrání.</li>
+</ul>
+<h2 id="když-to-selže">Když to selže<a class="anchor" href="#kdy%C5%BE-to-sel%C5%BEe" aria-hidden="true">§</a></h2>
+<p>Koncový bod, který nelze dosáhnout, spojení zavře a panel se vrátí na disk. Na chybný tajný klíč se program zeptá
+znovu. Bez jakýchkoli přihlašovacích údajů Navigator vyzve k zadání přístupového klíče nebo k jeho nastavení
+v <code>~/.aws</code>.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Nápověda</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Instalace</a>
+<a href="../plugin_httpindex/index.html" data-key="F3" rel="previous"><span class="key">3</span>Předchozí</a>
+<a href="../plugin_assistant/index.html" data-key="F4" rel="next"><span class="key">4</span>Další</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/s3/navigator_plugin_s3/docs/cs/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Zdrojový kód</a>
+</footer>
+</body>
+</html>

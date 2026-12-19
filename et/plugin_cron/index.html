@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="et" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cron - Navigator</title>
+<meta name="description" content="Plugin cron näitab ühes aknas kõike, mis selles arvutis ajakava järgi töötab: teie enda crontabi, süsteemi crontabe (/etc/crontab ja /etc/cron.d) ning systemd taimereid, nii süsteemi omi kui ka...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/et/plugin_cron/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin_cron/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin_cron/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin_cron/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin_cron/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin_cron/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin_cron/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin_cron/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin_cron/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin_cron/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin_cron/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin_cron/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin_cron/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin_cron/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugin_cron/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin_cron/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin_cron/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin_cron/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin_cron/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin_cron/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin_cron/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin_cron/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin_cron/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin_cron/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin_cron/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin_cron/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin_cron/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin_cron/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin_cron/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin_cron/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin_cron/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin_cron/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin_cron/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin_cron/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin_cron/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin_cron/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin_cron/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin_cron/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin_cron/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin_cron/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin_cron/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin_cron/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin_cron/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin_cron/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin_cron/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin_cron/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin_cron/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin_cron/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin_cron/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin_cron/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin_cron/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin_cron/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin_cron/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin_cron/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin_cron/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin_cron/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin_cron/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin_cron/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin_cron/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin_cron/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin_cron/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin_cron/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugin_cron/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin_cron/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Cron</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">S</span>isukord</a>
+    <a href="../../install/index.html"><span class="hot">P</span>aigaldus</a>
+    <a href="../themes/index.html"><span class="hot">T</span>eemad</a>
+    <a href="../../dev/guides/et/index.html"><span class="hot">J</span>uhendid</a>
+    <a href="../../dev/reference/index.html"><span class="hot">T</span>eatmik</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">K</span>eel</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin_cron/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin_cron/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin_cron/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin_cron/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin_cron/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin_cron/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin_cron/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin_cron/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin_cron/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin_cron/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin_cron/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin_cron/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin_cron/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh_TW/plugin_cron/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin_cron/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin_cron/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin_cron/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin_cron/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin_cron/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin_cron/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin_cron/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin_cron/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin_cron/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin_cron/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin_cron/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin_cron/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin_cron/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin_cron/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin_cron/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin_cron/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin_cron/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin_cron/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin_cron/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin_cron/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin_cron/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin_cron/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin_cron/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin_cron/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin_cron/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="index.html" lang="et" aria-current="true">Eesti</a></li>
+<li><a href="../../ca/plugin_cron/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin_cron/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin_cron/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin_cron/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin_cron/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin_cron/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin_cron/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin_cron/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin_cron/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin_cron/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin_cron/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin_cron/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin_cron/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin_cron/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin_cron/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin_cron/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin_cron/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin_cron/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin_cron/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin_cron/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin_cron/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa_AF/plugin_cron/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin_cron/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Süsteemi püsilaiusega font</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Sisukord</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Sisukord">
+    <div class="frame">
+      <p class="caption">Sisukord</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigatori abi</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Failid ja kataloogid</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Paneelid</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Failitoimingud</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Arhiivid</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Võrdlemine</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Kataloogipuud</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Kohad peale ketta</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Töö rootina</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Ühendused</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Järjehoidjad</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Failide vaatamine ja muutmine</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Vaatur</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Redaktor</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Makrod</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Navigatoriga töötamine</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Käsurida ja konsool</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Navigatori käivitamine</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Aknad</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Dialoogiaknad</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Kopeerimine ja kleepimine</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Seaded</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Klahvid ja värvid</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Kasutajamenüü ja failiseosed</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Lisamoodulid</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Tööriistad</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Kalkulaator</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Tööriistad</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Mäng</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Abi abist</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Lisamoodulid</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_api/index.html">API klient</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_assistant/index.html">Assistent</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_binaries/index.html">Binaarfailid</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Cron</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#aken">Aken</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#klahvid">Klahvid</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#oma-crontabi-muutmine">Oma crontabi muutmine</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_documents/index.html">Dokumendid</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mail/index.html">E-post</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_photos/index.html">Fotod</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_git/index.html">Git</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snapshots/index.html">Hetktõmmised</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_httpindex/index.html">HTTP kataloogid</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_irc/index.html">IRC klient</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_preview/index.html">Jagatud eelvaade</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_dirsizes/index.html">Kataloogide suurused</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_lsp/index.html">Keeleserverid</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_klondike/index.html">Klondike pasjanss</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_containers/index.html">Konteinerid ja Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_encryption/index.html">Krüpteerimine</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snake/index.html">Madu</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mines/index.html">Miinid</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_music/index.html">Muusika</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_player/index.html">Mängija</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_packages/index.html">Paketid</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_pdftools/index.html">PDF-tööriistad</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_projects/index.html">Projektid</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_processes/index.html">Protsesside loend</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_reversi/index.html">Reversi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vaults/index.html">Seifid</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_tags/index.html">Sildid</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_smb/index.html">SMB (Windowsi jagatud kaust)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_services/index.html">Teenused</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_backups/index.html">Varukoopiad</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_share/index.html">Veebijagamine</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vcs/index.html">Versioonihaldus</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin_fifteen/index.html">Viieteistkümnemäng</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="et" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Cron</h1>
+<article>
+<p>Plugin cron näitab ühes aknas kõike, mis selles arvutis ajakava järgi töötab: teie enda crontabi, süsteemi crontabe
+(<code>/etc/crontab</code> ja <code>/etc/cron.d</code>) ning systemd taimereid, nii süsteemi omi kui ka teie omi.</p>
+<h2 id="aken">Aken<a class="anchor" href="#aken" aria-hidden="true">§</a></h2>
+<p><code>Tööriistad &gt; Pluginad &gt; Cron-tööd ja taimerid...</code> avab selle. Iga rida on töö või taimer, esimesena see, mis käivitub
+järgmisena:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Veerg</th>
+<th>Mida see näitab</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Järgmine</em></td>
+<td>Millal see järgmisena käivitub, arvutatuna ajakavast (taimeri puhul nii, nagu systemd ütleb); <code>@reboot</code> töö puhul, mis käivitub algkäivitusel</td>
+</tr>
+<tr>
+<td><em>Ajakava</em></td>
+<td>Croni ajakava (<code>*/15 * * * *</code>, <code>@daily</code>) või <em>taimer</em></td>
+</tr>
+<tr>
+<td><em>Kasutaja</em></td>
+<td>Kelle nimel see töötab</td>
+</tr>
+<tr>
+<td><em>Allikas</em></td>
+<td><code>crontab</code> teie omade puhul, süsteemifaili nimi või taimeri üksus (<em>(teie)</em> teie enda omade puhul)</td>
+</tr>
+<tr>
+<td><em>Käsk</em></td>
+<td>Mis käivitatakse, või teenus, mille taimer käivitab</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Rea kohtspikker ütleb, millal taimer viimati käivitus ja millise faili millisel real töö asub. Töö, mis oma ajakava
+järgi enam ei käivitu, on tuhm. <kbd>Ctrl+R</kbd> loeb kõik uuesti.</p>
+<h2 id="klahvid">Klahvid<a class="anchor" href="#klahvid" aria-hidden="true">§</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Klahv</th>
+<th>Mida see teeb</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>F4</kbd>, <kbd>Enter</kbd></td>
+<td><em>Muuda</em>: teie crontab või süsteemifail, milles töö on, Navigatori redaktoris</td>
+</tr>
+<tr>
+<td><kbd>Ins</kbd></td>
+<td><em>Uus</em>: teie crontab redaktoris koos reaga, mis selgitab, kuidas tööd kirja panna</td>
+</tr>
+<tr>
+<td><kbd>F3</kbd></td>
+<td><em>Logi</em>: taimeri teenuse logi, mida vaaturis jälgitakse (cron kirjutab oma tööde väljundi süsteemilogisse või saadab selle e-postiga)</td>
+</tr>
+<tr>
+<td><kbd>F5</kbd></td>
+<td><em>Käivita kohe</em>: taimeri teenus käivitatakse kohe; cron-töö käsk pannakse käsureale, et saaksite selle läbi lugeda ja käivitada</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="oma-crontabi-muutmine">Oma crontabi muutmine<a class="anchor" href="#oma-crontabi-muutmine" aria-hidden="true">§</a></h2>
+<p><kbd>F4</kbd> ühel teie töödest (või <kbd>Ins</kbd>) avab teie crontabi redaktoris. Kui selle salvestate (<kbd>F2</kbd>), paigaldatakse see
+käsuga <code>crontab</code> ja aken loeb selle uuesti. Kui cron selle tagasi lükkab -- viga ajakavas --, näidatakse, mida cron
+ütles, ja midagi ei muutu: parandage rida ja salvestage uuesti.</p>
+<p>Süsteemi crontabid avanevad sellisena, nagu need on; nende salvestamiseks on vaja rooti õigusi, mida redaktor pakub
+(<em>Rootina</em>). Taimer on systemd üksus: muutke seda menüüs <code>Tööriistad &gt; Pluginad &gt; Teenused</code> (<kbd>F4</kbd>).</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Abi</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Paigaldus</a>
+<a href="../plugin_binaries/index.html" data-key="F3" rel="previous"><span class="key">3</span>Eelmine</a>
+<a href="../plugin_documents/index.html" data-key="F4" rel="next"><span class="key">4</span>Järgmine</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/cron/navigator_plugin_cron/docs/et/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Lähtekood</a>
+</footer>
+</body>
+</html>

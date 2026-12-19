@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="ur" dir="rtl" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kubernetes - Navigator</title>
+<meta name="description" content="Kubernetes پلگ ان آپ کے pods کے کنٹینرز کے اندر کی فائلیں ایک پینل میں اسی طرح کھولتا ہے جیسے Navigator کسی Docker کنٹینر کی فائلیں کھولتا ہے: انہیں براؤز کریں، دیکھیں اور ان میں ترمیم کریں، اور...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/ur/plugin_k8s/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin_k8s/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin_k8s/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin_k8s/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin_k8s/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin_k8s/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin_k8s/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin_k8s/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin_k8s/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin_k8s/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin_k8s/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin_k8s/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin_k8s/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin_k8s/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugin_k8s/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin_k8s/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin_k8s/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin_k8s/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin_k8s/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin_k8s/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin_k8s/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin_k8s/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin_k8s/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin_k8s/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin_k8s/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin_k8s/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin_k8s/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin_k8s/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin_k8s/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin_k8s/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin_k8s/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin_k8s/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin_k8s/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin_k8s/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin_k8s/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin_k8s/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin_k8s/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin_k8s/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin_k8s/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin_k8s/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin_k8s/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin_k8s/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin_k8s/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin_k8s/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin_k8s/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin_k8s/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin_k8s/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin_k8s/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin_k8s/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin_k8s/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin_k8s/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin_k8s/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin_k8s/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin_k8s/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin_k8s/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin_k8s/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin_k8s/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin_k8s/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin_k8s/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin_k8s/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin_k8s/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin_k8s/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugin_k8s/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin_k8s/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Kubernetes</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">ف</span>ہرست</a>
+    <a href="../../install/index.html"><span class="hot">ت</span>نصیب</a>
+    <a href="../themes/index.html"><span class="hot">ت</span>ھیمز</a>
+    <a href="../../dev/guides/ur/index.html"><span class="hot">گ</span>ائیڈز</a>
+    <a href="../../dev/reference/index.html"><span class="hot">ح</span>والہ</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">ز</span>بان</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin_k8s/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin_k8s/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin_k8s/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin_k8s/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin_k8s/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin_k8s/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin_k8s/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin_k8s/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin_k8s/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin_k8s/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin_k8s/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin_k8s/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin_k8s/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh_TW/plugin_k8s/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin_k8s/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin_k8s/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin_k8s/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin_k8s/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin_k8s/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin_k8s/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin_k8s/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin_k8s/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin_k8s/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin_k8s/index.html" lang="fa">فارسی</a></li>
+<li><a href="index.html" lang="ur" aria-current="true">اردو</a></li>
+<li><a href="../../cs/plugin_k8s/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin_k8s/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin_k8s/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin_k8s/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin_k8s/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin_k8s/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin_k8s/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin_k8s/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin_k8s/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin_k8s/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin_k8s/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin_k8s/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin_k8s/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin_k8s/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin_k8s/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin_k8s/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin_k8s/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin_k8s/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin_k8s/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin_k8s/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin_k8s/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin_k8s/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin_k8s/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin_k8s/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin_k8s/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin_k8s/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin_k8s/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin_k8s/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin_k8s/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin_k8s/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin_k8s/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin_k8s/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin_k8s/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin_k8s/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin_k8s/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin_k8s/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa_AF/plugin_k8s/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin_k8s/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">ف</span>ونٹ</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> سسٹم کا یکساں چوڑائی والا فونٹ</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ فہرست</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="فہرست">
+    <div class="frame">
+      <p class="caption">فہرست</p>
+      <div class="scroll">
+      <ul class="tree" dir="rtl">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigator کی مدد</a></li>
+<li class="group"><span class="lines" aria-hidden="true">┤─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> فائلیں اور ڈائریکٹریاں</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../panels.html">پینل</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../file-operations.html">فائل کے عمل</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../archives.html">آرکائیو</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../compare.html">موازنہ</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../trees.html">ڈائریکٹری درخت</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../drives.html">ڈسک کے علاوہ جگہیں</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../as-root.html">root کے طور پر کام</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../connections.html">کنکشن</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ┘─</span><a class="label" href="../bookmarks.html">بک مارک</a></li>
+<li class="group"><span class="lines" aria-hidden="true">┤─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> فائلیں دیکھنا اور ان میں تبدیلی کرنا</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../viewer.html">ناظر</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../editor.html">ایڈیٹر</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ┘─</span><a class="label" href="../macros.html">میکرو</a></li>
+<li class="group"><span class="lines" aria-hidden="true">┤─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Navigator کے ساتھ کام</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../console.html">کمانڈ لائن اور کنسول</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../command-line.html">Navigator شروع کرنا</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../windows.html">ونڈوز</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../dialogs.html">ڈائیلاگ باکس</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../clipboard.html">کاپی اور پیسٹ</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../settings.html">ترتیبات</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../customizing.html">کلیدیں اور رنگ</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../user-menu.html">صارف مینو اور فائل وابستگیاں</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ┘─</span><a class="label" href="../plugins.html">پلگ انز</a></li>
+<li class="group"><span class="lines" aria-hidden="true">┤─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> اوزار</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../calculator.html">کیلکولیٹر</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../utilities.html">یوٹیلٹیز</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../game.html">کھیل</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ┘─</span><a class="label" href="../help.html">مدد کے بارے میں مدد</a></li>
+<li class="group"><span class="lines" aria-hidden="true">┘─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> پلگ انز</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_api/index.html">API کلائنٹ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_git/index.html">Git</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_httpindex/index.html">HTTP ڈائریکٹریاں</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_irc/index.html">IRC کلائنٹ</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="index.html" aria-current="page">Kubernetes</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ┤─</span><a class="label" href="#pod-%DA%A9%DA%BE%D9%88%D9%84%D9%86%D8%A7">pod کھولنا</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ┤─</span><a class="label" href="#%DA%A9%DB%8C%D8%A7-%D8%AF%DA%A9%DA%BE%D8%A7%DB%8C%D8%A7-%D8%AC%D8%A7%D8%AA%D8%A7-%DB%81%DB%92">کیا دکھایا جاتا ہے</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ┤─</span><a class="label" href="#%DA%A9%D9%86%D9%B9%DB%8C%D9%86%D8%B1-%D9%85%DB%8C%DA%BA-%D8%B4%DB%8C%D9%84">کنٹینر میں شیل</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ┘─</span><a class="label" href="#contexts">Contexts</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_pdftools/index.html">PDF اوزار</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_smb/index.html">SMB (Windows شیئر)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_snapshots/index.html">اسنیپ شاٹس</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_binaries/index.html">بائنریز</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_backups/index.html">بیک اپ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_photos/index.html">تصاویر</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_encryption/index.html">خفیہ کاری</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_documents/index.html">دستاویزات</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_reversi/index.html">ریورسی</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_lsp/index.html">زبان سرور</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_snake/index.html">سانپ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_mines/index.html">سرنگیں</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_services/index.html">سروسز</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_sudoku/index.html">سوڈوکو</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_assistant/index.html">معاون</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_music/index.html">موسیقی</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_mail/index.html">میل</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_vaults/index.html">والٹس</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_vcs/index.html">ورژن کنٹرول</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_share/index.html">ویب شیئر</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_tags/index.html">ٹیگز</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_projects/index.html">پروجیکٹس</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_processes/index.html">پروسیس فہرست</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_player/index.html">پلیئر</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_fifteen/index.html">پندرہ پہیلی</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_preview/index.html">پہلو میں جھلک</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_packages/index.html">پیکیجز</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_dirsizes/index.html">ڈائریکٹری سائز</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_klondike/index.html">کلونڈائیک سولیٹیئر</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┘─</span><a class="label" href="../plugin_containers/index.html">کنٹینر اور Android</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ur" dir="rtl">
+    <div class="frame">
+      <h1 class="caption">Kubernetes</h1>
+<article>
+<p>Kubernetes پلگ ان آپ کے pods کے کنٹینرز کے اندر کی فائلیں ایک پینل میں اسی طرح کھولتا ہے جیسے Navigator کسی Docker
+کنٹینر کی فائلیں کھولتا ہے: انہیں براؤز کریں، دیکھیں اور ان میں ترمیم کریں، اور <kbd>F5</kbd> سے فائلیں اندر اور باہر کاپی
+کریں۔ یہ کسی کنٹینر میں ایک شیل بھی کھولتا ہے۔ یہ ہر قدم کے لیے <code>kubectl</code> چلاتا ہے، اس لیے <code>kubectl</code> کا انسٹال اور
+آپ کے کلسٹر کے لیے سیٹ اپ ہونا ضروری ہے (<code>kubectl get pods</code> کام کرے)۔</p>
+<h2 id="pod-کھولنا">pod کھولنا<a class="anchor" href="#pod-%DA%A9%DA%BE%D9%88%D9%84%D9%86%D8%A7" aria-hidden="true">§</a></h2>
+<p><code>یوٹیلٹیز &gt; لنک &gt; Kubernetes pod...</code> (یا <kbd>Alt+F1</kbd>/<kbd>Alt+F2</kbd> خانے میں <em>لنک</em> کے تحت <em>Kubernetes pod...</em>) ایک لنک
+مینیجر کھولتا ہے۔ آپ کے محفوظ لنکس کے نیچے یہ موجودہ context کے pods میں چلنے والا ہر کنٹینر
+<code>namespace/pod/container</code> کی صورت میں دکھاتا ہے؛ ایک چنیں اور <em>جڑیں</em> دبائیں۔ <kbd>Ctrl+R</kbd> فہرست دوبارہ پڑھتا ہے۔
+<em>نیا</em> چنے ہوئے کو محفوظ لنک کے طور پر رکھ لیتا ہے۔</p>
+<p>کمانڈ لائن سے: <code>nav k8s://CONTEXT/NAMESPACE/POD/CONTAINER/path</code>، یا موجودہ context کے <code>default</code> namespace کے لیے
+<code>nav k8s:///default/</code>۔</p>
+<h2 id="کیا-دکھایا-جاتا-ہے">کیا دکھایا جاتا ہے<a class="anchor" href="#%DA%A9%DB%8C%D8%A7-%D8%AF%DA%A9%DA%BE%D8%A7%DB%8C%D8%A7-%D8%AC%D8%A7%D8%AA%D8%A7-%DB%81%DB%92" aria-hidden="true">§</a></h2>
+<p>پہلی تین سطحیں کلسٹر کی ہیں:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>کہاں</th>
+<th>کیا دکھایا جاتا ہے</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>جڑ</td>
+<td>context کے namespaces</td>
+</tr>
+<tr>
+<td>ایک namespace</td>
+<td>اس کے pods، ہر ایک اس وقت کے ساتھ جب وہ شروع ہوا۔ جو pod نہیں چل رہا وہ بھی دکھایا جاتا ہے، اور اس میں داخل ہونے پر وجہ بتائی جاتی ہے</td>
+</tr>
+<tr>
+<td>ایک pod</td>
+<td>اس کے کنٹینرز</td>
+</tr>
+<tr>
+<td>ایک کنٹینر</td>
+<td>اس کی فائلیں، <code>/</code> سے</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>کنٹینر کے اندر سب کچھ Docker کنٹینر کی طرح کام کرتا ہے: دیکھنا، ترمیم کرنا، اندر اور باہر کاپی کرنا، ڈائریکٹریاں
+بنانا، نام بدلنا، حذف کرنا، خصوصیات، لنکس۔ namespaces، pods اور کنٹینرز کو خود یہاں سے نہیں بدلا جا سکتا، اور کوئی
+فائل ایک کنٹینر سے دوسرے میں ایک قدم میں منتقل نہیں کی جا سکتی (اس کے بجائے اسے کاپی کیا جاتا ہے اور اصل حذف کر
+دی جاتی ہے)۔</p>
+<p>کنٹینر کی فائلیں پڑھنے کے لیے اس میں شیل (<code>sh</code>) اور عام ٹولز (<code>ls</code>، <code>stat</code>، <code>cat</code>) ہونے چاہییں۔ distroless کنٹینر
+(جس کی امیج میں صرف ایپلیکیشن ہو، کوئی ڈسٹری بیوشن نہیں) میں ان میں سے کچھ نہیں ہوتا، اور Navigator یہ بتا دیتا ہے۔</p>
+<h2 id="کنٹینر-میں-شیل">کنٹینر میں شیل<a class="anchor" href="#%DA%A9%D9%86%D9%B9%DB%8C%D9%86%D8%B1-%D9%85%DB%8C%DA%BA-%D8%B4%DB%8C%D9%84" aria-hidden="true">§</a></h2>
+<p><code>یوٹیلٹیز &gt; ریموٹ شیل &gt; Kubernetes pod...</code> اسی لنک مینیجر میں ایک کنٹینر چنتا ہے اور وہاں چنی ہوئی ڈائریکٹری میں
+شیل کھولتا ہے (<code>kubectl exec -it</code>)، اور اگر کنٹینر میں <code>bash</code> ہو تو وہی۔ شیل سے نکلنے پر ونڈو بند ہو جاتی ہے؛ جب
+خود <code>kubectl</code> ناکام ہو تو کھلی رہتی ہے، تاکہ آپ وجہ پڑھ سکیں۔</p>
+<h2 id="contexts">Contexts<a class="anchor" href="#contexts" aria-hidden="true">§</a></h2>
+<p>context پتے کا ہوسٹ ہے: <code>k8s://prod/...</code> <code>kubectl</code> کا context <code>prod</code> استعمال کرتا ہے، اور خالی والا (<code>k8s:///...</code>)
+موجودہ context۔ کولن یا سلیش والا context نام، جیسے کسی EKS کلسٹر کا، پتے میں انکوڈ کر کے لکھا جاتا ہے۔</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>مدد</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>تنصیب</a>
+<a href="../plugin_irc/index.html" data-key="F3" rel="previous"><span class="key">3</span>پچھلا</a>
+<a href="../plugin_pdftools/index.html" data-key="F4" rel="next"><span class="key">4</span>اگلا</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/k8s/navigator_plugin_k8s/docs/ur/README.md" data-key="F8" rel="noopener"><span class="key">8</span>سورس کوڈ</a>
+</footer>
+</body>
+</html>

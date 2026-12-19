@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="sv" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HTTP-kataloger - Navigator</title>
+<meta name="description" content="Insticksprogrammet HTTP-kataloger öppnar en webbservers kataloglistning i en panel: sidorna som Apache, nginx, lighttpd, Caddy eller python -m http.server gör av en katalog, till exempel en...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/sv/plugin_httpindex/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin_httpindex/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin_httpindex/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin_httpindex/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin_httpindex/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin_httpindex/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin_httpindex/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin_httpindex/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin_httpindex/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin_httpindex/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin_httpindex/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin_httpindex/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin_httpindex/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin_httpindex/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugin_httpindex/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin_httpindex/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin_httpindex/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin_httpindex/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin_httpindex/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin_httpindex/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin_httpindex/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin_httpindex/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin_httpindex/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin_httpindex/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin_httpindex/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin_httpindex/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin_httpindex/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin_httpindex/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin_httpindex/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin_httpindex/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin_httpindex/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin_httpindex/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin_httpindex/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin_httpindex/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin_httpindex/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin_httpindex/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin_httpindex/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin_httpindex/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin_httpindex/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin_httpindex/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin_httpindex/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin_httpindex/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin_httpindex/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin_httpindex/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin_httpindex/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin_httpindex/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin_httpindex/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin_httpindex/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin_httpindex/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin_httpindex/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin_httpindex/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin_httpindex/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin_httpindex/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin_httpindex/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin_httpindex/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin_httpindex/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin_httpindex/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin_httpindex/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin_httpindex/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin_httpindex/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin_httpindex/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin_httpindex/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugin_httpindex/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin_httpindex/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">HTTP-kataloger</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">I</span>nnehåll</a>
+    <a href="../../install/index.html"><span class="hot">I</span>nstallation</a>
+    <a href="../themes/index.html"><span class="hot">T</span>eman</a>
+    <a href="../../dev/guides/sv/index.html"><span class="hot">G</span>uider</a>
+    <a href="../../dev/reference/index.html"><span class="hot">R</span>eferens</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">S</span>pråk</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin_httpindex/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin_httpindex/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin_httpindex/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin_httpindex/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin_httpindex/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin_httpindex/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin_httpindex/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin_httpindex/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin_httpindex/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin_httpindex/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin_httpindex/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin_httpindex/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin_httpindex/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh_TW/plugin_httpindex/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin_httpindex/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin_httpindex/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin_httpindex/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin_httpindex/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin_httpindex/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin_httpindex/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin_httpindex/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin_httpindex/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin_httpindex/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin_httpindex/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin_httpindex/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin_httpindex/index.html" lang="cs">Čeština</a></li>
+<li><a href="index.html" lang="sv" aria-current="true">Svenska</a></li>
+<li><a href="../../ro/plugin_httpindex/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin_httpindex/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin_httpindex/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin_httpindex/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin_httpindex/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin_httpindex/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin_httpindex/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin_httpindex/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin_httpindex/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin_httpindex/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin_httpindex/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin_httpindex/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin_httpindex/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin_httpindex/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin_httpindex/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin_httpindex/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin_httpindex/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin_httpindex/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin_httpindex/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin_httpindex/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin_httpindex/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin_httpindex/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin_httpindex/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin_httpindex/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin_httpindex/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin_httpindex/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin_httpindex/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin_httpindex/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin_httpindex/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin_httpindex/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin_httpindex/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin_httpindex/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin_httpindex/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin_httpindex/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa_AF/plugin_httpindex/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin_httpindex/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">T</span>ypsnitt</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Systemets typsnitt med fast bredd</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Innehåll</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Innehåll">
+    <div class="frame">
+      <p class="caption">Innehåll</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Hjälp för Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Filer och kataloger</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Paneler</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Filåtgärder</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Arkiv</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Jämföra</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Katalogträd</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Andra platser än disken</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Arbeta som root</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Anslutningar</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Bokmärken</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Titta på filer och ändra dem</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Visaren</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Redigeraren</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Makron</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Arbeta med Navigator</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Kommandoraden och konsolen</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Starta Navigator</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Fönster</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Dialogrutor</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Kopiera och klistra in</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Inställningar</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Tangenter och färger</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Användarmenyn och filassociationer</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Tillägg</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Verktyg</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Kalkylatorn</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Verktyg</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Spelet</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Hjälp om hjälpen</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Tillägg</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_api/index.html">API-klient</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_assistant/index.html">Assistent</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_binaries/index.html">Binärfiler</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_containers/index.html">Containrar och Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_documents/index.html">Dokument</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mail/index.html">E-post</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_fifteen/index.html">Femtonspel</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_photos/index.html">Foton</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_preview/index.html">Förhandsvisning bredvid</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_git/index.html">Git</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">HTTP-kataloger</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%C3%B6ppna-en">Öppna en</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#vad-som-visas">Vad som visas</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#l%C3%B6senord">Lösenord</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_irc/index.html">IRC-klient</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_dirsizes/index.html">Katalogstorlekar</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_klondike/index.html">Klondike-patiens</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_encryption/index.html">Kryptering</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mines/index.html">Minröjare</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_music/index.html">Musik</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snake/index.html">Orm</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_packages/index.html">Paket</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_pdftools/index.html">PDF-bearbetning</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_processes/index.html">Processlista</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_projects/index.html">Projekt</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_reversi/index.html">Reversi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_smb/index.html">SMB (Windows-delning)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_player/index.html">Spelare</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_lsp/index.html">Språkservrar</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_backups/index.html">Säkerhetskopior</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_tags/index.html">Taggar</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_services/index.html">Tjänster</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vaults/index.html">Valv</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vcs/index.html">Versionshantering</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_share/index.html">Webbdelning</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin_snapshots/index.html">Ögonblicksbilder</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="sv" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">HTTP-kataloger</h1>
+<article>
+<p>Insticksprogrammet HTTP-kataloger öppnar en webbservers kataloglistning i en panel: sidorna som Apache, nginx,
+lighttpd, Caddy eller <code>python -m http.server</code> gör av en katalog, till exempel en distributions spegel, en byggservers
+nedladdningar eller en kollegas delade mapp. Deras filer listas som en katalogs. <kbd>F3</kbd> visar en, <kbd>F5</kbd> kopierar filer
+ut till den andra panelen och <kbd>Enter</kbd> går in i en katalog.</p>
+<h2 id="öppna-en">Öppna en<a class="anchor" href="#%C3%B6ppna-en" aria-hidden="true">§</a></h2>
+<ul>
+<li><code>Verktyg &gt; Länk &gt; HTTP-katalog...</code>, eller <em>HTTP-katalog...</em> under <em>Länk</em> i listan <kbd>Alt+F1</kbd>/<kbd>Alt+F2</kbd>: skriv
+adressen, till exempel <code>https://mirror.example.org/pub/</code>.</li>
+<li>På kommandoraden vid start: <code>nav https://mirror.example.org/pub/</code>.</li>
+</ul>
+<p><kbd>Alt+H</kbd> (Koppla från) stänger den, som den gör med varje länk.</p>
+<h2 id="vad-som-visas">Vad som visas<a class="anchor" href="#vad-som-visas" aria-hidden="true">§</a></h2>
+<p>Namnen kommer från sidans hyperlänkar: varje hyperlänk till något i den katalogen är en post, och en som slutar på
+<code>/</code> är en katalog. Hyperlänkar till annat håll, sidans sorteringslänkar och dess överordnade katalog utelämnas. Tid
+och storlek är det sidan visar. Många servrar avrundar storleken (<code>12K</code>), så panelens storlekar kan vara
+ungefärliga; storleken som används vid visning eller kopiering är serverns exakta.</p>
+<p><kbd>F3</kbd> läser en stor fil en bit i taget när servern tillåter det, så en stor fil öppnas direkt. Annars hämtas filen
+hel först. Inget kan skrivas: att kopiera in i panelen, ta bort, byta namn och skapa kataloger är nedtonat.</p>
+<h2 id="lösenord">Lösenord<a class="anchor" href="#l%C3%B6senord" aria-hidden="true">§</a></h2>
+<p>En server som frågar efter ett lösenord behöver ett användarnamn i adressen: <code>https://ann@files.example.org/private/</code>.
+Navigator frågar då efter lösenordet, och <em>Spara i nyckelring</em> sparar det i skrivbordets nyckelring. Det skickas bara
+till den servern och lämnas inte vidare dit servern omdirigerar.</p>
+<p>Föredra adresser med <code>https://</code> för allt som behöver ett lösenord: över <code>http://</code> går lösenordet okrypterat.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Hjälp</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Installation</a>
+<a href="../plugin_git/index.html" data-key="F3" rel="previous"><span class="key">3</span>Föregående</a>
+<a href="../plugin_irc/index.html" data-key="F4" rel="next"><span class="key">4</span>Nästa</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/httpindex/navigator_plugin_httpindex/docs/sv/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Källkod</a>
+</footer>
+</body>
+</html>

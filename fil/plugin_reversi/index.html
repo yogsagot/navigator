@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="fil" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reversi - Navigator</title>
+<meta name="description" content="Isang board game para sa dalawang panig, madilim at maliwanag. Makipaglaro sa computer, o sa ibang tao sa iisang keyboard. Piliin ang ≡ &gt; Mga laro &gt; Reversi.">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/fil/plugin_reversi/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin_reversi/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin_reversi/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin_reversi/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin_reversi/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin_reversi/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin_reversi/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin_reversi/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin_reversi/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin_reversi/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin_reversi/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin_reversi/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin_reversi/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin_reversi/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugin_reversi/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin_reversi/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin_reversi/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin_reversi/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin_reversi/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin_reversi/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin_reversi/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin_reversi/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin_reversi/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin_reversi/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin_reversi/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin_reversi/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin_reversi/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin_reversi/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin_reversi/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin_reversi/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin_reversi/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin_reversi/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin_reversi/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin_reversi/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin_reversi/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin_reversi/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin_reversi/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin_reversi/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin_reversi/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin_reversi/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin_reversi/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin_reversi/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin_reversi/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin_reversi/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin_reversi/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin_reversi/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin_reversi/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin_reversi/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin_reversi/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin_reversi/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin_reversi/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin_reversi/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin_reversi/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin_reversi/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin_reversi/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin_reversi/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin_reversi/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin_reversi/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin_reversi/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin_reversi/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin_reversi/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin_reversi/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugin_reversi/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin_reversi/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Reversi</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">N</span>ilalaman</a>
+    <a href="../../install/index.html"><span class="hot">P</span>ag-install</a>
+    <a href="../themes/index.html"><span class="hot">M</span>ga tema</a>
+    <a href="../../dev/guides/fil/index.html"><span class="hot">M</span>ga gabay</a>
+    <a href="../../dev/reference/index.html"><span class="hot">S</span>anggunian</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">W</span>ika</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin_reversi/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin_reversi/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin_reversi/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin_reversi/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin_reversi/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin_reversi/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin_reversi/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin_reversi/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin_reversi/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin_reversi/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin_reversi/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin_reversi/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin_reversi/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh_TW/plugin_reversi/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin_reversi/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin_reversi/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin_reversi/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin_reversi/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin_reversi/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin_reversi/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin_reversi/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin_reversi/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin_reversi/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin_reversi/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin_reversi/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin_reversi/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin_reversi/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin_reversi/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin_reversi/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin_reversi/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin_reversi/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin_reversi/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin_reversi/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin_reversi/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin_reversi/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin_reversi/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin_reversi/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin_reversi/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin_reversi/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin_reversi/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin_reversi/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin_reversi/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="index.html" lang="fil" aria-current="true">Filipino</a></li>
+<li><a href="../../sw/plugin_reversi/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin_reversi/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin_reversi/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin_reversi/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin_reversi/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin_reversi/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin_reversi/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin_reversi/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin_reversi/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin_reversi/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin_reversi/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin_reversi/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin_reversi/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin_reversi/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin_reversi/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin_reversi/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin_reversi/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin_reversi/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa_AF/plugin_reversi/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin_reversi/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Ang monospaced na font ng system</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Nilalaman</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Nilalaman">
+    <div class="frame">
+      <p class="caption">Nilalaman</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Tulong sa Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Mga file at direktoryo</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Mga panel</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Mga operasyon sa file</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Mga archive</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Paghahambing</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Mga puno ng direktoryo</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Mga lugar maliban sa disk</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Paggawa bilang root</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Mga koneksyon</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Mga bookmark</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Pagtingin sa mga file at pagbabago sa mga ito</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Ang viewer</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Ang editor</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Mga macro</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Paggamit ng Navigator</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Ang command line at ang console</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Pagsisimula ng Navigator</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Mga window</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Mga dialog box</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Kopya at idikit</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Mga setting</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Mga key at kulay</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Ang user menu at mga file association</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Mga plugin</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Mga tool</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Ang calculator</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Mga utility</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Ang laro</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Tulong sa tulong</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Mga plugin</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_api/index.html">API client</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_assistant/index.html">Assistant</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_encryption/index.html">Encryption</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_git/index.html">Git</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_preview/index.html">Hating silip</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_irc/index.html">IRC client</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_klondike/index.html">Klondike solitaire</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vcs/index.html">Kontrol ng bersyon</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mail/index.html">Mail</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_backups/index.html">Mga backup</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_binaries/index.html">Mga binary</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_containers/index.html">Mga container at Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_documents/index.html">Mga dokumento</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_httpindex/index.html">Mga HTTP na direktoryo</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_dirsizes/index.html">Mga laki ng direktoryo</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_lsp/index.html">Mga language server</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_photos/index.html">Mga larawan</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_packages/index.html">Mga package</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_projects/index.html">Mga proyekto</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_services/index.html">Mga service</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snapshots/index.html">Mga Snapshot</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_tags/index.html">Mga tag</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_pdftools/index.html">Mga tool sa PDF</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vaults/index.html">Mga vault</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mines/index.html">Mines</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_music/index.html">Musika</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_fifteen/index.html">Palaisipang labinlima</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_player/index.html">Player</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_processes/index.html">Process list</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_rclone/index.html">rclone</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Reversi</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#ang-mga-patakaran">Ang mga patakaran</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#paglalaro">Paglalaro</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#rekord">Rekord</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#ayusin">Ayusin</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_smb/index.html">SMB (Windows share)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snake/index.html">Snake</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin_share/index.html">Web share</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="fil" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Reversi</h1>
+<article>
+<p>Isang board game para sa dalawang panig, madilim at maliwanag. Makipaglaro sa computer, o sa ibang tao sa iisang
+keyboard. Piliin ang <code>≡ &gt; Mga laro &gt; Reversi</code>.</p>
+<h2 id="ang-mga-patakaran">Ang mga patakaran<a class="anchor" href="#ang-mga-patakaran" aria-hidden="true">§</a></h2>
+<p>Bawat galaw ay naglalagay ng disc na kulay mo sa isang bakanteng parisukat para maipit nito ang isang tuwid na hanay
+(pahalang, patayo o pahilis) ng mga disc ng kabilang panig sa pagitan nito at ng isa pang disc mo. Bumabaligtad sa
+kulay mo ang bawat naipit na disc. Unang gumagalaw ang Madilim. Pumapasa ang panig na walang magagawang galaw; kapag
+wala nang makagalaw sa dalawang panig, tapos na ang laro at panalo ang panig na mas maraming disc.</p>
+<h2 id="paglalaro">Paglalaro<a class="anchor" href="#paglalaro" aria-hidden="true">§</a></h2>
+<p>May maliit na tuldok ang mga parisukat na puwede mong galawan.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Ano ang ginagawa nito</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mga arrow</td>
+<td>Inililipat ang cursor</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd>, <kbd>Space</kbd></td>
+<td>Maglaro sa parisukat ng cursor</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Z</kbd>, <kbd>Alt+Backspace</kbd></td>
+<td>I-undo: laban sa computer, pabalik sa huli mong galaw</td>
+</tr>
+<tr>
+<td><kbd>F2</kbd></td>
+<td>Isang bagong laro</td>
+</tr>
+<tr>
+<td><kbd>F4</kbd></td>
+<td>Ang rekord mo laban sa computer</td>
+</tr>
+<tr>
+<td><kbd>F5</kbd></td>
+<td>Ayusin</td>
+</tr>
+<tr>
+<td><kbd>Esc</kbd></td>
+<td>Isara ang window</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Naglalaro sa isang parisukat ang pag-click dito. Binibilang sa itaas ng board ang mga disc ng bawat panig. Sa ilalim
+nito, sinasabi ng window kung kanino ang galaw, saang parisukat naglaro ang computer, kailan pumasa ang isang panig,
+at kung sino ang nanalo. Ipinapakita sa ibang kulay ang huling galaw ng computer.</p>
+<h2 id="rekord">Rekord<a class="anchor" href="#rekord" aria-hidden="true">§</a></h2>
+<p>Itinatago para sa bawat lakas ang mga larong napanalunan, natalo at tinabla mo laban sa computer.</p>
+<h2 id="ayusin">Ayusin<a class="anchor" href="#ayusin" aria-hidden="true">§</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Pagpipilian</th>
+<th>Ano ang ginagawa nito</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kalaban</td>
+<td>Ang computer, o Ibang tao (nagsasalitan kayo sa keyboard)</td>
+</tr>
+<tr>
+<td>Lakas</td>
+<td>Madali (tumitingin nang isang galaw sa unahan, at hindi laging tama), Normal (tatlong galaw sa unahan), Malakas (nag-iisip nang hanggang isang segundo bawat galaw, hanggang saan man nito kayang abutin)</td>
+</tr>
+<tr>
+<td>Ikaw ay</td>
+<td>Madilim, na unang gumagalaw, o Maliwanag</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Nagsisimula ang OK ng bagong laro. Itinatago ang mga ito sa <code>navigator.ini</code> sa ilalim ng <code>[plugin_reversi]</code>.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Tulong</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Pag-install</a>
+<a href="../plugin_rclone/index.html" data-key="F3" rel="previous"><span class="key">3</span>Nakaraan</a>
+<a href="../plugin_smb/index.html" data-key="F4" rel="next"><span class="key">4</span>Susunod</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/reversi/navigator_plugin_reversi/docs/fil/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="ne" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Git - Navigator</title>
+<meta name="description" content="Git प्लगइनले Navigator मा git ल्याउँछ: प्यानलहरूमा प्रत्येक फाइलको स्थिति र शाखा, र PyCharm का git उपकरणहरू -- शाखाहरूसहित रिपोजिटरीको इतिहास, परिवर्तनहरू स्टेज र कमिट गर्ने विन्डो, र शाखाहरूको...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/ne/plugin_git/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin_git/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin_git/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin_git/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin_git/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin_git/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin_git/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin_git/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin_git/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin_git/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin_git/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin_git/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin_git/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin_git/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugin_git/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin_git/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin_git/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin_git/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin_git/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin_git/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin_git/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin_git/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin_git/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin_git/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin_git/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin_git/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin_git/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin_git/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin_git/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin_git/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin_git/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin_git/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin_git/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin_git/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin_git/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin_git/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin_git/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin_git/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin_git/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin_git/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin_git/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin_git/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin_git/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin_git/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin_git/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin_git/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin_git/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin_git/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin_git/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin_git/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin_git/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin_git/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin_git/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin_git/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin_git/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin_git/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin_git/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin_git/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin_git/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin_git/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin_git/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin_git/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugin_git/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin_git/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Git</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">स</span>ामग्री</a>
+    <a href="../../install/index.html"><span class="hot">स</span>्थापना</a>
+    <a href="../themes/index.html"><span class="hot">थ</span>िमहरू</a>
+    <a href="../../dev/guides/ne/index.html"><span class="hot">ग</span>ाइड</a>
+    <a href="../../dev/reference/index.html"><span class="hot">स</span>न्दर्भ</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">भ</span>ाषा</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin_git/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin_git/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin_git/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin_git/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin_git/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin_git/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin_git/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin_git/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin_git/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin_git/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin_git/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin_git/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin_git/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh_TW/plugin_git/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin_git/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin_git/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin_git/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin_git/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin_git/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin_git/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin_git/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin_git/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin_git/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin_git/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin_git/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin_git/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin_git/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin_git/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin_git/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin_git/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin_git/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin_git/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin_git/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin_git/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin_git/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin_git/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin_git/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin_git/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin_git/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin_git/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin_git/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin_git/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin_git/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin_git/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin_git/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin_git/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin_git/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin_git/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin_git/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin_git/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin_git/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin_git/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin_git/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin_git/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin_git/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin_git/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin_git/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin_git/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin_git/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin_git/index.html" lang="ku">Kurdî</a></li>
+<li><a href="index.html" lang="ne" aria-current="true">नेपाली</a></li>
+<li><a href="../../fa_AF/plugin_git/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin_git/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">फ</span>न्ट</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> प्रणालीको मोनोस्पेस फन्ट</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ सामग्री</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="सामग्री">
+    <div class="frame">
+      <p class="caption">सामग्री</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigator मद्दत</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> फाइल र फोल्डरहरू</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">प्यानलहरू</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">फाइल कार्य</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">संग्रह</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">तुलना</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">फोल्डर रूख</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">डिस्कबाहेकका ठाउँ</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">रुटका रूपमा काम गर्ने</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">जडानहरू</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">बुकमार्क</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> फाइल हेर्ने र बदल्ने</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">दर्शक</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">सम्पादक</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">म्याक्रो</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Navigator सँग काम गर्ने</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">आदेश लाइन र कन्सोल</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Navigator सुरु गर्ने</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">विन्डोहरू</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">संवाद बाकस</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">प्रतिलिपि र टाँस</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">सेटिङ</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">कुञ्जी र रङ</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">प्रयोगकर्ता मेनु र फाइल सम्बन्ध</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">प्लगइनहरू</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> उपकरणहरू</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">क्याल्कुलेटर</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">उपकरणहरू</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">खेल</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">मद्दतबारे मद्दत</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> प्लगइनहरू</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_api/index.html">API क्लाइन्ट</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_ftp/index.html">FTP</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Git</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%E0%A4%B2%E0%A4%97">लग</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%E0%A4%95%E0%A4%AE%E0%A4%BF%E0%A4%9F-%E0%A4%B5%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A1%E0%A5%8B">कमिट विन्डो</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%E0%A4%B6%E0%A4%BE%E0%A4%96%E0%A4%BE%E0%A4%B9%E0%A4%B0%E0%A5%82">शाखाहरू</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%E0%A4%AA%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A8%E0%A4%B2%E0%A4%B9%E0%A4%B0%E0%A5%82%E0%A4%AE%E0%A4%BE-%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%BF%E0%A4%A4%E0%A4%BF">प्यानलहरूमा स्थिति</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#%E0%A4%B8%E0%A5%87%E0%A4%9F%E0%A4%BF%E0%A4%99%E0%A4%B9%E0%A4%B0%E0%A5%82">सेटिङहरू</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_httpindex/index.html">HTTP फोल्डरहरू</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_irc/index.html">IRC क्लाइन्ट</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_pdftools/index.html">PDF उपकरण</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_smb/index.html">SMB (Windows सेयर)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_encryption/index.html">इन्क्रिप्सन</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_containers/index.html">कन्टेनर र Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_documents/index.html">कागजातहरू</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_klondike/index.html">क्लोन्डाइक सोलिटेयर</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_tags/index.html">ट्यागहरू</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_fifteen/index.html">पन्ध्र पजल</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_projects/index.html">परियोजनाहरू</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_packages/index.html">प्याकेजहरू</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_processes/index.html">प्रक्रिया सूची</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_player/index.html">प्लेयर</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_photos/index.html">फोटो</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_dirsizes/index.html">फोल्डर आकार</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_binaries/index.html">बाइनरी</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_backups/index.html">ब्याकअप</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vaults/index.html">भल्टहरू</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_lsp/index.html">भाषा सर्भरहरू</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mines/index.html">माइन्स</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mail/index.html">मेल</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_reversi/index.html">रिभर्सी</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_preview/index.html">विभाजित पूर्वावलोकन</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_share/index.html">वेब सेयर</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vcs/index.html">संस्करण नियन्त्रण</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_music/index.html">सङ्गीत</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snake/index.html">सर्प</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_assistant/index.html">सहायक</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_sudoku/index.html">सुडोकु</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_services/index.html">सेवाहरू</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin_snapshots/index.html">स्न्यापसटहरू</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ne" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Git</h1>
+<article>
+<p>Git प्लगइनले Navigator मा git ल्याउँछ: प्यानलहरूमा प्रत्येक फाइलको स्थिति र शाखा, र PyCharm का git उपकरणहरू -- शाखाहरूसहित रिपोजिटरीको इतिहास, परिवर्तनहरू स्टेज र कमिट गर्ने विन्डो, र शाखाहरूको बाकस। यसले सक्रिय प्यानल रहेको रिपोजिटरीमा काम गर्छ र <code>git</code> आदेश आफैं चलाउँछ, त्यसैले यसलाई स्थापित git बाहेक अरू केही चाहिँदैन।</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>आदेश</th>
+<th>कुञ्जी</th>
+<th>के खोल्छ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>उपकरणहरू &gt; प्लगइनहरू &gt; Git &gt; लग</code></td>
+<td><kbd>Ctrl+Shift+G</kbd></td>
+<td><a href="#%E0%A4%B2%E0%A4%97">लग</a></td>
+</tr>
+<tr>
+<td><code>उपकरणहरू &gt; प्लगइनहरू &gt; Git &gt; कमिट...</code></td>
+<td><kbd>Alt+Shift+G</kbd></td>
+<td><a href="#%E0%A4%95%E0%A4%AE%E0%A4%BF%E0%A4%9F-%E0%A4%B5%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A1%E0%A5%8B">कमिट विन्डो</a></td>
+</tr>
+<tr>
+<td><code>उपकरणहरू &gt; प्लगइनहरू &gt; Git &gt; शाखाहरू...</code></td>
+<td><kbd>Ctrl+Shift+B</kbd></td>
+<td><a href="#%E0%A4%B6%E0%A4%BE%E0%A4%96%E0%A4%BE%E0%A4%B9%E0%A4%B0%E0%A5%82">शाखाहरू</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>अर्को प्लगइन वा तपाईंका आफ्नै कुञ्जी बाइन्डिङले पहिले नै प्रयोग गरेको कुञ्जी खाली छोडिन्छ; <code>विकल्पहरू &gt; कन्फिगरेसन &gt; कुञ्जी बाइन्डिङ</code> ले विन्डोहरूका कुञ्जीहरू <em>Git लग</em> र <em>Git कमिट</em> अन्तर्गत सूचीबद्ध गर्छ। रिपोजिटरी बाहिर आदेशहरू खैरो हुन्छन्, र मेनुले कारण बताउँछ। प्यानलमा फाइलको दायाँ-क्लिक मेनुमा (<em>प्लगइनहरू</em> अन्तर्गत) <em>Git: यो फाइलको इतिहास</em> हुन्छ, जसले त्यो फाइलको मात्र लग खोल्छ।</p>
+<h2 id="लग">लग<a class="anchor" href="#%E0%A4%B2%E0%A4%97" aria-hidden="true">§</a></h2>
+<p>शाखाहरू बायाँ छेउमा छन्: <em>सबै शाखा</em>, चेकआउट गरिएको (<em>HEAD</em>), स्थानीय शाखाहरू, रिमोट अनुसार रिमोट शाखाहरू, र ट्यागहरू। कुनै शाखामा <kbd>Enter</kbd> थिच्दा त्यसको इतिहास देखिन्छ।</p>
+<p>कमिटहरू दायाँ छेउमा छन्, सबैभन्दा नयाँ पहिले, प्रत्येकमा कमिट ग्राफ, त्यसमा रहेका शाखा र ट्यागहरू, विषय, लेखक, मिति र छोटो ह्यास। टाइप गरेको कुरा तिनीहरूमाथिको <em>फिल्टर</em> लाइनमा जान्छ, जसले विषय, लेखक वा ह्यासमा टाइप गरिएका सबै शब्द भएका कमिटहरू मात्र राख्छ। लगले <code>विकल्पहरू &gt; सेटिङहरू &gt; Git</code> ले भनेजति कमिट पढ्छ (सुरुमा 1000)।</p>
+<p>कमिटहरूको तल कर्सरमुनिको कमिट (त्यसको ह्यास, लेखक, मिति र पूरा सन्देश) र त्यसले परिवर्तन गरेका फाइलहरू हुन्छन्। फाइलमा <kbd>Enter</kbd> वा <kbd>F3</kbd> ले त्यसलाई कमिटअघिको संस्करणसँग छेउछाउ देखाउँछ।</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>कुञ्जी</th>
+<th>के गर्छ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Tab</kbd>, <kbd>Shift+Tab</kbd></td>
+<td>शाखा, कमिट र फाइलहरूबीच सर्नुहोस्</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd></td>
+<td>शाखामा, त्यसको इतिहास देखाउनुहोस्; कमिटमा, त्यसका फाइलहरूमा जानुहोस्; फाइलमा, त्यसका परिवर्तन देखाउनुहोस्</td>
+</tr>
+<tr>
+<td><kbd>F3</kbd></td>
+<td>कर्सरमुनिको फाइल कमिटअघिको संस्करणको छेउमा</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+A</kbd></td>
+<td>सबै शाखाको इतिहास</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+R</kbd></td>
+<td>रिपोजिटरी फेरि पढ्नुहोस्</td>
+</tr>
+<tr>
+<td><kbd>Esc</kbd></td>
+<td>विन्डो बन्द गर्नुहोस्</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="कमिट-विन्डो">कमिट विन्डो<a class="anchor" href="#%E0%A4%95%E0%A4%AE%E0%A4%BF%E0%A4%9F-%E0%A4%B5%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A1%E0%A5%8B" aria-hidden="true">§</a></h2>
+<p>कार्य रुखका परिवर्तनहरू, <em>द्वन्द्वहरू</em>, <em>स्टेज गरिएका</em>, <em>परिवर्तनहरू</em> र <em>ट्र्याक नगरिएका</em> अन्तर्गत, प्रत्येक फाइल प्यानलहरूले दिने अक्षरसहित: <code>M</code> परिमार्जित, <code>A</code> थपिएको, <code>D</code> मेटिएको, <code>R</code> नाम फेरिएको, <code>?</code> ट्र्याक नगरिएको, <code>U</code> द्वन्द्वमा। स्टेज गरिएकोमा र त्यसपछि पनि परिवर्तन भएको फाइल दुई पटक सूचीमा आउँछ।</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>कुञ्जी</th>
+<th>के गर्छ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Space</kbd>, <kbd>Ins</kbd></td>
+<td>कर्सरमुनिको फाइल स्टेज गर्नुहोस्, वा स्टेज गरिएको छ भने अनस्टेज गर्नुहोस्; समूहको शीर्षकमा, सम्पूर्ण समूह। द्वन्द्वमा रहेको फाइल स्टेज गर्दा त्यो समाधान भएको चिनो लाग्छ</td>
+</tr>
+<tr>
+<td><kbd>Gray +</kbd>, <kbd>Gray -</kbd></td>
+<td>सबै परिवर्तन स्टेज गर्नुहोस्, सबै अनस्टेज गर्नुहोस्</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd>, <kbd>F3</kbd></td>
+<td>फाइल त्यसको अर्को संस्करणको छेउमा: स्टेज गरिएको फाइल HEAD को छेउमा, अरू स्टेज गरिएकोको छेउमा</td>
+</tr>
+<tr>
+<td><kbd>F4</kbd></td>
+<td>फाइल सम्पादन गर्नुहोस्</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Enter</kbd></td>
+<td>कमिट गर्नुहोस्</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+R</kbd></td>
+<td>कार्य रुख फेरि पढ्नुहोस्</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>सन्देश <em>सन्देश</em> लाइनमा लेख्नुहोस्, वा पूरै सन्देश Navigator को सम्पादकमा <em>सन्देश</em> बाट लेख्नुहोस्: त्यहाँ सुरक्षित गर्नुहोस्, र विन्डोले त्यसलाई फिर्ता लिन्छ। नयाँ कमिट बनाउनुको सट्टा अन्तिम कमिट परिवर्तन गर्न <em>संशोधन</em> मा चिनो लगाउनुहोस्; त्यसबेला खाली सन्देश अन्तिम कमिटको सन्देशले भरिन्छ। केही स्टेज नभएसम्म र सन्देश नभएसम्म <em>कमिट</em> खैरो रहन्छ। <em>फिर्ता</em> ले सोधेपछि कर्सरमुनिको फाइलका (वा शीर्षकमा भए सम्पूर्ण समूहका) परिवर्तनहरू फिर्ता लिन्छ; git ले ट्र्याक नगर्ने फाइलहरूलाई छोइँदैन।</p>
+<p>Navigator ले फाइल सुरक्षित गर्दा वा प्रतिलिपि, सार्ने वा मेटाउने काम सक्दा हरेक पटक विन्डोले कार्य रुख फेरि पढ्छ।</p>
+<p>अरू प्लगइनहरूले विन्डोको <em>Git</em> मेनुमा सन्देश लेख्ने तरिकाहरू थप्न सक्छन्: सहायक प्लगइनको <em>सन्देश सुझाउनुहोस् (सहायक)</em> ले स्टेज गरिएको कुराबाट सन्देश लेख्छ।</p>
+<h2 id="शाखाहरू">शाखाहरू<a class="anchor" href="#%E0%A4%B6%E0%A4%BE%E0%A4%96%E0%A4%BE%E0%A4%B9%E0%A4%B0%E0%A5%82" aria-hidden="true">§</a></h2>
+<p>शाखाहरूको बाकस: त्यसको शीर्षक चेकआउट गरिएको शाखा हो, त्यसपछि <em>नयाँ शाखा</em>, <em>ट्याग वा संशोधन चेकआउट</em>, स्थानीय शाखाहरू र रिमोट शाखाहरू। शाखा छान्दा त्यससँग के गर्न सकिन्छ भन्ने खुल्छ:</p>
+<ul>
+<li><em>चेकआउट</em> ले त्यसमा स्विच गर्छ। रिमोट शाखालाई त्यसलाई पछ्याउने नयाँ स्थानीय शाखाको रूपमा चेकआउट गरिन्छ।</li>
+<li><em>यसबाट नयाँ शाखा</em> ले त्यहाँबाट सुरु हुने शाखा बनाउँछ र त्यसलाई चेकआउट गर्छ।</li>
+<li><em>हालकोमा मर्ज</em> ले त्यसलाई चेकआउट गरिएको शाखामा मर्ज गर्छ। मर्ज द्वन्द्वमा रोकिएमा, एउटा बाकसले त्यो बताउँछ: तिनीहरू समाधान गर्नुहोस्, कमिट विन्डोमा फाइलहरू स्टेज गर्नुहोस् र कमिट गर्नुहोस्।</li>
+<li><em>नाम फेर</em> ले स्थानीय शाखाको नाम फेर्छ।</li>
+<li><em>मेटाउ</em> ले सोधेपछि स्थानीय शाखा मेटाउँछ। जसका कमिटहरू अरू कुनै शाखामा छैनन्, त्यस्तो शाखा दोस्रो प्रश्नपछि मात्र मेटिन्छ।</li>
+</ul>
+<p>git ले अस्वीकार गर्दा (उदाहरणका लागि, कार्य रुखमा चेकआउटले अधिलेखन गर्ने परिवर्तनहरू हुँदा), त्यसकै सन्देश देखाइन्छ। हरेक परिवर्तनपछि, प्यानलहरू र प्लगइनका खुला विन्डोहरूले रिपोजिटरी फेरि पढ्छन्।</p>
+<h2 id="प्यानलहरूमा-स्थिति">प्यानलहरूमा स्थिति<a class="anchor" href="#%E0%A4%AA%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A8%E0%A4%B2%E0%A4%B9%E0%A4%B0%E0%A5%82%E0%A4%AE%E0%A4%BE-%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%BF%E0%A4%A4%E0%A4%BF" aria-hidden="true">§</a></h2>
+<p>git कार्य रुखमा प्यानलले सूचीबद्ध गर्ने प्रत्येक फाइल र फोल्डर एउटा अक्षरमा अन्त्य हुन्छ, <code>विकल्पहरू &gt; रङहरू</code> का <em>VCS</em> प्रविष्टिहरूका रङमा:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>अक्षर</th>
+<th>अर्थ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>M</code></td>
+<td>परिमार्जित</td>
+</tr>
+<tr>
+<td><code>A</code></td>
+<td>थपिएको (स्टेज गरिएको)</td>
+</tr>
+<tr>
+<td><code>D</code></td>
+<td>मेटिएको</td>
+</tr>
+<tr>
+<td><code>R</code></td>
+<td>नाम फेरिएको वा प्रतिलिपि गरिएको</td>
+</tr>
+<tr>
+<td><code>?</code></td>
+<td>ट्र्याक नगरिएको</td>
+</tr>
+<tr>
+<td><code>!</code></td>
+<td>बेवास्ता गरिएको</td>
+</tr>
+<tr>
+<td><code>U</code></td>
+<td>मर्ज नभएको: समाधान गर्नुपर्ने द्वन्द्व</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>फोल्डरले आफूभित्र परिवर्तन भएका कुराहरूको सबैभन्दा बलियो अक्षर लिन्छ (<code>U</code>, त्यसपछि <code>M</code>, <code>D</code>, <code>R</code>, <code>A</code>, <code>?</code>); बेवास्ता गरिएको फाइलले आफ्नो फोल्डरबारे केही भन्दैन। प्यानलको शीर्षकले शाखाको नाम दिन्छ, साथै त्यो आफ्नो अपस्ट्रिमभन्दा कति अगाडि र कति पछाडि छ भन्ने पनि (<code>main ↑2↓1</code>; अलग गरिएको HEAD ले आफ्नो कमिट देखाउँछ), र शीर्षकको टुलटिपले त्यही कुरा शब्दमा भन्छ। पथ पढ्नै नसकिने गरी छोटिनुअघि शाखाले ठाउँ छोड्छ।</p>
+<p>git प्रत्येक सूचीपछि प्लगइनकै आफ्नै थ्रेडमा पढिन्छ, त्यसैले ढिलो <code>git status</code> ले कहिल्यै प्यानल रोक्दैन। <em>प्यानल स्वत: ताजा</em> खुला हुँदा (<code>विकल्पहरू &gt; फाइल व्यवस्थापक &gt; सेटअप</code>), Navigator बाहिर गरिएको <code>git add</code> वा <code>git commit</code> तुरुन्तै देखिन्छ। स्थानीय डिस्क मात्र पढिन्छ, संग्रह वा <em>खोज:</em> सूची कहिल्यै पढिँदैन।</p>
+<h2 id="सेटिङहरू">सेटिङहरू<a class="anchor" href="#%E0%A4%B8%E0%A5%87%E0%A4%9F%E0%A4%BF%E0%A4%99%E0%A4%B9%E0%A4%B0%E0%A5%82" aria-hidden="true">§</a></h2>
+<p><code>विकल्पहरू &gt; सेटिङहरू &gt; Git</code>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>सेटिङ</th>
+<th>के गर्छ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>एक पटकमा पढिने कमिट</em></td>
+<td>लगले कति कमिट पढ्छ</td>
+</tr>
+<tr>
+<td><em>कमिट ग्राफ कोर्नुहोस्</em></td>
+<td>विषयहरूको छेउको ग्राफ</td>
+</tr>
+<tr>
+<td><em>लग सबै शाखामा खोल्नुहोस्</em></td>
+<td>लग सबै शाखाको इतिहासबाट सुरु हुन्छ, नत्र चेकआउट गरिएको शाखाबाट</td>
+</tr>
+<tr>
+<td><em>Git स्थिति</em></td>
+<td>प्यानलहरूमा प्रत्येक फाइलको अक्षर र शाखा (<a href="#%E0%A4%AA%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A8%E0%A4%B2%E0%A4%B9%E0%A4%B0%E0%A5%82%E0%A4%AE%E0%A4%BE-%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%BF%E0%A4%A4%E0%A4%BF">प्यानलहरूमा स्थिति</a>)</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>मद्दत</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>स्थापना</a>
+<a href="../plugin_ftp/index.html" data-key="F3" rel="previous"><span class="key">3</span>अघिल्लो</a>
+<a href="../plugin_httpindex/index.html" data-key="F4" rel="next"><span class="key">4</span>अर्को</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/git/navigator_plugin_git/docs/ne/README.md" data-key="F8" rel="noopener"><span class="key">8</span>स्रोत कोड</a>
+</footer>
+</body>
+</html>

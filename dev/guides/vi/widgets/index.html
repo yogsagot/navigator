@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="vi" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phòng trưng bày widget - Navigator</title>
+<meta name="description" content="Mỗi widget mà navkit và navml dùng chung, mỗi widget một trang: nó trông như thế nào, cách khai báo nó trong .nml, cách dựng nó trong Python, cùng các thuộc tính, sự kiện và phím của nó. Các hình...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/dev/guides/vi/widgets/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/dev/guides/en/widgets/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/dev/guides/lv/widgets/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/dev/guides/ru/widgets/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/dev/guides/he/widgets/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/dev/guides/ar/widgets/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/dev/guides/ja/widgets/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/dev/guides/zh/widgets/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/dev/guides/de/widgets/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/dev/guides/fr/widgets/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/dev/guides/es/widgets/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/dev/guides/pt/widgets/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/dev/guides/it/widgets/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/dev/guides/ko/widgets/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/dev/guides/zh_TW/widgets/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/dev/guides/uk/widgets/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/dev/guides/pl/widgets/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/dev/guides/tr/widgets/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/dev/guides/nl/widgets/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/dev/guides/id/widgets/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/dev/guides/vi/widgets/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/dev/guides/th/widgets/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/dev/guides/hi/widgets/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/dev/guides/bn/widgets/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/dev/guides/fa/widgets/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/dev/guides/ur/widgets/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/dev/guides/cs/widgets/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/dev/guides/sv/widgets/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/dev/guides/ro/widgets/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/dev/guides/hu/widgets/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/dev/guides/el/widgets/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/dev/guides/da/widgets/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/dev/guides/fi/widgets/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/dev/guides/nb/widgets/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/dev/guides/sk/widgets/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/dev/guides/bg/widgets/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/dev/guides/hr/widgets/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/dev/guides/sr/widgets/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/dev/guides/sl/widgets/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/dev/guides/lt/widgets/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/dev/guides/et/widgets/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/dev/guides/ca/widgets/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/dev/guides/ms/widgets/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/dev/guides/fil/widgets/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/dev/guides/sw/widgets/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/dev/guides/az/widgets/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/dev/guides/uz/widgets/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/dev/guides/kk/widgets/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/dev/guides/ka/widgets/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/dev/guides/hy/widgets/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/dev/guides/be/widgets/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/dev/guides/gl/widgets/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/dev/guides/eu/widgets/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/dev/guides/sq/widgets/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/dev/guides/is/widgets/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/dev/guides/mk/widgets/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/dev/guides/ky/widgets/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/dev/guides/tk/widgets/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/dev/guides/tg/widgets/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/dev/guides/mn/widgets/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/dev/guides/ku/widgets/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/dev/guides/ne/widgets/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/dev/guides/fa_AF/widgets/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/dev/guides/ltg/widgets/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../../../assets/palette.css">
+<link rel="stylesheet" href="../../../../assets/site.css">
+<script src="../../../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Phòng trưng bày widget</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../../../index.html" title="Navigator">≡</a>
+    <a href="../../../../vi/index.html"><span class="hot">M</span>ục lục</a>
+    <a href="../../../../install/index.html"><span class="hot">C</span>ài đặt</a>
+    <a href="../../../../vi/themes/index.html"><span class="hot">C</span>hủ đề</a>
+    <a href="../index.html"><span class="hot">H</span>ướng dẫn</a>
+    <a href="../../../reference/index.html"><span class="hot">T</span>ham khảo</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">N</span>gôn ngữ</summary>
+      <ul class="menubox">
+<li><a href="../../en/widgets/index.html" lang="en">English</a></li>
+<li><a href="../../lv/widgets/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/widgets/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/widgets/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/widgets/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/widgets/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/widgets/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/widgets/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/widgets/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/widgets/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/widgets/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/widgets/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/widgets/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh_TW/widgets/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/widgets/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/widgets/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/widgets/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/widgets/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/widgets/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="index.html" lang="vi" aria-current="true">Tiếng Việt</a></li>
+<li><a href="../../th/widgets/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/widgets/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/widgets/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/widgets/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/widgets/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/widgets/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/widgets/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/widgets/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/widgets/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/widgets/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/widgets/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/widgets/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/widgets/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/widgets/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/widgets/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/widgets/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/widgets/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/widgets/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/widgets/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/widgets/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/widgets/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/widgets/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/widgets/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/widgets/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/widgets/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/widgets/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/widgets/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/widgets/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/widgets/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/widgets/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/widgets/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/widgets/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/widgets/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/widgets/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/widgets/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/widgets/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/widgets/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/widgets/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/widgets/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/widgets/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/widgets/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa_AF/widgets/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/widgets/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">P</span>hông chữ</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Phông chữ đơn cách của hệ thống</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Mục lục</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Mục lục">
+    <div class="frame">
+      <p class="caption">Mục lục</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../../../index.html">Dành cho nhà phát triển</a></li>
+<li class="page"><span class="lines" aria-hidden="true">├─</span><a class="label" href="../index.html">Hướng dẫn lập trình</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../01-overview.html">Tổng quan</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../02-event-loop.html">Vòng lặp sự kiện</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../03-widgets.html">Widget</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../04-reactive.html">Giá trị phản ứng</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../05-events-commands-keys.html">Sự kiện, lệnh và phím</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../06-stylesheets.html">Bảng định kiểu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../07-nml-syntax.html">Ngôn ngữ .nml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../08-components.html">Thành phần</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../09-dialogs-and-controls.html">Hộp thoại và điều khiển</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../10-windows-and-menus.html">Cửa sổ và menu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../11-widgets-from-python.html">Widget từ Python</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../12-database.html">Cơ sở dữ liệu</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../13-i18n.html">Bản dịch và văn bản từ phải sang trái</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../14-navigator-app.html">Bên trong Navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../15-plugins.html">Viết plugin</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../16-testing.html">Kiểm thử</a></li>
+<li class="page"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../17-editor-extensions.html">Extending the editor and the viewer</a></li>
+<li class="page selected"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="index.html" aria-current="page">Phòng trưng bày widget</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-0"><span class="mark">[-]</span> Văn bản và nút</button></li>
+<li class="page" data-in="showroom-0"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="static-text.html">StaticText</a></li>
+<li class="page" data-in="showroom-0"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="label.html">Label</a></li>
+<li class="page" data-in="showroom-0"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="button.html">Button</a></li>
+<li class="page" data-in="showroom-0"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="button-row.html">ButtonRow</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-1"><span class="mark">[-]</span> Nhập liệu</button></li>
+<li class="page" data-in="showroom-1"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="input-line.html">InputLine</a></li>
+<li class="page" data-in="showroom-1"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="field.html">Field</a></li>
+<li class="page" data-in="showroom-1"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="masked-line.html">MaskedLine</a></li>
+<li class="page" data-in="showroom-1"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="masked-field.html">MaskedField</a></li>
+<li class="page" data-in="showroom-1"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="hex-line.html">HexLine</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-2"><span class="mark">[-]</span> Lựa chọn</button></li>
+<li class="page" data-in="showroom-2"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="check-boxes.html">CheckBoxes</a></li>
+<li class="page" data-in="showroom-2"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="radio-buttons.html">RadioButtons</a></li>
+<li class="page" data-in="showroom-2"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="choice-line.html">ChoiceLine</a></li>
+<li class="page" data-in="showroom-2"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="choice-field.html">ChoiceField</a></li>
+<li class="page" data-in="showroom-2"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="drop-down.html">DropDown</a></li>
+<li class="page" data-in="showroom-2"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="color-selector.html">ColorSelector</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-3"><span class="mark">[-]</span> Danh sách và cây</button></li>
+<li class="page" data-in="showroom-3"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="list-viewer.html">ListViewer</a></li>
+<li class="page" data-in="showroom-3"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="tree-view.html">TreeView</a></li>
+<li class="page" data-in="showroom-3"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="history-list.html">HistoryList</a></li>
+<li class="page" data-in="showroom-3"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="file-list.html">FileList</a></li>
+<li class="page" data-in="showroom-3"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="file-dialog.html">FileDialog</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-4"><span class="mark">[-]</span> Ngày và giờ</button></li>
+<li class="page" data-in="showroom-4"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="date-field.html">DateField</a></li>
+<li class="page" data-in="showroom-4"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="date-button.html">DateButton</a></li>
+<li class="page" data-in="showroom-4"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="time-field.html">TimeField</a></li>
+<li class="page" data-in="showroom-4"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="time-button.html">TimeButton</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-5"><span class="mark">[-]</span> Hộp thoại và nhóm</button></li>
+<li class="page" data-in="showroom-5"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="modal.html">Modal</a></li>
+<li class="page" data-in="showroom-5"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="dialog.html">Dialog</a></li>
+<li class="page" data-in="showroom-5"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="group-box.html">GroupBox</a></li>
+<li class="page" data-in="showroom-5"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="scroll-bar.html">ScrollBar</a></li>
+<li class="page" data-in="showroom-5"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="tab-view.html">TabView</a></li>
+<li class="page" data-in="showroom-5"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="tab-strip.html">TabStrip</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-6"><span class="mark">[-]</span> Bố cục</button></li>
+<li class="page" data-in="showroom-6"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="horizontal-layout.html">HorizontalLayout</a></li>
+<li class="page" data-in="showroom-6"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="vertical-layout.html">VerticalLayout</a></li>
+<li class="page" data-in="showroom-6"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="grid-layout.html">GridLayout</a></li>
+<li class="page" data-in="showroom-6"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="dock-layout.html">DockLayout</a></li>
+<li class="page" data-in="showroom-6"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="stack-layout.html">StackLayout</a></li>
+<li class="page" data-in="showroom-6"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="spacer.html">Spacer</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-7"><span class="mark">[-]</span> Cửa sổ</button></li>
+<li class="page" data-in="showroom-7"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="desktop.html">Desktop</a></li>
+<li class="page" data-in="showroom-7"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="window.html">Window</a></li>
+<li class="page" data-in="showroom-7"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="window-list.html">WindowList</a></li>
+<li class="page" data-in="showroom-7"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="window-strip.html">WindowStrip</a></li>
+<li class="page" data-in="showroom-7"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="window-manager-dialog.html">WindowManagerDialog</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-8"><span class="mark">[-]</span> Menu</button></li>
+<li class="page" data-in="showroom-8"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="menu-bar.html">MenuBar</a></li>
+<li class="page" data-in="showroom-8"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="menu-box.html">MenuBox</a></li>
+<li class="page" data-in="showroom-8"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="popup-menu.html">PopupMenu</a></li>
+<li class="page" data-in="showroom-8"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="context-menu.html">ContextMenu</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   ├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-9"><span class="mark">[-]</span> Phản hồi và thời gian</button></li>
+<li class="page" data-in="showroom-9"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="progress-bar.html">ProgressBar</a></li>
+<li class="page" data-in="showroom-9"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="spinner.html">Spinner</a></li>
+<li class="page" data-in="showroom-9"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="toast.html">Toast</a></li>
+<li class="page" data-in="showroom-9"><span class="lines" aria-hidden="true">│   │ ├─</span><a class="label" href="timer.html">Timer</a></li>
+<li class="page" data-in="showroom-9"><span class="lines" aria-hidden="true">│   │ └─</span><a class="label" href="option-strip.html">OptionStrip</a></li>
+<li class="group"><span class="lines" aria-hidden="true">│   └─</span><button type="button" class="label toggle" aria-expanded="true" data-group="showroom-10"><span class="mark">[-]</span> Tự xây dựng</button></li>
+<li class="page" data-in="showroom-10"><span class="lines" aria-hidden="true">│     ├─</span><a class="label" href="control.html">Control</a></li>
+<li class="page" data-in="showroom-10"><span class="lines" aria-hidden="true">│     ├─</span><a class="label" href="cluster.html">Cluster</a></li>
+<li class="page" data-in="showroom-10"><span class="lines" aria-hidden="true">│     ├─</span><a class="label" href="widget.html">Widget</a></li>
+<li class="page" data-in="showroom-10"><span class="lines" aria-hidden="true">│     └─</span><a class="label" href="tooltip.html">Tooltip</a></li>
+<li class="page"><span class="lines" aria-hidden="true">└─</span><a class="label" href="../../../reference/index.html">Tài liệu tham khảo thư viện</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../reference/navkit/index.html"><span class="mark">[+]</span> navkit</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../reference/navml/index.html"><span class="mark">[+]</span> navml</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../../../reference/navigator/index.html"><span class="mark">[+]</span> navigator</a></li>
+<li class="page"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../../../reference/tools/index.html"><span class="mark">[+]</span> tools</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="vi" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Phòng trưng bày widget</h1>
+<article>
+<p>Mỗi widget mà navkit và navml dùng chung, mỗi widget một trang: nó trông như thế nào, cách khai báo nó trong <code>.nml</code>,
+cách dựng nó trong Python, cùng các thuộc tính, sự kiện và phím của nó. Các hình ảnh được <code>tools/widget_shots.py</code> vẽ
+từ chính ví dụ Python của mỗi trang, trong chủ đề mặc định của Navigator.</p>
+<p>Hãy đọc <a href="../09-dialogs-and-controls.html">Hộp thoại và điều khiển</a> và <a href="../11-widgets-from-python.html">Widget từ Python</a>
+trước để biết những widget này ăn khớp với nhau ra sao.</p>
+<h2 id="văn-bản-và-nút">Văn bản và nút<a class="anchor" href="#v%C4%83n-b%E1%BA%A3n-v%C3%A0-n%C3%BAt" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="static-text.html">StaticText</a> -- văn bản không bao giờ nhận tiêu điểm, có ngắt dòng hoặc không</li>
+<li><a href="label.html">Label</a> -- một chú thích có chữ cái được đánh dấu chuyển tiêu điểm tới một điều khiển khác</li>
+<li><a href="button.html">Button</a> -- một nút bấm: một lệnh, hoặc một cú nhấp cần xử lý</li>
+<li><a href="button-row.html">ButtonRow</a> -- các nút riêng của hộp thoại, căn giữa trên một hàng</li>
+</ul>
+<h2 id="nhập-liệu">Nhập liệu<a class="anchor" href="#nh%E1%BA%ADp-li%E1%BB%87u" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="input-line.html">InputLine</a> -- một dòng văn bản có thể sửa</li>
+<li><a href="field.html">Field</a> -- một chú thích, một dòng nhập và một nút lịch sử trên một hàng</li>
+<li><a href="masked-line.html">MaskedLine</a> -- một dòng chỉ nhận những gì mặt nạ của nó cho phép</li>
+<li><a href="masked-field.html">MaskedField</a> -- một dòng có mặt nạ cùng chú thích của nó</li>
+<li><a href="hex-line.html">HexLine</a> -- các byte gõ dưới dạng thập lục phân</li>
+</ul>
+<h2 id="lựa-chọn">Lựa chọn<a class="anchor" href="#l%E1%BB%B1a-ch%E1%BB%8Dn" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="check-boxes.html">CheckBoxes</a> -- vài công tắc bật/tắt, một giá trị gồm các bit</li>
+<li><a href="radio-buttons.html">RadioButtons</a> -- một lựa chọn trong số vài lựa chọn</li>
+<li><a href="choice-line.html">ChoiceLine</a> -- một lựa chọn trong số vài lựa chọn, hiển thị trên một dòng</li>
+<li><a href="choice-field.html">ChoiceField</a> -- một dòng lựa chọn cùng chú thích của nó</li>
+<li><a href="drop-down.html">DropDown</a> -- một danh sách thả xuống bên dưới một dòng</li>
+<li><a href="color-selector.html">ColorSelector</a> -- màu chữ và màu nền chọn từ mười sáu màu</li>
+</ul>
+<h2 id="danh-sách-và-cây">Danh sách và cây<a class="anchor" href="#danh-s%C3%A1ch-v%C3%A0-c%C3%A2y" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="list-viewer.html">ListViewer</a> -- một danh sách cuộn có con trỏ</li>
+<li><a href="tree-view.html">TreeView</a> -- một cây mở và đóng các nhánh của nó</li>
+<li><a href="history-list.html">HistoryList</a> -- các dòng đã gõ trước đó, và <code>History</code> đứng sau chúng</li>
+<li><a href="file-list.html">FileList</a> -- các tệp của một thư mục, cho hộp thoại tệp</li>
+<li><a href="file-dialog.html">FileDialog</a> -- mở hoặc lưu một tệp</li>
+</ul>
+<h2 id="ngày-và-giờ">Ngày và giờ<a class="anchor" href="#ng%C3%A0y-v%C3%A0-gi%E1%BB%9D" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="date-field.html">DateField</a> -- một ngày gõ theo từng phần, có nút lịch</li>
+<li><a href="date-button.html">DateButton</a> -- một nút thả xuống một tờ lịch, và <code>Calendar</code> bên trong nó</li>
+<li><a href="time-field.html">TimeField</a> -- một giờ gõ theo từng phần, có nút chọn giờ</li>
+<li><a href="time-button.html">TimeButton</a> -- một nút thả xuống bộ chọn giờ</li>
+</ul>
+<h2 id="hộp-thoại-và-nhóm">Hộp thoại và nhóm<a class="anchor" href="#h%E1%BB%99p-tho%E1%BA%A1i-v%C3%A0-nh%C3%B3m" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="modal.html">Modal</a> -- một hộp có khung giữ bàn phím cho đến khi đóng</li>
+<li><a href="dialog.html">Dialog</a> -- một modal có một hàng nút và một câu trả lời</li>
+<li><a href="group-box.html">GroupBox</a> -- một khung có chú thích bao quanh các điều khiển liên quan</li>
+<li><a href="scroll-bar.html">ScrollBar</a> -- một thanh có mũi tên và con trượt</li>
+<li><a href="tab-view.html">TabView</a> -- các trang nằm sau các thẻ, và <code>TabPage</code> là một trang như vậy</li>
+<li><a href="tab-strip.html">TabStrip</a> -- một hàng thẻ đứng riêng</li>
+</ul>
+<h2 id="bố-cục">Bố cục<a class="anchor" href="#b%E1%BB%91-c%E1%BB%A5c" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="horizontal-layout.html">HorizontalLayout</a> -- các widget con đặt cạnh nhau</li>
+<li><a href="vertical-layout.html">VerticalLayout</a> -- các widget con xếp cái này dưới cái kia</li>
+<li><a href="grid-layout.html">GridLayout</a> -- các widget con theo hàng và cột</li>
+<li><a href="dock-layout.html">DockLayout</a> -- các widget con neo vào các cạnh, một widget lấp đầy phần còn lại</li>
+<li><a href="stack-layout.html">StackLayout</a> -- các widget con chồng lên nhau, chỉ một được hiển thị</li>
+<li><a href="spacer.html">Spacer</a> -- khoảng trống mà bố cục kéo giãn</li>
+</ul>
+<h2 id="cửa-sổ">Cửa sổ<a class="anchor" href="#c%E1%BB%ADa-s%E1%BB%95" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="desktop.html">Desktop</a> -- lớp mà các cửa sổ nằm trên đó</li>
+<li><a href="window.html">Window</a> -- một cửa sổ có khung, di chuyển, đổi kích thước và phóng to được</li>
+<li><a href="window-list.html">WindowList</a> -- các cửa sổ đang mở dưới dạng danh sách</li>
+<li><a href="window-strip.html">WindowStrip</a> -- các cửa sổ đang mở dưới dạng một hàng thẻ</li>
+<li><a href="window-manager-dialog.html">WindowManagerDialog</a> -- hộp thoại liệt kê, chuyển và đóng cửa sổ</li>
+</ul>
+<h2 id="menu">Menu<a class="anchor" href="#menu" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="menu-bar.html">MenuBar</a> -- hàng menu, với <code>SubMenu</code>, <code>MenuItem</code> và <code>MenuLine</code></li>
+<li><a href="menu-box.html">MenuBox</a> -- hộp mà một menu kéo xuống</li>
+<li><a href="popup-menu.html">PopupMenu</a> -- một menu hiển thị ở bất cứ đâu, trả lời bằng mục đã chọn</li>
+<li><a href="context-menu.html">ContextMenu</a> -- menu khi nhấp chuột phải</li>
+</ul>
+<h2 id="phản-hồi-và-thời-gian">Phản hồi và thời gian<a class="anchor" href="#ph%E1%BA%A3n-h%E1%BB%93i-v%C3%A0-th%E1%BB%9Di-gian" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="progress-bar.html">ProgressBar</a> -- một công việc đã xong được bao nhiêu</li>
+<li><a href="spinner.html">Spinner</a> -- công việc đang diễn ra, không rõ còn bao lâu</li>
+<li><a href="toast.html">Toast</a> -- một thông báo ngắn tự biến mất</li>
+<li><a href="timer.html">Timer</a> -- một nhịp sau mỗi khoảng thời gian, khai báo trong markup</li>
+<li><a href="option-strip.html">OptionStrip</a> -- các công tắc dọc theo cạnh khung</li>
+</ul>
+<h2 id="tự-xây-dựng">Tự xây dựng<a class="anchor" href="#t%E1%BB%B1-x%C3%A2y-d%E1%BB%B1ng" aria-hidden="true">§</a></h2>
+<ul>
+<li><a href="control.html">Control</a> -- lớp cơ sở của mọi điều khiển mà bàn phím của hộp thoại tới được</li>
+<li><a href="cluster.html">Cluster</a> -- lớp cơ sở của hộp kiểm và nút chọn</li>
+<li><a href="widget.html">Widget</a> -- lớp cơ sở của navkit cho mọi thứ trên màn hình</li>
+<li><a href="tooltip.html">Tooltip</a> -- gợi ý hiển thị trên một widget</li>
+</ul>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../../../../vi/index.html" data-key="F1"><span class="key">1</span>Trợ giúp</a>
+<a href="../../../../install/index.html" data-key="F2"><span class="key">2</span>Cài đặt</a>
+<a href="static-text.html" data-key="F4" rel="next"><span class="key">4</span>Tiếp</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/devdocs/guides/vi/widgets/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Mã nguồn</a>
+</footer>
+</body>
+</html>

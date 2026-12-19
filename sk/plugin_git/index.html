@@ -1,0 +1,499 @@
+<!doctype html>
+<html lang="sk" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Git - Navigator</title>
+<meta name="description" content="Zásuvný modul git prináša git do Navigatora: stav každého súboru a vetvu v paneloch a nástroje gitu z PyCharmu -- históriu repozitára s jeho vetvami, okno na pripravenie a commitnutie zmien a...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/sk/plugin_git/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin_git/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin_git/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin_git/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin_git/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin_git/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin_git/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin_git/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin_git/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin_git/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin_git/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin_git/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin_git/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin_git/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugin_git/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin_git/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin_git/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin_git/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin_git/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin_git/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin_git/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin_git/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin_git/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin_git/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin_git/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin_git/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin_git/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin_git/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin_git/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin_git/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin_git/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin_git/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin_git/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin_git/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin_git/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin_git/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin_git/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin_git/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin_git/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin_git/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin_git/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin_git/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin_git/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin_git/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin_git/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin_git/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin_git/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin_git/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin_git/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin_git/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin_git/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin_git/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin_git/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin_git/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin_git/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin_git/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin_git/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin_git/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin_git/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin_git/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin_git/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin_git/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugin_git/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin_git/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Git</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">O</span>bsah</a>
+    <a href="../../install/index.html"><span class="hot">I</span>nštalácia</a>
+    <a href="../themes/index.html"><span class="hot">T</span>émy</a>
+    <a href="../../dev/guides/sk/index.html"><span class="hot">P</span>ríručky</a>
+    <a href="../../dev/reference/index.html"><span class="hot">R</span>eferencia</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">J</span>azyk</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin_git/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin_git/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin_git/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin_git/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin_git/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin_git/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin_git/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin_git/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin_git/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin_git/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin_git/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin_git/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin_git/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh_TW/plugin_git/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin_git/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin_git/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin_git/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin_git/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin_git/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin_git/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin_git/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin_git/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin_git/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin_git/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin_git/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin_git/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin_git/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin_git/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin_git/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin_git/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin_git/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin_git/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin_git/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="index.html" lang="sk" aria-current="true">Slovenčina</a></li>
+<li><a href="../../bg/plugin_git/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin_git/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin_git/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin_git/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin_git/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin_git/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin_git/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin_git/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin_git/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin_git/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin_git/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin_git/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin_git/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin_git/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin_git/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin_git/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin_git/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin_git/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin_git/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin_git/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin_git/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin_git/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin_git/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin_git/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin_git/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin_git/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin_git/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa_AF/plugin_git/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin_git/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">P</span>ísmo</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Systémové písmo s pevnou šírkou</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Obsah</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Obsah">
+    <div class="frame">
+      <p class="caption">Obsah</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Pomocník Navigatora</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Súbory a adresáre</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Panely</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Operácie so súbormi</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Archívy</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Porovnávanie</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Stromy adresárov</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Iné miesta než disk</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Práca ako root</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Pripojenia</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Záložky</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Prezeranie a úprava súborov</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Prehliadač</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Editor</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Makrá</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Práca s Navigatorom</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Príkazový riadok a konzola</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Spustenie Navigatora</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Okná</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Dialógové okná</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Kopírovanie a vkladanie</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Nastavenia</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Klávesy a farby</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Používateľská ponuka a asociácie súborov</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Zásuvné moduly</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Nástroje</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Kalkulačka</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Nástroje</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Hra</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Pomoc k pomoci</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Zásuvné moduly</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_httpindex/index.html">Adresáre HTTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_assistant/index.html">Asistent</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_packages/index.html">Balíky</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_binaries/index.html">Binárne súbory</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_documents/index.html">Dokumenty</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_photos/index.html">Fotky</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_ftp/index.html">FTP</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Git</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#hist%C3%B3ria">História</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#okno-commit">Okno Commit</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#vetvy">Vetvy</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#stav-v-paneloch">Stav v paneloch</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#nastavenia">Nastavenia</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snake/index.html">Had</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_music/index.html">Hudba</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_lsp/index.html">Jazykové servery</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_api/index.html">Klient API</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_irc/index.html">Klient IRC</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_containers/index.html">Kontajnery a Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mines/index.html">Míny</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_preview/index.html">Náhľad vedľa</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_pdftools/index.html">Nástroje PDF</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_mail/index.html">Pošta</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_player/index.html">Prehrávač</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_projects/index.html">Projekty</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_fifteen/index.html">Pätnástka</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_reversi/index.html">Reversi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_services/index.html">Služby</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_smb/index.html">SMB (zdieľanie Windows)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_snapshots/index.html">Snímky</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_klondike/index.html">Solitér Klondike</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vcs/index.html">Správa verzií</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_sudoku/index.html">Sudoku</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_vaults/index.html">Trezory</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_dirsizes/index.html">Veľkosti adresárov</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_share/index.html">Zdieľanie cez web</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_processes/index.html">Zoznam procesov</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_backups/index.html">Zálohy</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin_encryption/index.html">Šifrovanie</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin_tags/index.html">Štítky</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="sk" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Git</h1>
+<article>
+<p>Zásuvný modul git prináša git do Navigatora: stav každého súboru a vetvu v paneloch a nástroje gitu z PyCharmu --
+históriu repozitára s jeho vetvami, okno na pripravenie a commitnutie zmien a dialóg vetiev. Pracuje s repozitárom, v
+ktorom je aktívny panel, a sám spúšťa príkaz <code>git</code>, takže potrebuje len nainštalovaný git.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Príkaz</th>
+<th>Kláves</th>
+<th>Čo otvorí</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Nástroje &gt; Zásuvné moduly &gt; Git &gt; História</code></td>
+<td><kbd>Ctrl+Shift+G</kbd></td>
+<td><a href="#hist%C3%B3ria">História</a></td>
+</tr>
+<tr>
+<td><code>Nástroje &gt; Zásuvné moduly &gt; Git &gt; Commit...</code></td>
+<td><kbd>Alt+Shift+G</kbd></td>
+<td><a href="#okno-commit">Okno Commit</a></td>
+</tr>
+<tr>
+<td><code>Nástroje &gt; Zásuvné moduly &gt; Git &gt; Vetvy...</code></td>
+<td><kbd>Ctrl+Shift+B</kbd></td>
+<td><a href="#vetvy">Vetvy</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Kláves, ktorý už používa iný zásuvný modul alebo vaše vlastné klávesové skratky, zostane voľný;
+<code>Možnosti &gt; Konfigurácia &gt; Klávesové skratky</code> uvádza klávesy okien pod položkami <em>História Git</em> a <em>Git commit</em>. Mimo
+repozitára sú príkazy sivé a ponuka povie prečo. Kontextová ponuka súboru v paneli (pod <em>Zásuvné moduly</em>) obsahuje
+<em>Git: história tohto súboru</em>, ktorá otvorí Históriu len pre tento súbor.</p>
+<h2 id="história">História<a class="anchor" href="#hist%C3%B3ria" aria-hidden="true">§</a></h2>
+<p>Vľavo sú vetvy: <em>Všetky vetvy</em>, aktuálne prepnutá vetva (<em>HEAD</em>), miestne vetvy, vzdialené vetvy podľa vzdialeného
+repozitára a tagy. <kbd>Enter</kbd> na vetve zobrazí jej históriu.</p>
+<p>Vpravo sú commity, najnovšie navrchu, každý s grafom commitov, vetvami a tagmi, ktoré naň ukazujú, predmetom, autorom,
+dátumom a krátkym hashom. Písanie ide do riadka <em>Filter</em> nad nimi, ktorý ponechá commity, ktorých predmet, autor alebo
+hash obsahuje každé napísané slovo. História načíta toľko commitov, koľko určuje <code>Možnosti &gt; Nastavenia &gt; Git</code> (spočiatku
+1000).</p>
+<p>Pod commitmi je commit pod kurzorom (jeho hash, autor, dátum a celá správa) a súbory, ktoré zmenil. <kbd>Enter</kbd> alebo <kbd>F3</kbd>
+na súbore ho zobrazí vedľa jeho verzie pred commitom.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Kláves</th>
+<th>Čo robí</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Tab</kbd>, <kbd>Shift+Tab</kbd></td>
+<td>Presun medzi vetvami, commitmi a súbormi</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd></td>
+<td>Na vetve zobrazí jej históriu; na commite prejde na jeho súbory; na súbore zobrazí jeho zmeny</td>
+</tr>
+<tr>
+<td><kbd>F3</kbd></td>
+<td>Súbor pod kurzorom vedľa jeho verzie pred commitom</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+A</kbd></td>
+<td>História všetkých vetiev</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+R</kbd></td>
+<td>Znova načítať repozitár</td>
+</tr>
+<tr>
+<td><kbd>Esc</kbd></td>
+<td>Zatvoriť okno</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="okno-commit">Okno Commit<a class="anchor" href="#okno-commit" aria-hidden="true">§</a></h2>
+<p>Zmeny v pracovnom strome pod skupinami <em>Konflikty</em>, <em>Pripravené</em>, <em>Zmeny</em> a <em>Nesledované</em>, každý súbor s písmenom, ktoré
+mu dávajú panely: <code>M</code> zmenený, <code>A</code> pridaný, <code>D</code> odstránený, <code>R</code> premenovaný, <code>?</code> nesledovaný, <code>U</code> v konflikte. Súbor
+zmenený v pripravenom stave aj po ňom je uvedený dvakrát.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Kláves</th>
+<th>Čo robí</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Space</kbd>, <kbd>Ins</kbd></td>
+<td>Pripraví súbor pod kurzorom, alebo ho z prípravy vyberie, ak je pripravený; na nadpise skupiny celú skupinu. Pripravenie súboru v konflikte ho označí ako vyriešený</td>
+</tr>
+<tr>
+<td><kbd>Gray +</kbd>, <kbd>Gray -</kbd></td>
+<td>Pripraviť všetky zmeny, všetko z prípravy vybrať</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd>, <kbd>F3</kbd></td>
+<td>Súbor vedľa jeho druhej verzie: pripravený súbor vedľa verzie z HEAD, ostatné vedľa pripravenej</td>
+</tr>
+<tr>
+<td><kbd>F4</kbd></td>
+<td>Upraviť súbor</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Enter</kbd></td>
+<td>Commit</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+R</kbd></td>
+<td>Znova načítať pracovný strom</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Správu napíšte do riadka <em>Správa</em>, alebo celú v editore Navigatora tlačidlom <em>Správa</em>: uložte ju tam a okno si ju vezme
+späť. Zaškrtnite <em>Opraviť</em>, ak chcete namiesto vytvorenia nového commitu zmeniť posledný; prázdna správa sa potom
+vyplní správou posledného commitu. Tlačidlo <em>Commit</em> je sivé, kým nie je nič pripravené a nie je napísaná správa.
+<em>Vrátiť</em> po otázke vráti zmeny súboru pod kurzorom (alebo celej skupiny, na jej nadpise); súbory, ktoré git nesleduje,
+zostanú nedotknuté.</p>
+<p>Okno znova načíta pracovný strom vždy, keď Navigator uloží súbor alebo dokončí kopírovanie, presun či mazanie.</p>
+<p>Iné zásuvné moduly môžu do ponuky <em>Git</em> okna pridať ďalšie spôsoby písania správy: položka <em>Navrhnúť správu (Asistent)</em>
+zásuvného modulu assistant napíše správu podľa toho, čo je pripravené.</p>
+<h2 id="vetvy">Vetvy<a class="anchor" href="#vetvy" aria-hidden="true">§</a></h2>
+<p>Dialóg s vetvami: jeho titulkom je aktuálne prepnutá vetva, nasledujú <em>Nová vetva</em>, <em>Prepnúť na tag alebo revíziu</em>,
+miestne vetvy a vzdialené. Výber vetvy otvorí, čo sa s ňou dá urobiť:</p>
+<ul>
+<li><em>Prepnúť</em> na ňu prepne. Vzdialená vetva sa prepne ako nová miestna vetva, ktorá ju sleduje.</li>
+<li><em>Nová vetva z</em> vytvorí vetvu začínajúcu tam a prepne na ňu.</li>
+<li><em>Zlúčiť do aktuálnej</em> ju zlúči do aktuálne prepnutej vetvy. Keď sa zlúčenie zastaví na konfliktoch, oznámi to
+dialóg: vyriešte ich, pripravte súbory v okne Commit a urobte commit.</li>
+<li><em>Premenovať</em> premenuje miestnu vetvu.</li>
+<li><em>Odstrániť</em> po otázke odstráni miestnu vetvu. Vetva, ktorej commity nie sú na žiadnej inej vetve, sa odstráni až po
+druhej otázke.</li>
+</ul>
+<p>Keď git odmietne (napríklad pre zmeny v pracovnom strome, ktoré by prepnutie prepísalo), zobrazí sa jeho vlastná
+správa. Po každej zmene panely a otvorené okná zásuvného modulu znova načítajú repozitár.</p>
+<h2 id="stav-v-paneloch">Stav v paneloch<a class="anchor" href="#stav-v-paneloch" aria-hidden="true">§</a></h2>
+<p>V pracovnom strome gitu sa každý súbor a adresár, ktorý panel zobrazuje, končí písmenom vo farbách položiek <em>VCS</em> z
+<code>Možnosti &gt; Farby</code>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Písmeno</th>
+<th>Význam</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>M</code></td>
+<td>Zmenený</td>
+</tr>
+<tr>
+<td><code>A</code></td>
+<td>Pridaný (pripravený)</td>
+</tr>
+<tr>
+<td><code>D</code></td>
+<td>Odstránený</td>
+</tr>
+<tr>
+<td><code>R</code></td>
+<td>Premenovaný alebo skopírovaný</td>
+</tr>
+<tr>
+<td><code>?</code></td>
+<td>Nesledovaný</td>
+</tr>
+<tr>
+<td><code>!</code></td>
+<td>Ignorovaný</td>
+</tr>
+<tr>
+<td><code>U</code></td>
+<td>Nezlúčený: konflikt na vyriešenie</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Adresár dostane najsilnejšie písmeno z toho, čo sa pod ním zmenilo (<code>U</code>, potom <code>M</code>, <code>D</code>, <code>R</code>, <code>A</code>, <code>?</code>); ignorovaný
+súbor o svojom adresári nič nehovorí. Titulok panela uvádza vetvu a o koľko je pred svojou upstream vetvou a za ňou
+(<code>main ↑2↓1</code>; odpojená HEAD ukazuje svoj commit) a bublinová nápoveda titulku hovorí to isté slovami. Vetva ustúpi
+skôr, než by cesta bola skrátená tak, že by sa nedala prečítať.</p>
+<p>Git sa načíta po každom výpise, vo vlastnom vlákne zásuvného modulu, takže pomalý <code>git status</code> nikdy nezdrží panel. Keď
+je zapnuté <em>Automaticky obnovovať panely</em> (<code>Možnosti &gt; Správca súborov &gt; Nastavenie</code>), <code>git add</code> alebo <code>git commit</code>
+urobený mimo Navigatora je vidieť hneď. Načítava sa len miestny disk, nikdy archív ani výpis <em>Hľadať:</em>.</p>
+<h2 id="nastavenia">Nastavenia<a class="anchor" href="#nastavenia" aria-hidden="true">§</a></h2>
+<p><code>Možnosti &gt; Nastavenia &gt; Git</code>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Nastavenie</th>
+<th>Čo robí</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Commitov načítaných naraz</em></td>
+<td>Koľko commitov História načíta</td>
+</tr>
+<tr>
+<td><em>Kresliť graf commitov</em></td>
+<td>Graf vedľa predmetov</td>
+</tr>
+<tr>
+<td><em>Otvárať históriu všetkých vetiev</em></td>
+<td>História začne históriou všetkých vetiev, inak aktuálne prepnutou vetvou</td>
+</tr>
+<tr>
+<td><em>Stav Git</em></td>
+<td>Písmeno každého súboru a vetva v paneloch (<a href="#stav-v-paneloch">Stav v paneloch</a>)</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Pomoc</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Inštalácia</a>
+<a href="../plugin_ftp/index.html" data-key="F3" rel="previous"><span class="key">3</span>Predchádzajúca</a>
+<a href="../plugin_snake/index.html" data-key="F4" rel="next"><span class="key">4</span>Nasledujúca</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/git/navigator_plugin_git/docs/sk/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Zdrojový kód</a>
+</footer>
+</body>
+</html>

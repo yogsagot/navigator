@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="he" dir="rtl" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Git - Navigator</title>
+<meta name="description" content="התוסף git מביא את git אל Navigator: המצב של כל קובץ והענף בלוחות, וכלי ה־git של PyCharm -- ההיסטוריה של מאגר עם הענפים שלו, חלון להכנת שינויים ולביצוע commit שלהם, ותיבת הענפים. הוא עובד על המאגר...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/he/plugin_git/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin_git/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin_git/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin_git/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin_git/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin_git/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin_git/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin_git/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin_git/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin_git/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin_git/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin_git/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin_git/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin_git/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh_TW/plugin_git/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin_git/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin_git/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin_git/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin_git/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin_git/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin_git/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin_git/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin_git/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin_git/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin_git/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin_git/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin_git/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin_git/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin_git/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin_git/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin_git/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin_git/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin_git/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin_git/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin_git/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin_git/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin_git/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin_git/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin_git/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin_git/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin_git/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin_git/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin_git/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin_git/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin_git/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin_git/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin_git/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin_git/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin_git/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin_git/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin_git/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin_git/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin_git/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin_git/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin_git/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin_git/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin_git/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin_git/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin_git/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin_git/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin_git/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin_git/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa_AF/plugin_git/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin_git/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Git</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">ת</span>וכן</a>
+    <a href="../../install/index.html"><span class="hot">ה</span>תקנה</a>
+    <a href="../themes/index.html"><span class="hot">ע</span>רכות</a>
+    <a href="../../dev/guides/he/index.html"><span class="hot">מ</span>דריכים</a>
+    <a href="../../dev/reference/index.html"><span class="hot">ת</span>יעוד</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">ש</span>פה</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin_git/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin_git/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin_git/index.html" lang="ru">Русский</a></li>
+<li><a href="index.html" lang="he" aria-current="true">עברית</a></li>
+<li><a href="../../ar/plugin_git/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin_git/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin_git/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin_git/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin_git/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin_git/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin_git/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin_git/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin_git/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh_TW/plugin_git/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin_git/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin_git/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin_git/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin_git/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin_git/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin_git/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin_git/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin_git/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin_git/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin_git/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin_git/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin_git/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin_git/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin_git/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin_git/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin_git/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin_git/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin_git/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin_git/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin_git/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin_git/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin_git/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin_git/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin_git/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin_git/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin_git/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin_git/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin_git/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin_git/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin_git/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin_git/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin_git/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin_git/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin_git/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin_git/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin_git/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin_git/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin_git/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin_git/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin_git/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin_git/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin_git/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin_git/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin_git/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin_git/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin_git/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin_git/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa_AF/plugin_git/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin_git/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">ג</span>ופן</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> גופן המערכת ברוחב קבוע</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ תוכן</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="תוכן">
+    <div class="frame">
+      <p class="caption">תוכן</p>
+      <div class="scroll">
+      <ul class="tree" dir="rtl">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">עזרה ל-Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">┤─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> קבצים ותיקיות</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../panels.html">לוחות</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../file-operations.html">פעולות על קבצים</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../archives.html">ארכיונים</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../compare.html">השוואה</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../trees.html">עצי תיקיות</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../drives.html">מקומות שאינם הדיסק</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../as-root.html">עבודה כ-root</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../connections.html">חיבורים</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ┘─</span><a class="label" href="../bookmarks.html">סימניות</a></li>
+<li class="group"><span class="lines" aria-hidden="true">┤─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> צפייה בקבצים ושינויים</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../viewer.html">המציג</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../editor.html">העורך</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ┘─</span><a class="label" href="../macros.html">מאקרו</a></li>
+<li class="group"><span class="lines" aria-hidden="true">┤─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> עבודה עם Navigator</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../console.html">שורת הפקודה והמסוף</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../command-line.html">הפעלת Navigator</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../windows.html">חלונות</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../dialogs.html">תיבות דו-שיח</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../clipboard.html">העתקה והדבקה</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../settings.html">הגדרות</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../customizing.html">מקשים וצבעים</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../user-menu.html">תפריט המשתמש ושיוכי קבצים</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ┘─</span><a class="label" href="../plugins.html">תוספים</a></li>
+<li class="group"><span class="lines" aria-hidden="true">┤─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> כלים</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../calculator.html">המחשבון</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../utilities.html">כלים</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ┤─</span><a class="label" href="../game.html">המשחק</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ┘─</span><a class="label" href="../help.html">עזרה על העזרה</a></li>
+<li class="group"><span class="lines" aria-hidden="true">┘─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> תוספים</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_ftp/index.html">FTP</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="index.html" aria-current="page">Git</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ┤─</span><a class="label" href="#%D7%94%D7%99%D7%95%D7%9E%D7%9F">היומן</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ┤─</span><a class="label" href="#%D7%97%D7%9C%D7%95%D7%9F-%D7%94commit">חלון ה־Commit</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ┤─</span><a class="label" href="#%D7%A2%D7%A0%D7%A4%D7%99%D7%9D">ענפים</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ┤─</span><a class="label" href="#%D7%9E%D7%A6%D7%91-%D7%91%D7%9C%D7%95%D7%97%D7%95%D7%AA">מצב בלוחות</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ┘─</span><a class="label" href="#%D7%94%D7%92%D7%93%D7%A8%D7%95%D7%AA">הגדרות</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_smb/index.html">SMB (שיתוף Windows)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_binaries/index.html">בינאריים</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_vcs/index.html">בקרת גרסאות</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_dirsizes/index.html">גדלי תיקיות</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_backups/index.html">גיבויים</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_mail/index.html">דואר</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_encryption/index.html">הצפנה</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_packages/index.html">חבילות</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_pdftools/index.html">כלי PDF</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_vaults/index.html">כספות</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_api/index.html">לקוח API</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_irc/index.html">לקוח IRC</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_music/index.html">מוזיקה</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_mines/index.html">מוקשים</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_containers/index.html">מכולות ו־Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_documents/index.html">מסמכים</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_player/index.html">נגן</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_snake/index.html">נחש</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_sudoku/index.html">סודוקו</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_klondike/index.html">סוליטר קלונדייק</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_assistant/index.html">עוזר</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_fifteen/index.html">פאזל חמש־עשרה</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_projects/index.html">פרויקטים</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_reversi/index.html">רברסי</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_processes/index.html">רשימת תהליכים</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_services/index.html">שירותים</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_share/index.html">שיתוף ברשת</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_lsp/index.html">שרתי שפה</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_tags/index.html">תגיות</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_httpindex/index.html">תיקיות HTTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_photos/index.html">תמונות</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┤─</span><a class="label" href="../plugin_snapshots/index.html">תמונות מצב</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ┘─</span><a class="label" href="../plugin_preview/index.html">תצוגה מקדימה מפוצלת</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="he" dir="rtl">
+    <div class="frame">
+      <h1 class="caption">Git</h1>
+<article>
+<p>התוסף git מביא את git אל Navigator: המצב של כל קובץ והענף בלוחות, וכלי ה־git של PyCharm -- ההיסטוריה של מאגר עם
+הענפים שלו, חלון להכנת שינויים ולביצוע commit שלהם, ותיבת הענפים. הוא עובד על המאגר שבו נמצא הלוח הפעיל ומריץ
+בעצמו את הפקודה <code>git</code>, ולכן הוא צריך רק git מותקן ולא שום דבר נוסף.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>פקודה</th>
+<th>מקש</th>
+<th>מה היא פותחת</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>כלים &gt; תוספים &gt; Git &gt; יומן</code></td>
+<td><kbd>Ctrl+Shift+G</kbd></td>
+<td><a href="#%D7%94%D7%99%D7%95%D7%9E%D7%9F">היומן</a></td>
+</tr>
+<tr>
+<td><code>כלים &gt; תוספים &gt; Git &gt; Commit...</code></td>
+<td><kbd>Alt+Shift+G</kbd></td>
+<td><a href="#%D7%97%D7%9C%D7%95%D7%9F-%D7%94commit">חלון ה־Commit</a></td>
+</tr>
+<tr>
+<td><code>כלים &gt; תוספים &gt; Git &gt; ענפים...</code></td>
+<td><kbd>Ctrl+Shift+B</kbd></td>
+<td><a href="#%D7%A2%D7%A0%D7%A4%D7%99%D7%9D">ענפים</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>מקש שתוסף אחר או קיצורי המקשים שלכם כבר משתמשים בו נשאר פנוי; <code>אפשרויות &gt; תצורה &gt; קיצורי מקשים</code> מציג את מקשי
+החלונות תחת <em>יומן Git</em> ו־<em>Git commit</em>. מחוץ למאגר הפקודות אפורות, והתפריט אומר מדוע. בתפריט ההקשר של קובץ בלוח
+(תחת <em>תוספים</em>) יש <em>Git: היסטוריה של הקובץ</em>, שפותח את היומן של הקובץ הזה בלבד.</p>
+<h2 id="היומן">היומן<a class="anchor" href="#%D7%94%D7%99%D7%95%D7%9E%D7%9F" aria-hidden="true">§</a></h2>
+<p>הענפים מופיעים בצד שמאל: <em>כל הענפים</em>, הענף שנבחר כעת (<em>HEAD</em>), הענפים המקומיים, הענפים המרוחקים לפי מאגר מרוחק,
+והתגים. <kbd>Enter</kbd> על אחד מהם מציג את ההיסטוריה שלו.</p>
+<p>ה־commits מופיעים בצד ימין, החדש ביותר ראשון, כל אחד עם גרף ה־commits, הענפים והתגים שעליו, הנושא, המחבר, התאריך
+וה־hash המקוצר. ההקלדה עוברת לשורה <em>מסנן</em> שמעליהם, שמשאירה את ה־commits שהנושא, המחבר או ה־hash שלהם מכילים כל מילה
+שהוקלדה. היומן קורא כמה commits שנקבע ב־<code>אפשרויות &gt; הגדרות &gt; Git</code> (1000 בהתחלה).</p>
+<p>מתחת ל־commits מופיעים ה־commit שתחת הסמן (ה־hash, המחבר, התאריך וההודעה המלאה שלו) והקבצים שהוא שינה. <kbd>Enter</kbd> או
+<kbd>F3</kbd> על קובץ מציגים אותו לצד הגרסה שלו לפני ה־commit.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>מקש</th>
+<th>מה הוא עושה</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Tab</kbd>, <kbd>Shift+Tab</kbd></td>
+<td>מעבר בין הענפים, ה־commits והקבצים</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd></td>
+<td>על ענף, הצגת ההיסטוריה שלו; על commit, מעבר לקבצים שלו; על קובץ, הצגת השינויים בו</td>
+</tr>
+<tr>
+<td><kbd>F3</kbd></td>
+<td>הקובץ שתחת הסמן לצד הגרסה שלו לפני ה־commit</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+A</kbd></td>
+<td>ההיסטוריה של כל הענפים</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+R</kbd></td>
+<td>קריאת המאגר מחדש</td>
+</tr>
+<tr>
+<td><kbd>Esc</kbd></td>
+<td>סגירת החלון</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="חלון-הcommit">חלון ה־Commit<a class="anchor" href="#%D7%97%D7%9C%D7%95%D7%9F-%D7%94commit" aria-hidden="true">§</a></h2>
+<p>השינויים בעץ העבודה, תחת <em>התנגשויות</em>, <em>מוכנים</em>, <em>שינויים</em> ו־<em>לא במעקב</em>, כל קובץ עם האות שהלוחות נותנים לו: <code>M</code>
+שונה, <code>A</code> נוסף, <code>D</code> נמחק, <code>R</code> שונה שמו, <code>?</code> לא במעקב, <code>U</code> בהתנגשות. קובץ ששונה גם במה שהוכן וגם אחרי כן מופיע
+פעמיים.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>מקש</th>
+<th>מה הוא עושה</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Space</kbd>, <kbd>Ins</kbd></td>
+<td>הכנת הקובץ שתחת הסמן, או ביטול ההכנה אם הוא כבר מוכן; על כותרת של קבוצה, הקבוצה כולה. הכנת קובץ בהתנגשות מסמנת אותה כפתורה</td>
+</tr>
+<tr>
+<td><kbd>Gray +</kbd>, <kbd>Gray -</kbd></td>
+<td>הכנת כל השינויים, ביטול ההכנה של הכול</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd>, <kbd>F3</kbd></td>
+<td>הקובץ לצד הגרסה האחרת שלו: קובץ מוכן לצד זו של HEAD, האחרים לצד מה שהוכן</td>
+</tr>
+<tr>
+<td><kbd>F4</kbd></td>
+<td>עריכת הקובץ</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Enter</kbd></td>
+<td>Commit</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+R</kbd></td>
+<td>קריאת עץ העבודה מחדש</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>כתבו את ההודעה בשורה <em>הודעה</em>, או את כולה בעורך של Navigator עם <em>הודעה...</em>: שמרו אותה שם, והחלון לוקח אותה בחזרה.
+סמנו <em>תקן</em> כדי לשנות את ה־commit האחרון במקום ליצור חדש; הודעה ריקה מתמלאת אז בהודעה של ה־commit האחרון. <em>Commit</em>
+אפור עד שמשהו הוכן ויש הודעה. <em>שחזר...</em> מחזיר לאחור, אחרי שאלה, את השינויים בקובץ שתחת הסמן (או בקבוצה שלמה, על
+הכותרת שלה); קבצים ש־git לא עוקב אחריהם אינם נוגעים בהם.</p>
+<p>החלון קורא את עץ העבודה מחדש בכל פעם ש־Navigator שומר קובץ או מסיים העתקה, העברה או מחיקה.</p>
+<p>תוספים אחרים יכולים להוסיף לתפריט <em>Git</em> של החלון דרכים לכתוב את ההודעה: <em>הצע הודעה (עוזר)...</em> של התוסף
+assistant כותב אחת לפי מה שהוכן.</p>
+<h2 id="ענפים">ענפים<a class="anchor" href="#%D7%A2%D7%A0%D7%A4%D7%99%D7%9D" aria-hidden="true">§</a></h2>
+<p>תיבה של הענפים: הענף שנבחר כעת הוא הכותרת שלה, ואחריו <em>ענף חדש...</em>, <em>עבור לתג או גרסה...</em>, הענפים המקומיים והענפים
+המרוחקים. בחירת ענף פותחת את מה שאפשר לעשות בו:</p>
+<ul>
+<li><em>עבור</em> עובר אליו. ענף מרוחק נבחר כענף מקומי חדש שעוקב אחריו.</li>
+<li><em>ענף חדש מ...</em> יוצר ענף שמתחיל שם ועובר אליו.</li>
+<li><em>מזג לנוכחי</em> ממזג אותו לתוך הענף הנוכחי. כשהמיזוג נעצר על התנגשויות, תיבה אומרת זאת: פתרו אותן, הכינו את הקבצים
+בחלון ה־Commit ובצעו commit.</li>
+<li><em>שנה שם...</em> משנה את השם של ענף מקומי.</li>
+<li><em>מחק</em> מוחק ענף מקומי אחרי שאלה. ענף שה־commits שלו אינם באף ענף אחר נמחק רק אחרי שאלה שנייה.</li>
+</ul>
+<p>כש־git מסרב (למשל, כשיש בעץ העבודה שינויים שמעבר לענף אחר היה דורס), מוצגת ההודעה שלו עצמו. אחרי כל שינוי, הלוחות
+והחלונות הפתוחים של התוסף קוראים את המאגר מחדש.</p>
+<h2 id="מצב-בלוחות">מצב בלוחות<a class="anchor" href="#%D7%9E%D7%A6%D7%91-%D7%91%D7%9C%D7%95%D7%97%D7%95%D7%AA" aria-hidden="true">§</a></h2>
+<p>בעץ עבודה של git כל קובץ ותיקייה שלוח מציג מסתיימים באות, בצבעים של פריטי <em>VCS</em> ב־<code>אפשרויות &gt; צבעים</code>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>אות</th>
+<th>משמעות</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>M</code></td>
+<td>שונה</td>
+</tr>
+<tr>
+<td><code>A</code></td>
+<td>נוסף (מוכן)</td>
+</tr>
+<tr>
+<td><code>D</code></td>
+<td>נמחק</td>
+</tr>
+<tr>
+<td><code>R</code></td>
+<td>שונה שמו או הועתק</td>
+</tr>
+<tr>
+<td><code>?</code></td>
+<td>לא במעקב</td>
+</tr>
+<tr>
+<td><code>!</code></td>
+<td>מתעלמים ממנו</td>
+</tr>
+<tr>
+<td><code>U</code></td>
+<td>לא מוזג: התנגשות שיש לפתור</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>תיקייה מקבלת את האות החזקה ביותר מבין מה שהשתנה בתוכה (<code>U</code>, אחר כך <code>M</code>, <code>D</code>, <code>R</code>, <code>A</code>, <code>?</code>); קובץ שמתעלמים ממנו אינו
+אומר דבר על התיקייה שלו. הכותרת של הלוח נוקבת בשם הענף, וכמה הוא מקדים את ה־upstream שלו ומפגר אחריו (<code>main ↑2↓1</code>;
+HEAD מנותק מציג את ה־commit שלו), וחלונית העזרה של הכותרת אומרת את אותו הדבר במילים. הענף מפנה את מקומו לפני שהנתיב
+היה מתקצר יותר מדי מכדי לקרוא אותו.</p>
+<p>Git נקרא אחרי כל קריאה של רשימת קבצים, בתהליכון של התוסף עצמו, כך ש־<code>git status</code> איטי לעולם אינו מעכב לוח. כאשר
+<em>רענון פאנלים אוטומטי</em> מופעל (<code>אפשרויות &gt; מנהל קבצים &gt; הגדרה</code>), <code>git add</code> או <code>git commit</code> שבוצעו מחוץ ל־Navigator
+נראים מיד. רק הדיסק המקומי נקרא, לעולם לא ארכיון או רשימת <em>חיפוש:</em>.</p>
+<h2 id="הגדרות">הגדרות<a class="anchor" href="#%D7%94%D7%92%D7%93%D7%A8%D7%95%D7%AA" aria-hidden="true">§</a></h2>
+<p><code>אפשרויות &gt; הגדרות &gt; Git</code>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>הגדרה</th>
+<th>מה היא עושה</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Commits שנקראים בכל פעם</em></td>
+<td>כמה commits היומן קורא</td>
+</tr>
+<tr>
+<td><em>צייר את גרף ה־commits</em></td>
+<td>הגרף לצד הנושאים</td>
+</tr>
+<tr>
+<td><em>פתח את היומן על כל הענפים</em></td>
+<td>היומן מתחיל בהיסטוריה של כל הענפים, אחרת בענף הנוכחי</td>
+</tr>
+<tr>
+<td><em>נתוני Git</em></td>
+<td>האות של כל קובץ והענף בלוחות (<a href="#%D7%9E%D7%A6%D7%91-%D7%91%D7%9C%D7%95%D7%97%D7%95%D7%AA">מצב בלוחות</a>)</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>עזרה</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>התקנה</a>
+<a href="../plugin_ftp/index.html" data-key="F3" rel="previous"><span class="key">3</span>הקודם</a>
+<a href="../plugin_k8s/index.html" data-key="F4" rel="next"><span class="key">4</span>הבא</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/git/navigator_plugin_git/docs/he/README.md" data-key="F8" rel="noopener"><span class="key">8</span>קוד מקור</a>
+</footer>
+</body>
+</html>
