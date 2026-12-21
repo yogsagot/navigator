@@ -1,6 +1,6 @@
 ---
 name: release-packaging
-description: Building and releasing Navigator -- the navigator-fm distribution and navfm alias on PyPI, the single __version__, python -m build and twine, the .deb/.rpm built by packaging/linux/build.sh with nfpm, the apt/dnf repositories, GPG signing-subkey rules, .github/workflows/release.yml, native_version.py, `nav --version`, and the other channels (nav.pyz, AUR, COPR, Gentoo, nixpkgs). Use for anything about packaging, versions, PyPI, Linux packages or the release workflow.
+description: Building and releasing Navigator -- the navigator-fm distribution and navfm alias on PyPI, the single __version__, python -m build and twine, the .deb/.rpm built by packaging/linux/build.sh with nfpm, the apt/dnf repositories, GPG signing-subkey rules, .github/workflows/release.yml, native_version.py, `nav --version`, and the other channels (nav.pyz, AUR, COPR, Gentoo, OBS, nixpkgs). Use for anything about packaging, versions, PyPI, Linux packages or the release workflow.
 ---
 
 # Packaging and releasing
@@ -149,6 +149,23 @@ maintainer as the PKGBUILD does. `tests/test_gentoo.py` checks RDEPEND against p
 `gentoo/stage3` (emerge-webrsync, the checkout tar-packed since a stage3 has no git, put in DISTDIR under the
 SRC_URI name, `FEATURES=test` for the three only, the rest `--getbinpkg`, Portage's namespace sandboxes off in the
 container, pkgcheck's report printed -- after `/etc/portage/repos.conf/gentoo.conf` is copied from Portage's default, which a stage3 lacks and pkgcheck needs). Not done: submitting to GURU (the maintainer's Gentoo Bugzilla/GURU access).
+
+**openSUSE Build Service** (`packaging/obs/`): Tumbleweed has all seven dependencies (checked 2026-12-21 through
+src.opensuse.org's `pool/` git mirrors: pyte 0.8.2, Pygments 2.21, watchdog 6.0, markdown-it-py 4.3, python-bidi
+0.6.11 shipping the whole `bidi/` directory, arabic-reshaper 3.0.0, PyYAML 6.0.4), so OBS builds navigator-fm alone,
+nothing vendored. The spec is an application's, as openSUSE's ranger is: `%define pythons python3`, explicit
+`python3-*` Requires (openSUSE generates none) and the same as BuildRequires for `%check`, which runs the installed
+copy's `nav` and the right-to-left tests from `/` with `-o pythonpath=` (as the Gentoo ebuild does). **The OBS
+package holds only `_service`**: `obs_scm` clones master, `extract`s the spec out of the checkout, versions it
+`@PARENT_TAG@` without its `v`, and `tar`/`recompress`/`set_version` make `navigator-VERSION.tar.gz` and write
+Version -- so the spec is edited here, never on OBS. `release.yml`'s `obs` job POSTs
+`https://api.opensuse.org/trigger/runservice` with **`OBS_TOKEN`**, a *Run services* token made for that package
+(it names the package itself); without the secret it warns and passes. The revision is master's head, which is the
+tag minutes after it is pushed. The packages workflow's *obs* job runs `packaging/obs/local-build.sh` in
+`opensuse/tumbleweed` (Version written by sed, Source0 by `git archive`, BuildRequires through `rpmspec -q
+--buildrequires` into zypper, `rpmbuild -ba`, install, `nav` from `/`, rpmlint printed). `tests/test_obs.py`
+checks Requires/BuildRequires against pyproject's floors (`OPENSUSE_NAMES`), extras as Recommends/Suggests, files,
+and the service.
 
 **nixpkgs** (`packaging/nix/`): `package.nix` is in the form `pkgs/by-name/na/navigator-fm/package.nix` takes, and
 a template like the PKGBUILD -- `version` a placeholder, `hash = lib.fakeHash`. `packaging/nix/update.sh VERSION

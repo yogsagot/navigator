@@ -1,0 +1,27 @@
+<!--
+  The openSUSE Build Service package navigator-fm holds only this file.  On
+  each run of its services (release.yml's obs job triggers them when a release
+  is tagged) OBS clones the repository, takes the spec out of it, makes
+  navigator-VERSION.tar.gz of the checkout and writes VERSION, the latest tag
+  without its "v", into the spec.  The spec is therefore the repository's,
+  never edited on OBS.  The revision is master's head: the trigger comes
+  minutes after a tag, which is master's head when it is pushed.
+-->
+<services>
+  <service name="obs_scm">
+    <param name="url">https://github.com/yogsagot/navigator.git</param>
+    <param name="scm">git</param>
+    <param name="revision">master</param>
+    <param name="filename">navigator</param>
+    <param name="versionformat">@PARENT_TAG@</param>
+    <param name="versionrewrite-pattern">v(.*)</param>
+    <param name="versionrewrite-replacement">\1</param>
+    <param name="extract">packaging/obs/navigator-fm.spec</param>
+  </service>
+  <service name="tar" mode="buildtime"/>
+  <service name="recompress" mode="buildtime">
+    <param name="file">*.tar</param>
+    <param name="compression">gz</param>
+  </service>
+  <service name="set_version" mode="buildtime"/>
+</services>

@@ -1,8 +1,8 @@
 # The distribution packages that are published from other people's build
-# machines -- Fedora's COPR, the AUR, Gentoo's GURU, nixpkgs -- built here
-# first, from the commit, the way those machines build them.  Without this the
-# first real build of a spec, PKGBUILD, ebuild or package.nix would be its
-# first run.
+# machines -- Fedora's COPR, the AUR, Gentoo's GURU, openSUSE's OBS, nixpkgs --
+# built here first, from the commit, the way those machines build them.
+# Without this the first real build of a spec, PKGBUILD, ebuild or
+# package.nix would be its first run.
 #
 # Not on every push: each job takes minutes and they test packaging, not
 # Navigator.  On a change to packaging or to what the packages read, and by hand.
@@ -65,6 +65,18 @@ jobs:
       # packs them with tar.
       - uses: actions/checkout@v7
       - run: packaging/gentoo/local-build.sh /var/db/repos/navigator-fm
+
+  obs:
+    name: openSUSE (the OBS spec)
+    runs-on: ubuntu-latest
+    container: opensuse/tumbleweed:latest
+    steps:
+      # git first: without it actions/checkout downloads a tarball, and
+      # local-build.sh packs the commit with git archive.
+      - run: zypper --non-interactive install git-core
+      - uses: actions/checkout@v7
+      - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
+      - run: packaging/obs/local-build.sh /tmp/obs
 
   nix:
     name: Nix (nixpkgs' package.nix)
