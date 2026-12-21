@@ -1,6 +1,6 @@
 ---
 name: release-packaging
-description: Building and releasing Navigator -- the navigator-fm distribution and navfm alias on PyPI, the single __version__, python -m build and twine, the .deb/.rpm built by packaging/linux/build.sh with nfpm, the apt/dnf repositories, GPG signing-subkey rules, .github/workflows/release.yml, native_version.py, and `nav --version`. Use for anything about packaging, versions, PyPI, Linux packages or the release workflow.
+description: Building and releasing Navigator -- the navigator-fm distribution and navfm alias on PyPI, the single __version__, python -m build and twine, the .deb/.rpm built by packaging/linux/build.sh with nfpm, the apt/dnf repositories, GPG signing-subkey rules, .github/workflows/release.yml, native_version.py, `nav --version`, and the other channels (nav.pyz, AUR, COPR, nixpkgs). Use for anything about packaging, versions, PyPI, Linux packages or the release workflow.
 ---
 
 # Packaging and releasing
@@ -121,6 +121,31 @@ the specs have never been through rpmbuild -- the first COPR build is their firs
 account): a project with chroots fedora-44, fedora-45 and fedora-rawhide (noarch), three packages of source type SCM
 (clone URL the GitHub repository, build method make_srpm, spec `packaging/copr/<name>.spec`), the GitHub webhook for
 builds on push or tag; users then `dnf copr enable OWNER/navigator-fm`.
+
+**nixpkgs** (`packaging/nix/`): `package.nix` is in the form `pkgs/by-name/na/navigator-fm/package.nix` takes, and
+a template like the PKGBUILD -- `version` a placeholder, `hash = lib.fakeHash`. `packaging/nix/update.sh VERSION
+[TARBALL]` writes the published copy into `build/nix/`, hashing the tag's tarball with **`nar_hash.py`**: the hash
+`fetchFromGitHub` wants is SHA-256 over the *NAR* of the unpacked tree (top directory dropped; only names, contents,
+the executable bit and symlinks count), not the tarball's checksum, and this computes it without Nix -- checked
+2026-12-21 against nixpkgs' own hash for python-bidi's v0.6.11 tag, identical. `nix-build packaging/nix`
+(`default.nix`) builds the checkout instead, by handing `package.nix` a `fetchFromGitHub` that returns the
+git-tracked files. **It is not one `buildPythonApplication`**, and that is the point: that wrapper prefixes `PATH`
+with the interpreter's and every dependency's `bin/` and sets `PYTHONNOUSERSITE`, which the console hands to the
+user's shell (the PYTHONPATH leak again: `python3` typed in Ctrl+O would be the package's bare interpreter), and
+its `sys.executable` is an interpreter without the dependencies -- the root helper is started as `sys.executable -I
+-c _BOOT` and `rootservices` imports `navkit`, hence `bidi`, so As root on services would fail. So Navigator is a
+`buildPythonPackage` library, put in `python3.buildEnv.override { permitUserSite = true; }` (an environment whose
+interpreter finds its packages from `argv[0]` and sets no variable), and `bin/nav` is a two-line script `exec
+ENV/bin/python3.N -sP -m navigator "$@"` -- `-P` load-bearing as in the `.deb`: without it a `navigator.py` in the
+working directory wins over `-m navigator`. Dependencies are nixpkgs' (python-bidi 0.6.11 built from Rust source;
+its `bidi/algorithm.py` comes along); the three extras are on by default behind `withSftp`/`withKeyring`/`withImages`,
+since a Nix user cannot add them later; 7-Zip, ffprobe and unsquashfs are left to the user's `PATH` rather than
+prefixed onto it. The library's check runs the right-to-left tests, the outer derivation's `installCheckPhase` runs
+`nav --version`/`--list-themes` from `$TMPDIR`. **Unverified here** (no Nix on this machine): both files parse
+(tree-sitter's Nix grammar), and the tests check what they can without Nix; nothing has been built.
+`tests/test_nix.py` checks dependencies and extras against pyproject's (`NIX_NAMES`), the files installed and tests
+run, the launcher line, NAR hashes, and `update.sh`. Not done: a CI job building `packaging/nix` (Nix installed on
+the runner), and the nixpkgs pull request (the maintainer's GitHub account; nixpkgs wants a `maintainers` entry).
 
 `packaging/linux/` builds the `.deb` and the `.rpm`, both from one `nfpm.yaml`:
 `NFPM=/path/to/nfpm PYTHON=./venv/bin/python ./packaging/linux/build.sh` after a `python -m build`. Output lands in

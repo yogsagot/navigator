@@ -292,7 +292,8 @@ def _ordered_cells(chars: tuple[str, ...], rtl: bool) -> tuple[LaidCell, ...]:
     return tuple(out)
 
 
-#: The isolates (Unicode 6.3), which python-bidi 0.4 predates and refuses
+#: The isolates (Unicode 6.3), which python-bidi's pure-Python algorithm (0.4,
+#: kept unchanged beside the Rust one from 0.5) predates and refuses
 #: (``AssertionError: LRI not allowed here``), as the embeddings they
 #: generalise: what differs is only how neutrals at their edges resolve.
 _ISOLATES = {"\u2066": "\u202a", "\u2067": "\u202b", "\u2069": "\u202c"}
@@ -306,7 +307,7 @@ _NEUTRAL = "\ufffd"
 
 def _classifiable(text: str) -> str:
     """*text* as the algorithm is given it: the same length, every character
-    one python-bidi 0.4 has a class for.  Only the ordering sees this; each
+    one python-bidi's pure-Python algorithm has a class for.  Only the ordering sees this; each
     cell still shows its own character."""
     if text.isascii():
         return text
