@@ -12,7 +12,11 @@ Packaging is setuptools via
 **The packages are listed in `setup.py`, not `pyproject.toml`**: Help's pages are `docs/` at the top of the
 repository and are installed as `navigator/docs/` (`package_dir`), a package `packages.find` cannot find. Its
 package-data takes `**/*.md` and `**/*.ans` only (`navigator-help` skill, *Shipping*). Everything else is still
-`pyproject.toml`'s.
+`pyproject.toml`'s. **Every data directory is listed as a package too** (`find_namespace_packages`, so
+`navigator.docs.<language>`, `navigator.assets.keymaps` and `.unicode`, with no `__init__.py`): setuptools still
+ships a directory it was not told of but warns *Package would be ignored* -- 128 times a build until 2026-12-21,
+when Gentoo's QA notices showed them -- and a future release may stop, taking Help with it. The change left the
+wheel's 8483 files identical; compare the file list (built through the sdist) after touching `setup.py`.
 
 The **distribution** name is `navigator-fm`; the **import** names stay `navigator`, `navkit`, `navml` and the command
 stays `nav`. Plain `navigator` and `nav` were taken on PyPI before this project existed. Installation folds only runs of
@@ -138,13 +142,13 @@ file** (`PV == 9999` takes git-r3, else the tag's GitHub tarball as `${P}.gh.tar
 pre-release version is refused until it is mapped to Gentoo's spelling (`_alpha1`, `_pre5`). Optional extras and
 programs are `optfeature` hints in `pkg_postinst` (Gentoo's way for what needs no rebuild), not USE flags; `xdg`
 updates the desktop and icon caches (in EAPI 8 it exports only `pkg_*`, so after `distutils-r1` is safe).
-`python_test` runs the right-to-left tests, then the installed copy from `${T}`. `metadata.xml` names the
+`python_test` runs the right-to-left tests **from `${T}` with `-o pythonpath=`**, so they import the installed copy (else Portage's QA notice: *the directory navigator occludes package installed*, the source tree having no `docs/`), then the installed copy's `--version`/`--list-themes`. **`domenu`/`doicon` need `inherit desktop`**: the first CI run lacked it, and a missing helper is only a QA notice (*command not found*) -- the job passed without the desktop entry and icon -- so `local-build.sh` now looks for the four files and a test checks each helper's eclass is inherited. `metadata.xml` names the
 maintainer as the PKGBUILD does. `tests/test_gentoo.py` checks RDEPEND against pyproject's floors
 (`GENTOO_NAMES`), the extras as optfeatures, headers and `PYTHON_COMPAT`, installed files, Manifests,
 `metadata.xml` and `update.sh`; the packages workflow's *gentoo* job runs `packaging/gentoo/local-build.sh` in
 `gentoo/stage3` (emerge-webrsync, the checkout tar-packed since a stage3 has no git, put in DISTDIR under the
 SRC_URI name, `FEATURES=test` for the three only, the rest `--getbinpkg`, Portage's namespace sandboxes off in the
-container, pkgcheck's report printed). Not done: submitting to GURU (the maintainer's Gentoo Bugzilla/GURU access).
+container, pkgcheck's report printed -- after `/etc/portage/repos.conf/gentoo.conf` is copied from Portage's default, which a stage3 lacks and pkgcheck needs). Not done: submitting to GURU (the maintainer's Gentoo Bugzilla/GURU access).
 
 **nixpkgs** (`packaging/nix/`): `package.nix` is in the form `pkgs/by-name/na/navigator-fm/package.nix` takes, and
 a template like the PKGBUILD -- `version` a placeholder, `hash = lib.fakeHash`. `packaging/nix/update.sh VERSION

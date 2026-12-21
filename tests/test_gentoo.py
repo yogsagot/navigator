@@ -154,3 +154,15 @@ def test_update_refuses_another_version_or_an_unmapped_one(tmp_path, version):
     done = _update(tmp_path, version, _tarball(tmp_path / "source.tar.gz", top))
     assert done.returncode != 0 and done.stderr
     assert not (tmp_path / "overlay").exists()
+
+
+def test_every_helper_the_ebuild_calls_comes_from_an_eclass_it_inherits():
+    # A helper whose eclass is missing is only a QA notice, "command not
+    # found", and the file it installs is silently left out (the first CI run
+    # lost the desktop entry and the icon that way).
+    text = LIVE.read_text()
+    inherited = set(re.search(r"^inherit (.+)$", text, re.MULTILINE).group(1).split())
+    for helpers, eclass in ((("domenu", "doicon", "newicon", "make_desktop_entry"), "desktop"),
+                            (("optfeature",), "optfeature"), (("xdg_pkg_postinst",), "xdg")):
+        if any(re.search(rf"^\s+{helper}\b", text, re.MULTILINE) for helper in helpers):
+            assert eclass in inherited, eclass

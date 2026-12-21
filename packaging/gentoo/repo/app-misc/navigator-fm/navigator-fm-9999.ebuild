@@ -6,7 +6,7 @@ EAPI=8
 DISTUTILS_USE_PEP517=setuptools
 PYTHON_COMPAT=( python3_{12..15} )
 
-inherit distutils-r1 optfeature xdg
+inherit desktop distutils-r1 optfeature xdg
 
 DESCRIPTION="Recreation of the DOS Navigator two-panel file manager for terminals"
 HOMEPAGE="
@@ -48,18 +48,22 @@ distutils_enable_tests pytest
 python_test() {
 	# The whole suite takes many minutes; these cover what differs here from
 	# the other packages: the distribution's own libraries, python-bidi
-	# among them.
-	epytest -o addopts= \
-		tests/test_bidi.py tests/test_bidi_editor.py \
-		tests/test_graphemes.py tests/test_diff_window.py
+	# among them.  Run from ${T} and without pyproject.toml's pythonpath
+	# ("."), so they import the copy just installed, not the source tree's
+	# (whose navigator/ has no docs/: setup.py maps it in).
+	pushd "${T}" > /dev/null || die
+	epytest -o addopts= -o pythonpath= \
+		"${S}"/tests/test_bidi.py "${S}"/tests/test_bidi_editor.py \
+		"${S}"/tests/test_graphemes.py "${S}"/tests/test_diff_window.py
 
 	# The installed copy, run from outside the source tree: what proves its
 	# assets (themes, Help) are found through importlib.resources.
 	local version themes
-	version=$(cd "${T}" && "${EPYTHON}" -m navigator --version) || die
+	version=$("${EPYTHON}" -m navigator --version) || die
 	[[ ${version} != *" from ${S}/"* ]] || die "ran the source tree's copy: ${version}"
-	themes=$(cd "${T}" && "${EPYTHON}" -m navigator --list-themes) || die
+	themes=$("${EPYTHON}" -m navigator --list-themes) || die
 	grep -qx default <<< "${themes}" || die "no default theme in: ${themes}"
+	popd > /dev/null || die
 }
 
 python_install_all() {

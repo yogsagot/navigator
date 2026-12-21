@@ -38,6 +38,10 @@ OUT=$OUT "$ROOT/packaging/gentoo/update.sh" "$VERSION" "$tarball"
 cp "$tarball" "$(portageq distdir)/"
 
 mkdir -p /etc/portage/repos.conf /etc/portage/package.accept_keywords /etc/portage/package.env /etc/portage/env
+# A stage3 names the main tree nowhere in /etc: Portage falls back to its own
+# default, pkgcheck does not ("default repo 'gentoo' is undefined").  The
+# Handbook's step.
+[ -e /etc/portage/repos.conf/gentoo.conf ] || cp /usr/share/portage/config/repos.conf /etc/portage/repos.conf/gentoo.conf
 printf '[navigator-fm]\nlocation = %s\n' "$OUT" > /etc/portage/repos.conf/navigator-fm.conf
 printf '*/*::navigator-fm ~amd64\n' > /etc/portage/package.accept_keywords/navigator-fm
 printf 'FEATURES="test"\n' > /etc/portage/env/test.conf
@@ -52,6 +56,15 @@ emerge --quiet --oneshot --getbinpkg dev-util/pkgcheck || true
 if command -v pkgcheck > /dev/null; then
     (cd "$OUT" && pkgcheck scan --net) || true
 fi
+
+# A missing eclass makes domenu or doicon "command not found": a QA notice,
+# not a failure, so the files are looked for.
+for file in /usr/share/applications/org.navigatorfm.Navigator.desktop \
+            /usr/share/metainfo/org.navigatorfm.Navigator.metainfo.xml \
+            /usr/share/icons/hicolor/scalable/apps/org.navigatorfm.Navigator.svg \
+            /usr/share/man/man1/nav.1*; do
+    [ -f "$file" ] || { echo "local-build.sh: $file was not installed" >&2; exit 1; }
+done
 
 cd /
 nav --version
