@@ -100,8 +100,8 @@ jumper, installs `/usr/bin/nav` too. `check()` runs the installed wheel from out
 tests only (the suite takes minutes). Checked 2026-12-18 without pacman by running `build`, `check` and `package` from
 the generated PKGBUILD on a tarball of the working tree, in a venv with python-bidi 0.6.12: all pass, and the tree
 has the desktop files, man page and licence. Not done: pushing to the AUR (needs the maintainer's account and SSH
-key; a release job could run `update.sh` and push `build/aur/` to `ssh://aur@aur.archlinux.org/navigator-fm.git`),
-and a real `makepkg`/`namcap` run in an Arch container. `tests/test_aur.py` checks the depends against pyproject's
+key; a release job could run `update.sh` and push `build/aur/` to `ssh://aur@aur.archlinux.org/navigator-fm.git`).
+A real `makepkg` and `namcap` run in an Arch container is `packaging/aur/local-build.sh` (below, *packages.yml*). `tests/test_aur.py` checks the depends against pyproject's
 (`ARCH_NAMES` maps them), the files `package()` installs, and `update.sh` on a tarball of its own.
 
 **COPR** (`packaging/copr/`, `.copr/Makefile`): Fedora-native packages, unlike the nfpm `.rpm` -- nothing vendored,
@@ -117,7 +117,8 @@ navigator-fm's Version is read from `navigator/__init__.py`, Release is `1` on t
 through spectool. `NAV_SRPM_PREPARE_ONLY=1` stops before rpmbuild (`tests/test_copr.py` uses it, and checks the two
 specs' versions satisfy pyproject's requirements). `%check` validates the desktop entry and metainfo, runs the
 installed copy from `/` and the right-to-left tests. **Unverified here** (no rpmbuild or mock on this machine):
-the specs have never been through rpmbuild -- the first COPR build is their first run. Setting up (the maintainer's
+the specs have been through rpmbuild only in `.github/workflows/packages.yml` (`packaging/copr/local-build.sh`,
+below). Setting up (the maintainer's
 account): a project with chroots fedora-44, fedora-45 and fedora-rawhide (noarch), three packages of source type SCM
 (clone URL the GitHub repository, build method make_srpm, spec `packaging/copr/<name>.spec`), the GitHub webhook for
 builds on push or tag; users then `dnf copr enable OWNER/navigator-fm`.
@@ -144,8 +145,24 @@ prefixed onto it. The library's check runs the right-to-left tests, the outer de
 `nav --version`/`--list-themes` from `$TMPDIR`. **Unverified here** (no Nix on this machine): both files parse
 (tree-sitter's Nix grammar), and the tests check what they can without Nix; nothing has been built.
 `tests/test_nix.py` checks dependencies and extras against pyproject's (`NIX_NAMES`), the files installed and tests
-run, the launcher line, NAR hashes, and `update.sh`. Not done: a CI job building `packaging/nix` (Nix installed on
-the runner), and the nixpkgs pull request (the maintainer's GitHub account; nixpkgs wants a `maintainers` entry).
+run, the launcher line, NAR hashes, and `update.sh`. `.github/workflows/packages.yml` builds it (below). Not done: the nixpkgs pull request (the maintainer's GitHub account; nixpkgs wants a `maintainers` entry).
+
+**`.github/workflows/packages.yml`** builds those three as their own build machines would, from the commit, on a
+push to master touching `packaging/`, `.copr/`, `pyproject.toml`, `setup.py` or `requirements.txt`, and by hand
+(minutes each, so not on every push). *copr*: in `fedora:latest`, `packaging/copr/local-build.sh` makes each source
+RPM with `srpm.sh` (as make_srpm does) and rebuilds it with `rpmbuild`, looping on status 11 -- the
+`*.buildreqs.nosrc.rpm` `%pyproject_buildrequires` leaves, given to `dnf builddep` (mock's loop) -- installs
+python3-bidi and python3-arabic-reshaper before navigator-fm, then runs `nav` from `/`. *aur*: in
+`archlinux:latest`, `packaging/aur/local-build.sh` (as root; makepkg runs as a `builder` user it creates, with
+password-less sudo for `-s`) builds python-bidi and python-arabic-reshaper from the AUR (`--nocheck`), then the
+PKGBUILD `update.sh` writes on a `git archive` of HEAD named as `source=` names the tag's tarball, so makepkg
+downloads nothing and its checksum is that archive's; `check()` runs, `namcap` is printed, `nav` is run. Its
+directory is under `/tmp` because `builder` must reach it; the container's checkout needs `safe.directory`.
+*nix*: `cachix/install-nix-action` with `nixpkgs=channel:nixos-unstable` (what a nixpkgs PR builds against),
+`nix-build packaging/nix`, then `nav` run and its environment's interpreter checked: `-I` imports `bidi.algorithm`
+and `rootservices` (the root helper's case), and it leaves `PATH` and `PYTHONNOUSERSITE` as they were. **Written
+2026-12-21 and never run** (no Fedora, Arch, Nix, Docker or Podman on the machine it was written on): its first
+run is the first build of all three.
 
 `packaging/linux/` builds the `.deb` and the `.rpm`, both from one `nfpm.yaml`:
 `NFPM=/path/to/nfpm PYTHON=./venv/bin/python ./packaging/linux/build.sh` after a `python -m build`. Output lands in
