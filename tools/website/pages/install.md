@@ -55,6 +55,19 @@ sudo dnf install navigator-fm
 
 Use one or the other, not both: both install a package named `navigator-fm`.
 
+## openSUSE Tumbleweed
+
+The openSUSE Build Service builds Navigator against openSUSE's own Python libraries:
+
+```sh
+sudo zypper addrepo https://download.opensuse.org/repositories/home:/yogsagot/openSUSE_Tumbleweed/home:yogsagot.repo
+sudo zypper refresh
+sudo zypper install navigator-fm
+```
+
+The first `refresh` asks you to trust the repository's key, which the Build Service made for the `home:yogsagot`
+project.
+
 ## Anywhere else
 
 Navigator is on PyPI as `navigator-fm`. This route does not update itself, which is why the repositories above
