@@ -1,6 +1,6 @@
 ---
 name: release-packaging
-description: Building and releasing Navigator -- the navigator-fm distribution and navfm alias on PyPI, the single __version__, python -m build and twine, the .deb/.rpm built by packaging/linux/build.sh with nfpm, the apt/dnf repositories, GPG signing-subkey rules, .github/workflows/release.yml, native_version.py, `nav --version`, and the other channels (nav.pyz, AUR, COPR, nixpkgs). Use for anything about packaging, versions, PyPI, Linux packages or the release workflow.
+description: Building and releasing Navigator -- the navigator-fm distribution and navfm alias on PyPI, the single __version__, python -m build and twine, the .deb/.rpm built by packaging/linux/build.sh with nfpm, the apt/dnf repositories, GPG signing-subkey rules, .github/workflows/release.yml, native_version.py, `nav --version`, and the other channels (nav.pyz, AUR, COPR, Gentoo, nixpkgs). Use for anything about packaging, versions, PyPI, Linux packages or the release workflow.
 ---
 
 # Packaging and releasing
@@ -126,6 +126,25 @@ webhook, and `release.yml`'s `copr` job (needs only `verify`) runs `copr-cli bui
 shows, whose token **expires after 180 days** (renew it there, replace the secret). Without the secret the job
 warns and passes; `vars.COPR_PROJECT` overrides the project. copr-cli waits, so a failed chroot fails the job.
 The Install page's Fedora section has a COPR part; use it or the dnf repository, not both (same package name).
+
+**Gentoo** (`packaging/gentoo/`, for **GURU**, Gentoo's user repository): `repo/` is an overlay -- `metadata/`,
+`profiles/repo_name` (`navigator-fm`), `app-misc/navigator-fm/navigator-fm-9999.ebuild`, and the two dependencies
+neither Gentoo nor GURU has (checked 2026-12-21): `dev-python/python-bidi` 0.4.2 (pure Python, `PYPI_NO_NORMALIZE`
+since its sdist predates PEP 625; 0.6's Rust would mean listing every crate) and `dev-python/arabic-reshaper` 3.1.0
+(hatchling, no tests in the sdist), their Manifests committed. The navigator-fm ebuild is **live and release in one
+file** (`PV == 9999` takes git-r3, else the tag's GitHub tarball as `${P}.gh.tar.gz`, `KEYWORDS="~amd64"`):
+`packaging/gentoo/update.sh VERSION [TARBALL]` writes the overlay into `build/gentoo/` with the file copied as
+`navigator-fm-VERSION.ebuild` and its Manifest (size, BLAKE2B, SHA512 computed in Python -- no Portage); a
+pre-release version is refused until it is mapped to Gentoo's spelling (`_alpha1`, `_pre5`). Optional extras and
+programs are `optfeature` hints in `pkg_postinst` (Gentoo's way for what needs no rebuild), not USE flags; `xdg`
+updates the desktop and icon caches (in EAPI 8 it exports only `pkg_*`, so after `distutils-r1` is safe).
+`python_test` runs the right-to-left tests, then the installed copy from `${T}`. `metadata.xml` names the
+maintainer as the PKGBUILD does. `tests/test_gentoo.py` checks RDEPEND against pyproject's floors
+(`GENTOO_NAMES`), the extras as optfeatures, headers and `PYTHON_COMPAT`, installed files, Manifests,
+`metadata.xml` and `update.sh`; the packages workflow's *gentoo* job runs `packaging/gentoo/local-build.sh` in
+`gentoo/stage3` (emerge-webrsync, the checkout tar-packed since a stage3 has no git, put in DISTDIR under the
+SRC_URI name, `FEATURES=test` for the three only, the rest `--getbinpkg`, Portage's namespace sandboxes off in the
+container, pkgcheck's report printed). Not done: submitting to GURU (the maintainer's Gentoo Bugzilla/GURU access).
 
 **nixpkgs** (`packaging/nix/`): `package.nix` is in the form `pkgs/by-name/na/navigator-fm/package.nix` takes, and
 a template like the PKGBUILD -- `version` a placeholder, `hash = lib.fakeHash`. `packaging/nix/update.sh VERSION

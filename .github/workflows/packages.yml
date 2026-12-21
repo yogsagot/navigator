@@ -1,7 +1,8 @@
 # The distribution packages that are published from other people's build
-# machines -- Fedora's COPR, the AUR, nixpkgs -- built here first, from the
-# commit, the way those machines build them.  Without this the first real
-# build of a spec, PKGBUILD or package.nix would be its first run.
+# machines -- Fedora's COPR, the AUR, Gentoo's GURU, nixpkgs -- built here
+# first, from the commit, the way those machines build them.  Without this the
+# first real build of a spec, PKGBUILD, ebuild or package.nix would be its
+# first run.
 #
 # Not on every push: each job takes minutes and they test packaging, not
 # Navigator.  On a change to packaging or to what the packages read, and by hand.
@@ -49,6 +50,21 @@ jobs:
       - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
       # Under /tmp: the user makepkg runs as must reach it.
       - run: packaging/aur/local-build.sh /tmp/aur
+
+  gentoo:
+    name: Gentoo (the GURU overlay)
+    runs-on: ubuntu-latest
+    container: gentoo/stage3:latest
+    timeout-minutes: 90
+    env:
+      # Portage's namespace sandboxes need privileges a container job lacks;
+      # the plain sandbox (LD_PRELOAD) still runs.
+      FEATURES: "-ipc-sandbox -mount-sandbox -network-sandbox -pid-sandbox"
+    steps:
+      # No git in a stage3: the checkout comes as files, and local-build.sh
+      # packs them with tar.
+      - uses: actions/checkout@v7
+      - run: packaging/gentoo/local-build.sh /var/db/repos/navigator-fm
 
   nix:
     name: Nix (nixpkgs' package.nix)

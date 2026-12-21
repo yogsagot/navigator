@@ -367,7 +367,7 @@ Each was found by running something, not by reasoning; the owning skill has the 
 | `navkit-bidi` | Hebrew/Arabic layout (`navkit/bidi.py`), `draw_runs`, the mirrored screen, `Widget.mirrors`, `--direction`, kitty/VTE handling |
 | `navigator-plugins` | the plugin loader (`navigator.plugins` entry points, `plugins/` beside `navigator.ini`, `register`/`start`/`stop`, `--no-plugins`, `[plugins]` in navigator.ini) navkit's hook bus (`HOOKS`, declared names, `before` veto/`after`/`fire`, where each is fired) and what a plugin registers (`Host.register_*`: commands, keys, settings sections, key tables, window kinds, stylesheets, help, connection schemes, archive readers, F3 viewers and Markup formats, `.ini` layers, panel columns and decorations, context-menu entries, bookmark places, F2 items, Settings pages) |
 | `developer-docs` | `devdocs/`: the library reference `tools/apidoc.py` generates (what counts as public, inherited docs, anchors), docstring conventions, the programming guides and their test, the site's `dev/` section |
-| `release-packaging` | PyPI, version, `.deb`/`.rpm` and `nav.pyz` (one staged tree, `packaging/stage.sh`), the AUR PKGBUILD, COPR's specs, nixpkgs' package.nix, desktop files and man page, repositories, GPG, release workflow |
+| `release-packaging` | PyPI, version, `.deb`/`.rpm` and `nav.pyz` (one staged tree, `packaging/stage.sh`), the AUR PKGBUILD, COPR's specs, the Gentoo overlay, nixpkgs' package.nix, desktop files and man page, repositories, GPG, release workflow |
 | `dn-porting` | finding DN's source, naming after it, recording departures |
 
 P.S. NEVER suggest to commit code, unless you are explicitly asked to do so.

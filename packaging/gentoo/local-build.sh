@@ -1,0 +1,61 @@
+#!/bin/bash
+# Build and install the overlay's navigator-fm from this checkout, as a GURU
+# user would: on Gentoo (or a gentoo/stage3 container), run as root -- the
+# CI's packages workflow does.
+#
+#   packaging/gentoo/local-build.sh [OVERLAY_DIR]
+#
+# The Gentoo tree is fetched first if there is none (emerge-webrsync).  This
+# checkout stands in for the tag's tarball: packed (git archive, or tar where
+# the checkout has no .git, as a CI container's has not), written into the
+# overlay by update.sh under this checkout's version and put in DISTDIR under
+# the name its SRC_URI gives it, so emerge downloads nothing for it -- but does
+# check it against the Manifest.  python-bidi and arabic-reshaper come from
+# PyPI, against the Manifests committed beside them.  The three are emerged
+# with FEATURES=test (their tests run), everything else from Gentoo's binary
+# packages where there are some.  Last, the installed `nav' is run from /.
+set -euo pipefail
+
+ROOT=$(cd "$(dirname "$0")/../.." && pwd)
+OUT=${1:-/var/db/repos/navigator-fm}
+case $OUT in /*) ;; *) OUT=$PWD/$OUT ;; esac
+VERSION=$(sed -n 's/^__version__ = "\(.*\)"$/\1/p' "$ROOT/navigator/__init__.py")
+[ -n "$VERSION" ] || { echo "local-build.sh: no __version__ in navigator/__init__.py" >&2; exit 1; }
+[ "$(id -u)" = 0 ] || { echo "local-build.sh: run as root" >&2; exit 1; }
+
+[ -d /var/db/repos/gentoo/profiles ] || emerge-webrsync --quiet
+
+work=$(mktemp -d)
+trap 'rm -rf "$work"' EXIT
+tarball=$work/navigator-fm-$VERSION.gh.tar.gz
+if git -C "$ROOT" rev-parse --git-dir > /dev/null 2>&1; then
+    git -C "$ROOT" archive --format=tar.gz --prefix="navigator-$VERSION/" -o "$tarball" HEAD
+else
+    tar -C "$ROOT" --exclude=./.git --exclude=./venv --exclude=./build \
+        --transform "s,^\.,navigator-$VERSION," -czf "$tarball" .
+fi
+OUT=$OUT "$ROOT/packaging/gentoo/update.sh" "$VERSION" "$tarball"
+cp "$tarball" "$(portageq distdir)/"
+
+mkdir -p /etc/portage/repos.conf /etc/portage/package.accept_keywords /etc/portage/package.env /etc/portage/env
+printf '[navigator-fm]\nlocation = %s\n' "$OUT" > /etc/portage/repos.conf/navigator-fm.conf
+printf '*/*::navigator-fm ~amd64\n' > /etc/portage/package.accept_keywords/navigator-fm
+printf 'FEATURES="test"\n' > /etc/portage/env/test.conf
+printf '%s test.conf\n' app-misc/navigator-fm dev-python/python-bidi dev-python/arabic-reshaper \
+    > /etc/portage/package.env/navigator-fm
+
+emerge --verbose --oneshot --getbinpkg --usepkg-exclude "app-misc/navigator-fm dev-python/python-bidi dev-python/arabic-reshaper" \
+    "=app-misc/navigator-fm-$VERSION::navigator-fm"
+
+# GURU's reviewers read pkgcheck's report: printed here, not a failure.
+emerge --quiet --oneshot --getbinpkg dev-util/pkgcheck || true
+if command -v pkgcheck > /dev/null; then
+    (cd "$OUT" && pkgcheck scan --net) || true
+fi
+
+cd /
+nav --version
+nav --version | grep -qF "from /usr/lib/python3"
+themes=$(nav --list-themes)
+grep -qx default <<< "$themes"
+echo "local-build.sh: built and installed navigator-fm $VERSION"
