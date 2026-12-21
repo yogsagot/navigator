@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Navigator -- a recreation of DOS Navigator for POSIX terminals.
 
 The application entry point: ``python -m navigator``.  What is left here is the

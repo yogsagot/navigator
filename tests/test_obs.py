@@ -15,6 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SPEC = ROOT / "packaging" / "obs" / "navigator-fm.spec"
 SERVICE = ROOT / "packaging" / "obs" / "_service"
+CHANGES = ROOT / "packaging" / "obs" / "navigator-fm.changes"
 
 #: pyproject.toml's dependencies by the names openSUSE's python3 flavour has them under.
 OPENSUSE_NAMES = {
@@ -94,4 +95,15 @@ def test_the_service_clones_this_repository_and_takes_the_spec_from_it():
     # filename + the version make the tarball's name and top directory, which
     # Source0 and %autosetup name.
     assert params["filename"] == "navigator"
-    assert (ROOT / params["extract"]).resolve() == SPEC
+    extracted = [(ROOT / param.text).resolve() for param in services[0] if param.get("name") == "extract"]
+    assert extracted == [SPEC, CHANGES]
+
+
+def test_the_changes_file_has_a_dated_entry():
+    # Its latest entry's date is SOURCE_DATE_EPOCH on OBS (and in
+    # local-build.sh); without one rpmlint fails the build on the .pyc mtimes.
+    lines = CHANGES.read_text().splitlines()
+    assert lines[0] == "-" * 67
+    assert re.fullmatch(r"\w{3} \w{3} [ \d]\d \d\d:\d\d:\d\d UTC \d{4} - .+ <.+@.+>", lines[1]), lines[1]
+    assert lines[2] == "" and lines[3].startswith("- ")
+    assert re.search(r"^%changelog$", SPEC.read_text(), re.MULTILINE)

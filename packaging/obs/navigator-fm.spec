@@ -9,6 +9,9 @@
 # packages workflow builds the same file in a Tumbleweed container
 # (packaging/obs/local-build.sh), with Version written there instead.
 #
+# The changelog is navigator-fm.changes beside this file, which OBS appends
+# as %%changelog (local-build.sh does the same by hand).
+#
 # Every dependency is openSUSE's own (Tumbleweed has all seven, python-bidi
 # 0.6 with the pure-Python bidi.algorithm navkit runs); nothing is vendored,
 # unlike the nfpm-built .rpm.  An application, not a library: one Python, the
@@ -46,7 +49,6 @@ BuildRequires:  python3-markdown-it-py >= 3.0
 BuildRequires:  python3-pyte >= 0.8.2
 BuildRequires:  python3-python-bidi >= 0.4.2
 BuildRequires:  python3-watchdog >= 6
-Requires:       hicolor-icon-theme
 # sqlite3 (above).
 Requires:       python3
 Requires:       python3-PyYAML >= 6
@@ -74,7 +76,7 @@ Navigator recreates DOS Navigator, the orthodox file manager, for terminals:
 two directory panels over an always-present console, the menu bar and the
 function-key bar, overlapping windows, a viewer and an editor with syntax
 highlighting, copy, move, link and erase with Undo, directories on SFTP
-servers, inside archives and in the Trash, and DOS Navigator's own colour
+servers, inside archives and in the Trash, and DOS Navigator's own color
 schemes.  Its interface and Help are translated into more than sixty
 languages.
 
@@ -99,7 +101,9 @@ install -Dpm0644 packaging/share/man/nav.1 -t %{buildroot}%{_mandir}/man1/
 desktop-file-validate %{buildroot}%{_datadir}/applications/org.navigatorfm.Navigator.desktop
 appstream-util validate-relax --nonet %{buildroot}%{_datadir}/metainfo/org.navigatorfm.Navigator.metainfo.xml
 source=$PWD
-export HOME=$source/check-home PYTHONPATH=%{buildroot}%{python3_sitelib}
+# No .pyc written into the buildroot by the runs below: they would be
+# packaged, against what %%install compiled.
+export HOME=$source/check-home PYTHONPATH=%{buildroot}%{python3_sitelib} PYTHONDONTWRITEBYTECODE=1
 mkdir -p "$HOME"
 cd /
 # The installed copy, from outside the source tree: what proves its assets

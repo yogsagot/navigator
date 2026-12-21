@@ -9,8 +9,7 @@
 # spec's Version written (this checkout's, not the latest tag's), the commit
 # packed as Source0 by `git archive'.  The spec's BuildRequires are installed
 # with zypper, rpmbuild builds and runs %check, the package is installed and
-# `nav' run from /.  rpmlint's report -- OBS runs it on every build -- is
-# printed, not a failure.
+# `nav' run from /.  rpmlint runs as OBS runs it, and fails the same way.
 set -euo pipefail
 
 ROOT=$(cd "$(dirname "$0")/../.." && pwd)
@@ -28,6 +27,11 @@ rm -rf "$OUT"
 mkdir -p "$OUT/SOURCES" "$OUT/SPECS"
 spec=$OUT/SPECS/navigator-fm.spec
 sed -e "s/^Version:.*/Version:        $VERSION/" "$ROOT/packaging/obs/navigator-fm.spec" > "$spec"
+# OBS appends the .changes as %changelog and takes SOURCE_DATE_EPOCH from its
+# latest entry; without it rpmlint fails on the .pyc files' mtimes (_service).
+cat "$ROOT/packaging/obs/navigator-fm.changes" >> "$spec"
+SOURCE_DATE_EPOCH=$(date -d "$(sed -n '2s/ - .*//p' "$ROOT/packaging/obs/navigator-fm.changes")" +%s)
+export SOURCE_DATE_EPOCH
 git -C "$ROOT" archive --format=tar.gz --prefix="navigator-$VERSION/" \
     -o "$OUT/SOURCES/navigator-$VERSION.tar.gz" HEAD
 
@@ -38,7 +42,8 @@ zypper --non-interactive install --no-recommends --force-resolution "${requireme
 rpmbuild -ba --define "_topdir $OUT" "$spec"
 zypper --non-interactive install --allow-unsigned-rpm "$OUT"/RPMS/noarch/navigator-fm-*.noarch.rpm
 
-rpmlint "$OUT"/RPMS/noarch/*.rpm "$OUT"/SRPMS/*.rpm || true
+# As OBS runs it: a badness over its threshold fails the build there.
+rpmlint "$OUT"/RPMS/noarch/*.rpm "$OUT"/SRPMS/*.rpm
 
 cd /
 nav --version
