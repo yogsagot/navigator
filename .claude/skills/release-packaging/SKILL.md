@@ -135,7 +135,7 @@ The Install page's Fedora section has a COPR part; use it or the dnf repository,
 `profiles/repo_name` (`navigator-fm`), `app-misc/navigator-fm/navigator-fm-9999.ebuild`, and the two dependencies
 neither Gentoo nor GURU has (checked 2026-12-21): `dev-python/python-bidi` 0.4.2 (pure Python, `PYPI_NO_NORMALIZE`
 since its sdist predates PEP 625; 0.6's Rust would mean listing every crate) and `dev-python/arabic-reshaper` 3.1.0
-(hatchling, no tests in the sdist), their Manifests committed. The navigator-fm ebuild is **live and release in one
+(hatchling, no tests in the sdist; `PYPI_VERIFY_REPO` the GitHub repository its PyPI attestation names, as pkgcheck asked -- so its Manifest also lists the `.provenance` file, and the CI job builds it with `verify-provenance`), their Manifests committed. The navigator-fm ebuild is **live and release in one
 file** (`PV == 9999` takes git-r3, else the tag's GitHub tarball as `${P}.gh.tar.gz`, `KEYWORDS="~amd64"`):
 `packaging/gentoo/update.sh VERSION [TARBALL]` writes the overlay into `build/gentoo/` with the file copied as
 `navigator-fm-VERSION.ebuild` and its Manifest (size, BLAKE2B, SHA512 computed in Python -- no Portage); a

@@ -47,6 +47,10 @@ printf '*/*::navigator-fm ~amd64\n' > /etc/portage/package.accept_keywords/navig
 printf 'FEATURES="test"\n' > /etc/portage/env/test.conf
 printf '%s test.conf\n' app-misc/navigator-fm dev-python/python-bidi dev-python/arabic-reshaper \
     > /etc/portage/package.env/navigator-fm
+# The PyPI attestation arabic-reshaper's ebuild names (PYPI_VERIFY_REPO), and
+# its Manifest line, checked rather than left unused.
+mkdir -p /etc/portage/package.use
+printf 'dev-python/arabic-reshaper verify-provenance\n' > /etc/portage/package.use/navigator-fm
 
 emerge --verbose --oneshot --getbinpkg --usepkg-exclude "app-misc/navigator-fm dev-python/python-bidi dev-python/arabic-reshaper" \
     "=app-misc/navigator-fm-$VERSION::navigator-fm"

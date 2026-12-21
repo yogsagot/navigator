@@ -103,8 +103,12 @@ def test_dependency_manifests_name_what_their_ebuilds_fetch():
         (ebuild,) = directory.glob("*.ebuild")
         version = ebuild.stem.rsplit("-", 1)[1]
         assert version in distfile
-        (line,) = (directory / "Manifest").read_text().splitlines()
-        assert re.fullmatch(rf"DIST {re.escape(distfile)} \d+ BLAKE2B [0-9a-f]{{128}} SHA512 [0-9a-f]{{128}}", line)
+        lines = (directory / "Manifest").read_text().splitlines()
+        # The distfile, and its PyPI provenance where the ebuild verifies one.
+        wanted = [distfile] + ([f"{distfile}.provenance"] if "PYPI_VERIFY_REPO=" in ebuild.read_text() else [])
+        assert [line.split()[1] for line in lines] == wanted, package
+        for line in lines:
+            assert re.fullmatch(r"DIST \S+ \d+ BLAKE2B [0-9a-f]{128} SHA512 [0-9a-f]{128}", line), line
         # The packaged version satisfies navigator-fm's floor.
         floor = _floors(_project()["dependencies"])[package]
         assert tuple(map(int, version.split("."))) >= tuple(map(int, floor.split("."))), package
