@@ -163,7 +163,7 @@ Version -- so the spec is edited here, never on OBS. `release.yml`'s `obs` job P
 (it names the package itself); without the secret it warns and passes. The revision is master's head, which is the
 tag minutes after it is pushed. The packages workflow's *obs* job runs `packaging/obs/local-build.sh` in
 `opensuse/tumbleweed` (Version written by sed, Source0 by `git archive`, BuildRequires through `rpmspec -q
---buildrequires` into zypper, `rpmbuild -ba`, install, `nav` from `/`, rpmlint printed). `tests/test_obs.py`
+--buildrequires` into zypper, `rpmbuild -ba`, install, `nav` from `/`, rpmlint printed). **openSUSE splits the standard library**: `python3-base` (all `python3-devel` pulls in) has no `sqlite3`, which is in `python3` -- so the spec Requires and BuildRequires `python3`; the first CI run died in `%check` on `import sqlite3`, which is what a user with only the base would have met. The `opensuse/tumbleweed` image has busybox stand-ins (`busybox-gawk`...) that conflict with what rpm-build needs, and zypper cancels rather than replace them non-interactively: `local-build.sh` installs with `--force-resolution` (OBS's own build roots have no busybox). `tests/test_obs.py`
 checks Requires/BuildRequires against pyproject's floors (`OPENSUSE_NAMES`), extras as Recommends/Suggests, files,
 and the service.
 

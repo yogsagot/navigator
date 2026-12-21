@@ -29,6 +29,10 @@ BuildRequires:  desktop-file-utils
 BuildRequires:  fdupes
 BuildRequires:  hicolor-icon-theme
 BuildRequires:  python-rpm-macros
+# The whole interpreter, not python3-base alone: openSUSE puts sqlite3 (the
+# history and bookmarks database) in python3, which python3-devel does not
+# pull in.
+BuildRequires:  python3
 BuildRequires:  python3-devel >= 3.12
 BuildRequires:  python3-pip
 BuildRequires:  python3-pytest
@@ -43,6 +47,8 @@ BuildRequires:  python3-pyte >= 0.8.2
 BuildRequires:  python3-python-bidi >= 0.4.2
 BuildRequires:  python3-watchdog >= 6
 Requires:       hicolor-icon-theme
+# sqlite3 (above).
+Requires:       python3
 Requires:       python3-PyYAML >= 6
 Requires:       python3-Pygments >= 2.17
 Requires:       python3-arabic-reshaper >= 3.0
