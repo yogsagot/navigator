@@ -22,13 +22,22 @@ case $OUT in /*) ;; *) OUT=$PWD/$OUT ;; esac
 mkdir -p "$OUT"
 
 # COPR's make_srpm chroot is a bare Fedora, run as root: it brings what it
-# needs.  Nowhere else is anything installed.
-if [ "${NAV_SRPM_PREPARE_ONLY:-}" != 1 ] && ! command -v rpmbuild > /dev/null; then
-    if [ "$(id -u)" = 0 ] && command -v dnf > /dev/null; then
-        dnf -y install rpm-build rpmdevtools git
-    else
-        echo "srpm.sh: rpmbuild is missing (Fedora: dnf install rpm-build rpmdevtools)" >&2
-        exit 1
+# needs.  Nowhere else is anything installed.  Each tool is looked for on its
+# own: that chroot has rpmbuild but not spectool (rpmdevtools), and asking
+# only after rpmbuild left the first COPR build without it.
+if [ "${NAV_SRPM_PREPARE_ONLY:-}" != 1 ]; then
+    missing=
+    command -v rpmbuild > /dev/null || missing="$missing rpm-build"
+    command -v spectool > /dev/null || missing="$missing rpmdevtools"
+    command -v git > /dev/null || missing="$missing git"
+    if [ -n "$missing" ]; then
+        if [ "$(id -u)" = 0 ] && command -v dnf > /dev/null; then
+            # shellcheck disable=SC2086
+            dnf -y install $missing
+        else
+            echo "srpm.sh: missing$missing (Fedora: dnf install$missing)" >&2
+            exit 1
+        fi
     fi
 fi
 

@@ -114,7 +114,7 @@ lacks only leaves its files uncoloured; `requirements.txt` keeps 2.21 for develo
 **make_srpm** method runs `.copr/Makefile` -> `packaging/copr/srpm.sh SPEC OUTDIR` in a clone with the network:
 navigator-fm's Version is read from `navigator/__init__.py`, Release is `1` on the `vVERSION` tag and
 `0.N.gitHASH` (below it) on any other commit, Source0 is `git archive HEAD`; the other two specs' sdists come
-through spectool. `NAV_SRPM_PREPARE_ONLY=1` stops before rpmbuild (`tests/test_copr.py` uses it, and checks the two
+through spectool -- which COPR's make_srpm chroot lacks while having rpmbuild, so `srpm.sh` looks for each tool on its own and installs what is missing (the first real COPR build, 2026-12-21, died on `spectool: command not found`; the CI job installs no rpmdevtools so it meets the same chroot). `NAV_SRPM_PREPARE_ONLY=1` stops before rpmbuild (`tests/test_copr.py` uses it, and checks the two
 specs' versions satisfy pyproject's requirements). `%check` validates the desktop entry and metainfo, runs the
 installed copy from `/` and the right-to-left tests. **Unverified here** (no rpmbuild or mock on this machine):
 the specs have been through rpmbuild only in `.github/workflows/packages.yml` (`packaging/copr/local-build.sh`,
