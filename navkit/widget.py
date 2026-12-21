@@ -18,7 +18,7 @@ container able to place its children without a :meth:`layout` method at all.
 
 from __future__ import annotations
 
-import asyncio
+import inspect
 
 from typing import TYPE_CHECKING, Any, Callable, Iterable, Mapping, Sequence
 
@@ -51,7 +51,7 @@ def check_handlers(cls: type) -> None:
     for name, value in vars(cls).items():
         if not name.startswith("on_") or not callable(value):
             continue
-        if not asyncio.iscoroutinefunction(value):
+        if not inspect.iscoroutinefunction(value):
             raise TypeError(
                 f"{cls.__name__}.{name} must be `async def`: every `on_*` "
                 f"is awaited.  A hook that cannot be awaited where it is "
@@ -123,7 +123,7 @@ async def _call(target: object, event: Event, handler: Any) -> bool:
     failure is ``TypeError: object bool can't be used in 'await' expression``,
     which names neither the widget nor the handler.
     """
-    if not asyncio.iscoroutinefunction(handler):
+    if not inspect.iscoroutinefunction(handler):
         raise TypeError(
             f"{type(target).__name__}.{event.handler} must be `async def`; "
             f"every event handler is awaited"

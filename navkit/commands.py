@@ -41,7 +41,7 @@ way it did.
 
 from __future__ import annotations
 
-import asyncio
+import inspect
 import sys
 from collections.abc import Awaitable, Callable, Iterable, Mapping
 from dataclasses import dataclass
@@ -426,7 +426,7 @@ def extend(command: type[Command], handler: Callable[[Application, Command], Awa
     """
     if not (isinstance(command, type) and issubclass(command, Command)):
         raise TypeError(f"{command!r} is not a Command class")
-    if not asyncio.iscoroutinefunction(handler):
+    if not inspect.iscoroutinefunction(handler):
         raise TypeError(f"the handler of {command.__name__} must be `async def`; every handler is awaited")
     if command in EXTENSIONS:
         taken = EXTENSIONS[command].owner
@@ -495,7 +495,7 @@ def extend_class(cls: type, command: type[Command], handler: Callable[[Any, Any]
     """
     if not (isinstance(command, type) and issubclass(command, Command)):
         raise TypeError(f"{command!r} is not a Command class")
-    if not asyncio.iscoroutinefunction(handler):
+    if not inspect.iscoroutinefunction(handler):
         raise TypeError(f"the handler of {command.__name__} must be `async def`; every handler is awaited")
     name = command.handler
     if getattr(cls, name, None) is not None:

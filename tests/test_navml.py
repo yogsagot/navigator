@@ -921,7 +921,6 @@ def test_every_generated_handler_is_async():
     at class creation -- ``check_handlers`` scans ``vars(cls)`` for ``on_*``.
     That free check is what the ``on_*`` spelling buys here, and is why the
     *routed* method the markup calls is deliberately not spelled that way."""
-    import asyncio
 
     (generated,) = Dialog.__bases__
     handlers = [
@@ -930,7 +929,7 @@ def test_every_generated_handler_is_async():
         if name.startswith("on_") and callable(value)
     ]
     assert handlers
-    assert all(asyncio.iscoroutinefunction(h) for h in handlers)
+    assert all(inspect.iscoroutinefunction(h) for h in handlers)
 
 
 def test_the_markup_names_every_composed_handler_the_python_half_defines():

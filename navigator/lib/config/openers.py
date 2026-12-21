@@ -12,8 +12,8 @@ so a plugin gates its own with a setting of its own.
 
 from __future__ import annotations
 
-import asyncio
 import fnmatch
+import inspect
 from collections.abc import Awaitable, Callable
 from dataclasses import dataclass
 from pathlib import Path
@@ -37,7 +37,7 @@ OPENERS: list[Opener] = []
 
 def register_opener(masks: str, open: Callable[[Any, Path], Awaitable[bool]], *, owner: str = "") -> Opener:
     """:class:`Opener` added; *open* is held to ``async def``.  Taken back by :func:`unregister_opener`."""
-    if not asyncio.iscoroutinefunction(open):
+    if not inspect.iscoroutinefunction(open):
         raise TypeError("an opener's open function must be `async def`")
     opener = Opener(masks, open, owner)
     OPENERS.append(opener)

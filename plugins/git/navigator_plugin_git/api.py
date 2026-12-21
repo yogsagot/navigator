@@ -21,7 +21,7 @@ Plugins cannot say they need each other, so the import is tried.
 
 from __future__ import annotations
 
-import asyncio
+import inspect
 from collections.abc import Awaitable, Callable
 from dataclasses import dataclass
 from typing import Any
@@ -46,7 +46,7 @@ MESSAGE_SOURCES: dict[str, MessageSource] = {}
 def add_message_source(caption: str, suggest: Callable[[Any], Awaitable[str | None]], *,
                        owner: str = "") -> MessageSource:
     """*suggest* listed as *caption* in the Commit windows opened from now on."""
-    if not asyncio.iscoroutinefunction(suggest):
+    if not inspect.iscoroutinefunction(suggest):
         raise TypeError("a message source's suggest must be `async def`")
     key = f"{owner or 'source'}:{len(MESSAGE_SOURCES)}:{caption}"
     source = MESSAGE_SOURCES[key] = MessageSource(key, caption, suggest, owner)

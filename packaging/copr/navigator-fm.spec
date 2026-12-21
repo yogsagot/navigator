@@ -24,12 +24,17 @@ BuildRequires:  python3-pytest
 BuildRequires:  desktop-file-utils
 BuildRequires:  libappstream-glib
 
+# Owns the icon's directories.
+Requires:       hicolor-icon-theme
+
 # SSH (SFTP) links and passwords in the desktop keyring.
 Recommends:     python3-paramiko
 Recommends:     python3-keyring
 # Pictures other than PNG in the viewer; 7z and rar archives; audio and video
 # details; SquashFS images and AppImages as archives.
 Suggests:       python3-pillow
+# Pages, title and author of PDFs in Ctrl+L.
+Suggests:       python3-pypdf
 Suggests:       7zip
 Suggests:       ffmpeg-free
 Suggests:       squashfs-tools

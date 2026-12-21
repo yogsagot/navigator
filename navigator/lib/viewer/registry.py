@@ -44,9 +44,9 @@ VIEWERS: list[ViewerKind] = []
 def register_viewer(masks: str, open: Callable[[Any, Any], Awaitable[bool]], *, owner: str = "") -> ViewerKind:
     """:class:`ViewerKind` added.  *open* is held to ``async def``.  Taken
     back by :func:`unregister_viewer`."""
-    import asyncio
+    import inspect
 
-    if not asyncio.iscoroutinefunction(open):
+    if not inspect.iscoroutinefunction(open):
         raise TypeError("a viewer's open function must be `async def`")
     kind = ViewerKind(masks, open, owner)
     VIEWERS.append(kind)

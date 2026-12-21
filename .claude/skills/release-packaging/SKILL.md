@@ -160,9 +160,13 @@ downloads nothing and its checksum is that archive's; `check()` runs, `namcap` i
 directory is under `/tmp` because `builder` must reach it; the container's checkout needs `safe.directory`.
 *nix*: `cachix/install-nix-action` with `nixpkgs=channel:nixos-unstable` (what a nixpkgs PR builds against),
 `nix-build packaging/nix`, then `nav` run and its environment's interpreter checked: `-I` imports `bidi.algorithm`
-and `rootservices` (the root helper's case), and it leaves `PATH` and `PYTHONNOUSERSITE` as they were. **Written
-2026-12-21 and never run** (no Fedora, Arch, Nix, Docker or Podman on the machine it was written on): its first
-run is the first build of all three.
+and `rootservices` (the root helper's case), and it leaves `PATH` and `PYTHONNOUSERSITE` as they were. First run
+2026-12-21, all three green at once: Fedora 45 (Python 3.15), Arch (3.14) and nixos-unstable (3.14) each passed the
+125 right-to-left tests and ran the installed `nav`. What it found: `asyncio.iscoroutinefunction` (deprecated, gone
+in 3.16) in navkit's handler checks, since replaced by `inspect`'s; namcap's *hicolor-icon-theme not included*
+(now a dependency in the PKGBUILD and the spec) and `pypdf` missing from the optional lists (Ctrl+L's PDF details;
+now optdepends/Suggests). namcap's other warnings are optdepends it cannot read as such, and `python`/`python3` as
+libraries -- leave them.
 
 `packaging/linux/` builds the `.deb` and the `.rpm`, both from one `nfpm.yaml`:
 `NFPM=/path/to/nfpm PYTHON=./venv/bin/python ./packaging/linux/build.sh` after a `python -m build`. Output lands in

@@ -21,8 +21,8 @@ and says so through :func:`available`.
 
 from __future__ import annotations
 
-import asyncio
 import importlib
+import inspect
 import re
 import threading
 import time
@@ -223,7 +223,7 @@ def register_scheme(scheme: str, module: str, *, sign: str = "", name: str = "",
     if form is not None and not manager:
         raise ValueError("a form is the link manager's: give manager=True too")
     for function, what in ((connect, "connect"), (edit, "edit")):
-        if function is not None and not asyncio.iscoroutinefunction(function):
+        if function is not None and not inspect.iscoroutinefunction(function):
             raise TypeError(f"{what} for {scheme}:// must be `async def`")
     SCHEMES[scheme] = module
     PROTOCOLS[scheme] = (sign or scheme.upper(), name or sign or scheme.upper())
