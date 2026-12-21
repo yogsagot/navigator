@@ -68,6 +68,26 @@ sudo zypper install navigator-fm
 The first `refresh` asks you to trust the repository's key, which the Build Service made for the `home:yogsagot`
 project.
 
+## Gentoo
+
+Navigator's own overlay, `navigator-fm`, has its ebuild and the two libraries Gentoo lacks (python-bidi 0.4.2 and
+arabic-reshaper):
+
+```sh
+sudo emerge --ask app-eselect/eselect-repository
+sudo eselect repository add navigator-fm git https://github.com/yogsagot/navigator-overlay.git
+sudo emaint sync --repo navigator-fm
+echo '*/*::navigator-fm ~amd64' | sudo tee /etc/portage/package.accept_keywords/navigator-fm
+sudo emerge --ask app-misc/navigator-fm
+```
+
+Until its first release ebuild, the overlay has only the live one, built from the master branch, which needs one
+more line before `emerge`:
+
+```sh
+echo '=app-misc/navigator-fm-9999 **' | sudo tee -a /etc/portage/package.accept_keywords/navigator-fm
+```
+
 ## Anywhere else
 
 Navigator is on PyPI as `navigator-fm`. This route does not update itself, which is why the repositories above

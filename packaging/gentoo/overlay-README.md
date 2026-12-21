@@ -12,9 +12,17 @@ echo '*/*::navigator-fm ~amd64' | sudo tee /etc/portage/package.accept_keywords/
 sudo emerge --ask app-misc/navigator-fm
 ```
 
+Until the first release ebuild is here, the overlay has only the live one, `navigator-fm-9999`, which has no
+keywords, so `~amd64` does not unmask it. Accept it by name as well:
+
+```sh
+echo '=app-misc/navigator-fm-9999 **' | sudo tee -a /etc/portage/package.accept_keywords/navigator-fm
+```
+
 It holds:
 
-- `app-misc/navigator-fm`: the latest release, and `9999`, built from the repository's master branch.
+- `app-misc/navigator-fm`: the latest release (from the next one on), and `9999`, built from the repository's
+  master branch.
 - `dev-python/python-bidi` 0.4.2 and `dev-python/arabic-reshaper`: the two libraries Navigator lays out Hebrew and
   Arabic with, which the Gentoo repository does not have.
 

@@ -195,3 +195,17 @@ def test_publish_makes_the_overlay_the_whole_of_its_repository(tmp_path):
     log = subprocess.run(["git", "--git-dir", str(remote), "log", "--format=%s", "master"],
                          capture_output=True, text=True, check=True).stdout.splitlines()
     assert log == ["app-misc/navigator-fm: 9.8.7"]
+
+
+@pytest.mark.skipif(not (shutil.which("bash") and shutil.which("git")), reason="bash or git is not installed")
+def test_publish_without_a_version_pushes_the_live_ebuild_alone(tmp_path):
+    remote = tmp_path / "remote.git"
+    subprocess.run(["git", "init", "--quiet", "--bare", str(remote)], check=True)
+    done = subprocess.run(["bash", str(ROOT / "packaging" / "gentoo" / "publish.sh")],
+                          env={"OVERLAY_URL": str(remote), "PATH": "/usr/bin:/bin", "HOME": str(tmp_path)},
+                          capture_output=True, text=True)
+    assert done.returncode == 0, done.stderr
+    listed = subprocess.run(["git", "--git-dir", str(remote), "ls-tree", "-r", "--name-only", "master"],
+                            capture_output=True, text=True, check=True).stdout.split()
+    package = sorted(name for name in listed if name.startswith("app-misc/navigator-fm/"))
+    assert package == ["app-misc/navigator-fm/metadata.xml", "app-misc/navigator-fm/navigator-fm-9999.ebuild"]
