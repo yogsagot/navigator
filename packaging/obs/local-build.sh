@@ -20,7 +20,10 @@ VERSION=$(sed -n 's/^__version__ = "\(.*\)"$/\1/p' "$ROOT/navigator/__init__.py"
 [ -n "$VERSION" ] || { echo "local-build.sh: no __version__ in navigator/__init__.py" >&2; exit 1; }
 [ "$(id -u)" = 0 ] || { echo "local-build.sh: run as root (it installs the build requirements)" >&2; exit 1; }
 
-zypper --non-interactive install --no-recommends rpm-build rpmlint
+# --force-resolution: the container image has busybox's stand-ins (gawk...),
+# which conflict with the real tools rpm-build needs; zypper would ask
+# whether to replace them, and non-interactive it cancels instead.
+zypper --non-interactive install --no-recommends --force-resolution rpm-build rpmlint
 rm -rf "$OUT"
 mkdir -p "$OUT/SOURCES" "$OUT/SPECS"
 spec=$OUT/SPECS/navigator-fm.spec
@@ -30,7 +33,7 @@ git -C "$ROOT" archive --format=tar.gz --prefix="navigator-$VERSION/" \
 
 # "python3-devel >= 3.12" as zypper takes it: python3-devel>=3.12.
 mapfile -t requirements < <(rpmspec -q --buildrequires "$spec" | sed 's/ //g')
-zypper --non-interactive install --no-recommends "${requirements[@]}"
+zypper --non-interactive install --no-recommends --force-resolution "${requirements[@]}"
 
 rpmbuild -ba --define "_topdir $OUT" "$spec"
 zypper --non-interactive install --allow-unsigned-rpm "$OUT"/RPMS/noarch/navigator-fm-*.noarch.rpm
