@@ -2,8 +2,9 @@
 #
 # Version and Release are placeholders: packaging/copr/srpm.sh writes them
 # (the version from navigator/__init__.py, so it stays written in one place;
-# Release 1 on a release tag, 0.N.gitHASH on any other commit, below it) and
-# makes Source0 from the commit with `git archive'.
+# Release 1 on a release tag, 0.TIMESTAMP.gitHASH on any other commit, below it,
+# the timestamp the commit's UTC time) and makes Source0 from the commit with
+# `git archive'.
 #
 # Unlike the nfpm-built .rpm, nothing is vendored: the dependencies are
 # Fedora's, plus python3-bidi and python3-arabic-reshaper, which Fedora does

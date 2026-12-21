@@ -1,4 +1,4 @@
-# Cut a release: PyPI, then the .deb and .rpm, then the repository.
+# Cut a release: PyPI, then the .deb and .rpm, then the repository; and COPR.
 #
 #   git tag v0.1.0 && git push origin v0.1.0
 #
@@ -348,3 +348,40 @@ jobs:
           # not accumulate every binary forever.  The GitHub Release holds
           # the same files, which is what makes discarding history safe.
           force_orphan: true
+
+  # The COPR project's navigator-fm (packaging/copr/), built from the tag:
+  # srpm.sh sees the commit is vVERSION and gives it Release 1, above every
+  # snapshot.  Only releases reach COPR -- the project has no webhook, so a
+  # push to master is never something its users can install.
+  #
+  # COPR_CONFIG is the whole block https://copr.fedorainfracloud.org/api/ shows
+  # (login, username, token, copr_url).  Its token expires (180 days): renew it
+  # there and replace the secret.  Without the secret this job warns and does
+  # nothing, so a fork's release does not fail on it.
+  copr:
+    needs: verify
+    runs-on: ubuntu-latest
+    steps:
+      - name: Build navigator-fm in COPR from the tag
+        env:
+          # Through the environment, never interpolated into the script body
+          # (see the .deb step).
+          COPR_CONFIG: ${{ secrets.COPR_CONFIG }}
+          COPR_PROJECT: ${{ vars.COPR_PROJECT || 'yogsagot/navigator-fm' }}
+        run: |
+          set -eu
+          if [ -z "$COPR_CONFIG" ]; then
+            echo "::warning::no COPR_CONFIG secret: COPR was not asked to build ${GITHUB_REF_NAME}"
+            exit 0
+          fi
+          pip install copr-cli==2.9
+          umask 077
+          printf '%s\n' "$COPR_CONFIG" > "$RUNNER_TEMP/copr.conf"
+          trap 'rm -f "$RUNNER_TEMP/copr.conf"' EXIT
+          # Waits for the build and fails the job if any chroot fails.
+          copr-cli --config "$RUNNER_TEMP/copr.conf" buildscm \
+            --clone-url "https://github.com/${GITHUB_REPOSITORY}.git" \
+            --commit "${GITHUB_REF_NAME}" \
+            --spec packaging/copr/navigator-fm.spec \
+            --method make_srpm \
+            "$COPR_PROJECT"

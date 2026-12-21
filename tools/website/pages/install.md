@@ -43,6 +43,18 @@ EOF
 sudo dnf install navigator-fm
 ```
 
+### Fedora's own libraries (COPR)
+
+The repository above carries Navigator with its libraries inside. The COPR project builds it against Fedora's
+own Python libraries instead, for Fedora 44, 45 and Rawhide on x86_64 and aarch64:
+
+```sh
+sudo dnf copr enable yogsagot/navigator-fm
+sudo dnf install navigator-fm
+```
+
+Use one or the other, not both: both install a package named `navigator-fm`.
+
 ## Anywhere else
 
 Navigator is on PyPI as `navigator-fm`. This route does not update itself, which is why the repositories above

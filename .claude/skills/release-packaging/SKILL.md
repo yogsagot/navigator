@@ -113,15 +113,19 @@ python-bidi nor arabic-reshaper, and COPR builds offline, so **the same COPR pro
 lacks only leaves its files uncoloured; `requirements.txt` keeps 2.21 for development and the `.deb`. COPR's
 **make_srpm** method runs `.copr/Makefile` -> `packaging/copr/srpm.sh SPEC OUTDIR` in a clone with the network:
 navigator-fm's Version is read from `navigator/__init__.py`, Release is `1` on the `vVERSION` tag and
-`0.N.gitHASH` (below it) on any other commit, Source0 is `git archive HEAD`; the other two specs' sdists come
+`0.YYYYMMDDHHMMSS.gitHASH` (the commit's UTC time; below it) on any other commit -- not a commit count, because **COPR clones 500 commits deep**: the first snapshot came out `0.500.git...` and every later one would have too, sorting by hash; in a shallow clone the tag is looked up with `git ls-remote origin`, since it may not have come along --, Source0 is `git archive HEAD`; the other two specs' sdists come
 through spectool -- which COPR's make_srpm chroot lacks while having rpmbuild, so `srpm.sh` looks for each tool on its own and installs what is missing (the first real COPR build, 2026-12-21, died on `spectool: command not found`; the CI job installs no rpmdevtools so it meets the same chroot). `NAV_SRPM_PREPARE_ONLY=1` stops before rpmbuild (`tests/test_copr.py` uses it, and checks the two
 specs' versions satisfy pyproject's requirements). `%check` validates the desktop entry and metainfo, runs the
 installed copy from `/` and the right-to-left tests. **Unverified here** (no rpmbuild or mock on this machine):
 the specs have been through rpmbuild only in `.github/workflows/packages.yml` (`packaging/copr/local-build.sh`,
-below). Setting up (the maintainer's
-account): a project with chroots fedora-44, fedora-45 and fedora-rawhide (noarch), three packages of source type SCM
-(clone URL the GitHub repository, build method make_srpm, spec `packaging/copr/<name>.spec`), the GitHub webhook for
-builds on push or tag; users then `dnf copr enable OWNER/navigator-fm`.
+below). The project is **`yogsagot/navigator-fm`** (made 2026-12-21: chroots fedora-44, fedora-45 and fedora-rawhide, x86_64
+and aarch64; three SCM packages, clone URL the GitHub repository, method make_srpm, spec
+`packaging/copr/<name>.spec`; python-bidi and arabic-reshaper built once, by hand). **Only releases reach it**: no
+webhook, and `release.yml`'s `copr` job (needs only `verify`) runs `copr-cli buildscm --commit vVERSION` with
+`--config` a file written from the **`COPR_CONFIG`** secret -- the whole block copr.fedorainfracloud.org/api/
+shows, whose token **expires after 180 days** (renew it there, replace the secret). Without the secret the job
+warns and passes; `vars.COPR_PROJECT` overrides the project. copr-cli waits, so a failed chroot fails the job.
+The Install page's Fedora section has a COPR part; use it or the dnf repository, not both (same package name).
 
 **nixpkgs** (`packaging/nix/`): `package.nix` is in the form `pkgs/by-name/na/navigator-fm/package.nix` takes, and
 a template like the PKGBUILD -- `version` a placeholder, `hash = lib.fakeHash`. `packaging/nix/update.sh VERSION

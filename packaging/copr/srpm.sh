@@ -7,7 +7,7 @@
 #
 # navigator-fm.spec is built from the commit checked out: its Version is read
 # from navigator/__init__.py (the one place it is written), its Release is 1
-# when the commit is that version's release tag and 0.N.gitHASH otherwise --
+# when the commit is that version's release tag and 0.TIMESTAMP.gitHASH otherwise --
 # below the release, so a build of master never shadows it -- and Source0 is
 # `git archive' of the commit.  The other specs name their PyPI sdists, which
 # spectool downloads.  NAV_SRPM_PREPARE_ONLY=1 stops before rpmbuild, leaving
@@ -50,10 +50,26 @@ navigator-fm.spec)
     version=$(sed -n 's/^__version__ = "\(.*\)"$/\1/p' "$ROOT/navigator/__init__.py")
     [ -n "$version" ] || { echo "srpm.sh: no __version__ in navigator/__init__.py" >&2; exit 1; }
     cd "$ROOT"
+    head=$(git rev-parse HEAD)
+    tagged=
     if [ "$(git describe --tags --exact-match HEAD 2> /dev/null || true)" = "v$version" ]; then
+        tagged=1
+    elif [ "$(git rev-parse --is-shallow-repository)" = true ]; then
+        # COPR clones shallow (500 commits), and the tag may not come
+        # along: ask the remote what vVERSION points at (^{} is the commit an
+        # annotated tag names).
+        if git ls-remote origin "refs/tags/v$version" "refs/tags/v$version^{}" | grep -q "^$head"; then
+            tagged=1
+        fi
+    fi
+    if [ -n "$tagged" ]; then
         release=1
     else
-        release="0.$(git rev-list --count HEAD).git$(git rev-parse --short=12 HEAD)"
+        # The commit's own time, not a count of commits: a shallow clone
+        # counts only as deep as it is (COPR's said 500 every time, leaving
+        # snapshots to sort by their hashes).
+        stamp=$(TZ=UTC0 git log -1 --format=%cd --date=format-local:%Y%m%d%H%M%S HEAD)
+        release="0.$stamp.git$(git rev-parse --short=12 HEAD)"
     fi
     git archive --format=tar.gz --prefix="navigator-$version/" -o "$work/navigator-$version.tar.gz" HEAD
     sed -e "s/^Version:.*/Version:        $version/" \

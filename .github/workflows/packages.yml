@@ -29,9 +29,9 @@ jobs:
     container: fedora:latest
     steps:
       # git first: without it actions/checkout downloads a tarball, and
-      # srpm.sh needs the history (the 0.N.gitHASH release).  Not rpmdevtools:
-      # COPR's make_srpm chroot has rpmbuild but no spectool, and srpm.sh must
-      # bring it itself, as it must there.
+      # srpm.sh needs a repository (git archive, the release tag).  Not
+      # rpmdevtools: COPR's make_srpm chroot has rpmbuild but no spectool, and
+      # srpm.sh must bring it itself, as it must there.
       - run: dnf -y install git rpm-build dnf-plugins-core python3
       - uses: actions/checkout@v7
         with:
