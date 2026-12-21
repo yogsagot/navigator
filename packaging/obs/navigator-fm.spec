@@ -9,8 +9,13 @@
 # packages workflow builds the same file in a Tumbleweed container
 # (packaging/obs/local-build.sh), with Version written there instead.
 #
-# The changelog is navigator-fm.changes beside this file, which OBS appends
-# as %%changelog (local-build.sh does the same by hand).
+# The changelog is the %%changelog at the end, in rpm's form rather than in
+# openSUSE's separate .changes file, which the service would have to extract
+# too (_service).  OBS takes SOURCE_DATE_EPOCH from its latest entry: without
+# one rpm clamps every file's mtime to the build's start, after the .pyc files
+# recorded later ones, and rpmlint fails the build on 1884
+# python-bytecode-inconsistent-mtime errors; with it py_compile writes
+# hash-checked .pyc files, which record no mtime.  An entry for each release.
 #
 # Every dependency is openSUSE's own (Tumbleweed has all seven, python-bidi
 # 0.6 with the pure-Python bidi.algorithm navkit runs); nothing is vendored,
@@ -133,3 +138,6 @@ python3 -m pytest -o addopts= -o pythonpath= -p no:cacheprovider \
 %{_mandir}/man1/nav.1%{?ext_man}
 
 %changelog
+* Mon Dec 21 2026 Juris Krumgolds <juris.krumgolds@gmail.com>
+- Package navigator-fm for the openSUSE Build Service, built from the
+  GitHub repository with openSUSE's own Python libraries

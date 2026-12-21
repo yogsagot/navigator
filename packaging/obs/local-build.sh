@@ -27,10 +27,9 @@ rm -rf "$OUT"
 mkdir -p "$OUT/SOURCES" "$OUT/SPECS"
 spec=$OUT/SPECS/navigator-fm.spec
 sed -e "s/^Version:.*/Version:        $VERSION/" "$ROOT/packaging/obs/navigator-fm.spec" > "$spec"
-# OBS appends the .changes as %changelog and takes SOURCE_DATE_EPOCH from its
-# latest entry; without it rpmlint fails on the .pyc files' mtimes (_service).
-cat "$ROOT/packaging/obs/navigator-fm.changes" >> "$spec"
-SOURCE_DATE_EPOCH=$(date -d "$(sed -n '2s/ - .*//p' "$ROOT/packaging/obs/navigator-fm.changes")" +%s)
+# As OBS does: SOURCE_DATE_EPOCH from the latest %changelog entry, or rpmlint
+# fails on the .pyc files' mtimes (the spec's header).
+SOURCE_DATE_EPOCH=$(date -u -d "$(sed -n '/^%changelog/{n;s/^\* \(... ... .. ....\) .*/\1/p;q}' "$spec")" +%s)
 export SOURCE_DATE_EPOCH
 git -C "$ROOT" archive --format=tar.gz --prefix="navigator-$VERSION/" \
     -o "$OUT/SOURCES/navigator-$VERSION.tar.gz" HEAD

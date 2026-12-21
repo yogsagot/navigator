@@ -7,12 +7,9 @@
   never edited on OBS.  The revision is master's head: the trigger comes
   minutes after a tag, which is master's head when it is pushed.
 
-  navigator-fm.changes is extracted beside the spec: OBS appends it as the
-  spec's %changelog, and its latest entry's date is SOURCE_DATE_EPOCH.
-  Without one rpm clamps every file's mtime to the build's start, after the
-  .pyc files recorded the later ones, and rpmlint fails the build on 1884
-  python-bytecode-inconsistent-mtime errors; with SOURCE_DATE_EPOCH set,
-  py_compile writes hash-checked .pyc files, which record no mtime.
+  This file is OBS's own copy, uploaded by hand: a change here reaches OBS
+  only when it is uploaded again.  Hence the changelog is in the spec, not
+  in a navigator-fm.changes the service would have to extract as well.
 -->
 <services>
   <service name="obs_scm">
@@ -24,7 +21,6 @@
     <param name="versionrewrite-pattern">v(.*)</param>
     <param name="versionrewrite-replacement">\1</param>
     <param name="extract">packaging/obs/navigator-fm.spec</param>
-    <param name="extract">packaging/obs/navigator-fm.changes</param>
   </service>
   <service name="tar" mode="buildtime"/>
   <service name="recompress" mode="buildtime">
