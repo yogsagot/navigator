@@ -1,7 +1,8 @@
 """The Gentoo overlay: ``packaging/gentoo/repo/`` (navigator-fm's live ebuild,
 the release ebuilds' template, and python-bidi and arabic-reshaper, which
-neither Gentoo nor GURU has) and ``packaging/gentoo/update.sh``, which writes
-the overlay for a release.  Checked here without Portage: the dependencies and
+neither Gentoo nor GURU has), ``packaging/gentoo/update.sh``, which writes
+the overlay for a release, and ``publish.sh``, which pushes it to its own
+repository.  Checked here without Portage: the dependencies and
 their floors against pyproject.toml's, the extras as optfeature hints, the
 files the ebuild installs and the tests it runs, the Manifests, metadata.xml,
 and update.sh on a tarball of its own.  The CI's packages workflow emerges it
@@ -170,3 +171,27 @@ def test_every_helper_the_ebuild_calls_comes_from_an_eclass_it_inherits():
                             (("optfeature",), "optfeature"), (("xdg_pkg_postinst",), "xdg")):
         if any(re.search(rf"^\s+{helper}\b", text, re.MULTILINE) for helper in helpers):
             assert eclass in inherited, eclass
+
+
+@pytest.mark.skipif(not (shutil.which("bash") and shutil.which("git")), reason="bash or git is not installed")
+def test_publish_makes_the_overlay_the_whole_of_its_repository(tmp_path):
+    # The first release pushes into an empty repository; a second run of the
+    # same release finds nothing to commit.
+    remote = tmp_path / "remote.git"
+    subprocess.run(["git", "init", "--quiet", "--bare", str(remote)], check=True)
+    tarball = _tarball(tmp_path / "source.tar.gz", "navigator-9.8.7")
+    env = {"OVERLAY_URL": str(remote), "PYTHON": sys.executable, "PATH": "/usr/bin:/bin",
+           "HOME": str(tmp_path)}
+    for message in ("pushed", "already holds"):
+        done = subprocess.run(["bash", str(ROOT / "packaging" / "gentoo" / "publish.sh"), "9.8.7", str(tarball)],
+                              env=env, capture_output=True, text=True)
+        assert done.returncode == 0, done.stderr
+        assert message in done.stdout
+    listed = subprocess.run(["git", "--git-dir", str(remote), "ls-tree", "-r", "--name-only", "master"],
+                            capture_output=True, text=True, check=True).stdout.split()
+    assert "profiles/repo_name" in listed and "README.md" in listed
+    assert "app-misc/navigator-fm/navigator-fm-9.8.7.ebuild" in listed
+    assert "app-misc/navigator-fm/Manifest" in listed
+    log = subprocess.run(["git", "--git-dir", str(remote), "log", "--format=%s", "master"],
+                         capture_output=True, text=True, check=True).stdout.splitlines()
+    assert log == ["app-misc/navigator-fm: 9.8.7"]

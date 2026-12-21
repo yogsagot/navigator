@@ -1,6 +1,6 @@
 ---
 name: release-packaging
-description: Building and releasing Navigator -- the navigator-fm distribution and navfm alias on PyPI, the single __version__, python -m build and twine, the .deb/.rpm built by packaging/linux/build.sh with nfpm, the apt/dnf repositories, GPG signing-subkey rules, .github/workflows/release.yml, native_version.py, `nav --version`, and the other channels (nav.pyz, AUR, COPR, Gentoo, OBS, nixpkgs). Use for anything about packaging, versions, PyPI, Linux packages or the release workflow.
+description: Building and releasing Navigator -- the navigator-fm distribution and navfm alias on PyPI, the single __version__, python -m build and twine, the .deb/.rpm built by packaging/linux/build.sh with nfpm, the apt/dnf repositories, GPG signing-subkey rules, .github/workflows/release.yml, native_version.py, `nav --version`, and the other channels (nav.pyz, AUR, COPR, the Gentoo overlay, OBS, nixpkgs). Use for anything about packaging, versions, PyPI, Linux packages or the release workflow.
 ---
 
 # Packaging and releasing
@@ -131,7 +131,7 @@ shows, whose token **expires after 180 days** (renew it there, replace the secre
 warns and passes; `vars.COPR_PROJECT` overrides the project. copr-cli waits, so a failed chroot fails the job.
 The Install page's Fedora section has a COPR part; use it or the dnf repository, not both (same package name).
 
-**Gentoo** (`packaging/gentoo/`, for **GURU**, Gentoo's user repository): `repo/` is an overlay -- `metadata/`,
+**Gentoo** (`packaging/gentoo/`, **Navigator's own overlay, not GURU**): `repo/` is an overlay -- `metadata/`,
 `profiles/repo_name` (`navigator-fm`), `app-misc/navigator-fm/navigator-fm-9999.ebuild`, and the two dependencies
 neither Gentoo nor GURU has (checked 2026-12-21): `dev-python/python-bidi` 0.4.2 (pure Python, `PYPI_NO_NORMALIZE`
 since its sdist predates PEP 625; 0.6's Rust would mean listing every crate) and `dev-python/arabic-reshaper` 3.1.0
@@ -148,7 +148,7 @@ maintainer as the PKGBUILD does. `tests/test_gentoo.py` checks RDEPEND against p
 `metadata.xml` and `update.sh`; the packages workflow's *gentoo* job runs `packaging/gentoo/local-build.sh` in
 `gentoo/stage3` (emerge-webrsync, the checkout tar-packed since a stage3 has no git, put in DISTDIR under the
 SRC_URI name, `FEATURES=test` for the three only, the rest `--getbinpkg`, Portage's namespace sandboxes off in the
-container, pkgcheck's report printed -- after `/etc/portage/repos.conf/gentoo.conf` is copied from Portage's default, which a stage3 lacks and pkgcheck needs). Not done: submitting to GURU (the maintainer's Gentoo Bugzilla/GURU access).
+container, pkgcheck's report printed -- after `/etc/portage/repos.conf/gentoo.conf` is copied from Portage's default, which a stage3 lacks and pkgcheck needs). **Not GURU, and never by these files**: GURU's rules bind it to the Gentoo Council's AI policy (2024-04-14: no content created with the assistance of AI tools may be contributed), and these ebuilds were written that way (found 2026-12-21, after the maintainer made a Gentoo wiki account; GURU access also needs merged Codeberg pull requests first, then a Bugzilla request). So `publish.sh VERSION [TARBALL]` runs `update.sh` and makes its tree the **whole content of the overlay's own repository** (`OVERLAY_URL`, default `git@github.com:yogsagot/navigator-overlay.git`, its root the overlay as `eselect repository add` and Portage's git sync need; `overlay-README.md` becomes its README), one commit `app-misc/navigator-fm: VERSION`, nothing when it already holds that; only the latest release's ebuild is kept beside 9999. `release.yml`'s `gentoo` job runs it with **`GENTOO_OVERLAY_KEY`**, the private half of a write deploy key on that repository alone; without the secret it warns and passes. A test pushes twice into a local bare repository.
 
 **openSUSE Build Service** (`packaging/obs/`): Tumbleweed has all seven dependencies (checked 2026-12-21 through
 src.opensuse.org's `pool/` git mirrors: pyte 0.8.2, Pygments 2.21, watchdog 6.0, markdown-it-py 4.3, python-bidi

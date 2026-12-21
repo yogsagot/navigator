@@ -1,6 +1,6 @@
-# The distribution packages that are published from other people's build
-# machines -- Fedora's COPR, the AUR, Gentoo's GURU, openSUSE's OBS, nixpkgs --
-# built here first, from the commit, the way those machines build them.
+# The distribution packages that are built on other people's machines --
+# Fedora's COPR, the AUR, openSUSE's OBS, nixpkgs, Gentoo users' for the
+# overlay -- built here first, from the commit, the way those machines build them.
 # Without this the first real build of a spec, PKGBUILD, ebuild or
 # package.nix would be its first run.
 #
@@ -52,7 +52,7 @@ jobs:
       - run: packaging/aur/local-build.sh /tmp/aur
 
   gentoo:
-    name: Gentoo (the GURU overlay)
+    name: Gentoo (the overlay)
     runs-on: ubuntu-latest
     container: gentoo/stage3:latest
     timeout-minutes: 90

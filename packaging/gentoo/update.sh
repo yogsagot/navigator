@@ -1,7 +1,7 @@
 #!/bin/bash
 # Write the Gentoo overlay for a release: build/gentoo/, packaging/gentoo/repo/
 # with app-misc/navigator-fm/navigator-fm-VERSION.ebuild beside the live one
-# and its Manifest -- what goes into GURU, a package directory at a time.
+# and its Manifest -- what publish.sh pushes to the overlay's repository.
 #
 #   packaging/gentoo/update.sh VERSION [TARBALL]
 #

@@ -1,6 +1,6 @@
 #!/bin/bash
-# Build and install the overlay's navigator-fm from this checkout, as a GURU
-# user would: on Gentoo (or a gentoo/stage3 container), run as root -- the
+# Build and install the overlay's navigator-fm from this checkout, as the
+# overlay's users would: on Gentoo (or a gentoo/stage3 container), run as root -- the
 # CI's packages workflow does.
 #
 #   packaging/gentoo/local-build.sh [OVERLAY_DIR]
@@ -55,7 +55,7 @@ printf 'dev-python/arabic-reshaper verify-provenance\n' > /etc/portage/package.u
 emerge --verbose --oneshot --getbinpkg --usepkg-exclude "app-misc/navigator-fm dev-python/python-bidi dev-python/arabic-reshaper" \
     "=app-misc/navigator-fm-$VERSION::navigator-fm"
 
-# GURU's reviewers read pkgcheck's report: printed here, not a failure.
+# pkgcheck is Gentoo's QA check for ebuilds: its report printed, not a failure.
 emerge --quiet --oneshot --getbinpkg dev-util/pkgcheck || true
 if command -v pkgcheck > /dev/null; then
     (cd "$OUT" && pkgcheck scan --net) || true

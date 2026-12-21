@@ -1,4 +1,4 @@
-# Cut a release: PyPI, then the .deb and .rpm, then the repository; and COPR and OBS.
+# Cut a release: PyPI, then the .deb and .rpm, then the repository; and COPR, OBS and the Gentoo overlay.
 #
 #   git tag v0.1.0 && git push origin v0.1.0
 #
@@ -415,3 +415,33 @@ jobs:
           curl --fail-with-body --silent --show-error -X POST \
             -H "Authorization: Token $OBS_TOKEN" \
             https://api.opensuse.org/trigger/runservice
+
+  # Navigator's own Gentoo overlay (packaging/gentoo/; not GURU, whose AI
+  # policy these ebuilds do not meet): publish.sh writes it for the tag's
+  # version and pushes it as the whole of the overlay's repository.
+  #
+  # GENTOO_OVERLAY_KEY is the private half of a deploy key with write access
+  # to that repository alone (its Settings, Deploy keys), so this job can
+  # push there and nowhere else.  Without the secret it warns and does
+  # nothing.
+  gentoo:
+    needs: verify
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Publish the Gentoo overlay
+        env:
+          # Through the environment, never interpolated into the script body
+          # (see the .deb step).
+          GENTOO_OVERLAY_KEY: ${{ secrets.GENTOO_OVERLAY_KEY }}
+        run: |
+          set -eu
+          if [ -z "$GENTOO_OVERLAY_KEY" ]; then
+            echo "::warning::no GENTOO_OVERLAY_KEY secret: the Gentoo overlay was not updated to ${GITHUB_REF_NAME}"
+            exit 0
+          fi
+          key=$RUNNER_TEMP/overlay-key
+          trap 'rm -f "$key"' EXIT
+          (umask 077; printf '%s\n' "$GENTOO_OVERLAY_KEY" > "$key")
+          export GIT_SSH_COMMAND="ssh -i $key -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new"
+          packaging/gentoo/publish.sh "${GITHUB_REF_NAME#v}"
