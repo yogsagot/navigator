@@ -27,10 +27,9 @@ rm -rf "$OUT"
 mkdir -p "$OUT/SOURCES" "$OUT/SPECS"
 spec=$OUT/SPECS/navigator-fm.spec
 sed -e "s/^Version:.*/Version:        $VERSION/" "$ROOT/packaging/obs/navigator-fm.spec" > "$spec"
-# As OBS does: SOURCE_DATE_EPOCH from the latest %changelog entry, or rpmlint
-# fails on the .pyc files' mtimes (the spec's header).
-SOURCE_DATE_EPOCH=$(date -u -d "$(sed -n '/^%changelog/{n;s/^\* \(... ... .. ....\) .*/\1/p;q}' "$spec")" +%s)
-export SOURCE_DATE_EPOCH
+# SOURCE_DATE_EPOCH is not set here: rpm takes it from the spec's
+# %changelog, as it must on OBS (the spec's header).
+unset SOURCE_DATE_EPOCH
 git -C "$ROOT" archive --format=tar.gz --prefix="navigator-$VERSION/" \
     -o "$OUT/SOURCES/navigator-$VERSION.tar.gz" HEAD
 

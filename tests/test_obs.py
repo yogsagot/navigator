@@ -104,3 +104,5 @@ def test_the_changelog_has_a_dated_entry_in_rpm_form():
     changelog = SPEC.read_text().split("\n%changelog\n", 1)[1].splitlines()
     assert re.fullmatch(r"\* \w{3} \w{3} \d\d \d{4} .+ <.+@.+>", changelog[0]), changelog[0]
     assert changelog[1].startswith("- ")
+    # OBS sets no SOURCE_DATE_EPOCH from a spec's own %changelog: rpm must.
+    assert re.search(r"^%define source_date_epoch_from_changelog 1$", SPEC.read_text(), re.MULTILINE)

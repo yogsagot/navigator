@@ -11,8 +11,9 @@
 #
 # The changelog is the %%changelog at the end, in rpm's form rather than in
 # openSUSE's separate .changes file, which the service would have to extract
-# too (_service).  OBS takes SOURCE_DATE_EPOCH from its latest entry: without
-# one rpm clamps every file's mtime to the build's start, after the .pyc files
+# too (_service).  rpm takes SOURCE_DATE_EPOCH from its latest entry (the
+# define below; OBS itself reads a date only from a .changes file).  Without
+# it rpm clamps every file's mtime to the build's start, after the .pyc files
 # recorded later ones, and rpmlint fails the build on 1884
 # python-bytecode-inconsistent-mtime errors; with it py_compile writes
 # hash-checked .pyc files, which record no mtime.  An entry for each release.
@@ -24,6 +25,7 @@
 #
 
 %define pythons python3
+%define source_date_epoch_from_changelog 1
 Name:           navigator-fm
 Version:        0
 Release:        0
