@@ -140,6 +140,9 @@ python3 -m pytest -o addopts= -o pythonpath= -p no:cacheprovider \
 %{_mandir}/man1/nav.1%{?ext_man}
 
 %changelog
+* Tue Dec 22 2026 Juris Krumgolds <juris.krumgolds@gmail.com>
+- Update to 0.0.5
+
 * Mon Dec 21 2026 Juris Krumgolds <juris.krumgolds@gmail.com>
 - Package navigator-fm for the openSUSE Build Service, built from the
   GitHub repository with openSUSE's own Python libraries

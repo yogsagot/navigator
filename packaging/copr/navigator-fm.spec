@@ -92,5 +92,8 @@ appstream-util validate-relax --nonet %{buildroot}%{_metainfodir}/org.navigatorf
 %{_mandir}/man1/nav.1*
 
 %changelog
+* Tue Dec 22 2026 Juris Krumgolds <juris.krumgolds@gmail.com> - 0.0.5-1
+- Update to 0.0.5
+
 * Fri Dec 18 2026 Juris Krumgolds <juris.krumgolds@gmail.com> - 0.0.4-1
 - First COPR package

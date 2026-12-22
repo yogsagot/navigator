@@ -20,7 +20,7 @@ and [plugins](#plugins) for cloud storage, containers, git and much more.
 │/docs        ╔═[■]═════════════════ About ══════════════════════╗          DIR│
 │/src         ║                                                  ║          DIR│
 │/tests       ║                    Navigator                     ║          DIR│
-│ .gitignore  ║                  Version 0.0.4                   ║            0│
+│ .gitignore  ║                  Version 0.0.5                   ║            0│
 │ config.nss  ║                                                  ║          13K│
 │ LICENSE     ║ A recreation of the DOS Navigator two-panel file ║           9K│
 │ Makefile    ║           manager for POSIX terminals            ║          18K│
