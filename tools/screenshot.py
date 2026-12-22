@@ -1697,6 +1697,13 @@ def paint(
             buffer = cropped(buffer, keep)
         app.exit()
         await task
+        # Unmounted, so what the scene opened is let go: an application that
+        # stops keeps its widgets, and Navigator's process ends with it, but
+        # this one paints on.  The viewer's file stayed open otherwise, one a
+        # viewer scene, until a site build's painting worker ran out of file
+        # descriptors on a server with the usual limit of 1024.
+        for child in list(app.shell.children):
+            app.shell.remove(child)
         return buffer
 
     home = Path.cwd()

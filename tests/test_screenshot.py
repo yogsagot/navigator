@@ -44,3 +44,21 @@ def test_every_plugin_scene_has_both_files_in_its_plugin_s_help():
         shots = scene.plugin / "docs" / "en" / "shots"
         assert (shots / f"{scene.name}.svg").is_file() and (shots / f"{scene.name}.ans").is_file(), scene.name
         assert not (ROOT / "docs" / "en" / "shots" / f"{scene.name}.svg").exists()
+
+
+def test_painting_a_scene_again_leaves_no_file_open():
+    # A site build paints every scene of every theme in a few long-lived
+    # workers; the viewer's file, left open by each viewer scene, ran a
+    # worker out of descriptors on a server with the usual limit of 1024.
+    import os
+
+    if not Path("/proc/self/fd").is_dir():
+        import pytest
+
+        pytest.skip("no /proc/self/fd to count descriptors with")
+    viewer = next(scene for scene in screenshot.SCENES if scene.name == "viewer")
+    screenshot.paint(viewer, "default", language_code="en")
+    before = len(os.listdir("/proc/self/fd"))
+    for _ in range(3):
+        screenshot.paint(viewer, "default", language_code="en")
+    assert len(os.listdir("/proc/self/fd")) == before
