@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "navigator-plugin-services"
-version = "0.1.2"
+version = "0.1.3"
 description = "Services for Navigator: the system's services through systemd, OpenRC, runit or SysVinit"
 license = "MIT"
 requires-python = ">=3.12"
@@ -14,7 +14,7 @@ requires-python = ">=3.12"
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/services"
+Homepage = "https://navigatorfm.org/en/plugin-services/"
 
 # How Navigator finds it when it is pip-installed beside Navigator.
 [project.entry-points."navigator.plugins"]

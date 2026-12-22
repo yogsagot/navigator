@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "navigator-plugin-player"
-version = "0.1.6"
+version = "0.1.7"
 description = "Player for Navigator: music played in the background by mpv, from the panels"
 license = "MIT"
 requires-python = ">=3.12"
@@ -14,7 +14,7 @@ requires-python = ">=3.12"
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/player"
+Homepage = "https://navigatorfm.org/en/plugin-player/"
 
 # How Navigator finds it when it is pip-installed beside Navigator.
 [project.entry-points."navigator.plugins"]

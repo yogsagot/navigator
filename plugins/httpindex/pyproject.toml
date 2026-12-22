@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "navigator-plugin-httpindex"
-version = "0.1.4"
+version = "0.1.5"
 description = "HTTP directories for Navigator: web servers' directory listings as a read-only drive"
 license = "MIT"
 requires-python = ">=3.12"
@@ -14,7 +14,7 @@ requires-python = ">=3.12"
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/httpindex"
+Homepage = "https://navigatorfm.org/en/plugin-httpindex/"
 
 # How Navigator finds it when it is pip-installed beside Navigator.
 [project.entry-points."navigator.plugins"]

@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "navigator-plugin-pdftools"
-version = "0.1.7"
+version = "0.1.8"
 description = "PDF tools for Navigator: merge, split, extract and rotate pages, encrypt and decrypt"
 license = "MIT"
 requires-python = ">=3.12"
@@ -15,7 +15,7 @@ requires-python = ">=3.12"
 dependencies = ["pypdf>=4"]
 
 [project.urls]
-Homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/pdftools"
+Homepage = "https://navigatorfm.org/en/plugin-pdftools/"
 
 # How Navigator finds it when it is pip-installed beside Navigator.
 [project.entry-points."navigator.plugins"]

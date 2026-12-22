@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "navigator-plugin-share"
-version = "0.1.5"
+version = "0.1.6"
 description = "Web share for Navigator: files sent to a phone on the same network, with a QR code"
 license = "MIT"
 requires-python = ">=3.12"
@@ -14,7 +14,7 @@ requires-python = ">=3.12"
 dependencies = ["segno>=1.6"]
 
 [project.urls]
-Homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/share"
+Homepage = "https://navigatorfm.org/en/plugin-share/"
 
 # How Navigator finds it when it is pip-installed beside Navigator.
 [project.entry-points."navigator.plugins"]

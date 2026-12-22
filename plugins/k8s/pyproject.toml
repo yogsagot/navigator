@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "navigator-plugin-k8s"
-version = "0.1.4"
+version = "0.1.5"
 description = "Kubernetes for Navigator: pods' files in a panel through kubectl exec, and a shell in a pod"
 license = "MIT"
 requires-python = ">=3.12"
@@ -14,7 +14,7 @@ requires-python = ">=3.12"
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/k8s"
+Homepage = "https://navigatorfm.org/en/plugin-k8s/"
 
 # How Navigator finds it when it is pip-installed beside Navigator.
 [project.entry-points."navigator.plugins"]

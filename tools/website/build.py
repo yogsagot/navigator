@@ -468,7 +468,7 @@ class Page:
     site: bool = False  # one of the site's own pages (pages/), not Help's
     dev: bool = False  # the developer documentation (devdocs/), not Help's
     docs: Path = DOCS  # the directory of languages its pictures are under: docs/, or a plugin's docs/
-    prefix: str = ""  # a plugin's page: its Help prefix (``plugin_ID``), the directory it is written under
+    prefix: str = ""  # a plugin's page: ``plugin-ID``, the directory it is written under
     outdated: bool = False  # a translated guide whose English page has changed since
     theme: bool = False  # the theme gallery or a theme's page (theme_pages.py), not Markdown
     title: str = ""
@@ -496,8 +496,9 @@ def relative(target: PurePosixPath | str, page: PurePosixPath) -> str:
 def help_pages(language: Language) -> list[Page]:
     """Every page of Help in *language*: English's tree, a page the
     translation lacks standing in English -- then each of Navigator's own
-    plugins' manuals, under its Help prefix (``plugin_ID/README.md``, the topic
-    F1 opens it by once the plugin is installed)."""
+    plugins' manuals, under ``plugin-ID/`` (``plugin-ID/README.md``: F1 names it
+    ``plugin_ID/README.md`` once the plugin is installed, an identifier rather
+    than a URL, which is kebab-case)."""
     english = DOCS / "en"
     pages = []
     for source in sorted(english.rglob("*.md")):
@@ -516,11 +517,12 @@ def help_pages(language: Language) -> list[Page]:
 
 
 def plugin_docs() -> list[tuple[str, Path]]:
-    """``(plugin_ID, docs directory)`` of every plugin in ``plugins/`` with an English manual, by id."""
+    """``(plugin-ID, docs directory)`` of every plugin in ``plugins/`` with an English manual, by id:
+    ``plugin-ID`` is the directory its pages are written under, kebab-case as every URL is."""
     found = []
     for docs in sorted(PLUGINS.glob("*/navigator_plugin_*/docs")):
         if (docs / "en" / "README.md").is_file():
-            found.append((f"plugin_{docs.parent.name.removeprefix('navigator_plugin_')}", docs))
+            found.append((f"plugin-{docs.parent.name.removeprefix('navigator_plugin_')}", docs))
     return found
 
 

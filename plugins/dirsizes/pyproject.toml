@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "navigator-plugin-dirsizes"
-version = "0.1.1"
+version = "0.1.2"
 description = "Directory sizes for Navigator: what takes the room under a directory, biggest first"
 license = "MIT"
 requires-python = ">=3.12"
@@ -14,7 +14,7 @@ requires-python = ">=3.12"
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/dirsizes"
+Homepage = "https://navigatorfm.org/en/plugin-dirsizes/"
 
 # How Navigator finds it when it is pip-installed beside Navigator.
 [project.entry-points."navigator.plugins"]

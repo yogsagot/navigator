@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "navigator-plugin-smb"
-version = "0.1.1"
+version = "0.1.2"
 description = "SMB for Navigator: a Windows or Samba share's files in a panel"
 license = "MIT"
 requires-python = ">=3.12"
@@ -14,7 +14,7 @@ requires-python = ">=3.12"
 dependencies = ["smbprotocol>=1.13"]
 
 [project.urls]
-Homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/smb"
+Homepage = "https://navigatorfm.org/en/plugin-smb/"
 
 # How Navigator finds it when it is pip-installed beside Navigator.
 [project.entry-points."navigator.plugins"]

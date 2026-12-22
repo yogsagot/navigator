@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "navigator-plugin-packages"
-version = "0.1.5"
+version = "0.1.6"
 description = "Packages for Navigator: the package owning a file, and installed packages as a pkg:// drive"
 license = "MIT"
 requires-python = ">=3.12"
@@ -14,7 +14,7 @@ requires-python = ">=3.12"
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/packages"
+Homepage = "https://navigatorfm.org/en/plugin-packages/"
 
 # How Navigator finds it when it is pip-installed beside Navigator.
 [project.entry-points."navigator.plugins"]

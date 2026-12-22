@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "navigator-plugin-s3"
-version = "0.1.1"
+version = "0.1.2"
 description = "Amazon S3 for Navigator: buckets of S3 and compatible endpoints in a panel"
 license = "MIT"
 requires-python = ">=3.12"
@@ -14,7 +14,7 @@ requires-python = ">=3.12"
 dependencies = ["boto3>=1.34"]
 
 [project.urls]
-Homepage = "https://github.com/yogsagot/navigator/tree/master/plugins/s3"
+Homepage = "https://navigatorfm.org/en/plugin-s3/"
 
 # How Navigator finds it when it is pip-installed beside Navigator.
 [project.entry-points."navigator.plugins"]
