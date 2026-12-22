@@ -70,6 +70,7 @@ from __future__ import annotations
 
 import argparse
 import asyncio
+import gc
 import os
 import re
 import sys
@@ -1722,6 +1723,13 @@ def paint(
         try:
             return asyncio.run(asyncio.wait_for(main(), 20)), info
         finally:
+            # The painted application is one web of objects referring to one
+            # another, which only the cycle collector frees; on Python 3.14,
+            # whose collector is incremental, a site build's painting worker
+            # left them for later than it painted the next, grew to 445 MB
+            # and swapped a server with 1 GB to a standstill (measured there:
+            # 101 -> 123 MB over 35 paints without this, 78 MB flat with it).
+            gc.collect()
             os.chdir(home)
             if kept is None:
                 del os.environ["XDG_CONFIG_HOME"]
