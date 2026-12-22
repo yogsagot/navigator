@@ -6,7 +6,9 @@ description: Navigator's website -- tools/website/build.py turning Help's Markdo
 ## Plugins' manuals (2026-12-10)
 
 `help_pages()` also builds every `plugins/*/navigator_plugin_*/docs/CODE/*.md` (`plugin_docs()`), written to
-`CODE/plugin-ID/` -- kebab-case, as every URL is, though F1's topic for it is `plugin_ID/README.md` (an identifier,
+`DIR/plugin-ID/` (`DIR` is the language's directory: its code kebab-cased by
+`theme_pages.site_directory`, `zh-tw` and `fa-af` for `zh_TW` and `fa_AF` since 2026-12-22, the guides' under `dev/guides/` too;
+`RETIRED_NAMES` keeps the old ones among `--own-names` so a publish clears them) -- kebab-case, as every URL is, though F1's topic for it is `plugin_ID/README.md` (an identifier,
 not a URL; renamed 2026-12-22, and the plugins' `Homepage` points there); English stands in where a
 plugin has no translation (`fallback`). A plugin page's pictures go beside it (`Page.docs`/`Page.prefix` in
 `rewrite`); its `../page.md` links reach Help's own pages, as they do in F1. `contents_of()` appends a group of them

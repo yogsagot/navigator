@@ -97,14 +97,20 @@ class Theme:
     sheet: Path
 
 
+def site_directory(code: str) -> str:
+    """The directory *code*'s pages are written under: the code kebab-cased, as every URL is --
+    ``zh-tw`` for the catalogues' ``zh_TW``."""
+    return code.lower().replace("_", "-")
+
+
 def gallery_out(code: str) -> PurePosixPath:
     """Where *code*'s gallery is written."""
-    return PurePosixPath(code) / "themes" / "index.html"
+    return PurePosixPath(site_directory(code)) / "themes" / "index.html"
 
 
 def theme_out(code: str, theme: str) -> PurePosixPath:
     """Where *code*'s page of *theme* is written."""
-    return PurePosixPath(code) / "themes" / theme / "index.html"
+    return PurePosixPath(site_directory(code)) / "themes" / theme / "index.html"
 
 
 def _header(text: str) -> list[str]:

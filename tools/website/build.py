@@ -135,6 +135,12 @@ class Language:
         the catalogue's and directory's ``zh_TW``."""
         return self.code.replace("_", "-")
 
+    @property
+    def directory(self) -> str:
+        """The directory the language's pages are written under: ``zh-tw`` for
+        ``zh_TW``, kebab-case as every URL is (:func:`theme_pages.site_directory`)."""
+        return theme_pages.site_directory(self.code)
+
 
 LANGUAGES = [
     Language("en", "English", False, "Contents", "Install", "Language", "Help", "Previous", "Next",
@@ -396,12 +402,17 @@ LANGUAGES = [
 BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE["en"]
 
+#: Directories the site once wrote at the top of its tree and no longer does: the
+#: languages' before they were kebab-cased (2026-12-22).  Named among
+#: :data:`OWN_NAMES`, so a publish removes them rather than keeping a stranger's.
+RETIRED_NAMES = ("fa_AF", "zh_TW")
+
 #: The names the website writes at the top of its tree: what a publish on
 #: gh-pages replaces, every other name there being the repositories'.  Both
 #: tools/website/publish-gh-pages.sh and the release workflow ask for them
 #: (--own-names), so a language added here is never taken for a stranger's.
 OWN_NAMES = ("index.html", "404.html", "install", "assets", "docs", "dev",
-             *(language.code for language in LANGUAGES), "sitemap.xml", "robots.txt", MARKER)
+             *(language.directory for language in LANGUAGES), *RETIRED_NAMES, "sitemap.xml", "robots.txt", MARKER)
 
 #: A key as the key bar and the menus caption it, which a page writes in inline
 #: code: shown as a key cap rather than as code.
@@ -480,7 +491,7 @@ def out_of(language: Language, name: PurePosixPath) -> PurePosixPath:
     """Where Help's page *name* of *language* is written: ``README.md`` is the
     directory's ``index.html``, any other ``x.md`` is ``x.html``."""
     stem = "index" if name.name == "README.md" else name.stem
-    return PurePosixPath(language.code) / name.parent / f"{stem}.html"
+    return PurePosixPath(language.directory) / name.parent / f"{stem}.html"
 
 
 def relative(target: PurePosixPath | str, page: PurePosixPath) -> str:
@@ -531,6 +542,8 @@ def dev_out(name: PurePosixPath) -> PurePosixPath:
     directory's ``README.md`` is its ``index.html``, so a module named ``index``
     (``navigator.lib.plugins.index``) is ``index-module.html`` beside it."""
     stem = "index" if name.name == "README.md" else "index-module" if name.stem == "index" else name.stem
+    if len(name.parts) > 2 and name.parts[0] == "guides":  # a language's guides: its kebab-cased directory
+        name = PurePosixPath("guides", theme_pages.site_directory(name.parts[1]), *name.parts[2:])
     return DEV / name.parent / f"{stem}.html"
 
 
@@ -770,6 +783,7 @@ def rewrite(href: str, env: Env, *, image: bool = False) -> str:
     # a picture or a file: where the page's text came from, English for a fallback
     source = (page.source.parent / path).resolve()
     target = PurePosixPath(source.relative_to(page.docs).as_posix())
+    target = PurePosixPath(theme_pages.site_directory(target.parts[0]), *target.parts[1:])  # the language's
     if page.prefix:  # a plugin's: beside its pages, under the language's directory
         target = PurePosixPath(target.parts[0], page.prefix, *target.parts[1:])
     env.assets.add((source, target))
@@ -910,7 +924,7 @@ def render(page: Page, assets: set[tuple[Path, PurePosixPath]], languages: list[
     text = _COMMENT.sub("", page.source.read_text(encoding="utf-8"))
     if languages is not None:  # a site page's list of the manual's languages: the ones built
         text = text.replace("{{languages}}", "\n".join(
-            f"- [{language.name}](/{language.code}/index.html)" for language in languages))
+            f"- [{language.name}](/{language.directory}/index.html)" for language in languages))
     tokens = md.parse(text)
     for i, token in enumerate(tokens):
         if token.type == "heading_open" and token.tag == "h1":
@@ -948,7 +962,7 @@ def tree_html(language: Language, current: Page | None, pages: dict[str, Page],
     row's connectors written out, the page shown open to its sections."""
     contents = contents_of(language)
     rows: list[str] = []
-    here = here or (current.out if current else PurePosixPath(language.code) / "index.html")
+    here = here or (current.out if current else PurePosixPath(language.directory) / "index.html")
 
     member = ""  # the group the rows being written belong to: ' data-in="ID"', or none
 
@@ -1147,7 +1161,7 @@ def write_page(out: Path, page: Page, *, language: Language, tree: str, previous
     def link(target: PurePosixPath | str) -> str:
         return html.escape(relative(target, here))
 
-    contents = PurePosixPath(language.code) / "index.html"
+    contents = PurePosixPath(language.directory) / "index.html"
     head = []
     if base_url:
         canonical = base_url + str(here).removesuffix("index.html")
@@ -1206,7 +1220,7 @@ def write_page(out: Path, page: Page, *, language: Language, tree: str, previous
         menu_themes=hot(language.themes),
         themes=link(theme_pages.gallery_out(language.code)),
         menu_guides=hot(language.guides),
-        guides=link(DEV / "guides" / (language.code if (DEVDOCS / "guides").is_dir() else "en") / "index.html"),
+        guides=link(DEV / "guides" / (language.directory if (DEVDOCS / "guides").is_dir() else "en") / "index.html"),
         menu_reference=hot(language.reference),
         reference=link(DEV / "reference" / "index.html"),
         github=GITHUB,
@@ -1272,7 +1286,8 @@ def build(out: Path, languages: list[Language], base_url: str | None, font: str 
         ordered = by_language[language.code] = order_of(language, pages_)
         pages = {str(page.name): page for page in ordered}
         for i, page in enumerate(ordered):
-            alternates = {code: PurePosixPath(code) / page.out.relative_to(language.code) for code in codes}
+            alternates = {code: PurePosixPath(BY_CODE[code].directory) / page.out.relative_to(language.directory)
+                          for code in codes}
             write_page(out, page, language=language, tree=tree_html(language, page, pages),
                        previous=ordered[i - 1] if i else None,
                        following=ordered[i + 1] if i + 1 < len(ordered) else None,
@@ -1287,7 +1302,7 @@ def build(out: Path, languages: list[Language], base_url: str | None, font: str 
         page = Page(ENGLISH, PurePosixPath(name), HERE / "pages" / name, where, site=True)
         render(page, assets, languages)
         tree = tree_html(ENGLISH if "en" in by_language else first, None, tree_pages, where)
-        root_alternates = {code: PurePosixPath(code) / "index.html" for code in by_language}
+        root_alternates = {code: PurePosixPath(BY_CODE[code].directory) / "index.html" for code in by_language}
         write_page(out, page, language=ENGLISH, tree=tree, previous=None, following=None,
                    alternates=root_alternates if name == "index.md" else {}, base_url=base_url,
                    menu=root_alternates, font=font)
@@ -1308,7 +1323,7 @@ def build(out: Path, languages: list[Language], base_url: str | None, font: str 
             render(page, assets)
         pages = {str(page.name): page for page in shared}
         kids = dev_children({name: page for name, page in pages.items() if name.startswith("reference/")})
-        menu = {code: PurePosixPath(code) / "index.html" for code in by_language}
+        menu = {code: PurePosixPath(BY_CODE[code].directory) / "index.html" for code in by_language}
         for language in languages:
             ordered, widgets = guides[language.code], showroom[language.code]
             for page in [*ordered, *widgets]:  # a language at a time, as Help's
