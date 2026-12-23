@@ -68,6 +68,17 @@ sudo zypper install navigator-fm
 The first `refresh` asks you to trust the repository's key, which the Build Service made for the `home:yogsagot`
 project.
 
+## openSUSE Leap 16.0
+
+The same, from Leap's repository, which also carries the two libraries Leap lacks, python-bidi and
+arabic-reshaper, built from openSUSE Factory's packages:
+
+```sh
+sudo zypper addrepo https://download.opensuse.org/repositories/home:/yogsagot/16.0/home:yogsagot.repo
+sudo zypper refresh
+sudo zypper install navigator-fm
+```
+
 ## Gentoo
 
 Navigator's own overlay, `navigator-fm`, has its ebuild and the two libraries Gentoo lacks (python-bidi 0.4.2 and

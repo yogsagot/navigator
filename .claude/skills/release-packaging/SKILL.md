@@ -167,6 +167,16 @@ tag minutes after it is pushed. The packages workflow's *obs* job runs `packagin
 checks Requires/BuildRequires against pyproject's floors (`OPENSUSE_NAMES`), extras as Recommends/Suggests, files,
 and the service.
 
+**Leap 16.0** (added 2026-12-23, OBS repository `16.0`, x86_64 and aarch64): Python 3.13, and every dependency but
+python-bidi and arabic-reshaper (pyte 0.8.2, Pygments 2.19.1, watchdog 6.0.0, markdown-it-py 3.0.0, PyYAML 6.0.2;
+Leap's `python313-*` packages provide the `python3-*` names the spec asks for, so it builds unchanged). The two
+missing ones are **branches of openSUSE:Factory's** `python-python-bidi` (0.6.11, Rust, still shipping the
+pure-Python `bidi.algorithm` navkit runs) and `python-arabic-reshaper` in `home:yogsagot` itself -- links that follow
+Factory, Autocleanup disabled -- so one `zypper addrepo` brings all three. Until a branch first builds, OBS does not
+know what it provides and navigator-fm shows *unresolvable*; it resolves on its own. A new Leap release is added on
+the project's Repositories tab; check its package index for the seven first (`repodata/*primary.xml.zst` under
+`download.opensuse.org/distribution/leap/VERSION/repo/oss/x86_64/`).
+
 **nixpkgs** (`packaging/nix/`): `package.nix` is in the form `pkgs/by-name/na/navigator-fm/package.nix` takes, and
 a template like the PKGBUILD -- `version` a placeholder, `hash = lib.fakeHash`. `packaging/nix/update.sh VERSION
 [TARBALL]` writes the published copy into `build/nix/`, hashing the tag's tarball with **`nar_hash.py`**: the hash
