@@ -92,6 +92,15 @@ def __init__(code: str) -> None
 
 ## Functions
 
+### `site_directory()`
+
+```python
+def site_directory(code: str) -> str
+```
+
+The directory *code*'s pages are written under: the code kebab-cased, as every URL is --
+`zh-tw` for the catalogues' `zh_TW`.
+
 ### `gallery_out()`
 
 ```python

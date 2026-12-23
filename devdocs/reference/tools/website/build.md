@@ -180,6 +180,15 @@ property tag: str
 The BCP 47 tag HTML's `lang` and `hreflang` take: `zh-TW` for
 the catalogue's and directory's `zh_TW`.
 
+#### `Language.directory`
+
+```python
+property directory: str
+```
+
+The directory the language's pages are written under: `zh-tw` for
+`zh_TW`, kebab-case as every URL is ([`theme_pages.site_directory()`](theme_pages.md#site_directory)).
+
 ### `Page`
 
 ```python
@@ -357,8 +366,9 @@ def help_pages(language: Language) -> list[Page]
 
 Every page of Help in *language*: English's tree, a page the
 translation lacks standing in English -- then each of Navigator's own
-plugins' manuals, under its Help prefix (`plugin_ID/README.md`, the topic
-F1 opens it by once the plugin is installed).
+plugins' manuals, under `plugin-ID/` (`plugin-ID/README.md`: F1 names it
+`plugin_ID/README.md` once the plugin is installed, an identifier rather
+than a URL, which is kebab-case).
 
 ### `plugin_docs()`
 
@@ -366,7 +376,8 @@ F1 opens it by once the plugin is installed).
 def plugin_docs() -> list[tuple[str, Path]]
 ```
 
-`(plugin_ID, docs directory)` of every plugin in `plugins/` with an English manual, by id.
+`(plugin-ID, docs directory)` of every plugin in `plugins/` with an English manual, by id:
+`plugin-ID` is the directory its pages are written under, kebab-case as every URL is.
 
 ### `dev_out()`
 
@@ -792,10 +803,20 @@ BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE['en']
 ```
 
+### `RETIRED_NAMES`
+
+```python
+RETIRED_NAMES = ('fa_AF', 'zh_TW')
+```
+
+Directories the site once wrote at the top of its tree and no longer does: the
+languages' before they were kebab-cased (2026-12-22).  Named among
+[`OWN_NAMES`](#own_names), so a publish removes them rather than keeping a stranger's.
+
 ### `OWN_NAMES`
 
 ```python
-OWN_NAMES = ('index.html', '404.html', 'install', 'assets', 'docs', 'dev', *(language.cod...
+OWN_NAMES = ('index.html', '404.html', 'install', 'assets', 'docs', 'dev', *(language.dir...
 ```
 
 The names the website writes at the top of its tree: what a publish on
