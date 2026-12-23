@@ -89,6 +89,10 @@ stdenvNoCC.mkDerivation {
   inherit version;
   inherit (unwrapped) src;
 
+  # What nixpkgs-vet asks of every new package.
+  strictDeps = true;
+  __structuredAttrs = true;
+
   nativeBuildInputs = [ installShellFiles ];
 
   dontConfigure = true;
