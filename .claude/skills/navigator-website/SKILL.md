@@ -83,6 +83,12 @@ dependency beyond Navigator's own run-time ones (`markdown-it-py`, `pygments`) a
   `tools/screenshot.py`'s 10x20 cell so box lines join); `textLength` keeps every word on its cells whatever the
   font. Each is `role="img"` with the alt text as `aria-label` and `<title>`. So no `shots/` is copied; a page
   weighs its pictures (Settings is 1.3 MB, about 100 KB gzipped: serve with compression).
+- **The favicon is drawn in `tools/website/favicon.py`**, a 16 x 16 grid in the default scheme's VGA colours
+  (menu bar, two framed panels with the cursor bar, key bar; the application's icon blurs at 16 pixels), which
+  writes `static/favicon.svg`, `favicon.ico` (PNGs at 16/32/48) and `apple-touch-icon.png` (180) -- committed,
+  with PNG and ICO bytes made by `zlib`/`struct` so they are identical everywhere. Edit the grid and run it;
+  `--check` exits 1 when a file is stale (a test runs it). The build copies `FAVICONS` to `assets/` and the ICO to
+  the root too (in `OWN_NAMES`), and `template.html` and the 404 page link them.
 - **The palette is read, never copied.** `assets/palette.css` is written at each build from
   `navigator/styles/themes/default.nss`: every `$name` whose value is a colour becomes `--name`, a colour name
   meaning `VGA_PALETTE`'s RGB as the screenshots paint it. `site.css` uses only those variables, in the roles

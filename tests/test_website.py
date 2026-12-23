@@ -213,3 +213,19 @@ def test_the_theme_cache_is_used_and_its_stale_pictures_dropped(website, tmp_pat
     shots = theme_pages.paint_all(nord, ["en"], tmp_path / "scratch", cache=cache)
     assert all(path.parent == cache and path.is_file() for path in shots.values())
     assert not stale.exists() and other.exists()
+
+
+def test_the_favicon_is_fresh_copied_and_linked_from_every_kind_of_page(built, website):
+    import subprocess
+
+    # The committed files are what tools/website/favicon.py draws from its grid.
+    favicon = BUILD.parent / "favicon.py"
+    assert subprocess.run([sys.executable, str(favicon), "--check"]).returncode == 0
+    out, _ = built
+    for name in website.FAVICONS:
+        assert (out / "assets" / name).read_bytes() == (BUILD.parent / "static" / name).read_bytes()
+    assert (out / "favicon.ico").is_file() and "favicon.ico" in website.OWN_NAMES
+    for page in ("index.html", "en/panels.html", "he/panels.html", "en/themes/index.html"):
+        text = (out / page).read_text(encoding="utf-8")
+        assert 'rel="icon"' in text and 'favicon.svg"' in text and 'rel="apple-touch-icon"' in text, page
+    assert 'assets/favicon.svg"' in (out / "404.html").read_text(encoding="utf-8")

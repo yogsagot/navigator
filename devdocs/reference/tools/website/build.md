@@ -803,6 +803,14 @@ BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE['en']
 ```
 
+### `FAVICONS`
+
+```python
+FAVICONS = ('favicon.svg', 'favicon.ico', 'apple-touch-icon.png')
+```
+
+The favicon's files in `static/`, written by `favicon.py` and copied into `assets/`.
+
 ### `RETIRED_NAMES`
 
 ```python
@@ -816,7 +824,7 @@ languages' before they were kebab-cased (2026-12-22).  Named among
 ### `OWN_NAMES`
 
 ```python
-OWN_NAMES = ('index.html', '404.html', 'install', 'assets', 'docs', 'dev', *(language.dir...
+OWN_NAMES = ('index.html', '404.html', 'favicon.ico', 'install', 'assets', 'docs', 'dev',...
 ```
 
 The names the website writes at the top of its tree: what a publish on

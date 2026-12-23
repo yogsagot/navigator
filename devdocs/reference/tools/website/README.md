@@ -5,4 +5,5 @@
 ## Modules
 
 - [`build`](build.md) -- Build Navigator's website: Help's Markdown pages under `docs/` as a plain static HTML site that looks like Navigator itself (the `navigator-website` skill).
+- [`favicon`](favicon.md) -- The website's favicon, drawn once as a 16 x 16 grid of DOS Navigator's VGA colours and written three ways into `tools/website/static/`: `favicon.svg` (what a browser of today shows at any size), `favicon.ico` (16, 32 and 48 pixels, for the others and for whatever asks for `/favicon.ico`) and `apple-touch-icon.png` (a phone's home screen).
 - [`theme_pages`](theme_pages.md) -- The website's theme pages (the `navigator-website` skill, *Themes*): in each language, a gallery of the README's desktop in every shipped theme, and a page a theme showing it in several scenes.

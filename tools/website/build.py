@@ -402,6 +402,9 @@ LANGUAGES = [
 BY_CODE = {language.code: language for language in LANGUAGES}
 ENGLISH = BY_CODE["en"]
 
+#: The favicon's files in ``static/``, written by ``favicon.py`` and copied into ``assets/``.
+FAVICONS = ("favicon.svg", "favicon.ico", "apple-touch-icon.png")
+
 #: Directories the site once wrote at the top of its tree and no longer does: the
 #: languages' before they were kebab-cased (2026-12-22).  Named among
 #: :data:`OWN_NAMES`, so a publish removes them rather than keeping a stranger's.
@@ -411,7 +414,7 @@ RETIRED_NAMES = ("fa_AF", "zh_TW")
 #: gh-pages replaces, every other name there being the repositories'.  Both
 #: tools/website/publish-gh-pages.sh and the release workflow ask for them
 #: (--own-names), so a language added here is never taken for a stranger's.
-OWN_NAMES = ("index.html", "404.html", "install", "assets", "docs", "dev",
+OWN_NAMES = ("index.html", "404.html", "favicon.ico", "install", "assets", "docs", "dev",
              *(language.directory for language in LANGUAGES), *RETIRED_NAMES, "sitemap.xml", "robots.txt", MARKER)
 
 #: A key as the key bar and the menus caption it, which a page writes in inline
@@ -1357,8 +1360,10 @@ def build(out: Path, languages: list[Language], base_url: str | None, font: str 
         shutil.copyfile(disk, out / target)
     static = out / "assets"
     static.mkdir(exist_ok=True)
-    for name in ("site.css", "site.js"):
+    for name in ("site.css", "site.js", *FAVICONS):
         shutil.copyfile(HERE / "static" / name, static / name)
+    # Also where a browser, a feed reader or a crawler looks without being told.
+    shutil.copyfile(HERE / "static" / "favicon.ico", out / "favicon.ico")
     (static / "fonts").mkdir(exist_ok=True)  # always: the Font menu can choose it on any page
     for name in (VGA_FONT, "LICENSE.TXT"):
         shutil.copyfile(HERE / "static" / "fonts" / name, static / "fonts" / name)
@@ -1441,6 +1446,8 @@ def write_not_found(out: Path, base_url: str | None) -> None:
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Not found - Navigator</title>
+<link rel="icon" href="{root}assets/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{root}assets/palette.css">
 <link rel="stylesheet" href="{root}assets/site.css">
 <body class="not-found">

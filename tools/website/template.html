@@ -11,6 +11,9 @@ $head
   // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
   try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
 </script>
+<link rel="icon" href="${assets}favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="${assets}favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="${assets}apple-touch-icon.png">
 <link rel="stylesheet" href="${assets}${palette}">
 <link rel="stylesheet" href="${assets}site.css">
 <script src="${assets}site.js" defer></script>
