@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="es" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kubernetes - Navigator</title>
+<meta name="description" content="El complemento Kubernetes abre en un panel los archivos de los contenedores de sus pods, igual que Navigator abre los de un contenedor Docker: puede explorarlos, verlos y editarlos, y copiar...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/es/plugin-k8s/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin-k8s/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin-k8s/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin-k8s/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin-k8s/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin-k8s/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin-k8s/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin-k8s/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin-k8s/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin-k8s/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin-k8s/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin-k8s/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin-k8s/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin-k8s/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh-tw/plugin-k8s/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin-k8s/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin-k8s/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin-k8s/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin-k8s/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin-k8s/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin-k8s/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin-k8s/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin-k8s/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin-k8s/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin-k8s/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin-k8s/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin-k8s/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin-k8s/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin-k8s/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin-k8s/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin-k8s/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin-k8s/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin-k8s/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin-k8s/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin-k8s/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin-k8s/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin-k8s/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin-k8s/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin-k8s/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin-k8s/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin-k8s/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin-k8s/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin-k8s/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin-k8s/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin-k8s/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin-k8s/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin-k8s/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin-k8s/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin-k8s/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin-k8s/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin-k8s/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin-k8s/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin-k8s/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin-k8s/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin-k8s/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin-k8s/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin-k8s/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin-k8s/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin-k8s/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin-k8s/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin-k8s/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin-k8s/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa-af/plugin-k8s/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin-k8s/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="icon" href="../../assets/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Kubernetes</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">C</span>ontenido</a>
+    <a href="../../install/index.html"><span class="hot">I</span>nstalación</a>
+    <a href="../themes/index.html"><span class="hot">T</span>emas</a>
+    <a href="../../dev/guides/es/index.html"><span class="hot">G</span>uías</a>
+    <a href="../../dev/reference/index.html"><span class="hot">R</span>eferencia</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">I</span>dioma</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin-k8s/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin-k8s/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin-k8s/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin-k8s/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin-k8s/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin-k8s/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin-k8s/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin-k8s/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin-k8s/index.html" lang="fr">Français</a></li>
+<li><a href="index.html" lang="es" aria-current="true">Español</a></li>
+<li><a href="../../pt/plugin-k8s/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin-k8s/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin-k8s/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh-tw/plugin-k8s/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin-k8s/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin-k8s/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin-k8s/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin-k8s/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin-k8s/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin-k8s/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin-k8s/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin-k8s/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin-k8s/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin-k8s/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin-k8s/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin-k8s/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin-k8s/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin-k8s/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin-k8s/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin-k8s/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin-k8s/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin-k8s/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin-k8s/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin-k8s/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin-k8s/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin-k8s/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin-k8s/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin-k8s/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin-k8s/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin-k8s/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin-k8s/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin-k8s/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin-k8s/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin-k8s/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin-k8s/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin-k8s/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin-k8s/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin-k8s/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin-k8s/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin-k8s/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin-k8s/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin-k8s/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin-k8s/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin-k8s/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin-k8s/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin-k8s/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin-k8s/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin-k8s/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin-k8s/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin-k8s/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin-k8s/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa-af/plugin-k8s/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin-k8s/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>uente</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Monoespaciada del sistema</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Contenido</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Contenido">
+    <div class="frame">
+      <p class="caption">Contenido</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Ayuda de Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Archivos y directorios</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Paneles</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Operaciones con archivos</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Archivos comprimidos</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Comparar</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Árboles de directorios</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Lugares distintos del disco</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Trabajar como root</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Conexiones</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Marcadores</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Ver archivos y modificarlos</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">El visor</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">El editor</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Macros</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Trabajar con Navigator</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">La línea de comandos y la consola</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Iniciar Navigator</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Ventanas</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Cuadros de diálogo</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Copiar y pegar</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Ajustes</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Teclas y colores</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">El menú de usuario y las asociaciones de archivos</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Complementos</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Herramientas</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">La calculadora</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Utilidades</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">El juego</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Ayuda sobre la ayuda</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Complementos</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-assistant/index.html">Asistente</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-binaries/index.html">Binarios</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mines/index.html">Buscaminas</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vaults/index.html">Bóvedas</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-encryption/index.html">Cifrado</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-api/index.html">Cliente API</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-irc/index.html">Cliente IRC</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-share/index.html">Compartir en la web</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-containers/index.html">Contenedores y Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vcs/index.html">Control de versiones</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-backups/index.html">Copias de seguridad</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mail/index.html">Correo</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-httpindex/index.html">Directorios HTTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-documents/index.html">Documentos</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-tags/index.html">Etiquetas</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-photos/index.html">Fotos</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-git/index.html">Git</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-pdftools/index.html">Herramientas PDF</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snapshots/index.html">Instantáneas</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Kubernetes</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#abrir-un-pod">Abrir un pod</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#qu%C3%A9-se-muestra">Qué se muestra</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#un-shell-en-un-contenedor">Un shell en un contenedor</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#contextos">Contextos</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-processes/index.html">Lista de procesos</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-music/index.html">Música</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-packages/index.html">Paquetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-projects/index.html">Proyectos</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-player/index.html">Reproductor</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-reversi/index.html">Reversi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-fifteen/index.html">Rompecabezas del quince</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snake/index.html">Serpiente</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-services/index.html">Servicios</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-lsp/index.html">Servidores de lenguaje</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-smb/index.html">SMB (recurso de Windows)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-klondike/index.html">Solitario Klondike</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-sudoku/index.html">Sudoku</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-dirsizes/index.html">Tamaños de directorios</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin-preview/index.html">Vista previa dividida</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="es" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Kubernetes</h1>
+<article>
+<p>El complemento Kubernetes abre en un panel los archivos de los contenedores de sus pods, igual que Navigator abre los de un contenedor Docker: puede explorarlos, verlos y editarlos, y copiar archivos hacia dentro y hacia fuera con <kbd>F5</kbd>. También abre un shell en un contenedor. Ejecuta <code>kubectl</code> en cada paso, así que <code>kubectl</code> debe estar instalado y configurado para su clúster (<code>kubectl get pods</code> funciona).</p>
+<h2 id="abrir-un-pod">Abrir un pod<a class="anchor" href="#abrir-un-pod" aria-hidden="true">§</a></h2>
+<p><code>Utilidades &gt; Conexión &gt; Pod de Kubernetes...</code> (o <em>Pod de Kubernetes...</em> bajo <em>Conexión</em> en el cuadro de <kbd>Alt+F1</kbd>/<kbd>Alt+F2</kbd>) abre un gestor de conexiones. Debajo de sus conexiones guardadas muestra cada contenedor en ejecución de los pods del contexto actual, como <code>namespace/pod/container</code>; elija uno y pulse <em>Conectar</em>. <kbd>Ctrl+R</kbd> vuelve a leer la lista. <em>Nueva</em> guarda el elegido como conexión guardada.</p>
+<p>Desde la línea de órdenes: <code>nav k8s://CONTEXT/NAMESPACE/POD/CONTAINER/path</code>, o <code>nav k8s:///default/</code> para el espacio de nombres <code>default</code> del contexto actual.</p>
+<h2 id="qué-se-muestra">Qué se muestra<a class="anchor" href="#qu%C3%A9-se-muestra" aria-hidden="true">§</a></h2>
+<p>Los tres primeros niveles son del clúster:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Dónde</th>
+<th>Qué se lista</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>La raíz</td>
+<td>Los espacios de nombres del contexto</td>
+</tr>
+<tr>
+<td>Un espacio de nombres</td>
+<td>Sus pods, cada uno con cuándo se inició. Un pod que no está en ejecución aparece en la lista, y al entrar en él se indica por qué</td>
+</tr>
+<tr>
+<td>Un pod</td>
+<td>Sus contenedores</td>
+</tr>
+<tr>
+<td>Un contenedor</td>
+<td>Sus archivos, desde <code>/</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Dentro de un contenedor todo funciona como en un contenedor Docker: ver, editar, copiar hacia dentro y hacia fuera, crear directorios, renombrar, borrar, los atributos y los enlaces. Los espacios de nombres, los pods y los contenedores en sí no se pueden cambiar desde aquí, y un archivo no se puede mover de un contenedor a otro en un solo paso (en su lugar se copia y se borra el original).</p>
+<p>Un contenedor necesita un shell (<code>sh</code>) y las herramientas habituales (<code>ls</code>, <code>stat</code>, <code>cat</code>) para que se puedan leer sus archivos. Un contenedor distroless (sin distribución, solo con la propia aplicación) no tiene ninguno de ellos, y Navigator lo indica.</p>
+<h2 id="un-shell-en-un-contenedor">Un shell en un contenedor<a class="anchor" href="#un-shell-en-un-contenedor" aria-hidden="true">§</a></h2>
+<p><code>Utilidades &gt; Shell remoto &gt; Pod de Kubernetes...</code> elige un contenedor en el mismo gestor de conexiones y abre allí un shell (<code>kubectl exec -it</code>), en el directorio elegido, con <code>bash</code> cuando el contenedor lo tiene. La ventana se cierra cuando sale del shell; permanece abierta cuando el propio <code>kubectl</code> ha fallado, para que pueda leer por qué.</p>
+<h2 id="contextos">Contextos<a class="anchor" href="#contextos" aria-hidden="true">§</a></h2>
+<p>El contexto es el host de la dirección: <code>k8s://prod/...</code> usa el contexto <code>prod</code> de <code>kubectl</code>, y uno vacío (<code>k8s:///...</code>) el contexto actual. Un nombre de contexto con dos puntos o barras, como el de un clúster de EKS, se escribe codificado en la dirección.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Ayuda</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Instalación</a>
+<a href="../plugin-snapshots/index.html" data-key="F3" rel="previous"><span class="key">3</span>Anterior</a>
+<a href="../plugin-processes/index.html" data-key="F4" rel="next"><span class="key">4</span>Siguiente</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/k8s/navigator_plugin_k8s/docs/es/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Código fuente</a>
+</footer>
+</body>
+</html>

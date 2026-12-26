@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="hy" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Տարբերակների վերահսկում - Navigator</title>
+<meta name="description" content="Տարբերակների վերահսկման հավելումը վահանակներում նշում է Mercurial-ի, Subversion-ի և Jujutsu-ի աշխատանքային պատճենների ֆայլերը, այնպես, ինչպես git հավելումը նշում է դրանք git-ի համար։ Աշխատանքային...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/hy/plugin-vcs/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin-vcs/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin-vcs/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin-vcs/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin-vcs/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin-vcs/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin-vcs/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin-vcs/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin-vcs/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin-vcs/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin-vcs/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin-vcs/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin-vcs/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin-vcs/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh-tw/plugin-vcs/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin-vcs/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin-vcs/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin-vcs/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin-vcs/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin-vcs/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin-vcs/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin-vcs/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin-vcs/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin-vcs/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin-vcs/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin-vcs/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin-vcs/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin-vcs/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin-vcs/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin-vcs/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin-vcs/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin-vcs/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin-vcs/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin-vcs/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin-vcs/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin-vcs/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin-vcs/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin-vcs/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin-vcs/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin-vcs/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin-vcs/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin-vcs/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin-vcs/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin-vcs/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin-vcs/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin-vcs/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin-vcs/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin-vcs/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin-vcs/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin-vcs/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin-vcs/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin-vcs/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin-vcs/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin-vcs/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin-vcs/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin-vcs/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin-vcs/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin-vcs/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin-vcs/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin-vcs/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin-vcs/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin-vcs/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa-af/plugin-vcs/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin-vcs/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="icon" href="../../assets/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Տարբերակների վերահսկում</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">Բ</span>ովանդակություն</a>
+    <a href="../../install/index.html"><span class="hot">Տ</span>եղադրում</a>
+    <a href="../themes/index.html"><span class="hot">Թ</span>եմաներ</a>
+    <a href="../../dev/guides/hy/index.html"><span class="hot">Ձ</span>եռնարկներ</a>
+    <a href="../../dev/reference/index.html"><span class="hot">Տ</span>եղեկատու</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">Լ</span>եզու</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin-vcs/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin-vcs/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin-vcs/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin-vcs/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin-vcs/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin-vcs/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin-vcs/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin-vcs/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin-vcs/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin-vcs/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin-vcs/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin-vcs/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin-vcs/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh-tw/plugin-vcs/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin-vcs/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin-vcs/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin-vcs/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin-vcs/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin-vcs/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin-vcs/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin-vcs/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin-vcs/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin-vcs/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin-vcs/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin-vcs/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin-vcs/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin-vcs/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin-vcs/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin-vcs/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin-vcs/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin-vcs/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin-vcs/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin-vcs/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin-vcs/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin-vcs/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin-vcs/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin-vcs/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin-vcs/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin-vcs/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin-vcs/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin-vcs/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin-vcs/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin-vcs/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin-vcs/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin-vcs/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin-vcs/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin-vcs/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin-vcs/index.html" lang="ka">ქართული</a></li>
+<li><a href="index.html" lang="hy" aria-current="true">Հայերեն</a></li>
+<li><a href="../../be/plugin-vcs/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin-vcs/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin-vcs/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin-vcs/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin-vcs/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin-vcs/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin-vcs/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin-vcs/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin-vcs/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin-vcs/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin-vcs/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin-vcs/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa-af/plugin-vcs/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin-vcs/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">Տ</span>առատեսակ</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Համակարգի հավասարալայն տառատեսակը</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Բովանդակություն</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Բովանդակություն">
+    <div class="frame">
+      <p class="caption">Բովանդակություն</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigator-ի ուղեցույց</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Ֆայլեր և թղթապանակներ.</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Վահանակներ</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Ֆայլերի գործողություններ</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Արխիվներ</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Համեմատում</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Թղթապանակների ծառեր</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Սկավառակից բացի այլ վայրեր</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Աշխատանք root-ով</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Կապեր</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Էջանիշներ</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Ֆայլերը դիտելը և փոփոխելը.</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Դիտիչը</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Խմբագրիչը</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Մակրոներ</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Աշխատանք Navigator-ի հետ.</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Հրամանի տողը և կոնսոլը</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Navigator-ի գործարկումը</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Պատուհաններ</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Երկխոսության պատուհաններ</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Պատճենում և տեղադրում</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Կարգավորումներ</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Ստեղներ և գույներ</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Օգտվողի մենյուն և ֆայլերի կապակցումները</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Հավելումներ</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Գործիքներ.</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Հաշվիչը</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Գործիքներ</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Խաղը</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Ուղեցույցի ուղեցույց</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Հավելումներ</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-api/index.html">API հաճախորդ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-git/index.html">Git</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-httpindex/index.html">HTTP թղթապանակներ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-irc/index.html">IRC հաճախորդ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-pdftools/index.html">PDF գործիքներ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-smb/index.html">SMB (Windows համօգտագործում)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mines/index.html">Ականներ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snapshots/index.html">Ակնթարթներ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-preview/index.html">Բաժանված նախադիտում</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-binaries/index.html">Բինար ֆայլեր</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-encryption/index.html">Գաղտնագրում</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-music/index.html">Երաժշտություն</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-dirsizes/index.html">Թղթապանակների չափեր</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-lsp/index.html">Լեզվի սերվերներ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-photos/index.html">Լուսանկարներ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-services/index.html">Ծառայություններ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-klondike/index.html">Կլոնդայկ պասյանս</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-containers/index.html">Կոնտեյներներ և Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-projects/index.html">Նախագծեր</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-player/index.html">Նվագարկիչ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vaults/index.html">Պահարաններ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-backups/index.html">Պահուստային պատճեններ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-tags/index.html">Պիտակներ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-processes/index.html">Պրոցեսների ցանկ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-reversi/index.html">Ռևերսի</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-sudoku/index.html">Սուդոկու</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-share/index.html">Վեբ տարածում</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-fifteen/index.html">Տասնհինգ գլուխկոտրուկ</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Տարբերակների վերահսկում</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#jujutsu-%D5%B6-%D6%87-git-%D5%A8-%D5%B4%D5%AB%D5%A1%D5%BD%D5%AB%D5%B6">Jujutsu-ն և git-ը միասին</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#%D5%AF%D5%A1%D6%80%D5%A3%D5%A1%D5%BE%D5%B8%D6%80%D5%B8%D6%82%D5%B4%D5%B6%D5%A5%D6%80">Կարգավորումներ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-packages/index.html">Փաթեթներ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-documents/index.html">Փաստաթղթեր</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mail/index.html">Փոստ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-assistant/index.html">Օգնական</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin-snake/index.html">Օձ</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="hy" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Տարբերակների վերահսկում</h1>
+<article>
+<p>Տարբերակների վերահսկման հավելումը վահանակներում նշում է Mercurial-ի, Subversion-ի և Jujutsu-ի աշխատանքային պատճենների
+ֆայլերը, այնպես, ինչպես git հավելումը նշում է դրանք git-ի համար։ Աշխատանքային պատճենի թղթապանակում յուրաքանչյուր
+փոխված տարր իր անունից հետո ստանում է տառ՝ <code>Ընտրանքներ &gt; Գույներ</code>-ի <em>VCS</em> տարրերի գույներով։</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Տառ</th>
+<th>Նշանակություն</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>M</code></td>
+<td>Փոփոխված</td>
+</tr>
+<tr>
+<td><code>A</code></td>
+<td>Ավելացված</td>
+</tr>
+<tr>
+<td><code>D</code></td>
+<td>Ջնջված կամ բացակայում է սկավառակից</td>
+</tr>
+<tr>
+<td><code>R</code></td>
+<td>Վերանվանված կամ փոխարինված</td>
+</tr>
+<tr>
+<td><code>U</code></td>
+<td>Կոնֆլիկտի մեջ</td>
+</tr>
+<tr>
+<td><code>?</code></td>
+<td>Չհետևվող (Mercurial և Subversion. Jujutsu-ն հետևում է յուրաքանչյուր ֆայլի)</td>
+</tr>
+<tr>
+<td><code>!</code></td>
+<td>Անտեսված, երբ դա պահանջված է կարգավորումներում</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Թղթապանակը վերցնում է իր տակ փոխվածի ամենաուժեղ տառը, ուստի փոփոխությանը կարող եք հետևել վերևից ներքև։</p>
+<p>Տառերը կարդացվում են՝ ֆոնում գործարկելով <code>hg status</code>, <code>svn status</code> կամ <code>jj diff --summary</code>, երբ վահանակը կարդում է
+իր թղթապանակը. վահանակը չի սպասում դրանց, և դրանք հայտնվում են մի պահ անց։ Դրանք նորից են կարդացվում ամեն անգամ,
+երբ վահանակը նորից է կարդացվում (<kbd>Ctrl+R</kbd>, պատճենելուց հետո, երբ ֆայլը պահպանվում է)։ Աշխատանքային պատճենում ոչինչ
+չի գրվում, և ոչ մի սերվերից ոչինչ չի պահանջվում. Subversion-ի վիճակը միայն աշխատանքային պատճենինն է։ Jujutsu-ն
+նախ գրանցում է աշխատանքային պատճենի փոփոխությունները, ինչպես անում է յուրաքանչյուր <code>jj</code> հրաման։</p>
+<p>Յուրաքանչյուր տեսակի հրամանը պետք է տեղադրված լինի (<code>hg</code>, <code>svn</code>, <code>jj</code>). առանց դրա այդ տեսակի աշխատանքային
+պատճենները պարզապես տառեր չեն ցույց տալիս։</p>
+<h2 id="jujutsu-ն-և-git-ը-միասին">Jujutsu-ն և git-ը միասին<a class="anchor" href="#jujutsu-%D5%B6-%D6%87-git-%D5%A8-%D5%B4%D5%AB%D5%A1%D5%BD%D5%AB%D5%B6" aria-hidden="true">§</a></h2>
+<p><code>jj git init --colocate</code>-ով ստեղծված Jujutsu պահոցը նաև git պահոց է, և այնտեղ ցուցադրվում են git հավելման տառերը։
+Հավելումը նման պահոցը թողնում է git-ին, եթե միայն <em>colocated_jj</em> սահմանված չէ. այդ դեպքում ցուցադրվում է նաև
+Jujutsu-ի տառը՝ git-ի տառից ձախ։</p>
+<h2 id="կարգավորումներ">Կարգավորումներ<a class="anchor" href="#%D5%AF%D5%A1%D6%80%D5%A3%D5%A1%D5%BE%D5%B8%D6%80%D5%B8%D6%82%D5%B4%D5%B6%D5%A5%D6%80" aria-hidden="true">§</a></h2>
+<p><code>navigator.ini</code>-ում, <code>[plugin_vcs]</code>-ի տակ՝</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Կարգավորում</th>
+<th>Ինչ է անում</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>mercurial</code>, <code>subversion</code>, <code>jujutsu</code></td>
+<td>Յուրաքանչյուր տեսակ միացված կամ անջատված (սկզբում բոլորը միացված են)</td>
+</tr>
+<tr>
+<td><code>colocated_jj</code></td>
+<td>Jujutsu-ի տառերը այն պահոցում, որը նաև git-ինն է (սկզբում անջատված է)</td>
+</tr>
+<tr>
+<td><code>show_ignored</code></td>
+<td>Անտեսված ֆայլերը նշել <code>!</code>-ով (սկզբում անջատված է. մեծ աշխատանքային պատճեններում ավելի դանդաղ է)</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Ուղեցույց</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Տեղադրում</a>
+<a href="../plugin-fifteen/index.html" data-key="F3" rel="previous"><span class="key">3</span>Նախորդ</a>
+<a href="../plugin-packages/index.html" data-key="F4" rel="next"><span class="key">4</span>Հաջորդ</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/vcs/navigator_plugin_vcs/docs/hy/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Ելակետային կոդ</a>
+</footer>
+</body>
+</html>

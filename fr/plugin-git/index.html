@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="fr" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Git - Navigator</title>
+<meta name="description" content="Le plugin git apporte git dans Navigator : l&#x27;état de chaque fichier et la branche dans les panneaux, ainsi que les outils git de PyCharm -- l&#x27;historique d&#x27;un dépôt avec ses branches, une fenêtre...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/fr/plugin-git/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin-git/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin-git/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin-git/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin-git/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin-git/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin-git/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin-git/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin-git/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin-git/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin-git/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin-git/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin-git/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin-git/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh-tw/plugin-git/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin-git/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin-git/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin-git/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin-git/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin-git/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin-git/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin-git/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin-git/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin-git/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin-git/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin-git/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin-git/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin-git/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin-git/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin-git/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin-git/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin-git/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin-git/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin-git/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin-git/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin-git/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin-git/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin-git/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin-git/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin-git/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin-git/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin-git/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin-git/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin-git/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin-git/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin-git/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin-git/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin-git/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin-git/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin-git/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin-git/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin-git/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin-git/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin-git/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin-git/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin-git/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin-git/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin-git/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin-git/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin-git/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin-git/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin-git/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa-af/plugin-git/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin-git/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="icon" href="../../assets/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Git</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">S</span>ommaire</a>
+    <a href="../../install/index.html"><span class="hot">I</span>nstallation</a>
+    <a href="../themes/index.html"><span class="hot">T</span>hèmes</a>
+    <a href="../../dev/guides/fr/index.html"><span class="hot">G</span>uides</a>
+    <a href="../../dev/reference/index.html"><span class="hot">R</span>éférence</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>angue</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin-git/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin-git/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin-git/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin-git/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin-git/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin-git/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin-git/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin-git/index.html" lang="de">Deutsch</a></li>
+<li><a href="index.html" lang="fr" aria-current="true">Français</a></li>
+<li><a href="../../es/plugin-git/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin-git/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin-git/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin-git/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh-tw/plugin-git/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin-git/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin-git/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin-git/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin-git/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin-git/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin-git/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin-git/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin-git/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin-git/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin-git/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin-git/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin-git/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin-git/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin-git/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin-git/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin-git/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin-git/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin-git/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin-git/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin-git/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin-git/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin-git/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin-git/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin-git/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin-git/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin-git/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin-git/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin-git/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin-git/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin-git/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin-git/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin-git/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin-git/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin-git/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin-git/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin-git/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin-git/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin-git/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin-git/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin-git/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin-git/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin-git/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin-git/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin-git/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin-git/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin-git/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin-git/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa-af/plugin-git/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin-git/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">P</span>olice</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Police à chasse fixe du système</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Sommaire</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Sommaire">
+    <div class="frame">
+      <p class="caption">Sommaire</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Aide de Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Fichiers et répertoires</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Panneaux</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Opérations sur les fichiers</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Archives</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Comparer</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Arborescences</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Ailleurs que sur le disque</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Travailler en tant que root</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Connexions</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Signets</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Consulter les fichiers et les modifier</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">La visionneuse</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">L&#x27;éditeur</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Macros</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Travailler avec Navigator</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">La ligne de commande et la console</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Démarrer Navigator</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Fenêtres</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Boîtes de dialogue</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Copier et coller</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Réglages</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Touches et couleurs</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Le menu utilisateur et les associations de fichiers</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Extensions</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Outils</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">La calculatrice</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Utilitaires</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Le jeu</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Aide sur l&#x27;aide</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Extensions</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-preview/index.html">Aperçu divisé</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-assistant/index.html">Assistant</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-binaries/index.html">Binaires</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-encryption/index.html">Chiffrement</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-api/index.html">Client API</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-irc/index.html">Client IRC</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vaults/index.html">Coffres</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-containers/index.html">Conteneurs et Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mail/index.html">Courrier</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-documents/index.html">Documents</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mines/index.html">Démineur</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vcs/index.html">Gestion de versions</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Git</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#le-journal">Le Journal</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#la-fen%C3%AAtre-commit">La fenêtre Commit</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#branches">Branches</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#l%C3%A9tat-dans-les-panneaux">L&#x27;état dans les panneaux</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#r%C3%A9glages">Réglages</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snapshots/index.html">Instantanés</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-fifteen/index.html">Jeu de taquin</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-player/index.html">Lecteur</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-processes/index.html">Liste des processus</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-music/index.html">Musique</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-pdftools/index.html">Outils PDF</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-packages/index.html">Paquets</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-share/index.html">Partage web</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-photos/index.html">Photos</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-projects/index.html">Projets</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-reversi/index.html">Reversi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-httpindex/index.html">Répertoires HTTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-backups/index.html">Sauvegardes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snake/index.html">Serpent</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-lsp/index.html">Serveurs de langage</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-services/index.html">Services</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-smb/index.html">SMB (partage Windows)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-klondike/index.html">Solitaire Klondike</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-sudoku/index.html">Sudoku</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-dirsizes/index.html">Tailles des répertoires</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin-tags/index.html">Étiquettes</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="fr" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Git</h1>
+<article>
+<p>Le plugin git apporte git dans Navigator : l'état de chaque fichier et la branche dans les panneaux, ainsi que les
+outils git de PyCharm -- l'historique d'un dépôt avec ses branches, une fenêtre pour indexer et valider les
+modifications, et la boîte des branches. Il travaille sur le dépôt où se trouve le panneau actif et lance lui-même la
+commande <code>git</code> : il lui faut donc git installé, et rien d'autre.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Commande</th>
+<th>Touche</th>
+<th>Ce qu'elle ouvre</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Utilitaires &gt; Plugins &gt; Git &gt; Journal</code></td>
+<td><kbd>Ctrl+Shift+G</kbd></td>
+<td><a href="#le-journal">Le Journal</a></td>
+</tr>
+<tr>
+<td><code>Utilitaires &gt; Plugins &gt; Git &gt; Commit...</code></td>
+<td><kbd>Alt+Shift+G</kbd></td>
+<td><a href="#la-fen%C3%AAtre-commit">La fenêtre Commit</a></td>
+</tr>
+<tr>
+<td><code>Utilitaires &gt; Plugins &gt; Git &gt; Branches...</code></td>
+<td><kbd>Ctrl+Shift+B</kbd></td>
+<td><a href="#branches">Branches</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Une touche déjà utilisée par un autre plugin ou par vos propres raccourcis clavier est laissée libre ;
+<code>Options &gt; Configuration &gt; Raccourcis clavier</code> liste les touches des fenêtres sous <em>Historique Git</em> et <em>Commit Git</em>.
+Hors d'un dépôt, les commandes sont grisées et le menu dit pourquoi. Le menu contextuel d'un fichier dans un panneau
+propose (sous <em>Plugins</em>) <em>Git : historique de ce fichier</em>, qui ouvre le Journal de ce seul fichier.</p>
+<h2 id="le-journal">Le Journal<a class="anchor" href="#le-journal" aria-hidden="true">§</a></h2>
+<p>Les branches sont à gauche : <em>Toutes les branches</em>, celle qui est extraite (<em>HEAD</em>), les locales, les distantes
+regroupées par dépôt distant, et les étiquettes. <kbd>Enter</kbd> sur l'une d'elles affiche son historique.</p>
+<p>Les commits sont à droite, du plus récent au plus ancien, chacun avec le graphe des commits, les branches et étiquettes
+qui le désignent, son sujet, son auteur, sa date et son hash abrégé. Ce que vous tapez va dans la ligne <em>Filtre</em>
+au-dessus d'eux, qui garde les commits dont le sujet, l'auteur ou le hash contient chacun des mots tapés. Le Journal lit
+autant de commits que l'indique <code>Options &gt; Réglages &gt; Git</code> (1000 au départ).</p>
+<p>Sous les commits figurent celui qui est sous le curseur (son hash, son auteur, sa date et tout son message) et les
+fichiers qu'il a modifiés. <kbd>Enter</kbd> ou <kbd>F3</kbd> sur un fichier l'affiche à côté de sa version d'avant le commit.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Touche</th>
+<th>Ce qu'elle fait</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Tab</kbd>, <kbd>Shift+Tab</kbd></td>
+<td>Passer des branches aux commits et aux fichiers</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd></td>
+<td>Sur une branche, afficher son historique ; sur un commit, aller à ses fichiers ; sur un fichier, afficher ses modifications</td>
+</tr>
+<tr>
+<td><kbd>F3</kbd></td>
+<td>Le fichier sous le curseur à côté de sa version d'avant le commit</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+A</kbd></td>
+<td>L'historique de toutes les branches</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+R</kbd></td>
+<td>Relire le dépôt</td>
+</tr>
+<tr>
+<td><kbd>Esc</kbd></td>
+<td>Fermer la fenêtre</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="la-fenêtre-commit">La fenêtre Commit<a class="anchor" href="#la-fen%C3%AAtre-commit" aria-hidden="true">§</a></h2>
+<p>Les modifications de l'arbre de travail, sous <em>Conflits</em>, <em>Indexés</em>, <em>Modifications</em> et <em>Non suivis</em>, chaque fichier
+avec la lettre que lui donnent les panneaux : <code>M</code> modifié, <code>A</code> ajouté, <code>D</code> supprimé, <code>R</code> renommé, <code>?</code> non suivi, <code>U</code> en
+conflit. Un fichier modifié à la fois dans ce qui est indexé et après apparaît deux fois.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Touche</th>
+<th>Ce qu'elle fait</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Space</kbd>, <kbd>Ins</kbd></td>
+<td>Indexer le fichier sous le curseur, ou le retirer de l'index s'il y est ; sur l'en-tête d'un groupe, tout le groupe. Indexer un fichier en conflit le marque comme résolu</td>
+</tr>
+<tr>
+<td><kbd>Gray +</kbd>, <kbd>Gray -</kbd></td>
+<td>Indexer toutes les modifications, tout retirer de l'index</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd>, <kbd>F3</kbd></td>
+<td>Le fichier à côté de son autre version : un fichier indexé à côté de celle de HEAD, les autres à côté de celle de l'index</td>
+</tr>
+<tr>
+<td><kbd>F4</kbd></td>
+<td>Éditer le fichier</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Enter</kbd></td>
+<td>Valider (commit)</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+R</kbd></td>
+<td>Relire l'arbre de travail</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Écrivez le message dans la ligne <em>Message</em>, ou tout le message dans l'éditeur de Navigator avec <em>Message...</em> :
+enregistrez-le là, et la fenêtre le reprend. Cochez <em>Amender</em> pour modifier le dernier commit au lieu d'en créer un
+nouveau ; un message vide est alors rempli avec celui du dernier commit. <em>Commit</em> reste grisé tant que rien n'est indexé
+et qu'il n'y a pas de message. <em>Annuler...</em> annule, après confirmation, les modifications du fichier sous le curseur (ou
+de tout un groupe, sur son en-tête) ; les fichiers que git ne suit pas ne sont pas touchés.</p>
+<p>La fenêtre relit l'arbre de travail chaque fois que Navigator enregistre un fichier ou termine une copie, un
+déplacement ou une suppression.</p>
+<p>D'autres plugins peuvent ajouter au menu <em>Git</em> de la fenêtre d'autres façons d'écrire le message : <em>Suggérer un message
+(Assistant)...</em> du plugin assistant en écrit un d'après ce qui est indexé.</p>
+<h2 id="branches">Branches<a class="anchor" href="#branches" aria-hidden="true">§</a></h2>
+<p>Une boîte des branches : celle qui est extraite en est le titre, puis viennent <em>Nouvelle branche...</em>, <em>Extraire une
+étiquette ou une révision...</em>, les branches locales et les distantes. Choisir une branche ouvre ce qu'on peut en faire :</p>
+<ul>
+<li><em>Extraire</em> bascule sur elle. Une branche distante est extraite comme nouvelle branche locale qui la suit.</li>
+<li><em>Nouvelle branche depuis...</em> crée une branche qui part de là et l'extrait.</li>
+<li><em>Fusionner dans la courante</em> la fusionne dans la branche extraite. Quand la fusion s'arrête sur des conflits, une
+boîte le signale : résolvez-les, indexez les fichiers dans la fenêtre Commit et validez.</li>
+<li><em>Renommer...</em> renomme une branche locale.</li>
+<li><em>Supprimer</em> supprime une branche locale après confirmation. Une branche dont les commits ne sont sur aucune autre
+n'est supprimée qu'après une seconde question.</li>
+</ul>
+<p>Quand git refuse (par exemple parce que des modifications de l'arbre de travail seraient écrasées par l'extraction), son
+propre message est affiché. Après chaque changement, les panneaux et les fenêtres ouvertes du plugin relisent le dépôt.</p>
+<h2 id="létat-dans-les-panneaux">L'état dans les panneaux<a class="anchor" href="#l%C3%A9tat-dans-les-panneaux" aria-hidden="true">§</a></h2>
+<p>Dans un arbre de travail git, chaque fichier et répertoire listé par un panneau se termine par une lettre, dans les
+couleurs des entrées <em>VCS</em> de <code>Options &gt; Couleurs</code> :</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Lettre</th>
+<th>Signification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>M</code></td>
+<td>Modifié</td>
+</tr>
+<tr>
+<td><code>A</code></td>
+<td>Ajouté (indexé)</td>
+</tr>
+<tr>
+<td><code>D</code></td>
+<td>Supprimé</td>
+</tr>
+<tr>
+<td><code>R</code></td>
+<td>Renommé ou copié</td>
+</tr>
+<tr>
+<td><code>?</code></td>
+<td>Non suivi</td>
+</tr>
+<tr>
+<td><code>!</code></td>
+<td>Ignoré</td>
+</tr>
+<tr>
+<td><code>U</code></td>
+<td>Non fusionné : un conflit à résoudre</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Un répertoire prend la lettre la plus forte de ce qui a changé en dessous (<code>U</code>, puis <code>M</code>, <code>D</code>, <code>R</code>, <code>A</code>, <code>?</code>) ; un
+fichier ignoré ne dit rien de son répertoire. Le titre du panneau nomme la branche, avec son avance et son retard sur sa
+branche amont (<code>main ↑2↓1</code> ; un HEAD détaché montre son commit), et l'infobulle du titre dit la même chose en mots. La
+branche s'efface avant que le chemin ne soit coupé au point de devenir illisible.</p>
+<p>Git est lu après chaque listage, dans le fil d'exécution propre au plugin, si bien qu'un <code>git status</code> lent ne bloque
+jamais un panneau. Avec <em>Rafraîchir les panneaux auto.</em> activé (<code>Options &gt; Gestionnaire de fichiers &gt; Réglages</code>), un <code>git add</code> ou
+un <code>git commit</code> fait en dehors de Navigator est vu aussitôt. Seul le disque local est lu, jamais une archive ni une
+liste <em>Recherche :</em>.</p>
+<h2 id="réglages">Réglages<a class="anchor" href="#r%C3%A9glages" aria-hidden="true">§</a></h2>
+<p><code>Options &gt; Réglages &gt; Git</code> :</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Réglage</th>
+<th>Ce qu'il fait</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Commits lus à la fois</em></td>
+<td>Combien de commits le Journal lit</td>
+</tr>
+<tr>
+<td><em>Dessiner le graphe des commits</em></td>
+<td>Le graphe à côté des sujets</td>
+</tr>
+<tr>
+<td><em>Ouvrir l'historique sur toutes les branches</em></td>
+<td>Le Journal s'ouvre sur l'historique de toutes les branches, sinon sur la branche extraite</td>
+</tr>
+<tr>
+<td><em>État Git</em></td>
+<td>La lettre de chaque fichier et la branche dans les panneaux (<a href="#l%C3%A9tat-dans-les-panneaux">L'état dans les panneaux</a>)</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Aide</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Installation</a>
+<a href="../plugin-vcs/index.html" data-key="F3" rel="previous"><span class="key">3</span>Précédent</a>
+<a href="../plugin-snapshots/index.html" data-key="F4" rel="next"><span class="key">4</span>Suivant</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/git/navigator_plugin_git/docs/fr/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Code source</a>
+</footer>
+</body>
+</html>

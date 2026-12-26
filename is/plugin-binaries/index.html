@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="is" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vélarskrár - Navigator</title>
+<meta name="description" content="Viðbótin binaries sýnir hvað keyrsluskrá eða safn er. F3 á slíkri skrá opnar hana sem tré, á sama hátt og F3 sýnir gögn JSON-skrár: opnaðu grein með Enter eða Right, leitaðu með F7, afritaðu gildi...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/is/plugin-binaries/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin-binaries/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin-binaries/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin-binaries/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin-binaries/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin-binaries/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin-binaries/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin-binaries/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin-binaries/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin-binaries/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin-binaries/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin-binaries/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin-binaries/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin-binaries/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh-tw/plugin-binaries/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin-binaries/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin-binaries/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin-binaries/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin-binaries/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin-binaries/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin-binaries/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin-binaries/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin-binaries/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin-binaries/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin-binaries/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin-binaries/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin-binaries/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin-binaries/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin-binaries/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin-binaries/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin-binaries/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin-binaries/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin-binaries/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin-binaries/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin-binaries/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin-binaries/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin-binaries/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin-binaries/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin-binaries/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin-binaries/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin-binaries/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin-binaries/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin-binaries/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin-binaries/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin-binaries/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin-binaries/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin-binaries/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin-binaries/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin-binaries/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin-binaries/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin-binaries/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin-binaries/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin-binaries/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin-binaries/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin-binaries/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin-binaries/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin-binaries/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin-binaries/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin-binaries/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin-binaries/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin-binaries/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin-binaries/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa-af/plugin-binaries/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin-binaries/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="icon" href="../../assets/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Vélarskrár</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">E</span>fnisyfirlit</a>
+    <a href="../../install/index.html"><span class="hot">U</span>ppsetning</a>
+    <a href="../themes/index.html"><span class="hot">Þ</span>emu</a>
+    <a href="../../dev/guides/is/index.html"><span class="hot">L</span>eiðarvísar</a>
+    <a href="../../dev/reference/index.html"><span class="hot">U</span>ppflettirit</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">T</span>ungumál</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin-binaries/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin-binaries/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin-binaries/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin-binaries/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin-binaries/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin-binaries/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin-binaries/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin-binaries/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin-binaries/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin-binaries/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin-binaries/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin-binaries/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin-binaries/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh-tw/plugin-binaries/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin-binaries/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin-binaries/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin-binaries/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin-binaries/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin-binaries/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin-binaries/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin-binaries/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin-binaries/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin-binaries/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin-binaries/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin-binaries/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin-binaries/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin-binaries/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin-binaries/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin-binaries/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin-binaries/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin-binaries/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin-binaries/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin-binaries/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin-binaries/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin-binaries/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin-binaries/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin-binaries/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin-binaries/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin-binaries/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin-binaries/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin-binaries/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin-binaries/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin-binaries/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin-binaries/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin-binaries/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin-binaries/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin-binaries/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin-binaries/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin-binaries/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin-binaries/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin-binaries/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin-binaries/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin-binaries/index.html" lang="sq">Shqip</a></li>
+<li><a href="index.html" lang="is" aria-current="true">Íslenska</a></li>
+<li><a href="../../mk/plugin-binaries/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin-binaries/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin-binaries/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin-binaries/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin-binaries/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin-binaries/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin-binaries/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa-af/plugin-binaries/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin-binaries/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">L</span>eturgerð</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Kerfisleturgerð með fastri breidd</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Efnisyfirlit</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Efnisyfirlit">
+    <div class="frame">
+      <p class="caption">Efnisyfirlit</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigator hjálp</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Skrár og möppur</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Spjöld</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Skráaaðgerðir</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Safnskrár</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Samanburður</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Möpputré</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Staðir aðrir en diskurinn</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Að vinna sem root</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Tengingar</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Bókamerki</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Að skoða skrár og breyta þeim</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Skoðarinn</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Ritillinn</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Fjölvar</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Að vinna með Navigator</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Skipanalínan og skipanaglugginn</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Að ræsa Navigator</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Gluggar</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Svargluggar</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Afrita og líma</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Stillingar</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Lyklar og litir</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Notandavalmyndin og skráatengsl</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Viðbætur</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Tól</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Reiknivélin</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Tól</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Leikurinn</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Hjálp um hjálpina</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Viðbætur</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-backups/index.html">Afrit</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-api/index.html">API-biðlari</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-assistant/index.html">Aðstoð</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-encryption/index.html">Dulkóðun</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-processes/index.html">Ferlalisti</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-fifteen/index.html">Fimmtán-þraut</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-git/index.html">Git</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-containers/index.html">Gámar og Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-httpindex/index.html">HTTP-möppur</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vaults/index.html">Hvelfingar</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-irc/index.html">IRC-biðlari</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-klondike/index.html">Klondike-kapall</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-tags/index.html">Merkimiðar</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-photos/index.html">Myndir</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-dirsizes/index.html">Möppustærðir</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-packages/index.html">Pakkar</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-pdftools/index.html">PDF-tól</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mail/index.html">Póstur</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-reversi/index.html">Reversi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-preview/index.html">Skipt forskoðun</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-documents/index.html">Skjöl</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snapshots/index.html">Skyndimyndir</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-smb/index.html">SMB (Windows-deild)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snake/index.html">Snákur</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-player/index.html">Spilari</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mines/index.html">Sprengjuleit</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-sudoku/index.html">Sudoku</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-lsp/index.html">Tungumálaþjónar</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-music/index.html">Tónlist</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-share/index.html">Vefdeiling</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-projects/index.html">Verkefni</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Vélarskrár</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#hva%C3%B0-tr%C3%A9%C3%B0-geymir">Hvað tréð geymir</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#stillingar">Stillingar</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vcs/index.html">Útgáfustjórn</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin-services/index.html">Þjónustur</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="is" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Vélarskrár</h1>
+<article>
+<p>Viðbótin binaries sýnir hvað keyrsluskrá eða safn er. <kbd>F3</kbd> á slíkri skrá opnar hana sem tré, á sama hátt og <kbd>F3</kbd> sýnir
+gögn JSON-skrár: opnaðu grein með <kbd>Enter</kbd> eða <kbd>Right</kbd>, leitaðu með <kbd>F7</kbd>, afritaðu gildi með <kbd>Ctrl+Shift+C</kbd>.
+<kbd>Shift+F3</kbd> skiptir yfir í bæti skrárinnar og <kbd>Alt+F3</kbd> sýnir bætin strax í upphafi.</p>
+<p>Skrá er þekkt á fyrstu bætum sínum, ekki á nafninu, svo forrit án endingar opnast líka:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Gerð</th>
+<th>Hvaðan hún kemur</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ELF</td>
+<td>Linux, BSD-kerfin og flest önnur Unix-kerfi: forrit, <code>.so</code>-söfn, <code>.o</code>-hlutaskrár, kjarnaeiningar</td>
+</tr>
+<tr>
+<td>PE</td>
+<td>Windows og EFI: <code>.exe</code>, <code>.dll</code>, <code>.sys</code>, <code>.efi</code></td>
+</tr>
+<tr>
+<td>Mach-O</td>
+<td>macOS og iOS, þar á meðal alhliða skrár sem geyma fleiri en eina högun</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="hvað-tréð-geymir">Hvað tréð geymir<a class="anchor" href="#hva%C3%B0-tr%C3%A9%C3%B0-geymir" aria-hidden="true">§</a></h2>
+<ul>
+<li><strong>Skrá</strong>: slóðin, stærðin og gerðin.</li>
+<li><strong>Haus</strong>: 32 eða 64 bita, bætaröðin, örgjörvinn, tegundin (forrit, safn, hlutaskrá), inngangspunkturinn. Fyrir ELF
+einnig túlkur forritsins (kviki tengillinn).</li>
+<li><strong>Forritshausar</strong>, <strong>Hlutar</strong> (ELF, PE), <strong>Hleðsluskipanir</strong> og <strong>Bútar</strong> (Mach-O): hvar hver hluti er í skránni
+og í minni.</li>
+<li><strong>Kvikt</strong> (ELF): söfnin sem hún þarf, eigið soname hennar og keyrsluslóðir hennar.</li>
+<li><strong>Nauðsynleg söfn</strong>: hvert safn sem hún hleður og hvar það fyndist á þessari tölvu, eða <em>fannst ekki</em>. Fyrir ELF er
+þetta það sem kviki tengillinn myndi gera: keyrsluslóðirnar, <code>LD_LIBRARY_PATH</code>, <code>/etc/ld.so.cache</code> og sjálfgefnu
+möppurnar, og aðeins safn fyrir sama örgjörva og sömu stærð er tekið. <strong>Öll hlaðin söfn</strong> fylgir líka þörfum
+safnanna sjálfra, eins og <code>ldd</code> gerir, án þess að keyra nokkuð. Fyrir Windows-skrá er aðeins leitað í hennar eigin
+möppu.</li>
+<li><strong>Tákn</strong>, <strong>Kvik tákn</strong> (ELF, Mach-O), <strong>Innflutt</strong> og <strong>Útflutt</strong> (PE): hvert nafn, tegund þess og vistfang, eða
+<em>óskilgreint</em> þegar annað safn leggur það til.</li>
+<li><strong>Strengir</strong>: runur af læsilegum texta í skránni, eins og <code>strings</code> finnur þær, hver undir sinni hliðrun.</li>
+<li><strong>Vandamál</strong>: það sem ekki var hægt að lesa, þegar skráin er skemmd eða stýfð. Það sem var hægt að lesa er samt
+sýnt.</li>
+</ul>
+<p>Stór skrá er lesin undir glugganum <em>Les skrá</em>, sem <kbd>Esc</kbd> hættir við. Aðeins skrár á diskinum eru lesnar svona; á öðru
+drifi sýnir <kbd>F3</kbd> bætin.</p>
+<p>Hægrismellivalmynd spjalds (undir <em>Viðbætur</em>) hefur <em>Upplýsingar um vélarskrár</em> á keyrsluskrá eða safni, sem opnar
+tréð jafnvel þegar <kbd>F3</kbd> er stillt á að sýna bætin.</p>
+<h2 id="stillingar">Stillingar<a class="anchor" href="#stillingar" aria-hidden="true">§</a></h2>
+<p><code>Valkostir &gt; Stillingar &gt; Vélarskrár</code>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Stilling</th>
+<th>Hvað hún gerir</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>F3 opnar upplýsingar um keyrsluskrá</em></td>
+<td>Ef slökkt er á henni sýnir <kbd>F3</kbd> bæti vélarskrár eins og hverrar annarrar skrár; hægrismellivalmyndin (undir <em>Viðbætur</em>) opnar samt tréð</td>
+</tr>
+<tr>
+<td><em>Stysti strengur</em></td>
+<td>Fæstu stafir í röð sem teljast strengur (6 í upphafi)</td>
+</tr>
+<tr>
+<td><em>Mesti fjöldi strengja</em></td>
+<td>Flestir strengir sem tréð geymir (50000 í upphafi); 0 listar enga og les hraðar</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Hjálp</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Uppsetning</a>
+<a href="../plugin-projects/index.html" data-key="F3" rel="previous"><span class="key">3</span>Fyrri</a>
+<a href="../plugin-vcs/index.html" data-key="F4" rel="next"><span class="key">4</span>Næsta</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/binaries/navigator_plugin_binaries/docs/is/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Frumkóði</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="sl" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cron - Navigator</title>
+<meta name="description" content="Vtičnik cron v enem oknu prikaže vse, kar se na tem računalniku izvaja po urniku: vaš lastni crontab, sistemske crontabe (/etc/crontab in /etc/cron.d) ter časovnike systemd, sistemske in vaše lastne.">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/sl/plugin-cron/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin-cron/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin-cron/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin-cron/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin-cron/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin-cron/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin-cron/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin-cron/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin-cron/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin-cron/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin-cron/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin-cron/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin-cron/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin-cron/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh-tw/plugin-cron/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin-cron/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin-cron/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin-cron/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin-cron/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin-cron/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin-cron/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin-cron/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin-cron/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin-cron/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin-cron/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin-cron/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin-cron/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin-cron/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin-cron/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin-cron/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin-cron/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin-cron/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin-cron/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin-cron/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin-cron/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin-cron/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin-cron/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin-cron/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin-cron/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin-cron/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin-cron/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin-cron/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin-cron/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin-cron/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin-cron/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin-cron/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin-cron/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin-cron/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin-cron/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin-cron/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin-cron/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin-cron/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin-cron/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin-cron/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin-cron/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin-cron/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin-cron/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin-cron/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin-cron/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin-cron/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin-cron/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin-cron/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa-af/plugin-cron/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin-cron/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="icon" href="../../assets/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Cron</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">K</span>azalo</a>
+    <a href="../../install/index.html"><span class="hot">N</span>amestitev</a>
+    <a href="../themes/index.html"><span class="hot">T</span>eme</a>
+    <a href="../../dev/guides/sl/index.html"><span class="hot">V</span>odniki</a>
+    <a href="../../dev/reference/index.html"><span class="hot">R</span>eferenca</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">J</span>ezik</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin-cron/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin-cron/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin-cron/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin-cron/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin-cron/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin-cron/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin-cron/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin-cron/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin-cron/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin-cron/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin-cron/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin-cron/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin-cron/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh-tw/plugin-cron/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin-cron/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin-cron/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin-cron/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin-cron/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin-cron/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin-cron/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin-cron/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin-cron/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin-cron/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin-cron/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin-cron/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin-cron/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin-cron/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin-cron/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin-cron/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin-cron/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin-cron/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin-cron/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin-cron/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin-cron/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin-cron/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin-cron/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin-cron/index.html" lang="sr">Српски</a></li>
+<li><a href="index.html" lang="sl" aria-current="true">Slovenščina</a></li>
+<li><a href="../../lt/plugin-cron/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin-cron/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin-cron/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin-cron/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin-cron/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin-cron/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin-cron/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin-cron/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin-cron/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin-cron/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin-cron/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin-cron/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin-cron/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin-cron/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin-cron/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin-cron/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin-cron/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin-cron/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin-cron/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin-cron/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin-cron/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin-cron/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin-cron/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa-af/plugin-cron/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin-cron/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">P</span>isava</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Sistemska pisava s stalno širino</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Kazalo</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Kazalo">
+    <div class="frame">
+      <p class="caption">Kazalo</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Pomoč za Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Datoteke in mape</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Plošči</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Datotečne operacije</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Arhivi</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Primerjanje</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Drevesa map</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Mesta, ki niso disk</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Delo kot root</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Povezave</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Zaznamki</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Ogled datotek in njihovo spreminjanje</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Pregledovalnik</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Urejevalnik</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Makri</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Delo z Navigatorjem</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Ukazna vrstica in konzola</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Zagon Navigatorja</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Okna</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Pogovorna okna</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Kopiranje in lepljenje</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Nastavitve</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Tipke in barve</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Uporabniški meni in datotečne povezave</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Vtičniki</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Orodja</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Kalkulator</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Orodja</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Igra</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Pomoč o pomoči</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Vtičniki</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-binaries/index.html">Binarne datoteke</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Cron</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#okno">Okno</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#tipke">Tipke</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#urejanje-va%C5%A1ega-crontaba">Urejanje vašega crontaba</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-documents/index.html">Dokumenti</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-photos/index.html">Fotografije</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-git/index.html">Git</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-music/index.html">Glasba</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-lsp/index.html">Jezikovni strežniki</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snake/index.html">Kača</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-httpindex/index.html">Mape HTTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mines/index.html">Mine</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vcs/index.html">Nadzor različic</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-api/index.html">Odjemalec API</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-irc/index.html">Odjemalec IRC</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-pdftools/index.html">Orodja PDF</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-tags/index.html">Oznake</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-packages/index.html">Paketi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-klondike/index.html">Pasjansa Klondike</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-fifteen/index.html">Petnajst</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-assistant/index.html">Pomočnik</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snapshots/index.html">Posnetki</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mail/index.html">Pošta</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-preview/index.html">Predogled ob strani</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-player/index.html">Predvajalnik</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-projects/index.html">Projekti</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-reversi/index.html">Reversi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-processes/index.html">Seznam procesov</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-smb/index.html">SMB (skupna raba Windows)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-share/index.html">Spletna souporaba</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-services/index.html">Storitve</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-sudoku/index.html">Sudoku</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vaults/index.html">Trezorji</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-backups/index.html">Varnostne kopije</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-dirsizes/index.html">Velikosti map</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-containers/index.html">Vsebniki in Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin-encryption/index.html">Šifriranje</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="sl" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Cron</h1>
+<article>
+<p>Vtičnik cron v enem oknu prikaže vse, kar se na tem računalniku izvaja po urniku: vaš lastni crontab, sistemske
+crontabe (<code>/etc/crontab</code> in <code>/etc/cron.d</code>) ter časovnike systemd, sistemske in vaše lastne.</p>
+<h2 id="okno">Okno<a class="anchor" href="#okno" aria-hidden="true">§</a></h2>
+<p>Odpre ga <code>Orodja &gt; Vtičniki &gt; Opravila cron in časovniki...</code>. Vsaka vrstica je opravilo ali časovnik, prvo tisto, ki
+se bo zagnalo najprej:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Stolpec</th>
+<th>Kaj prikaže</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Naslednji</em></td>
+<td>Kdaj se bo naslednjič zagnalo, izračunano iz urnika (za časovnik, kot pravi systemd); <code>@reboot</code> za opravilo, ki se zažene ob zagonu sistema</td>
+</tr>
+<tr>
+<td><em>Urnik</em></td>
+<td>Urnik cron (<code>*/15 * * * *</code>, <code>@daily</code>) ali <em>časovnik</em></td>
+</tr>
+<tr>
+<td><em>Uporabnik</em></td>
+<td>Kot kdo se izvaja</td>
+</tr>
+<tr>
+<td><em>Vir</em></td>
+<td><code>crontab</code> za vaša, ime sistemske datoteke ali enota časovnika (<em>(vaš)</em> za vaše lastne)</td>
+</tr>
+<tr>
+<td><em>Ukaz</em></td>
+<td>Kaj se izvede, ali storitev, ki jo zažene časovnik</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Namig vrstice pove, kdaj se je časovnik nazadnje zagnal ter v kateri vrstici katere datoteke je opravilo. Opravilo, ki
+se po svojem urniku ne bo več zagnalo, je zatemnjeno. <kbd>Ctrl+R</kbd> znova prebere vse.</p>
+<h2 id="tipke">Tipke<a class="anchor" href="#tipke" aria-hidden="true">§</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Tipka</th>
+<th>Kaj naredi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>F4</kbd>, <kbd>Enter</kbd></td>
+<td><em>Uredi</em>: vaš crontab ali sistemsko datoteko, v kateri je opravilo, v urejevalniku Navigatorja</td>
+</tr>
+<tr>
+<td><kbd>Ins</kbd></td>
+<td><em>Nova</em>: vaš crontab v urejevalniku, z vrstico, ki pove, kako se opravilo zapiše</td>
+</tr>
+<tr>
+<td><kbd>F3</kbd></td>
+<td><em>Dnevnik</em>: dnevnik storitve časovnika, ki mu sledi pregledovalnik (cron izhod svojih opravil piše v sistemski dnevnik ali ga pošlje po pošti)</td>
+</tr>
+<tr>
+<td><kbd>F5</kbd></td>
+<td><em>Zaženi zdaj</em>: storitev časovnika se zažene takoj; ukaz opravila cron se postavi v ukazno vrstico, da ga preberete in zaženete</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="urejanje-vašega-crontaba">Urejanje vašega crontaba<a class="anchor" href="#urejanje-va%C5%A1ega-crontaba" aria-hidden="true">§</a></h2>
+<p><kbd>F4</kbd> na enem od vaših opravil (ali <kbd>Ins</kbd>) odpre vaš crontab v urejevalniku. Ko ga shranite (<kbd>F2</kbd>), se namesti z
+ukazom <code>crontab</code> in okno ga znova prebere. Če ga cron zavrne -- napaka v urniku --, se prikaže, kar je cron rekel, in
+nič se ne spremeni: popravite vrstico in znova shranite.</p>
+<p>Sistemski crontabi se odprejo takšni, kot so; za njihovo shranjevanje je potreben root, ki ga ponudi urejevalnik (<em>Kot
+root</em>). Časovnik je enota systemd: uredite ga v <code>Orodja &gt; Vtičniki &gt; Storitve</code> (<kbd>F4</kbd>).</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Pomoč</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Namestitev</a>
+<a href="../plugin-binaries/index.html" data-key="F3" rel="previous"><span class="key">3</span>Prejšnja</a>
+<a href="../plugin-documents/index.html" data-key="F4" rel="next"><span class="key">4</span>Naslednja</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/cron/navigator_plugin_cron/docs/sl/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Izvorna koda</a>
+</footer>
+</body>
+</html>

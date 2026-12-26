@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="zh-TW" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>郵件 - Navigator</title>
+<meta name="description" content="郵件外掛程式以 Navigator 開啟 zip 的方式開啟郵件檔案：在 .eml（一封郵件）或 .mbox（包含多封郵件的郵件匣）上按 Enter 即可進入其中。用 F3 檢視裡面的內容，用 F5 將附件複製到另一個面板。裡面的任何內容都無法變更。">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/zh-tw/plugin-mail/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin-mail/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin-mail/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin-mail/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin-mail/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin-mail/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin-mail/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin-mail/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin-mail/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin-mail/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin-mail/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin-mail/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin-mail/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin-mail/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh-tw/plugin-mail/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin-mail/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin-mail/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin-mail/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin-mail/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin-mail/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin-mail/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin-mail/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin-mail/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin-mail/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin-mail/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin-mail/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin-mail/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin-mail/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin-mail/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin-mail/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin-mail/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin-mail/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin-mail/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin-mail/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin-mail/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin-mail/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin-mail/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin-mail/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin-mail/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin-mail/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin-mail/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin-mail/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin-mail/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin-mail/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin-mail/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin-mail/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin-mail/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin-mail/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin-mail/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin-mail/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin-mail/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin-mail/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin-mail/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin-mail/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin-mail/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin-mail/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin-mail/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin-mail/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin-mail/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin-mail/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin-mail/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin-mail/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa-af/plugin-mail/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin-mail/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="icon" href="../../assets/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">郵件</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">目</span>錄</a>
+    <a href="../../install/index.html"><span class="hot">安</span>裝</a>
+    <a href="../themes/index.html"><span class="hot">主</span>題</a>
+    <a href="../../dev/guides/zh-tw/index.html"><span class="hot">指</span>南</a>
+    <a href="../../dev/reference/index.html"><span class="hot">參</span>考</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">語</span>言</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin-mail/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin-mail/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin-mail/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin-mail/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin-mail/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin-mail/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin-mail/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin-mail/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin-mail/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin-mail/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin-mail/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin-mail/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin-mail/index.html" lang="ko">한국어</a></li>
+<li><a href="index.html" lang="zh-TW" aria-current="true">繁體中文</a></li>
+<li><a href="../../uk/plugin-mail/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin-mail/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin-mail/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin-mail/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin-mail/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin-mail/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin-mail/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin-mail/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin-mail/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin-mail/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin-mail/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin-mail/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin-mail/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin-mail/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin-mail/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin-mail/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin-mail/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin-mail/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin-mail/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin-mail/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin-mail/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin-mail/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin-mail/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin-mail/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin-mail/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin-mail/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin-mail/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin-mail/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin-mail/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin-mail/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin-mail/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin-mail/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin-mail/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin-mail/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin-mail/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin-mail/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin-mail/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin-mail/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin-mail/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin-mail/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin-mail/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin-mail/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin-mail/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin-mail/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin-mail/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin-mail/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin-mail/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa-af/plugin-mail/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin-mail/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">字</span>型</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> 系統等寬字型</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ 目錄</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="目錄">
+    <div class="frame">
+      <p class="caption">目錄</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigator 說明</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> 檔案與目錄</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">面板</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">檔案操作</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">壓縮檔</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">比較</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">目錄樹</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">磁碟以外的位置</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">以 root 身分工作</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">連線</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">書籤</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> 檢視與修改檔案</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">檢視器</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">編輯器</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">巨集</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> 使用 Navigator</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">命令列與主控台</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">啟動 Navigator</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">視窗</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">對話方塊</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">複製與貼上</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">設定</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">按鍵與顏色</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">使用者選單與檔案關聯</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">外掛</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> 工具</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">計算機</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">公用程式</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">遊戲</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">說明的說明</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> 外掛</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-api/index.html">API 用戶端</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-git/index.html">Git</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-httpindex/index.html">HTTP 目錄</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-irc/index.html">IRC 用戶端</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-pdftools/index.html">PDF 工具</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-smb/index.html">SMB (Windows 共用)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-binaries/index.html">二進位檔</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vaults/index.html">保險庫</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-backups/index.html">備份</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-klondike/index.html">克朗代克接龍</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-preview/index.html">分割預覽</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-encryption/index.html">加密</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-assistant/index.html">助理</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-containers/index.html">容器與 Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-projects/index.html">專案</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snapshots/index.html">快照</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-player/index.html">播放器</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-fifteen/index.html">數字推盤</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-sudoku/index.html">數獨</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-documents/index.html">文件</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-services/index.html">服務</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-tags/index.html">標籤</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vcs/index.html">版本控制</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-dirsizes/index.html">目錄大小</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-photos/index.html">相片</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-share/index.html">網頁分享</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-processes/index.html">行程清單</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-lsp/index.html">語言伺服器</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snake/index.html">貪食蛇</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mines/index.html">踩地雷</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-packages/index.html">軟體包</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">郵件</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%E8%A3%A1%E9%9D%A2%E6%9C%89%E4%BB%80%E9%BA%BC">裡面有什麼</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%E5%85%B6%E4%BB%96%E9%83%B5%E4%BB%B6%E6%AA%94%E6%A1%88">其他郵件檔案</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#%E8%A8%AD%E5%AE%9A">設定</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-music/index.html">音樂</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin-reversi/index.html">黑白棋</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="zh-TW" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">郵件</h1>
+<article>
+<p>郵件外掛程式以 Navigator 開啟 zip 的方式開啟郵件檔案：在 <code>.eml</code>（一封郵件）或 <code>.mbox</code>（包含多封郵件的郵件匣）上按 <kbd>Enter</kbd> 即可進入其中。用 <kbd>F3</kbd> 檢視裡面的內容，用 <kbd>F5</kbd> 將附件複製到另一個面板。裡面的任何內容都無法變更。</p>
+<h2 id="裡面有什麼">裡面有什麼<a class="anchor" href="#%E8%A3%A1%E9%9D%A2%E6%9C%89%E4%BB%80%E9%BA%BC" aria-hidden="true">§</a></h2>
+<p><code>.mbox</code> 為每封郵件包含一個目錄，依郵件在檔案中的順序編號，並附上日期與主旨：<code>12 2026-12-01 十一月發票</code>。<code>.eml</code> 則直接包含同樣的這些檔案。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>檔案</th>
+<th>是什麼</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>message.txt</code></td>
+<td>寄件者與收件者、日期與主旨，然後是郵件內文</td>
+</tr>
+<tr>
+<td><code>message.html</code></td>
+<td>郵件的 HTML 版本（若有的話）（<kbd>F3</kbd> 會將其排版後顯示）</td>
+</tr>
+<tr>
+<td><code>message.eml</code></td>
+<td>郵件在檔案中的原樣，包括所有標頭</td>
+</tr>
+<tr>
+<td>每個附件</td>
+<td>使用其本身的名稱。同名的兩個附件會加上編號（<code>data (2).csv</code>）；沒有名稱的附件稱為 <code>attachment-N</code></td>
+</tr>
+<tr>
+<td>轉寄的郵件</td>
+<td>以 <code>Subject.eml</code> 呈現，<kbd>Enter</kbd> 也能依序進入其中</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="其他郵件檔案">其他郵件檔案<a class="anchor" href="#%E5%85%B6%E4%BB%96%E9%83%B5%E4%BB%B6%E6%AA%94%E6%A1%88" aria-hidden="true">§</a></h2>
+<p>沒有這些副檔名的郵件檔案 -- Thunderbird 的 <code>Inbox</code>、Maildir 中的單一檔案 -- 在其上按 <kbd>Ctrl+PgDn</kbd>（<code>檔案 &gt; 壓縮檔 &gt; 開啟壓縮檔</code>）即可開啟。</p>
+<p>大型郵件匣在開啟時讀取一次，讀取期間會顯示一個可用 <kbd>Esc</kbd> 停止的方塊。</p>
+<h2 id="設定">設定<a class="anchor" href="#%E8%A8%AD%E5%AE%9A" aria-hidden="true">§</a></h2>
+<p><code>navigator.ini</code> 中的 <code>[plugin_mail] enter_opens_mail</code>（一開始為開啟）：關閉時，在 <code>.eml</code> 或 <code>.mbox</code> 上按 <kbd>Enter</kbd> 會像其他任何檔案一樣，在您的郵件程式中開啟它；<kbd>Ctrl+PgDn</kbd> 仍會進入其中。變更在下次啟動時生效。</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>說明</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>安裝</a>
+<a href="../plugin-packages/index.html" data-key="F3" rel="previous"><span class="key">3</span>上一頁</a>
+<a href="../plugin-music/index.html" data-key="F4" rel="next"><span class="key">4</span>下一頁</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/mail/navigator_plugin_mail/docs/zh_TW/README.md" data-key="F8" rel="noopener"><span class="key">8</span>原始碼</a>
+</footer>
+</body>
+</html>

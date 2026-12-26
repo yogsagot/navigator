@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="eu" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sudoku - Navigator</title>
+<meta name="description" content="Bete sareta, errenkada guztietan, zutabe guztietan eta 3 × 3 karratu guztietan 1etik 9rako zifra bakoitza behin ager dadin. Aukeratu ≡ &gt; Jokoak &gt; Sudoku. Puzzle bakoitza berriz sortzen da, eta...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/eu/plugin-sudoku/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin-sudoku/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin-sudoku/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin-sudoku/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin-sudoku/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin-sudoku/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin-sudoku/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin-sudoku/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin-sudoku/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin-sudoku/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin-sudoku/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin-sudoku/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin-sudoku/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin-sudoku/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh-tw/plugin-sudoku/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin-sudoku/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin-sudoku/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin-sudoku/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin-sudoku/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin-sudoku/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin-sudoku/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin-sudoku/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin-sudoku/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin-sudoku/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin-sudoku/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin-sudoku/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin-sudoku/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin-sudoku/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin-sudoku/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin-sudoku/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin-sudoku/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin-sudoku/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin-sudoku/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin-sudoku/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin-sudoku/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin-sudoku/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin-sudoku/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin-sudoku/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin-sudoku/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin-sudoku/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin-sudoku/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin-sudoku/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin-sudoku/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin-sudoku/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin-sudoku/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin-sudoku/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin-sudoku/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin-sudoku/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin-sudoku/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin-sudoku/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin-sudoku/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin-sudoku/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin-sudoku/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin-sudoku/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin-sudoku/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin-sudoku/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin-sudoku/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin-sudoku/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin-sudoku/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin-sudoku/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin-sudoku/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin-sudoku/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa-af/plugin-sudoku/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin-sudoku/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="icon" href="../../assets/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Sudoku</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">A</span>urkibidea</a>
+    <a href="../../install/index.html"><span class="hot">I</span>nstalazioa</a>
+    <a href="../themes/index.html"><span class="hot">G</span>aiak</a>
+    <a href="../../dev/guides/eu/index.html"><span class="hot">G</span>idak</a>
+    <a href="../../dev/reference/index.html"><span class="hot">E</span>rreferentzia</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">H</span>izkuntza</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin-sudoku/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin-sudoku/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin-sudoku/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin-sudoku/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin-sudoku/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin-sudoku/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin-sudoku/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin-sudoku/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin-sudoku/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin-sudoku/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin-sudoku/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin-sudoku/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin-sudoku/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh-tw/plugin-sudoku/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin-sudoku/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin-sudoku/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin-sudoku/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin-sudoku/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin-sudoku/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin-sudoku/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin-sudoku/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin-sudoku/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin-sudoku/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin-sudoku/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin-sudoku/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin-sudoku/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin-sudoku/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin-sudoku/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin-sudoku/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin-sudoku/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin-sudoku/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin-sudoku/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin-sudoku/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin-sudoku/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin-sudoku/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin-sudoku/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin-sudoku/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin-sudoku/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin-sudoku/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin-sudoku/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin-sudoku/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin-sudoku/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin-sudoku/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin-sudoku/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin-sudoku/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin-sudoku/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin-sudoku/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin-sudoku/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin-sudoku/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin-sudoku/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin-sudoku/index.html" lang="gl">Galego</a></li>
+<li><a href="index.html" lang="eu" aria-current="true">Euskara</a></li>
+<li><a href="../../sq/plugin-sudoku/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin-sudoku/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin-sudoku/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin-sudoku/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin-sudoku/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin-sudoku/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin-sudoku/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin-sudoku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin-sudoku/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa-af/plugin-sudoku/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin-sudoku/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">L</span>etra-tipoa</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Sistemaren zabalera finkoko letra-tipoa</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Aurkibidea</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Aurkibidea">
+    <div class="frame">
+      <p class="caption">Aurkibidea</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigator laguntza</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Fitxategiak eta karpetak</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Panelak</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Fitxategi-eragiketak</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Artxiboak</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Alderatzea</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Karpeta-zuhaitzak</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Diskoa ez diren lekuak</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Root gisa lan egitea</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Konexioak</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Laster-markak</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Fitxategiak ikustea eta aldatzea</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Ikustailea</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Editorea</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Macroak</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Navigatorrekin lan egitea</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Komando-lerroa eta kontsola</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Navigator abiaraztea</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Leihoak</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Elkarrizketa-koadroak</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Kopiatu eta itsatsi</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Ezarpenak</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Teklak eta koloreak</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Erabiltzaile-menua eta fitxategi-elkarteak</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Osagarriak</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Tresnak</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Kalkulagailua</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Tresnak</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Jokoa</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Laguntzaren laguntza</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Osagarriak</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-api/index.html">API bezeroa</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-photos/index.html">Argazkiak</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-preview/index.html">Aurrebista zatitua</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-backups/index.html">Babeskopiak</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vcs/index.html">Bertsio-kontrola</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-binaries/index.html">Bitarrak</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-documents/index.html">Dokumentuak</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-containers/index.html">Edukiontziak eta Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-player/index.html">Erreproduzigailua</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-tags/index.html">Etiketak</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-git/index.html">Git</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-fifteen/index.html">Hamabosteko puzzlea</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-lsp/index.html">Hizkuntza-zerbitzariak</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-httpindex/index.html">HTTP karpetak</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-irc/index.html">IRC bezeroa</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-dirsizes/index.html">Karpeten tamainak</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-klondike/index.html">Klondike bakarkakoa</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vaults/index.html">Kutxa gotorrak</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-assistant/index.html">Laguntzailea</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mines/index.html">Minak</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-music/index.html">Musika</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-packages/index.html">Paketeak</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-pdftools/index.html">PDF tresnak</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mail/index.html">Posta</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-projects/index.html">Proiektuak</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-processes/index.html">Prozesu-zerrenda</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-reversi/index.html">Reversi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-smb/index.html">SMB (Windows partekatzea)</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Sudoku</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#jokatzea">Jokatzea</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#puzzle-batera-itzultzea">Puzzle batera itzultzea</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#errekorrak">Errekorrak</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#ezarpenak">Ezarpenak</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snake/index.html">Sugea</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snapshots/index.html">Une-argazkiak</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-share/index.html">Web partekatzea</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-services/index.html">Zerbitzuak</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin-encryption/index.html">Zifratzea</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="eu" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Sudoku</h1>
+<article>
+<p>Bete sareta, errenkada guztietan, zutabe guztietan eta 3 × 3 karratu guztietan 1etik 9rako zifra bakoitza behin ager
+dadin. Aukeratu <code>≡ &gt; Jokoak &gt; Sudoku</code>. Puzzle bakoitza berriz sortzen da, eta soluzio bakar bat du.</p>
+<h2 id="jokatzea">Jokatzea<a class="anchor" href="#jokatzea" aria-hidden="true">§</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Tekla</th>
+<th>Zer egiten duen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Geziak</td>
+<td>Kurtsorea mugitu (ertz batetik haratago, beste aldetik agertzen da)</td>
+</tr>
+<tr>
+<td><code>1</code>–<code>9</code></td>
+<td>Zifra idatzi; zifra bera berriro idatzita, ezabatu egiten da</td>
+</tr>
+<tr>
+<td><kbd>Del</kbd>, <kbd>Backspace</kbd>, <code>0</code></td>
+<td>Gelaxka hustu</td>
+</tr>
+<tr>
+<td><kbd>Ins</kbd>, <code>P</code></td>
+<td>Arkatz modua aktibatu edo desaktibatu: orduan zifrak ohar bihurtzen dira</td>
+</tr>
+<tr>
+<td><kbd>Alt+1</kbd>–<kbd>Alt+9</kbd></td>
+<td>Ohar bat, edozein modutan</td>
+</tr>
+<tr>
+<td><kbd>F3</kbd></td>
+<td>Aholku bat</td>
+</tr>
+<tr>
+<td><kbd>F6</kbd></td>
+<td>Egiaztatu</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Z</kbd>, <kbd>Alt+Backspace</kbd> / <kbd>Ctrl+Y</kbd></td>
+<td>Desegin / Berregin</td>
+</tr>
+<tr>
+<td><kbd>F2</kbd></td>
+<td>Puzzle berri bat</td>
+</tr>
+<tr>
+<td><kbd>F4</kbd></td>
+<td>Errekorrak</td>
+</tr>
+<tr>
+<td><kbd>F5</kbd></td>
+<td>Ezarpenak</td>
+</tr>
+<tr>
+<td><kbd>Esc</kbd></td>
+<td>Leihoa itxi</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Klik batek gelaxka bat hautatzen du. Puzzlearen beraren zifrak lodiz daude, eta ezin dira aldatu. Bere errenkadako,
+zutabeko edo karratuko beste batekin talka egiten duen zifra gorriz erakusten da, eta kurtsorearen azpiko zifra duen
+gelaxka oro markatzen da.</p>
+<p><strong>Oharrak</strong>: zifra txikiak gelaxka batean (gehienez hiru erakusten dira; saretaren azpiko lerroak kurtsorearen
+gelaxkako guztiak zerrendatzen ditu). Zifra bat idazteak inguruko oharretatik kentzen du zifra hori.</p>
+<p><strong>Aholkua</strong> komandoak gelaxka bat betetzen du eta zergatik esaten du: bertan sartzen den zifra bakarra, edo zifra bati
+bere errenkadan, zutabean edo karratuan geratzen zaion leku bakarra. <strong>Egiaztatu</strong> komandoak gaizki idatzitako gelaxkak
+markatzen ditu, zure hurrengo mugimendura arte.</p>
+<h2 id="puzzle-batera-itzultzea">Puzzle batera itzultzea<a class="anchor" href="#puzzle-batera-itzultzea" aria-hidden="true">§</a></h2>
+<p>Itxi leihoa, edo irten Navigator-etik, puzzle bat amaitu gabe dagoela, eta hurrengoan Sudoku irekitzen duzunean utzi
+zenuen bezala itzuliko da (oharrak, denbora eta guzti). <kbd>F2</kbd> sakatuta, berri bat hasten da horren ordez.</p>
+<h2 id="errekorrak">Errekorrak<a class="anchor" href="#errekorrak" aria-hidden="true">§</a></h2>
+<p>Zailtasun bakoitzeko hamar denbora onenak gordetzen dira. Aholku batekin ebatzitako puzzlea ez da sailkapenean
+sartzen.</p>
+<h2 id="ezarpenak">Ezarpenak<a class="anchor" href="#ezarpenak" aria-hidden="true">§</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Zailtasuna</th>
+<th>Ebazteko zer behar den</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Erraza</td>
+<td>Zifra bakar bat sartzen den gelaxkak soilik; gutxienez 36 zifra emanda</td>
+</tr>
+<tr>
+<td>Ertaina</td>
+<td>Baita errenkada, zutabe edo karratu batean leku bakarra geratzen zaien zifrak ere</td>
+</tr>
+<tr>
+<td>Zaila</td>
+<td>Hori baino gehiago: bikoteak, kateak edo zifra bat probatzea</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Ados botoiak puzzle berri bat sortzen du. <code>navigator.ini</code> fitxategian gordetzen da, <code>difficulty</code> gisa,
+<code>[plugin_sudoku]</code> atalean.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Laguntza</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Instalazioa</a>
+<a href="../plugin-smb/index.html" data-key="F3" rel="previous"><span class="key">3</span>Aurrekoa</a>
+<a href="../plugin-snake/index.html" data-key="F4" rel="next"><span class="key">4</span>Hurrengoa</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/sudoku/navigator_plugin_sudoku/docs/eu/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Iturburu-kodea</a>
+</footer>
+</body>
+</html>

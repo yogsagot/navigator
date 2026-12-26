@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="zh" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>助手 - Navigator</title>
+<meta name="description" content="助手插件请 Anthropic 的 AI 模型 Claude 解释文件、为您描述的任务编写 shell 命令，以及编写提交信息。只有当您选择它的某个命令时，它才会发送内容；在一个会话的首个请求之前，它会说明要发送什么。">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/zh/plugin-assistant/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin-assistant/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin-assistant/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin-assistant/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin-assistant/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin-assistant/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin-assistant/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin-assistant/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin-assistant/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin-assistant/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin-assistant/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin-assistant/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin-assistant/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin-assistant/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh-tw/plugin-assistant/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin-assistant/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin-assistant/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin-assistant/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin-assistant/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin-assistant/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin-assistant/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin-assistant/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin-assistant/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin-assistant/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin-assistant/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin-assistant/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin-assistant/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin-assistant/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin-assistant/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin-assistant/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin-assistant/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin-assistant/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin-assistant/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin-assistant/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin-assistant/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin-assistant/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin-assistant/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin-assistant/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin-assistant/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin-assistant/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin-assistant/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin-assistant/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin-assistant/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin-assistant/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin-assistant/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin-assistant/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin-assistant/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin-assistant/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin-assistant/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin-assistant/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin-assistant/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin-assistant/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin-assistant/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin-assistant/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin-assistant/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin-assistant/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin-assistant/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin-assistant/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin-assistant/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin-assistant/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin-assistant/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin-assistant/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa-af/plugin-assistant/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin-assistant/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="icon" href="../../assets/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">助手</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">目</span>录</a>
+    <a href="../../install/index.html"><span class="hot">安</span>装</a>
+    <a href="../themes/index.html"><span class="hot">主</span>题</a>
+    <a href="../../dev/guides/zh/index.html"><span class="hot">指</span>南</a>
+    <a href="../../dev/reference/index.html"><span class="hot">参</span>考</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">语</span>言</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin-assistant/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin-assistant/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin-assistant/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin-assistant/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin-assistant/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin-assistant/index.html" lang="ja">日本語</a></li>
+<li><a href="index.html" lang="zh" aria-current="true">中文</a></li>
+<li><a href="../../de/plugin-assistant/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin-assistant/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin-assistant/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin-assistant/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin-assistant/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin-assistant/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh-tw/plugin-assistant/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin-assistant/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin-assistant/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin-assistant/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin-assistant/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin-assistant/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin-assistant/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin-assistant/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin-assistant/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin-assistant/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin-assistant/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin-assistant/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin-assistant/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin-assistant/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin-assistant/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin-assistant/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin-assistant/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin-assistant/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin-assistant/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin-assistant/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin-assistant/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin-assistant/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin-assistant/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin-assistant/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin-assistant/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin-assistant/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin-assistant/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin-assistant/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin-assistant/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin-assistant/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin-assistant/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin-assistant/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin-assistant/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin-assistant/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin-assistant/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin-assistant/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin-assistant/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin-assistant/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin-assistant/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin-assistant/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin-assistant/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin-assistant/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin-assistant/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin-assistant/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin-assistant/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin-assistant/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin-assistant/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin-assistant/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa-af/plugin-assistant/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin-assistant/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">字</span>体</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> 系统等宽字体</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ 目录</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="目录">
+    <div class="frame">
+      <p class="caption">目录</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigator 帮助</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> 文件和目录</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">面板</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">文件操作</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">压缩包</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">比较</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">目录树</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">磁盘以外的位置</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">以 root 身份工作</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">连接</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">书签</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> 查看和修改文件</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">查看器</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">编辑器</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">宏</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> 使用 Navigator</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">命令行和控制台</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">启动 Navigator</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">窗口</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">对话框</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">复制和粘贴</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">设置</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">按键和颜色</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">用户菜单和文件关联</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">插件</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> 工具</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">计算器</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">工具</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">游戏</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">帮助说明</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> 插件</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-api/index.html">API 客户端</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-git/index.html">Git</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-httpindex/index.html">HTTP 目录</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-irc/index.html">IRC 客户端</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-pdftools/index.html">PDF 工具</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-smb/index.html">SMB (Windows 共享)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-binaries/index.html">二进制文件</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vaults/index.html">保险库</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-klondike/index.html">克朗代克纸牌</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-preview/index.html">分栏预览</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-encryption/index.html">加密</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">助手</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%E5%91%BD%E4%BB%A4">命令</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%E5%8F%91%E9%80%81%E7%9A%84%E5%86%85%E5%AE%B9">发送的内容</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#%E8%AE%BE%E7%BD%AE">设置</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-backups/index.html">备份</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-containers/index.html">容器与 Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snapshots/index.html">快照</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mines/index.html">扫雷</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-player/index.html">播放器</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-fifteen/index.html">数字华容道</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-sudoku/index.html">数独</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-documents/index.html">文档</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-services/index.html">服务</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-tags/index.html">标签</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-photos/index.html">照片</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vcs/index.html">版本控制</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-dirsizes/index.html">目录大小</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-share/index.html">网页共享</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-lsp/index.html">语言服务器</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snake/index.html">贪吃蛇</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-packages/index.html">软件包</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-processes/index.html">进程列表</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mail/index.html">邮件</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-music/index.html">音乐</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-projects/index.html">项目</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin-reversi/index.html">黑白棋</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="zh" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">助手</h1>
+<article>
+<p>助手插件请 Anthropic 的 AI 模型 Claude 解释文件、为您描述的任务编写 shell 命令，以及编写提交信息。只有当您选择它的某个命令时，它才会发送内容；在一个会话的首个请求之前，它会说明要发送什么。</p>
+<p>您需要一个 Anthropic API 密钥，可从 Claude Console（<code>console.anthropic.com</code>）获取。在 <code>选项 &gt; 设置 &gt; 助手</code> 中用 <em>API 密钥...</em> 设置它，或设置在 <code>ANTHROPIC_API_KEY</code> 环境变量中。如果 Anthropic 的命令行工具已登录（<code>ant auth login</code>），在没有设置密钥时就使用它。请求的费用记在该密钥的账户上。</p>
+<h2 id="命令">命令<a class="anchor" href="#%E5%91%BD%E4%BB%A4" aria-hidden="true">§</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>命令</th>
+<th>位置</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>解释此文件</em></td>
+<td><code>工具 &gt; 插件 &gt; 助手</code>，文件的右键菜单（在 <em>插件</em> 下）</td>
+<td>发送光标下的文件，并在查看器中打开 Claude 的解释：这是什么文件、它是如何组织的、有什么值得注意之处</td>
+</tr>
+<tr>
+<td><em>摘要此文件</em></td>
+<td>同上</td>
+<td>用几句话概括文件的要旨，并列出其要点</td>
+</tr>
+<tr>
+<td><em>根据描述生成命令...</em></td>
+<td><code>工具 &gt; 插件 &gt; 助手</code></td>
+<td>询问命令应当做什么，然后把 Claude 写出的命令放到命令行上，并附一条说明其作用的注释。<strong>命令不会被运行</strong>：请阅读它，需要时修改，然后自己按 <kbd>Enter</kbd></td>
+</tr>
+<tr>
+<td><em>建议提交信息 (助手)...</em></td>
+<td>git 插件的提交窗口，<code>Git</code> 菜单</td>
+<td>发送已暂存的内容（<code>git diff --cached</code>），并把 Claude 写出的信息放到信息行中。提交之前请先编辑它</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><em>解释</em> 和 <em>摘要</em> 的回答是 Markdown 页面，保存在 Navigator 的缓存目录中，因此可以从 <code>文件查看历史</code> 再次打开它们。</p>
+<h2 id="发送的内容">发送的内容<a class="anchor" href="#%E5%8F%91%E9%80%81%E7%9A%84%E5%86%85%E5%AE%B9" aria-hidden="true">§</a></h2>
+<ul>
+<li><em>解释</em> 和 <em>摘要</em>：文件名及其文本。文件大于设置中的上限（初始为 256 KiB）时会先询问您：可以发送它的开头部分，或者什么都不发送。二进制文件不会发送。</li>
+<li><em>根据描述生成命令</em>：您输入的内容、活动面板的目录路径、您的 shell 名称和操作系统名称。不发送任何文件名，也不发送任何文件内容。</li>
+<li><em>建议提交信息</em>：已暂存的更改，不超过同一上限。</li>
+</ul>
+<p>每个 Navigator 会话的首个请求在发送前会询问，并说明要发送的内容和所用模型。Navigator 启动时、列出目录时或查看文件时，什么都不会发送。</p>
+<p>当模型拒绝回答时，会告知您。使用 Opus 和 Sonnet 时，请求带有 Anthropic 的服务器端回退：如果一个模型出于安全原因拒绝，就由 Anthropic 选择的另一个模型在同一请求内代为回答。</p>
+<h2 id="设置">设置<a class="anchor" href="#%E8%AE%BE%E7%BD%AE" aria-hidden="true">§</a></h2>
+<p><code>选项 &gt; 设置 &gt; 助手</code>：</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>设置</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>模型</em></td>
+<td>Claude Opus 5.5（能力最强，初始值）、Sonnet 5.5（更快，价格减半）或 Haiku 5.5（最快、最便宜）</td>
+</tr>
+<tr>
+<td><em>思考力度</em></td>
+<td>模型在回答前思考多少。初始为 <em>中</em>；<em>高</em> 更慢、费用更高，<em>低</em> 更快</td>
+</tr>
+<tr>
+<td><em>文件发送上限</em></td>
+<td>超过此值（以 KiB 计）就会询问是否发送文件</td>
+</tr>
+<tr>
+<td><em>会话的首个请求前询问</em></td>
+<td>关闭时，除非文件过大，否则不会询问</td>
+</tr>
+<tr>
+<td><em>API 密钥...</em></td>
+<td>设置密钥；勾选 <em>保存到密钥环</em> 时保存在桌面的密钥环中，否则以明文保存在 <code>navigator.ini</code> 中。空密钥会将其删除。旁边的一行说明当前使用的密钥来自何处</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>帮助</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>安装</a>
+<a href="../plugin-encryption/index.html" data-key="F3" rel="previous"><span class="key">3</span>上一页</a>
+<a href="../plugin-backups/index.html" data-key="F4" rel="next"><span class="key">4</span>下一页</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/assistant/navigator_plugin_assistant/docs/zh/README.md" data-key="F8" rel="noopener"><span class="key">8</span>源代码</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="ko" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>어시스턴트 - Navigator</title>
+<meta name="description" content="assistant 플러그인은 Anthropic의 AI 모델인 Claude에게 파일을 설명하고, 설명한 작업을 하는 셸 명령을 쓰고, 커밋 메시지를 쓰도록 요청합니다. 플러그인의 명령 중 하나를 고를 때에만 무언가를 보내며, 세션의 첫 요청 전에 무엇을 보내는지 알려 줍니다.">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/ko/plugin-assistant/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin-assistant/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin-assistant/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin-assistant/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin-assistant/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin-assistant/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin-assistant/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin-assistant/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin-assistant/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin-assistant/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin-assistant/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin-assistant/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin-assistant/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin-assistant/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh-tw/plugin-assistant/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin-assistant/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin-assistant/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin-assistant/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin-assistant/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin-assistant/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin-assistant/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin-assistant/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin-assistant/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin-assistant/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin-assistant/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin-assistant/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin-assistant/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin-assistant/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin-assistant/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin-assistant/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin-assistant/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin-assistant/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin-assistant/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin-assistant/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin-assistant/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin-assistant/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin-assistant/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin-assistant/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin-assistant/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin-assistant/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin-assistant/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin-assistant/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin-assistant/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin-assistant/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin-assistant/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin-assistant/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin-assistant/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin-assistant/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin-assistant/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin-assistant/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin-assistant/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin-assistant/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin-assistant/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin-assistant/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin-assistant/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin-assistant/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin-assistant/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin-assistant/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin-assistant/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin-assistant/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin-assistant/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin-assistant/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa-af/plugin-assistant/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin-assistant/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="icon" href="../../assets/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">어시스턴트</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">목</span>차</a>
+    <a href="../../install/index.html"><span class="hot">설</span>치</a>
+    <a href="../themes/index.html"><span class="hot">테</span>마</a>
+    <a href="../../dev/guides/ko/index.html"><span class="hot">가</span>이드</a>
+    <a href="../../dev/reference/index.html"><span class="hot">레</span>퍼런스</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">언</span>어</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin-assistant/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin-assistant/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin-assistant/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin-assistant/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin-assistant/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin-assistant/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin-assistant/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin-assistant/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin-assistant/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin-assistant/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin-assistant/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin-assistant/index.html" lang="it">Italiano</a></li>
+<li><a href="index.html" lang="ko" aria-current="true">한국어</a></li>
+<li><a href="../../zh-tw/plugin-assistant/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin-assistant/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin-assistant/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin-assistant/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin-assistant/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin-assistant/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin-assistant/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin-assistant/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin-assistant/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin-assistant/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin-assistant/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin-assistant/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin-assistant/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin-assistant/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin-assistant/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin-assistant/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin-assistant/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin-assistant/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin-assistant/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin-assistant/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin-assistant/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin-assistant/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin-assistant/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin-assistant/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin-assistant/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin-assistant/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin-assistant/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin-assistant/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin-assistant/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin-assistant/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin-assistant/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin-assistant/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin-assistant/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin-assistant/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin-assistant/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin-assistant/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin-assistant/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin-assistant/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin-assistant/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin-assistant/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin-assistant/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin-assistant/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin-assistant/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin-assistant/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin-assistant/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin-assistant/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin-assistant/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin-assistant/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa-af/plugin-assistant/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin-assistant/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">글</span>꼴</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> 시스템 고정폭 글꼴</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ 목차</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="목차">
+    <div class="frame">
+      <p class="caption">목차</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigator 도움말</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> 파일과 디렉터리</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">패널</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">파일 작업</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">압축 파일</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">비교</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">디렉터리 트리</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">디스크 밖의 장소</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">root로 작업하기</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">연결</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">책갈피</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> 파일 보기와 고치기</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">뷰어</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">편집기</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">매크로</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Navigator로 작업하기</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">명령줄과 콘솔</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Navigator 시작하기</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">창</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">대화 상자</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">복사와 붙여 넣기</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">설정</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">키와 색</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">사용자 메뉴와 파일 연결</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">플러그인</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> 도구</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">계산기</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">도구</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">게임</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">도움말 사용법</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> 플러그인</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-fifteen/index.html">15 퍼즐</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-api/index.html">API 클라이언트</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-git/index.html">Git</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-httpindex/index.html">HTTP 디렉터리</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-irc/index.html">IRC 클라이언트</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-pdftools/index.html">PDF 도구</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-smb/index.html">SMB (Windows 공유)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vaults/index.html">금고</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-dirsizes/index.html">디렉터리 크기</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-reversi/index.html">리버시</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mail/index.html">메일</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-documents/index.html">문서</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-binaries/index.html">바이너리</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-backups/index.html">백업</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vcs/index.html">버전 관리</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-preview/index.html">분할 미리 보기</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-photos/index.html">사진</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-services/index.html">서비스</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snapshots/index.html">스냅샷</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snake/index.html">스네이크</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-sudoku/index.html">스도쿠</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-encryption/index.html">암호화</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">어시스턴트</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%EB%AA%85%EB%A0%B9">명령</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%EB%B3%B4%EB%82%B4%EB%8A%94-%EB%82%B4%EC%9A%A9">보내는 내용</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#%EC%84%A4%EC%A0%95">설정</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-lsp/index.html">언어 서버</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-share/index.html">웹 공유</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-music/index.html">음악</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mines/index.html">지뢰 찾기</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-containers/index.html">컨테이너와 Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-klondike/index.html">클론다이크 솔리테어</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-tags/index.html">태그</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-packages/index.html">패키지</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-processes/index.html">프로세스 목록</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-projects/index.html">프로젝트</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin-player/index.html">플레이어</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ko" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">어시스턴트</h1>
+<article>
+<p>assistant 플러그인은 Anthropic의 AI 모델인 Claude에게 파일을 설명하고, 설명한 작업을 하는 셸 명령을 쓰고, 커밋
+메시지를 쓰도록 요청합니다. 플러그인의 명령 중 하나를 고를 때에만 무언가를 보내며, 세션의 첫 요청 전에 무엇을
+보내는지 알려 줍니다.</p>
+<p>Claude Console(<code>console.anthropic.com</code>)에서 받은 Anthropic API 키가 필요합니다. <code>옵션 &gt; 설정 &gt; 어시스턴트</code>에서
+<em>API 키...</em> 항목으로 설정하거나 <code>ANTHROPIC_API_KEY</code> 환경 변수에 넣습니다. Anthropic 명령줄 도구에 로그인되어
+있으면(<code>ant auth login</code>) 키가 설정되지 않았을 때 그것을 씁니다. 요청 요금은 키의 계정에 청구됩니다.</p>
+<h2 id="명령">명령<a class="anchor" href="#%EB%AA%85%EB%A0%B9" aria-hidden="true">§</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>명령</th>
+<th>위치</th>
+<th>하는 일</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>이 파일 설명</em></td>
+<td><code>도구 &gt; 플러그인 &gt; 어시스턴트</code>, 파일의 오른쪽 클릭 메뉴(<em>플러그인</em> 아래)</td>
+<td>커서 아래의 파일을 보내고 Claude의 설명을 뷰어에 엽니다. 어떤 파일인지, 어떻게 짜여 있는지, 무엇이 눈에 띄는지를 설명합니다</td>
+</tr>
+<tr>
+<td><em>이 파일 요약</em></td>
+<td>위와 같음</td>
+<td>파일의 요지를 몇 문장으로, 그리고 주요 요점</td>
+</tr>
+<tr>
+<td><em>설명으로 명령 만들기...</em></td>
+<td><code>도구 &gt; 플러그인 &gt; 어시스턴트</code></td>
+<td>명령이 무엇을 해야 하는지 묻고, Claude가 쓴 명령을 그 명령이 하는 일을 적은 메모와 함께 명령줄에 넣습니다. <strong>실행되지 않습니다</strong>. 읽어 보고, 필요하면 고친 다음, 직접 <kbd>Enter</kbd>를 누르십시오</td>
+</tr>
+<tr>
+<td><em>메시지 제안 (어시스턴트)...</em></td>
+<td>git 플러그인 커밋 창의 <code>Git</code> 메뉴</td>
+<td>스테이징된 내용(<code>git diff --cached</code>)을 보내고 Claude가 쓴 메시지를 메시지 줄에 넣습니다. 커밋하기 전에 편집하십시오</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><em>설명</em> 항목과 <em>요약</em> 항목의 답은 Markdown 페이지이며 Navigator의 캐시 디렉터리에 보관되므로, <code>파일 보기 기록</code>에서
+다시 열 수 있습니다.</p>
+<h2 id="보내는-내용">보내는 내용<a class="anchor" href="#%EB%B3%B4%EB%82%B4%EB%8A%94-%EB%82%B4%EC%9A%A9" aria-hidden="true">§</a></h2>
+<ul>
+<li><em>설명</em> 항목과 <em>요약</em> 항목: 파일의 이름과 텍스트. 설정의 한도(처음에는 256 KiB)보다 큰 파일은 먼저 묻습니다. 앞
+부분만 보내거나 아무것도 보내지 않을 수 있습니다. 바이너리 파일은 보내지 않습니다.</li>
+<li><em>설명으로 명령 만들기</em> 항목: 입력한 내용, 활성 패널의 디렉터리 경로, 셸과 운영 체제의 이름. 파일 이름과 파일
+내용은 보내지 않습니다.</li>
+<li><em>메시지 제안</em> 항목: 스테이징된 변경, 같은 한도까지.</li>
+</ul>
+<p>Navigator 세션마다 첫 요청은 보내기 전에 무엇을 보내는지와 모델을 밝히고 묻습니다. Navigator가 시작될 때,
+디렉터리를 나열할 때, 파일을 볼 때에는 아무것도 보내지 않습니다.</p>
+<p>모델이 답을 거절하면 그렇다고 알려 줍니다. Opus와 Sonnet에서는 요청에 Anthropic의 서버 측 대체 기능이 붙습니다. 한
+모델이 안전상의 이유로 거절하면, 같은 요청 안에서 Anthropic이 고른 다른 모델이 대신 답합니다.</p>
+<h2 id="설정">설정<a class="anchor" href="#%EC%84%A4%EC%A0%95" aria-hidden="true">§</a></h2>
+<p><code>옵션 &gt; 설정 &gt; 어시스턴트</code>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>설정</th>
+<th>하는 일</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>모델</em></td>
+<td>Claude Opus 5.5(가장 뛰어남, 처음 값), Sonnet 5.5(더 빠르고 가격은 절반) 또는 Haiku 5.5(가장 빠르고 가장 저렴)</td>
+</tr>
+<tr>
+<td><em>사고 수준</em></td>
+<td>모델이 답하기 전에 얼마나 생각하는지. 처음 값은 <em>중간</em> 항목이고, <em>높음</em> 항목은 더 느리고 비용이 더 들며, <em>낮음</em> 항목은 더 빠릅니다</td>
+</tr>
+<tr>
+<td><em>보낼 파일 최대 크기</em></td>
+<td>이 값을 넘는 파일은 먼저 묻는 한도(KiB)</td>
+</tr>
+<tr>
+<td><em>세션의 첫 요청 전에 묻기</em></td>
+<td>끄면 파일이 너무 클 때가 아니면 아무것도 묻지 않습니다</td>
+</tr>
+<tr>
+<td><em>API 키...</em></td>
+<td>키를 설정합니다. <em>키링에 저장</em> 항목을 체크하면 데스크톱의 키링에, 아니면 <code>navigator.ini</code>에 평문으로 보관합니다. 빈 키는 키를 지웁니다. 옆의 줄은 사용 중인 키가 어디에서 왔는지 보여 줍니다</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>도움말</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>설치</a>
+<a href="../plugin-encryption/index.html" data-key="F3" rel="previous"><span class="key">3</span>이전</a>
+<a href="../plugin-lsp/index.html" data-key="F4" rel="next"><span class="key">4</span>다음</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/assistant/navigator_plugin_assistant/docs/ko/README.md" data-key="F8" rel="noopener"><span class="key">8</span>소스 코드</a>
+</footer>
+</body>
+</html>

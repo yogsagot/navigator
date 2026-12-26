@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="fil" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Git - Navigator</title>
+<meta name="description" content="Dinadala ng git plugin ang git sa Navigator: ang status ng bawat file at ang branch sa mga panel, at ang mga git tool ng PyCharm -- ang history ng isang repository kasama ang mga branch nito,...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/fil/plugin-git/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin-git/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin-git/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin-git/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin-git/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin-git/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin-git/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin-git/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin-git/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin-git/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin-git/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin-git/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin-git/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin-git/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh-tw/plugin-git/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin-git/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin-git/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin-git/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin-git/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin-git/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin-git/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin-git/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin-git/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin-git/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin-git/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin-git/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin-git/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin-git/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin-git/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin-git/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin-git/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin-git/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin-git/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin-git/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin-git/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin-git/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin-git/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin-git/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin-git/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin-git/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin-git/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin-git/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin-git/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin-git/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin-git/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin-git/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin-git/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin-git/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin-git/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin-git/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin-git/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin-git/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin-git/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin-git/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin-git/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin-git/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin-git/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin-git/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin-git/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin-git/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin-git/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin-git/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa-af/plugin-git/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin-git/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="icon" href="../../assets/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Git</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">N</span>ilalaman</a>
+    <a href="../../install/index.html"><span class="hot">P</span>ag-install</a>
+    <a href="../themes/index.html"><span class="hot">M</span>ga tema</a>
+    <a href="../../dev/guides/fil/index.html"><span class="hot">M</span>ga gabay</a>
+    <a href="../../dev/reference/index.html"><span class="hot">S</span>anggunian</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">W</span>ika</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin-git/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin-git/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin-git/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin-git/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin-git/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin-git/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin-git/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin-git/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin-git/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin-git/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin-git/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin-git/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin-git/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh-tw/plugin-git/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin-git/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin-git/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin-git/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin-git/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin-git/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin-git/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin-git/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin-git/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin-git/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin-git/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin-git/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin-git/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin-git/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin-git/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin-git/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin-git/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin-git/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin-git/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin-git/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin-git/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin-git/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin-git/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin-git/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin-git/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin-git/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin-git/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin-git/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin-git/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="index.html" lang="fil" aria-current="true">Filipino</a></li>
+<li><a href="../../sw/plugin-git/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin-git/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin-git/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin-git/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin-git/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin-git/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin-git/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin-git/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin-git/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin-git/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin-git/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin-git/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin-git/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin-git/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin-git/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin-git/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin-git/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin-git/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa-af/plugin-git/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin-git/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Ang monospaced na font ng system</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Nilalaman</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Nilalaman">
+    <div class="frame">
+      <p class="caption">Nilalaman</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Tulong sa Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Mga file at direktoryo</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Mga panel</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Mga operasyon sa file</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Mga archive</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Paghahambing</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Mga puno ng direktoryo</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Mga lugar maliban sa disk</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Paggawa bilang root</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Mga koneksyon</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Mga bookmark</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Pagtingin sa mga file at pagbabago sa mga ito</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Ang viewer</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Ang editor</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Mga macro</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Paggamit ng Navigator</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Ang command line at ang console</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Pagsisimula ng Navigator</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Mga window</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Mga dialog box</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Kopya at idikit</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Mga setting</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Mga key at kulay</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Ang user menu at mga file association</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Mga plugin</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Mga tool</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Ang calculator</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Mga utility</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Ang laro</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Tulong sa tulong</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Mga plugin</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-api/index.html">API client</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-assistant/index.html">Assistant</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-encryption/index.html">Encryption</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-ftp/index.html">FTP</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Git</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#ang-log">Ang Log</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#ang-commit-window">Ang Commit window</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#mga-branch">Mga branch</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#status-sa-mga-panel">Status sa mga panel</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#mga-setting">Mga Setting</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-preview/index.html">Hating silip</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-irc/index.html">IRC client</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-klondike/index.html">Klondike solitaire</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vcs/index.html">Kontrol ng bersyon</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mail/index.html">Mail</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-backups/index.html">Mga backup</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-binaries/index.html">Mga binary</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-containers/index.html">Mga container at Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-documents/index.html">Mga dokumento</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-httpindex/index.html">Mga HTTP na direktoryo</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-dirsizes/index.html">Mga laki ng direktoryo</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-lsp/index.html">Mga language server</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-photos/index.html">Mga larawan</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-packages/index.html">Mga package</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-projects/index.html">Mga proyekto</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-services/index.html">Mga service</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snapshots/index.html">Mga Snapshot</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-tags/index.html">Mga tag</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-pdftools/index.html">Mga tool sa PDF</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vaults/index.html">Mga vault</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mines/index.html">Mines</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-music/index.html">Musika</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-fifteen/index.html">Palaisipang labinlima</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-player/index.html">Player</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-processes/index.html">Process list</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-reversi/index.html">Reversi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-smb/index.html">SMB (Windows share)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snake/index.html">Snake</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-sudoku/index.html">Sudoku</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin-share/index.html">Web share</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="fil" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Git</h1>
+<article>
+<p>Dinadala ng git plugin ang git sa Navigator: ang status ng bawat file at ang branch sa mga panel, at ang mga git tool
+ng PyCharm -- ang history ng isang repository kasama ang mga branch nito, isang window para mag-stage at mag-commit ng
+mga pagbabago, at ang kahon ng mga branch. Gumagana ito sa repository kung saan naroon ang aktibong panel, at ito mismo
+ang nagpapatakbo ng command na <code>git</code>, kaya git lang na naka-install ang kailangan nito.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Key</th>
+<th>Ang binubuksan nito</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Mga Utility &gt; Mga plugin &gt; Git &gt; Log</code></td>
+<td><kbd>Ctrl+Shift+G</kbd></td>
+<td><a href="#ang-log">Ang Log</a></td>
+</tr>
+<tr>
+<td><code>Mga Utility &gt; Mga plugin &gt; Git &gt; Commit...</code></td>
+<td><kbd>Alt+Shift+G</kbd></td>
+<td><a href="#ang-commit-window">Ang Commit window</a></td>
+</tr>
+<tr>
+<td><code>Mga Utility &gt; Mga plugin &gt; Git &gt; Mga branch...</code></td>
+<td><kbd>Ctrl+Shift+B</kbd></td>
+<td><a href="#mga-branch">Mga branch</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Ang key na ginagamit na ng ibang plugin o ng sarili mong mga key binding ay iniiwang bakante; inililista ng
+<code>Mga opsyon &gt; Configuration &gt; Mga key binding</code> ang mga key ng mga window sa ilalim ng <em>Git log</em> at <em>Git commit</em>. Sa
+labas ng isang repository, naka-grey ang mga command, at sinasabi ng menu kung bakit. Ang right-click menu ng isang file sa panel (sa
+ilalim ng <em>Mga Plugin</em>) ay may <em>Git: history ng file na ito</em>, na nagbubukas ng Log ng file na iyon lamang.</p>
+<h2 id="ang-log">Ang Log<a class="anchor" href="#ang-log" aria-hidden="true">§</a></h2>
+<p>Nasa kaliwa ang mga branch: <em>Lahat ng branch</em>, ang naka-checkout (<em>HEAD</em>), ang mga lokal, ang mga remote ayon sa
+remote, at ang mga tag. Ipinapakita ng <kbd>Enter</kbd> sa isa ang history nito.</p>
+<p>Nasa kanan ang mga commit, pinakabago muna, bawat isa ay may commit graph, ang mga branch at tag na nasa kanya, ang
+subject, author, petsa at maikling hash nito. Ang tina-type ay napupunta sa linyang <em>Filter</em> sa itaas ng mga ito, na
+nagpapanatili sa mga commit na ang subject, author o hash ay may bawat salitang na-type. Binabasa ng Log ang kasindami
+ng commit na sinasabi ng <code>Mga opsyon &gt; Mga Setting &gt; Git</code> (1000 sa simula).</p>
+<p>Sa ilalim ng mga commit ay ang nasa ilalim ng cursor (ang hash, author, petsa at buong mensahe nito) at ang mga file
+na binago nito. Ipinapakita ng <kbd>Enter</kbd> o <kbd>F3</kbd> sa isang file ito katabi ng bersyon nito bago ang commit.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Ang ginagawa nito</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Tab</kbd>, <kbd>Shift+Tab</kbd></td>
+<td>Lumipat sa pagitan ng mga branch, mga commit at mga file</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd></td>
+<td>Sa branch, ipakita ang history nito; sa commit, pumunta sa mga file nito; sa file, ipakita ang mga pagbabago nito</td>
+</tr>
+<tr>
+<td><kbd>F3</kbd></td>
+<td>Ang file sa ilalim ng cursor katabi ng bersyon nito bago ang commit</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+A</kbd></td>
+<td>Ang history ng bawat branch</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+R</kbd></td>
+<td>Basahin muli ang repository</td>
+</tr>
+<tr>
+<td><kbd>Esc</kbd></td>
+<td>Isara ang window</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="ang-commit-window">Ang Commit window<a class="anchor" href="#ang-commit-window" aria-hidden="true">§</a></h2>
+<p>Ang mga pagbabago sa work tree, sa ilalim ng <em>Mga conflict</em>, <em>Naka-stage</em>, <em>Mga pagbabago</em> at <em>Hindi
+sinusubaybayan</em>, bawat file ay may letrang ibinibigay dito ng mga panel: <code>M</code> binago, <code>A</code> idinagdag, <code>D</code> binura, <code>R</code>
+pinalitan ng pangalan, <code>?</code> hindi sinusubaybayan, <code>U</code> may conflict. Ang file na binago kapwa sa naka-stage at pagkatapos
+nito ay nakalista nang dalawang beses.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Ang ginagawa nito</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Space</kbd>, <kbd>Ins</kbd></td>
+<td>I-stage ang file sa ilalim ng cursor, o i-unstage ito kung naka-stage na; sa heading ng isang grupo, ang buong grupo. Ang pag-stage ng file na may conflict ay nagmamarka ditong nalutas na</td>
+</tr>
+<tr>
+<td><kbd>Gray +</kbd>, <kbd>Gray -</kbd></td>
+<td>I-stage ang bawat pagbabago, i-unstage ang lahat</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd>, <kbd>F3</kbd></td>
+<td>Ang file katabi ng iba nitong bersyon: ang naka-stage na file katabi ng sa HEAD, ang iba katabi ng naka-stage</td>
+</tr>
+<tr>
+<td><kbd>F4</kbd></td>
+<td>I-edit ang file</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Enter</kbd></td>
+<td>Mag-commit</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+R</kbd></td>
+<td>Basahin muli ang work tree</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Isulat ang mensahe sa linyang <em>Mensahe</em>, o ang kabuuan nito sa editor ng Navigator gamit ang <em>Mensahe...</em>: i-save ito
+roon, at kukunin itong muli ng window. Lagyan ng tsek ang <em>Baguhin</em> para baguhin ang huling commit sa halip na gumawa ng
+bago; ang walang lamang mensahe ay pupunuin noon ng mensahe ng huling commit. Naka-grey ang <em>Commit</em> hangga't walang
+naka-stage o walang mensahe. Binabawi ng <em>Ibalik...</em> ang mga pagbabago sa file sa ilalim ng cursor (o sa buong
+grupo, sa heading nito) pagkatapos magtanong; hindi ginagalaw ang mga file na hindi sinusubaybayan ng git.</p>
+<p>Binabasa muli ng window ang work tree tuwing nagse-save ang Navigator ng file o natatapos sa pagkopya, paglipat o
+pagbura.</p>
+<p>Maaaring magdagdag ang ibang plugin ng mga paraan ng pagsulat ng mensahe sa menu na <em>Git</em> ng window: ang <em>Magmungkahi
+ng mensahe (Assistant)...</em> ng assistant plugin ay sumusulat ng isa mula sa naka-stage.</p>
+<h2 id="mga-branch">Mga branch<a class="anchor" href="#mga-branch" aria-hidden="true">§</a></h2>
+<p>Isang kahon ng mga branch: ang naka-checkout ang pamagat nito, pagkatapos ay <em>Bagong branch...</em>, <em>I-checkout ang tag o
+revision...</em>, ang mga lokal na branch at ang mga remote. Ang pagpili ng branch ay nagbubukas ng maaaring gawin dito:</p>
+<ul>
+<li>Lumilipat dito ang <em>I-checkout</em>. Ang remote branch ay china-checkout bilang bagong lokal na branch na sumusunod dito.</li>
+<li>Gumagawa ang <em>Bagong branch mula sa...</em> ng branch na nagsisimula roon at china-checkout ito.</li>
+<li>Mine-merge ito ng <em>I-merge sa kasalukuyan</em> sa naka-checkout na branch. Kapag huminto ang merge dahil sa mga
+conflict, sinasabi ito ng isang kahon: lutasin ang mga ito, i-stage ang mga file sa Commit window at mag-commit.</li>
+<li>Pinapalitan ng <em>Palitan ang pangalan...</em> ang pangalan ng lokal na branch.</li>
+<li>Binubura ng <em>Burahin</em> ang lokal na branch pagkatapos magtanong. Ang branch na ang mga commit ay wala sa ibang branch
+ay binubura lamang pagkatapos ng ikalawang tanong.</li>
+</ul>
+<p>Kapag tumanggi ang git (halimbawa, dahil sa mga pagbabago sa work tree na mapapatungan ng checkout), ipinapakita ang
+sarili nitong mensahe. Pagkatapos ng bawat pagbabago, binabasa muli ng mga panel at ng mga bukas na window ng plugin
+ang repository.</p>
+<h2 id="status-sa-mga-panel">Status sa mga panel<a class="anchor" href="#status-sa-mga-panel" aria-hidden="true">§</a></h2>
+<p>Sa isang git work tree, bawat file at direktoryong inililista ng panel ay nagtatapos sa isang letra, sa mga kulay ng
+mga entry na <em>VCS</em> ng <code>Mga opsyon &gt; Mga kulay</code>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Letra</th>
+<th>Kahulugan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>M</code></td>
+<td>Binago</td>
+</tr>
+<tr>
+<td><code>A</code></td>
+<td>Idinagdag (naka-stage)</td>
+</tr>
+<tr>
+<td><code>D</code></td>
+<td>Binura</td>
+</tr>
+<tr>
+<td><code>R</code></td>
+<td>Pinalitan ng pangalan o kinopya</td>
+</tr>
+<tr>
+<td><code>?</code></td>
+<td>Hindi sinusubaybayan</td>
+</tr>
+<tr>
+<td><code>!</code></td>
+<td>Binabalewala</td>
+</tr>
+<tr>
+<td><code>U</code></td>
+<td>Hindi na-merge: isang conflict na lulutasin</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Kinukuha ng direktoryo ang pinakamalakas na letra ng nagbago sa ilalim nito (<code>U</code>, pagkatapos <code>M</code>, <code>D</code>, <code>R</code>, <code>A</code>,
+<code>?</code>); walang sinasabi ang binabalewalang file tungkol sa direktoryo nito. Pinangangalanan ng pamagat ng panel ang
+branch, kasama kung gaano ito kalayo sa unahan at likuran ng upstream nito (<code>main ↑2↓1</code>; ipinapakita ng detached HEAD
+ang commit nito), at sinasabi rin ng tooltip ng pamagat ang pareho sa mga salita. Nagbibigay-daan ang branch bago
+maputol ang path nang masyadong maikli para mabasa.</p>
+<p>Binabasa ang git pagkatapos ng bawat listing, sa sariling thread ng plugin, kaya hindi kailanman pinipigil ng mabagal
+na <code>git status</code> ang isang panel. Kapag naka-on ang <em>Kusang i-refresh ang panel</em> (<code>Mga opsyon &gt; File Manager &gt; Ayusin</code>),
+agad na nakikita ang <code>git add</code> o <code>git commit</code> na ginawa sa labas ng Navigator. Ang lokal na disk lamang ang binabasa,
+hindi kailanman ang archive o ang listing na <em>Hanapin:</em>.</p>
+<h2 id="mga-setting">Mga Setting<a class="anchor" href="#mga-setting" aria-hidden="true">§</a></h2>
+<p><code>Mga opsyon &gt; Mga Setting &gt; Git</code>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Ang ginagawa nito</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Mga commit na binabasa bawat beses</em></td>
+<td>Ilang commit ang binabasa ng Log</td>
+</tr>
+<tr>
+<td><em>Iguhit ang commit graph</em></td>
+<td>Ang graph katabi ng mga subject</td>
+</tr>
+<tr>
+<td><em>Buksan ang Log sa lahat ng branch</em></td>
+<td>Nagsisimula ang Log sa history ng bawat branch, kung hindi ay sa naka-checkout na branch</td>
+</tr>
+<tr>
+<td><em>Git status</em></td>
+<td>Ang letra ng bawat file at ang branch sa mga panel (<a href="#status-sa-mga-panel">Status sa mga panel</a>)</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Tulong</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Pag-install</a>
+<a href="../plugin-ftp/index.html" data-key="F3" rel="previous"><span class="key">3</span>Nakaraan</a>
+<a href="../plugin-preview/index.html" data-key="F4" rel="next"><span class="key">4</span>Susunod</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/git/navigator_plugin_git/docs/fil/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Source code</a>
+</footer>
+</body>
+</html>

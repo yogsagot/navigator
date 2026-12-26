@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="ja" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>メール - Navigator</title>
+<meta name="description" content="メールプラグインは、Navigator が zip を開くのと同じようにメールファイルを開きます。.eml (メッセージ一通) や .mbox (多数のメッセージを収めたメールボックス) で Enter を押すと、その中に入ります。中身は F3 で表示し、添付ファイルは F5 でもう一方のパネルへコピーして取り出せます。中のものを変更することはできません。">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/ja/plugin-mail/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin-mail/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin-mail/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin-mail/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin-mail/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin-mail/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin-mail/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin-mail/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin-mail/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin-mail/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin-mail/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin-mail/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin-mail/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin-mail/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh-tw/plugin-mail/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin-mail/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin-mail/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin-mail/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin-mail/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin-mail/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin-mail/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin-mail/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin-mail/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin-mail/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin-mail/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin-mail/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin-mail/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin-mail/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin-mail/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin-mail/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin-mail/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin-mail/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin-mail/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin-mail/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin-mail/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin-mail/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin-mail/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin-mail/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin-mail/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin-mail/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin-mail/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin-mail/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin-mail/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin-mail/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin-mail/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin-mail/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin-mail/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin-mail/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin-mail/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin-mail/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin-mail/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin-mail/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin-mail/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin-mail/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin-mail/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin-mail/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin-mail/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin-mail/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin-mail/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin-mail/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin-mail/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin-mail/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa-af/plugin-mail/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin-mail/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="icon" href="../../assets/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">メール</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">目</span>次</a>
+    <a href="../../install/index.html"><span class="hot">イ</span>ンストール</a>
+    <a href="../themes/index.html"><span class="hot">テ</span>ーマ</a>
+    <a href="../../dev/guides/ja/index.html"><span class="hot">ガ</span>イド</a>
+    <a href="../../dev/reference/index.html"><span class="hot">リ</span>ファレンス</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">言</span>語</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin-mail/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin-mail/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin-mail/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin-mail/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin-mail/index.html" lang="ar">العربية</a></li>
+<li><a href="index.html" lang="ja" aria-current="true">日本語</a></li>
+<li><a href="../../zh/plugin-mail/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin-mail/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin-mail/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin-mail/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin-mail/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin-mail/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin-mail/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh-tw/plugin-mail/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin-mail/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin-mail/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin-mail/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin-mail/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin-mail/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin-mail/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin-mail/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin-mail/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin-mail/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin-mail/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin-mail/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin-mail/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin-mail/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin-mail/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin-mail/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin-mail/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin-mail/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin-mail/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin-mail/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin-mail/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin-mail/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin-mail/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin-mail/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin-mail/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin-mail/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin-mail/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin-mail/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin-mail/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin-mail/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin-mail/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin-mail/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin-mail/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin-mail/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin-mail/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin-mail/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin-mail/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin-mail/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin-mail/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin-mail/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin-mail/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin-mail/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin-mail/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin-mail/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin-mail/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin-mail/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin-mail/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin-mail/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa-af/plugin-mail/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin-mail/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">フ</span>ォント</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> システムの等幅フォント</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ 目次</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="目次">
+    <div class="frame">
+      <p class="caption">目次</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigator ヘルプ</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> ファイルとディレクトリ</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">パネル</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">ファイル操作</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">アーカイブ</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">比較</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">ディレクトリツリー</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">ディスク以外の場所</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">root としての作業</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">接続</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">ブックマーク</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> ファイルを見る、変える</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">ビューア</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">エディタ</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">マクロ</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Navigator を使う</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">コマンドラインとコンソール</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Navigator の起動</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">ウィンドウ</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">ダイアログボックス</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">コピーと貼り付け</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">設定</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">キーと色</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">ユーザーメニューとファイルの関連付け</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">プラグイン</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> ツール</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">電卓</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">ツール</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">ゲーム</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">ヘルプの使い方</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> プラグイン</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-fifteen/index.html">15 パズル</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-api/index.html">API クライアント</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-git/index.html">Git</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-httpindex/index.html">HTTP ディレクトリ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-irc/index.html">IRC クライアント</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-pdftools/index.html">PDF ツール</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-smb/index.html">SMB (Windows 共有)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-share/index.html">Web 共有</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-assistant/index.html">アシスタント</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-klondike/index.html">クロンダイク ソリティア</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-containers/index.html">コンテナと Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-services/index.html">サービス</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snapshots/index.html">スナップショット</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snake/index.html">スネーク</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-tags/index.html">タグ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-dirsizes/index.html">ディレクトリサイズ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-binaries/index.html">バイナリ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-backups/index.html">バックアップ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vcs/index.html">バージョン管理</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-packages/index.html">パッケージ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-player/index.html">プレーヤー</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-projects/index.html">プロジェクト</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-processes/index.html">プロセス一覧</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mines/index.html">マインスイーパー</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">メール</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%E4%B8%AD%E3%81%AB%E3%81%82%E3%82%8B%E3%82%82%E3%81%AE">中にあるもの</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%AE%E3%83%A1%E3%83%BC%E3%83%AB%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB">その他のメールファイル</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#%E8%A8%AD%E5%AE%9A">設定</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-reversi/index.html">リバーシ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vaults/index.html">保管庫</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-photos/index.html">写真</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-preview/index.html">分割プレビュー</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-sudoku/index.html">数独</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-documents/index.html">文書</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-encryption/index.html">暗号化</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-lsp/index.html">言語サーバー</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin-music/index.html">音楽</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ja" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">メール</h1>
+<article>
+<p>メールプラグインは、Navigator が zip を開くのと同じようにメールファイルを開きます。<code>.eml</code> (メッセージ一通) や <code>.mbox</code> (多数のメッセージを収めたメールボックス) で <kbd>Enter</kbd> を押すと、その中に入ります。中身は <kbd>F3</kbd> で表示し、添付ファイルは <kbd>F5</kbd> でもう一方のパネルへコピーして取り出せます。中のものを変更することはできません。</p>
+<h2 id="中にあるもの">中にあるもの<a class="anchor" href="#%E4%B8%AD%E3%81%AB%E3%81%82%E3%82%8B%E3%82%82%E3%81%AE" aria-hidden="true">§</a></h2>
+<p><code>.mbox</code> の中には、メッセージごとに一つのディレクトリがあります。ディレクトリにはファイル内の順に番号が振られ、日付と件名が付きます: <code>12 2026-12-01 11 月分の請求書</code>。<code>.eml</code> の中には、同じファイルが直接入っています。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>ファイル</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>message.txt</code></td>
+<td>差出人と宛先、日付と件名、続いてメッセージの本文</td>
+</tr>
+<tr>
+<td><code>message.html</code></td>
+<td>メッセージに HTML 版がある場合はその HTML 版 (<kbd>F3</kbd> はレイアウトして表示します)</td>
+</tr>
+<tr>
+<td><code>message.eml</code></td>
+<td>ファイル内にあるとおりのメッセージ。ヘッダーもすべて含みます</td>
+</tr>
+<tr>
+<td>各添付ファイル</td>
+<td>それぞれ自身の名前で表示されます。同じ名前の添付ファイルが二つあると番号が付き (<code>data (2).csv</code>)、名前のないものは <code>attachment-N</code> と呼ばれます</td>
+</tr>
+<tr>
+<td>転送されたメッセージ</td>
+<td><code>Subject.eml</code> として表示され、これもまた <kbd>Enter</kbd> で中に入れます</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="その他のメールファイル">その他のメールファイル<a class="anchor" href="#%E3%81%9D%E3%81%AE%E4%BB%96%E3%81%AE%E3%83%A1%E3%83%BC%E3%83%AB%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB" aria-hidden="true">§</a></h2>
+<p>これらの拡張子を持たないメールファイル (Thunderbird の <code>Inbox</code>、Maildir の個々のファイルなど) は、その上で <kbd>Ctrl+PgDn</kbd> (<code>ファイル &gt; アーカイブ &gt; アーカイブを開く</code>) を押すと開きます。</p>
+<p>大きなメールボックスは、開くときに一度だけ読み込まれます。その間に表示されるボックスは <kbd>Esc</kbd> で中止できます。</p>
+<h2 id="設定">設定<a class="anchor" href="#%E8%A8%AD%E5%AE%9A" aria-hidden="true">§</a></h2>
+<p><code>navigator.ini</code> の <code>[plugin_mail] enter_opens_mail</code> (最初はオン): オフにすると、<code>.eml</code> や <code>.mbox</code> で <kbd>Enter</kbd> を押したときにほかのファイルと同じように、お使いのメールプログラムで開きます。<kbd>Ctrl+PgDn</kbd> では引き続き中に入ります。変更は次回の起動時から有効になります。</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>ヘルプ</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>インストール</a>
+<a href="../plugin-mines/index.html" data-key="F3" rel="previous"><span class="key">3</span>前へ</a>
+<a href="../plugin-reversi/index.html" data-key="F4" rel="next"><span class="key">4</span>次へ</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/mail/navigator_plugin_mail/docs/ja/README.md" data-key="F8" rel="noopener"><span class="key">8</span>ソースコード</a>
+</footer>
+</body>
+</html>

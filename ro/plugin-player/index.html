@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="ro" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Player - Navigator</title>
+<meta name="description" content="Pluginul player redă muzică în fundal cât timp lucrați: selectați melodii sau directoare întregi într-un panou și redați-le, iar o fereastră mică arată coada. Folosește mpv, care trebuie să fie...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/ro/plugin-player/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin-player/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin-player/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin-player/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin-player/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin-player/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin-player/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin-player/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin-player/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin-player/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin-player/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin-player/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin-player/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin-player/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh-tw/plugin-player/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin-player/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin-player/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin-player/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin-player/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin-player/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin-player/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin-player/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin-player/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin-player/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin-player/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin-player/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin-player/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin-player/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin-player/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin-player/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin-player/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin-player/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin-player/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin-player/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin-player/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin-player/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin-player/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin-player/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin-player/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin-player/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin-player/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin-player/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin-player/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin-player/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin-player/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin-player/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin-player/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin-player/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin-player/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin-player/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin-player/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin-player/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin-player/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin-player/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin-player/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin-player/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin-player/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin-player/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin-player/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin-player/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin-player/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin-player/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa-af/plugin-player/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin-player/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="icon" href="../../assets/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Player</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">C</span>uprins</a>
+    <a href="../../install/index.html"><span class="hot">I</span>nstalare</a>
+    <a href="../themes/index.html"><span class="hot">T</span>eme</a>
+    <a href="../../dev/guides/ro/index.html"><span class="hot">G</span>hiduri</a>
+    <a href="../../dev/reference/index.html"><span class="hot">R</span>eferință</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">L</span>imbă</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin-player/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin-player/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin-player/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin-player/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin-player/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin-player/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin-player/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin-player/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin-player/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin-player/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin-player/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin-player/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin-player/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh-tw/plugin-player/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin-player/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin-player/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin-player/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin-player/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin-player/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin-player/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin-player/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin-player/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin-player/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin-player/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin-player/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin-player/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin-player/index.html" lang="sv">Svenska</a></li>
+<li><a href="index.html" lang="ro" aria-current="true">Română</a></li>
+<li><a href="../../hu/plugin-player/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin-player/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin-player/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin-player/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin-player/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin-player/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin-player/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin-player/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin-player/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin-player/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin-player/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin-player/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin-player/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin-player/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin-player/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin-player/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin-player/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin-player/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin-player/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin-player/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin-player/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin-player/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin-player/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin-player/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin-player/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin-player/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin-player/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin-player/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin-player/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin-player/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin-player/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin-player/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin-player/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa-af/plugin-player/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin-player/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>ont</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Fontul monospațiat al sistemului</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Cuprins</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Cuprins">
+    <div class="frame">
+      <p class="caption">Cuprins</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Ajutor Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Fișiere și directoare</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Panouri</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Operații cu fișiere</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Arhive</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Comparare</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Arbori de directoare</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Alte locuri decât discul</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Lucrul ca root</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Conexiuni</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Marcaje</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Vizualizarea și modificarea fișierelor</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Vizualizatorul</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Editorul</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Macrouri</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Lucrul cu Navigator</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Linia de comandă și consola</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Pornirea Navigator</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Ferestre</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Casete de dialog</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Copiere și lipire</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Setări</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Taste și culori</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Meniul utilizatorului și asocierile de fișiere</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Pluginuri</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Instrumente</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Calculatorul</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Utilitare</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Jocul</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Ajutor despre ajutor</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Pluginuri</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-assistant/index.html">Asistent</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-binaries/index.html">Binare</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-fifteen/index.html">Cincisprezece</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-api/index.html">Client API</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-irc/index.html">Client IRC</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-containers/index.html">Containere și Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vcs/index.html">Control versiuni</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-backups/index.html">Copii de rezervă</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-encryption/index.html">Criptare</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-httpindex/index.html">Directoare HTTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-documents/index.html">Documente</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mail/index.html">E-mail</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-tags/index.html">Etichete</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-photos/index.html">Fotografii</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-git/index.html">Git</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snapshots/index.html">Instantanee</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-processes/index.html">Listă de procese</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mines/index.html">Mine</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-music/index.html">Muzică</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-dirsizes/index.html">Mărimile directoarelor</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-pdftools/index.html">Operații PDF</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-packages/index.html">Pachete</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-share/index.html">Partajare web</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Player</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#redare">Redare</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#playerul">Playerul</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#c%C3%A2nd-navigator-se-%C3%AEnchide">Când Navigator se închide</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#set%C4%83ri">Setări</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-preview/index.html">Previzualizare alăturată</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-projects/index.html">Proiecte</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-reversi/index.html">Reversi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vaults/index.html">Seifuri</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-lsp/index.html">Servere de limbaj</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-services/index.html">Servicii</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-smb/index.html">SMB (partajare Windows)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-klondike/index.html">Solitaire Klondike</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-sudoku/index.html">Sudoku</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin-snake/index.html">Șarpe</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ro" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Player</h1>
+<article>
+<p>Pluginul player redă muzică în fundal cât timp lucrați: selectați melodii sau directoare întregi într-un panou și
+redați-le, iar o fereastră mică arată coada. Folosește <a href="https://mpv.io" rel="noopener" class="external">mpv</a>, care trebuie să fie instalat (pachetul
+<code>mpv</code>); fără el comenzile sunt gri și spun acest lucru.</p>
+<h2 id="redare">Redare<a class="anchor" href="#redare" aria-hidden="true">§</a></h2>
+<p><code>Utilitare &gt; Pluginuri &gt; Coadă de redare</code> sau meniul de clic dreapta (sub <em>Pluginuri</em>) al unui fișier audio ori al
+unui director:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Comandă</th>
+<th>Ce face</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Redare selecție</em></td>
+<td>Redă fișierele selectate (sau cel de sub cursor) acum, în locul a ceea ce era în coadă</td>
+</tr>
+<tr>
+<td><em>Adăugare în coadă</em></td>
+<td>Le adaugă după ce este în coadă; le redă dacă nu se redă nimic</td>
+</tr>
+<tr>
+<td><em>Afișare player</em></td>
+<td>Deschide fereastra cozii</td>
+</tr>
+<tr>
+<td><em>Oprire</em></td>
+<td>Oprește redarea și golește coada</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Un director este redat întreg, cu tot ce conține. Listele de redare (<code>.m3u</code>, <code>.pls</code>, <code>.cue</code>) sunt redate așa cum
+sunt alcătuite.</p>
+<h2 id="playerul">Playerul<a class="anchor" href="#playerul" aria-hidden="true">§</a></h2>
+<p>Fereastra arată ce se redă, cât a avansat, volumul și coada (<code>▶</code> marchează piesa redată). Închiderea ei lasă muzica
+să continue; <em>Afișare player</em> o deschide din nou. Tastele ei:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Tastă</th>
+<th>Ce face</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Space</kbd></td>
+<td>Pauză sau redare din nou</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd></td>
+<td>Redă piesa de sub cursor</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Right</kbd> / <kbd>Ctrl+Left</kbd></td>
+<td>Piesa următoare / anterioară</td>
+</tr>
+<tr>
+<td><kbd>Right</kbd> / <kbd>Left</kbd></td>
+<td>Derulare înainte / înapoi (5 secunde)</td>
+</tr>
+<tr>
+<td><kbd>Gray +</kbd> / <kbd>Gray -</kbd></td>
+<td>Volum mai tare / mai încet</td>
+</tr>
+<tr>
+<td><kbd>Ins</kbd></td>
+<td>Adaugă selecția panoului în coadă</td>
+</tr>
+<tr>
+<td><kbd>Del</kbd></td>
+<td>Scoate din coadă piesa de sub cursor</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Aceleași se găsesc în meniul <em>Player</em> al ferestrei și pot fi reatribuite în <code>Opțiuni &gt; Configurare &gt; Atribuire taste</code>.</p>
+<h2 id="când-navigator-se-închide">Când Navigator se închide<a class="anchor" href="#c%C3%A2nd-navigator-se-%C3%AEnchide" aria-hidden="true">§</a></h2>
+<p>Muzica se oprește. Cu <code>stop_on_exit</code> dezactivată, continuă să cânte, iar următorul Navigator preia aceeași coadă.</p>
+<h2 id="setări">Setări<a class="anchor" href="#set%C4%83ri" aria-hidden="true">§</a></h2>
+<p>În <code>navigator.ini</code>, sub <code>[plugin_player]</code>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Setare</th>
+<th>Ce face</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>enter_plays</code></td>
+<td><kbd>Enter</kbd> pe un fișier audio îl redă, în locul a ceea ce spune <code>extensions.ini</code> (dezactivată la început)</td>
+</tr>
+<tr>
+<td><code>stop_on_exit</code></td>
+<td>Muzica se oprește când Navigator se închide (activată la început)</td>
+</tr>
+<tr>
+<td><code>mpv_options</code></td>
+<td>Cu ce este pornit mpv (<code>--no-video</code> la început: doar sunet)</td>
+</tr>
+<tr>
+<td><code>seek_seconds</code></td>
+<td>Cât de departe derulează <kbd>Left</kbd> și <kbd>Right</kbd> (5)</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Ajutor</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Instalare</a>
+<a href="../plugin-share/index.html" data-key="F3" rel="previous"><span class="key">3</span>Anterioara</a>
+<a href="../plugin-preview/index.html" data-key="F4" rel="next"><span class="key">4</span>Următoarea</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/player/navigator_plugin_player/docs/ro/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Cod sursă</a>
+</footer>
+</body>
+</html>

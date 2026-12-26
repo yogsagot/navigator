@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="lt" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Git - Navigator</title>
+<meta name="description" content="Git papildinys atneša git į Navigator: kiekvieno failo būseną ir šaką skydeliuose bei PyCharm git įrankius -- saugyklos istoriją su jos šakomis, langą pakeitimams paruošti ir komituoti ir šakų...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/lt/plugin-git/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin-git/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin-git/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin-git/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin-git/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin-git/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin-git/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin-git/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin-git/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin-git/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin-git/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin-git/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin-git/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin-git/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh-tw/plugin-git/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin-git/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin-git/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin-git/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin-git/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin-git/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin-git/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin-git/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin-git/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin-git/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin-git/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin-git/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin-git/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin-git/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin-git/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin-git/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin-git/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin-git/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin-git/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin-git/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin-git/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin-git/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin-git/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin-git/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin-git/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin-git/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin-git/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin-git/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin-git/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin-git/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin-git/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin-git/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin-git/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin-git/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin-git/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin-git/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin-git/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin-git/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin-git/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin-git/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin-git/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin-git/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin-git/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin-git/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin-git/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin-git/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin-git/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin-git/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa-af/plugin-git/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin-git/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="icon" href="../../assets/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Git</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">T</span>urinys</a>
+    <a href="../../install/index.html"><span class="hot">Į</span>diegimas</a>
+    <a href="../themes/index.html"><span class="hot">T</span>emos</a>
+    <a href="../../dev/guides/lt/index.html"><span class="hot">V</span>adovai</a>
+    <a href="../../dev/reference/index.html"><span class="hot">Ž</span>inynas</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">K</span>alba</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin-git/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin-git/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin-git/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin-git/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin-git/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin-git/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin-git/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin-git/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin-git/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin-git/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin-git/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin-git/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin-git/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh-tw/plugin-git/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin-git/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin-git/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin-git/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin-git/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin-git/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin-git/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin-git/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin-git/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin-git/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin-git/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin-git/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin-git/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin-git/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin-git/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin-git/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin-git/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin-git/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin-git/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin-git/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin-git/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin-git/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin-git/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin-git/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin-git/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="index.html" lang="lt" aria-current="true">Lietuvių</a></li>
+<li><a href="../../et/plugin-git/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin-git/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin-git/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin-git/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin-git/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin-git/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin-git/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin-git/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin-git/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin-git/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin-git/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin-git/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin-git/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin-git/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin-git/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin-git/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin-git/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin-git/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin-git/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin-git/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin-git/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin-git/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa-af/plugin-git/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin-git/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">Š</span>riftas</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Sistemos lygiaplotis šriftas</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Turinys</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Turinys">
+    <div class="frame">
+      <p class="caption">Turinys</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigator pagalba</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Failai ir katalogai</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Skydeliai</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Failų operacijos</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Archyvai</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Palyginimas</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Katalogų medžiai</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Kitos vietos nei diskas</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Darbas kaip root</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Ryšiai</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Žymelės</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Failų peržiūra ir keitimas</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Peržiūra</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Redaktorius</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Makrokomandos</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Darbas su Navigator</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Komandų eilutė ir konsolė</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Navigator paleidimas</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Langai</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Dialogo langai</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Kopijavimas ir įklijavimas</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Nustatymai</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Klavišai ir spalvos</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Vartotojo meniu ir failų susiejimai</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Papildiniai</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Įrankiai</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Skaičiuotuvas</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Įrankiai</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Žaidimas</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Pagalba apie pagalbą</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Papildiniai</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-api/index.html">API klientas</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-assistant/index.html">Asistentas</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-backups/index.html">Atsarginės kopijos</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-share/index.html">Bendrinimas žiniatinklyje</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-documents/index.html">Dokumentai</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-binaries/index.html">Dvejetainiai failai</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-ftp/index.html">FTP</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Git</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#istorija">Istorija</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#komitavimo-langas">Komitavimo langas</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%C5%A1akos">Šakos</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#b%C5%ABsena-skydeliuose">Būsena skydeliuose</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#nustatymai">Nustatymai</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-player/index.html">Grotuvas</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snake/index.html">Gyvatė</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-httpindex/index.html">HTTP katalogai</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-irc/index.html">IRC klientas</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-lsp/index.html">Kalbos serveriai</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-dirsizes/index.html">Katalogų dydžiai</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-klondike/index.html">Klondaiko pasjansas</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-containers/index.html">Konteineriai ir Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mines/index.html">Minos</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snapshots/index.html">Momentinės kopijos</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-music/index.html">Muzika</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-photos/index.html">Nuotraukos</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-preview/index.html">Padalyta peržiūra</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-packages/index.html">Paketai</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-services/index.html">Paslaugos</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mail/index.html">Paštas</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-pdftools/index.html">PDF įrankiai</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-fifteen/index.html">Penkiolika</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-processes/index.html">Procesų sąrašas</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-projects/index.html">Projektai</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-reversi/index.html">Reversi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vaults/index.html">Seifai</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-smb/index.html">SMB (Windows bendrinimas)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-sudoku/index.html">Sudoku</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vcs/index.html">Versijų valdymas</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-encryption/index.html">Šifravimas</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin-tags/index.html">Žymos</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="lt" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Git</h1>
+<article>
+<p>Git papildinys atneša git į Navigator: kiekvieno failo būseną ir šaką skydeliuose bei PyCharm git įrankius --
+saugyklos istoriją su jos šakomis, langą pakeitimams paruošti ir komituoti ir šakų langelį. Jis dirba su saugykla,
+kurioje yra aktyvus skydelis, ir pats paleidžia komandą <code>git</code>, todėl jam tereikia įdiegto git.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Komanda</th>
+<th>Klavišas</th>
+<th>Ką atveria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Įrankiai &gt; Papildiniai &gt; Git &gt; Istorija</code></td>
+<td><kbd>Ctrl+Shift+G</kbd></td>
+<td><a href="#istorija">Istorija</a></td>
+</tr>
+<tr>
+<td><code>Įrankiai &gt; Papildiniai &gt; Git &gt; Komituoti...</code></td>
+<td><kbd>Alt+Shift+G</kbd></td>
+<td><a href="#komitavimo-langas">Komitavimo langas</a></td>
+</tr>
+<tr>
+<td><code>Įrankiai &gt; Papildiniai &gt; Git &gt; Šakos...</code></td>
+<td><kbd>Ctrl+Shift+B</kbd></td>
+<td><a href="#%C5%A1akos">Šakos</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Klavišas, kurį jau naudoja kitas papildinys ar jūsų pačių klavišų priskyrimai, paliekamas laisvas; <code>Parinktys &gt; Konfigūracija &gt; Klavišų priskyrimai</code> langų klavišus rodo skyriuose <em>Git istorija</em> ir <em>Git komitas</em>. Už saugyklos ribų
+komandos yra pilkos, o meniu pasako kodėl. Skydelio failo kontekstiniame meniu (skyriuje <em>Papildiniai</em>) yra <em>Git: šio
+failo istorija</em>, kuri atveria tik to failo Istoriją.</p>
+<h2 id="istorija">Istorija<a class="anchor" href="#istorija" aria-hidden="true">§</a></h2>
+<p>Kairėje yra šakos: <em>Visos šakos</em>, išregistruotoji (<em>HEAD</em>), vietinės, nutolusios (pagal nutolusią saugyklą) ir žymės.
+<kbd>Enter</kbd> ant šakos parodo jos istoriją.</p>
+<p>Dešinėje yra komitai, naujausi viršuje, kiekvienas su komitų grafu, šakomis ir žymėmis prie jo, tema, autoriumi, data
+ir trumpuoju maišu. Rašomas tekstas patenka į virš jų esančią eilutę <em>Filtras</em>, kuri palieka tik tuos komitus, kurių
+temoje, autoriuje ar maiše yra kiekvienas įvestas žodis. Istorija nuskaito tiek komitų, kiek nurodyta <code>Parinktys &gt; Nustatymai &gt; Git</code> (iš pradžių 1000).</p>
+<p>Po komitais rodomas komitas po žymekliu (jo maišas, autorius, data ir visa žinutė) ir failai, kuriuos jis pakeitė.
+<kbd>Enter</kbd> ar <kbd>F3</kbd> ant failo parodo jį šalia jo versijos prieš komitą.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Klavišas</th>
+<th>Ką daro</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Tab</kbd>, <kbd>Shift+Tab</kbd></td>
+<td>Pereina tarp šakų, komitų ir failų</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd></td>
+<td>Ant šakos parodo jos istoriją; ant komito pereina prie jo failų; ant failo parodo jo pakeitimus</td>
+</tr>
+<tr>
+<td><kbd>F3</kbd></td>
+<td>Failas po žymekliu šalia jo versijos prieš komitą</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+A</kbd></td>
+<td>Visų šakų istorija</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+R</kbd></td>
+<td>Iš naujo nuskaito saugyklą</td>
+</tr>
+<tr>
+<td><kbd>Esc</kbd></td>
+<td>Uždaro langą</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="komitavimo-langas">Komitavimo langas<a class="anchor" href="#komitavimo-langas" aria-hidden="true">§</a></h2>
+<p>Darbinio medžio pakeitimai, suskirstyti į <em>Konfliktai</em>, <em>Paruošti</em>, <em>Pakeitimai</em> ir <em>Nesekami</em>, kiekvienas failas su
+raide, kurią jam suteikia skydeliai: <code>M</code> pakeistas, <code>A</code> pridėtas, <code>D</code> ištrintas, <code>R</code> pervadintas, <code>?</code> nesekamas, <code>U</code>
+konflikte. Failas, pakeistas ir paruoštoje dalyje, ir po jos, rodomas du kartus.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Klavišas</th>
+<th>Ką daro</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Space</kbd>, <kbd>Ins</kbd></td>
+<td>Paruošia failą po žymekliu arba, jei jis paruoštas, jį išima; ant grupės antraštės – visą grupę. Paruošus konflikte esantį failą, jis pažymimas kaip išspręstas</td>
+</tr>
+<tr>
+<td><kbd>Gray +</kbd>, <kbd>Gray -</kbd></td>
+<td>Paruošia visus pakeitimus, išima viską</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd>, <kbd>F3</kbd></td>
+<td>Failas šalia kitos jo versijos: paruoštas failas šalia HEAD versijos, kiti šalia paruoštos</td>
+</tr>
+<tr>
+<td><kbd>F4</kbd></td>
+<td>Redaguoja failą</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Enter</kbd></td>
+<td>Komituoja</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+R</kbd></td>
+<td>Iš naujo nuskaito darbinį medį</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Žinutę parašykite eilutėje <em>Žinutė</em> arba visą ją Navigator redaktoriuje per <em>Žinutė...</em>: išsaugokite ją ten, ir langas
+ją paims atgal. Pažymėkite <em>Taisyti</em>, kad pakeistumėte paskutinį komitą užuot kūrę naują; tuščia žinutė tada užpildoma
+paskutinio komito žinute. <em>Komituoti</em> yra pilkas, kol niekas nėra paruošta arba nėra žinutės. <em>Atšaukti...</em> paklausęs
+atšaukia failo po žymekliu pakeitimus (arba visos grupės, ant jos antraštės); failai, kurių git neseka, nepaliečiami.</p>
+<p>Langas iš naujo nuskaito darbinį medį kiekvieną kartą, kai Navigator išsaugo failą ar baigia kopijuoti, perkelti ar
+trinti.</p>
+<p>Kiti papildiniai gali įtraukti žinutės rašymo būdų į lango meniu <em>Git</em>: assistant papildinio <em>Pasiūlyti žinutę
+(Asistentas)...</em> ją parašo pagal tai, kas paruošta.</p>
+<h2 id="šakos">Šakos<a class="anchor" href="#%C5%A1akos" aria-hidden="true">§</a></h2>
+<p>Šakų langelis: išregistruotoji šaka yra jo pavadinimas, toliau <em>Nauja šaka...</em>, <em>Perjungti į žymą ar versiją...</em>,
+vietinės šakos ir nutolusios. Pasirinkus šaką, atveriama, ką su ja galima padaryti:</p>
+<ul>
+<li><em>Perjungti</em> persijungia į ją. Nutolusi šaka išregistruojama kaip nauja vietinė šaka, kuri ją seka.</li>
+<li><em>Nauja šaka iš čia...</em> sukuria ten prasidedančią šaką ir persijungia į ją.</li>
+<li><em>Sulieti į dabartinę</em> sulieja ją į išregistruotąją šaką. Kai suliejimas sustoja dėl konfliktų, tai praneša langelis:
+išspręskite juos, paruoškite failus Komitavimo lange ir komituokite.</li>
+<li><em>Pervadinti...</em> pervadina vietinę šaką.</li>
+<li><em>Šalinti</em> paklausęs pašalina vietinę šaką. Šaka, kurios komitų nėra jokioje kitoje šakoje, pašalinama tik po antro
+klausimo.</li>
+</ul>
+<p>Kai git atsisako (pavyzdžiui, dėl darbinio medžio pakeitimų, kuriuos perjungimas perrašytų), rodomas jo paties
+pranešimas. Po kiekvieno pakeitimo skydeliai ir atverti papildinio langai iš naujo nuskaito saugyklą.</p>
+<h2 id="būsena-skydeliuose">Būsena skydeliuose<a class="anchor" href="#b%C5%ABsena-skydeliuose" aria-hidden="true">§</a></h2>
+<p>Git darbiniame medyje kiekvienas skydelio rodomas failas ir katalogas baigiasi raide, nuspalvinta <code>Parinktys &gt; Spalvos</code>
+įrašų <em>VCS</em> spalvomis:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Raidė</th>
+<th>Reikšmė</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>M</code></td>
+<td>Pakeistas</td>
+</tr>
+<tr>
+<td><code>A</code></td>
+<td>Pridėtas (paruoštas)</td>
+</tr>
+<tr>
+<td><code>D</code></td>
+<td>Ištrintas</td>
+</tr>
+<tr>
+<td><code>R</code></td>
+<td>Pervadintas ar nukopijuotas</td>
+</tr>
+<tr>
+<td><code>?</code></td>
+<td>Nesekamas</td>
+</tr>
+<tr>
+<td><code>!</code></td>
+<td>Ignoruojamas</td>
+</tr>
+<tr>
+<td><code>U</code></td>
+<td>Nesulietas: konfliktas, kurį reikia išspręsti</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Katalogas gauna stipriausią raidę iš to, kas po juo pakeista (<code>U</code>, tada <code>M</code>, <code>D</code>, <code>R</code>, <code>A</code>, <code>?</code>); ignoruojamas failas
+apie savo katalogą nieko nepasako. Skydelio antraštėje nurodoma šaka ir kiek ji yra priekyje ir atsilieka nuo savo
+upstream šakos (<code>main ↑2↓1</code>; atjungtas HEAD rodo savo komitą), o antraštės paaiškinimas tą patį pasako žodžiais. Šaka
+užleidžia vietą anksčiau, nei kelias būtų sutrumpintas tiek, kad jo nebebūtų galima perskaityti.</p>
+<p>Git nuskaitomas po kiekvieno sąrašo, atskiroje papildinio gijoje, todėl lėtas <code>git status</code> niekada nesulaiko skydelio.
+Įjungus <em>Automatinis atnaujinimas</em> (<code>Parinktys &gt; Failų tvarkytuvė &gt; Sąranka</code>), už Navigator ribų atliktas <code>git add</code> ar
+<code>git commit</code> matomas iš karto. Skaitomas tik vietinis diskas, niekada ne archyvas ar sąrašas <em>Paieška:</em>.</p>
+<h2 id="nustatymai">Nustatymai<a class="anchor" href="#nustatymai" aria-hidden="true">§</a></h2>
+<p><code>Parinktys &gt; Nustatymai &gt; Git</code>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Nustatymas</th>
+<th>Ką daro</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Komitų per kartą</em></td>
+<td>Kiek komitų nuskaito Istorija</td>
+</tr>
+<tr>
+<td><em>Piešti komitų grafą</em></td>
+<td>Grafas šalia temų</td>
+</tr>
+<tr>
+<td><em>Atverti istoriją su visomis šakomis</em></td>
+<td>Istorija pradedama nuo visų šakų istorijos, kitaip nuo išregistruotosios šakos</td>
+</tr>
+<tr>
+<td><em>Git būsena</em></td>
+<td>Kiekvieno failo raidė ir šaka skydeliuose (<a href="#b%C5%ABsena-skydeliuose">Būsena skydeliuose</a>)</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Pagalba</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Įdiegimas</a>
+<a href="../plugin-ftp/index.html" data-key="F3" rel="previous"><span class="key">3</span>Ankstesnis</a>
+<a href="../plugin-player/index.html" data-key="F4" rel="next"><span class="key">4</span>Kitas</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/git/navigator_plugin_git/docs/lt/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Išeities kodas</a>
+</footer>
+</body>
+</html>

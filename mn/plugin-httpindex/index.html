@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="mn" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HTTP хавтаснууд - Navigator</title>
+<meta name="description" content="HTTP хавтаснуудын плагин нь вэб серверийн хавтасны жагсаалтыг самбарт нээнэ: Apache, nginx, lighttpd, Caddy эсвэл python -m http.server-ийн хавтаснаас үүсгэдэг хуудсууд, жишээ нь дистрибутивийн...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/mn/plugin-httpindex/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin-httpindex/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin-httpindex/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin-httpindex/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin-httpindex/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin-httpindex/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin-httpindex/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin-httpindex/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin-httpindex/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin-httpindex/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin-httpindex/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin-httpindex/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin-httpindex/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin-httpindex/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh-tw/plugin-httpindex/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin-httpindex/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin-httpindex/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin-httpindex/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin-httpindex/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin-httpindex/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin-httpindex/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin-httpindex/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin-httpindex/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin-httpindex/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin-httpindex/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin-httpindex/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin-httpindex/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin-httpindex/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin-httpindex/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin-httpindex/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin-httpindex/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin-httpindex/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin-httpindex/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin-httpindex/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin-httpindex/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin-httpindex/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin-httpindex/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin-httpindex/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin-httpindex/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin-httpindex/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin-httpindex/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin-httpindex/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin-httpindex/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin-httpindex/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin-httpindex/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin-httpindex/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin-httpindex/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin-httpindex/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin-httpindex/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin-httpindex/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin-httpindex/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin-httpindex/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin-httpindex/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin-httpindex/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin-httpindex/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin-httpindex/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin-httpindex/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin-httpindex/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin-httpindex/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin-httpindex/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin-httpindex/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin-httpindex/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa-af/plugin-httpindex/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin-httpindex/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="icon" href="../../assets/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">HTTP хавтаснууд</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">А</span>гуулга</a>
+    <a href="../../install/index.html"><span class="hot">С</span>уулгах</a>
+    <a href="../themes/index.html"><span class="hot">З</span>агварууд</a>
+    <a href="../../dev/guides/mn/index.html"><span class="hot">Г</span>арын авлага</a>
+    <a href="../../dev/reference/index.html"><span class="hot">Л</span>авлах</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">Х</span>эл</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin-httpindex/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin-httpindex/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin-httpindex/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin-httpindex/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin-httpindex/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin-httpindex/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin-httpindex/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin-httpindex/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin-httpindex/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin-httpindex/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin-httpindex/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin-httpindex/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin-httpindex/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh-tw/plugin-httpindex/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin-httpindex/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin-httpindex/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin-httpindex/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin-httpindex/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin-httpindex/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin-httpindex/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin-httpindex/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin-httpindex/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin-httpindex/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin-httpindex/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin-httpindex/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin-httpindex/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin-httpindex/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin-httpindex/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin-httpindex/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin-httpindex/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin-httpindex/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin-httpindex/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin-httpindex/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin-httpindex/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin-httpindex/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin-httpindex/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin-httpindex/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin-httpindex/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin-httpindex/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin-httpindex/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin-httpindex/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin-httpindex/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin-httpindex/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin-httpindex/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin-httpindex/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin-httpindex/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin-httpindex/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin-httpindex/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin-httpindex/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin-httpindex/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin-httpindex/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin-httpindex/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin-httpindex/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin-httpindex/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin-httpindex/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin-httpindex/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin-httpindex/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin-httpindex/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="index.html" lang="mn" aria-current="true">Монгол</a></li>
+<li><a href="../../ku/plugin-httpindex/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin-httpindex/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa-af/plugin-httpindex/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin-httpindex/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">Ф</span>онт</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Системийн тогтмол өргөнтэй фонт</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Агуулга</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Агуулга">
+    <div class="frame">
+      <p class="caption">Агуулга</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigator тусламж</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Файл ба хавтас</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Самбарууд</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Файлын үйлдлүүд</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Архивууд</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Харьцуулах</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Хавтасны мод</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Дискнээс өөр газрууд</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Root-ээр ажиллах</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Холболтууд</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Хавчуурга</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Файл харах ба өөрчлөх</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Харагч</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Засварлагч</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Макро</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Navigator-той ажиллах</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Тушаалын мөр ба консол</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Navigator эхлүүлэх</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Цонх</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Харилцах цонх</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Хуулах ба буулгах</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Тохиргоо</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Товч ба өнгө</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Хэрэглэгчийн цэс ба файлын холбоо</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Плагинууд</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Хэрэгслүүд</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Тооны машин</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Хэрэгсэл</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Тоглоом</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Тусламжийн тухай</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Плагинууд</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-api/index.html">API клиент</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-git/index.html">Git</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">HTTP хавтаснууд</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%D0%BD%D1%8D%D1%8D%D1%85">Нээх</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%D1%8E%D1%83-%D1%85%D0%B0%D1%80%D0%B0%D0%B3%D0%B4%D0%B0%D1%85-%D0%B2%D1%8D">Юу харагдах вэ</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#%D0%BD%D1%83%D1%83%D1%86-%D2%AF%D0%B3">Нууц үг</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-irc/index.html">IRC клиент</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-pdftools/index.html">PDF хэрэгсэл</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-smb/index.html">SMB (Windows хуваалцсан хавтас)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snapshots/index.html">Агшин зургууд</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-fifteen/index.html">Арван тавын таавар</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-packages/index.html">Багцууд</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-documents/index.html">Бичиг баримт</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-share/index.html">Вэб хуваалцах</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-photos/index.html">Гэрэл зураг</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-klondike/index.html">Клондайк пасьянс</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-containers/index.html">Контейнер ба Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mines/index.html">Мина</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snake/index.html">Могой</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-backups/index.html">Нөөц</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-processes/index.html">Процессын жагсаалт</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-reversi/index.html">Реверси</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vaults/index.html">Сейфүүд</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-sudoku/index.html">Судоку</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-player/index.html">Тоглуулагч</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-assistant/index.html">Туслах</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-projects/index.html">Төслүүд</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-dirsizes/index.html">Хавтасны хэмжээ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-binaries/index.html">Хоёртын файлууд</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-preview/index.html">Хуваасан урьдчилан харах</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vcs/index.html">Хувилбарын хяналт</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-lsp/index.html">Хэлний серверүүд</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-music/index.html">Хөгжим</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-encryption/index.html">Шифрлэлт</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-tags/index.html">Шошго</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mail/index.html">Шуудан</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin-services/index.html">Үйлчилгээ</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="mn" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">HTTP хавтаснууд</h1>
+<article>
+<p>HTTP хавтаснуудын плагин нь вэб серверийн хавтасны жагсаалтыг самбарт нээнэ: Apache, nginx, lighttpd, Caddy эсвэл <code>python -m http.server</code>-ийн хавтаснаас үүсгэдэг хуудсууд, жишээ нь дистрибутивийн толин сервер, бүтээх серверийн татаж авах файлууд эсвэл хамт ажиллагчийн хуваалцсан хавтас. Тэдгээрийн файлуудыг хавтасных шиг жагсаана. <kbd>F3</kbd> нэгийг харуулна, <kbd>F5</kbd> файлуудыг нөгөө самбар руу гадагш хуулна, <kbd>Enter</kbd> хавтас руу орно.</p>
+<h2 id="нээх">Нээх<a class="anchor" href="#%D0%BD%D1%8D%D1%8D%D1%85" aria-hidden="true">§</a></h2>
+<ul>
+<li><code>Хэрэгсэл &gt; Холболт &gt; HTTP хавтас...</code> эсвэл <kbd>Alt+F1</kbd>/<kbd>Alt+F2</kbd> жагсаалтын <em>Холболт</em> доторх <em>HTTP хавтас...</em>: хаягийг бичнэ үү, жишээ нь <code>https://mirror.example.org/pub/</code>.</li>
+<li>Эхлэхдээ тушаалын мөрөөс: <code>nav https://mirror.example.org/pub/</code>.</li>
+</ul>
+<p><kbd>Alt+H</kbd> (Салгах) нь бусад холболтын адил үүнийг хаана.</p>
+<h2 id="юу-харагдах-вэ">Юу харагдах вэ<a class="anchor" href="#%D1%8E%D1%83-%D1%85%D0%B0%D1%80%D0%B0%D0%B3%D0%B4%D0%B0%D1%85-%D0%B2%D1%8D" aria-hidden="true">§</a></h2>
+<p>Нэрс нь хуудасны холбоосуудаас гарна: тэр хавтас доторх ямар нэг зүйл рүү заасан холбоос бүр нэг бичлэг болох ба <code>/</code>-ээр төгссөн нь хавтас юм. Өөр газар руу заасан холбоосууд, хуудасны эрэмбэлэх холбоосууд болон түүний эцэг хавтсыг орхино. Цаг болон хэмжээ нь хуудасны харуулж буй зүйл юм. Олон сервер хэмжээг тойрдог (<code>12K</code>) тул самбарын хэмжээнүүд ойролцоо байж болно; харах эсвэл хуулах үед ашиглах хэмжээ нь серверийн яг хэмжээ юм.</p>
+<p>Сервер зөвшөөрвөл <kbd>F3</kbd> том файлыг хэсэг хэсгээр уншдаг тул том файл даруй нээгдэнэ. Үгүй бол файлыг эхлээд бүтнээр нь татна. Юу ч бичих боломжгүй: самбар руу хуулах, устгах, нэр солих, хавтас үүсгэх нь саарал (идэвхгүй) байна.</p>
+<h2 id="нууц-үг">Нууц үг<a class="anchor" href="#%D0%BD%D1%83%D1%83%D1%86-%D2%AF%D0%B3" aria-hidden="true">§</a></h2>
+<p>Нууц үг шаарддаг сервер нь хаягт нэвтрэх нэр шаардана: <code>https://ann@files.example.org/private/</code>. Дараа нь Navigator нууц үгийг асууна, <em>Түлхүүрийн санд хадгалах</em> нь үүнийг ажлын талбарын түлхүүрийн санд хадгална. Үүнийг зөвхөн тэр сервер рүү илгээх ба сервер хаашаа ч дахин чиглүүлсэн тийш дамжуулахгүй.</p>
+<p>Нууц үг шаарддаг бүх зүйлд <code>https://</code> хаягийг илүүд үзнэ үү: <code>http://</code>-ээр нууц үг шифрлэгдээгүй дамжина.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Тусламж</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Суулгах</a>
+<a href="../plugin-git/index.html" data-key="F3" rel="previous"><span class="key">3</span>Өмнөх</a>
+<a href="../plugin-irc/index.html" data-key="F4" rel="next"><span class="key">4</span>Дараах</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/httpindex/navigator_plugin_httpindex/docs/mn/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Эх код</a>
+</footer>
+</body>
+</html>

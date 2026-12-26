@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="zh-TW" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amazon S3 - Navigator</title>
+<meta name="description" content="S3 外掛程式在面板中開啟儲存桶：Amazon S3 上的，或任何使用其協定的服務上的，例如 MinIO、Ceph、Cloudflare R2、Backblaze B2、Wasabi 或 DigitalOcean Spaces。瀏覽它們，檢視和編輯檔案，並用 F5 將檔案複製進去或複製出來。它需要 boto3 Python 套件，安裝外掛程式時會一併安裝。">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/zh-tw/plugin-s3/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin-s3/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin-s3/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin-s3/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin-s3/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin-s3/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin-s3/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin-s3/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin-s3/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin-s3/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin-s3/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin-s3/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin-s3/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin-s3/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh-tw/plugin-s3/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin-s3/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin-s3/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin-s3/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin-s3/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin-s3/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin-s3/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin-s3/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin-s3/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin-s3/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin-s3/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin-s3/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin-s3/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin-s3/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin-s3/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin-s3/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin-s3/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin-s3/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin-s3/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin-s3/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin-s3/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin-s3/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin-s3/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin-s3/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin-s3/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin-s3/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin-s3/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin-s3/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin-s3/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin-s3/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin-s3/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin-s3/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin-s3/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin-s3/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin-s3/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin-s3/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin-s3/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin-s3/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin-s3/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin-s3/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin-s3/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin-s3/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin-s3/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin-s3/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin-s3/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin-s3/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin-s3/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin-s3/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa-af/plugin-s3/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin-s3/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="icon" href="../../assets/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Amazon S3</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">目</span>錄</a>
+    <a href="../../install/index.html"><span class="hot">安</span>裝</a>
+    <a href="../themes/index.html"><span class="hot">主</span>題</a>
+    <a href="../../dev/guides/zh-tw/index.html"><span class="hot">指</span>南</a>
+    <a href="../../dev/reference/index.html"><span class="hot">參</span>考</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">語</span>言</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin-s3/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin-s3/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin-s3/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin-s3/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin-s3/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin-s3/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin-s3/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin-s3/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin-s3/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin-s3/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin-s3/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin-s3/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin-s3/index.html" lang="ko">한국어</a></li>
+<li><a href="index.html" lang="zh-TW" aria-current="true">繁體中文</a></li>
+<li><a href="../../uk/plugin-s3/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin-s3/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin-s3/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin-s3/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin-s3/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin-s3/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin-s3/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin-s3/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin-s3/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin-s3/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin-s3/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin-s3/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin-s3/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin-s3/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin-s3/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin-s3/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin-s3/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin-s3/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin-s3/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin-s3/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin-s3/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin-s3/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin-s3/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin-s3/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin-s3/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin-s3/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin-s3/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin-s3/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin-s3/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin-s3/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin-s3/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin-s3/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin-s3/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin-s3/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin-s3/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin-s3/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin-s3/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin-s3/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin-s3/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin-s3/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin-s3/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin-s3/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin-s3/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin-s3/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin-s3/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin-s3/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin-s3/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa-af/plugin-s3/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin-s3/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">字</span>型</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> 系統等寬字型</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ 目錄</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="目錄">
+    <div class="frame">
+      <p class="caption">目錄</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigator 說明</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> 檔案與目錄</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">面板</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">檔案操作</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">壓縮檔</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">比較</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">目錄樹</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">磁碟以外的位置</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">以 root 身分工作</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">連線</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">書籤</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> 檢視與修改檔案</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">檢視器</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">編輯器</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">巨集</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> 使用 Navigator</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">命令列與主控台</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">啟動 Navigator</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">視窗</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">對話方塊</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">複製與貼上</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">設定</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">按鍵與顏色</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">使用者選單與檔案關聯</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">外掛</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> 工具</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">計算機</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">公用程式</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">遊戲</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">說明的說明</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> 外掛</button></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Amazon S3</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%E9%96%8B%E5%95%9F%E5%84%B2%E5%AD%98%E6%A1%B6">開啟儲存桶</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%E9%A1%AF%E7%A4%BA%E7%9A%84%E5%85%A7%E5%AE%B9">顯示的內容</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#%E5%A4%B1%E6%95%97%E6%99%82">失敗時</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-api/index.html">API 用戶端</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-git/index.html">Git</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-httpindex/index.html">HTTP 目錄</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-irc/index.html">IRC 用戶端</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-pdftools/index.html">PDF 工具</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-smb/index.html">SMB (Windows 共用)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-binaries/index.html">二進位檔</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vaults/index.html">保險庫</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-backups/index.html">備份</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-klondike/index.html">克朗代克接龍</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-preview/index.html">分割預覽</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-encryption/index.html">加密</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-assistant/index.html">助理</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-containers/index.html">容器與 Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-projects/index.html">專案</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snapshots/index.html">快照</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-player/index.html">播放器</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-fifteen/index.html">數字推盤</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-sudoku/index.html">數獨</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-documents/index.html">文件</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-services/index.html">服務</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-tags/index.html">標籤</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vcs/index.html">版本控制</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-dirsizes/index.html">目錄大小</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-photos/index.html">相片</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-share/index.html">網頁分享</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-processes/index.html">行程清單</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-lsp/index.html">語言伺服器</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snake/index.html">貪食蛇</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mines/index.html">踩地雷</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-packages/index.html">軟體包</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mail/index.html">郵件</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-music/index.html">音樂</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin-reversi/index.html">黑白棋</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="zh-TW" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Amazon S3</h1>
+<article>
+<p>S3 外掛程式在面板中開啟儲存桶：Amazon S3 上的，或任何使用其協定的服務上的，例如 MinIO、Ceph、Cloudflare R2、Backblaze B2、Wasabi 或 DigitalOcean Spaces。瀏覽它們，檢視和編輯檔案，並用 <kbd>F5</kbd> 將檔案複製進去或複製出來。它需要 <code>boto3</code> Python 套件，安裝外掛程式時會一併安裝。</p>
+<h2 id="開啟儲存桶">開啟儲存桶<a class="anchor" href="#%E9%96%8B%E5%95%9F%E5%84%B2%E5%AD%98%E6%A1%B6" aria-hidden="true">§</a></h2>
+<p><code>工具 &gt; 連結 &gt; S3 (Amazon S3)...</code>（或 <kbd>Alt+F1</kbd>/<kbd>Alt+F2</kbd> 方塊中 <em>連結</em> 底下的 <em>S3</em>）會開啟一個與其他協定相同的連結管理員（見說明的 <em>連線</em> 頁面），其中有以下幾行：</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>行</th>
+<th>說明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>端點</em></td>
+<td>服務的位址。新連結以 Amazon 的位址 <code>s3.amazonaws.com</code> 開始；<code>s3.eu-west-1.amazonaws.com</code> 這類區域位址也可以。任何其他位址，例如 <code>minio.lan:9000</code>，都是一個獨立的服務</td>
+</tr>
+<tr>
+<td><em>存取金鑰</em></td>
+<td>您的身分。留空則使用已設定好的 AWS 憑證（環境變數、<code>~/.aws</code>、執行個體的角色）；填入 <code>~/.aws</code> 中某個設定檔的名稱則使用該設定檔；其他任何內容都視為存取金鑰 ID，其私密金鑰會以密碼的方式詢問</td>
+</tr>
+<tr>
+<td><em>儲存桶/目錄</em></td>
+<td>面板起始的儲存桶，以及其中的一個目錄。留空則列出所有儲存桶</td>
+</tr>
+<tr>
+<td><em>使用 TLS 加密 (HTTPS)</em></td>
+<td>勾選時，透過 HTTPS 存取服務（<code>s3://</code>）；未勾選時，透過一般 HTTP 存取（<code>s3+http://</code>），相鄰機器上的 MinIO 通常就是如此</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>詢問私密金鑰時，可以將其儲存在桌面的金鑰環中；它絕不會被寫到其他任何地方。</p>
+<p>從命令列：<code>nav s3://s3.amazonaws.com/bucket/dir</code> 或 <code>nav s3+http://KEY@minio.lan:9000/bucket</code>。</p>
+<h2 id="顯示的內容">顯示的內容<a class="anchor" href="#%E9%A1%AF%E7%A4%BA%E7%9A%84%E5%85%A7%E5%AE%B9" aria-hidden="true">§</a></h2>
+<p>根目錄列出該帳戶的儲存桶。沒有列出權限的金鑰仍可依名稱開啟儲存桶。在儲存桶內部，目錄就是物件名稱中到 <code>/</code> 為止的前綴。</p>
+<ul>
+<li>複製進去的檔案會整體上傳：大檔案在讀取的同時分段上傳。</li>
+<li>重新命名檔案會在伺服器上複製它並刪除原檔案。目錄會先複製，再刪除。</li>
+<li>物件沒有可設定的權限、擁有者或連結，其時間為上傳的時間。</li>
+</ul>
+<h2 id="失敗時">失敗時<a class="anchor" href="#%E5%A4%B1%E6%95%97%E6%99%82" aria-hidden="true">§</a></h2>
+<p>無法連上的端點會關閉連線，面板回到磁碟。錯誤的私密金鑰會被再次詢問。完全沒有憑證時，Navigator 會提示您提供存取金鑰，或在 <code>~/.aws</code> 中設定一個。</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>說明</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>安裝</a>
+<a href="../help.html" data-key="F3" rel="previous"><span class="key">3</span>上一頁</a>
+<a href="../plugin-api/index.html" data-key="F4" rel="next"><span class="key">4</span>下一頁</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/s3/navigator_plugin_s3/docs/zh_TW/README.md" data-key="F8" rel="noopener"><span class="key">8</span>原始碼</a>
+</footer>
+</body>
+</html>

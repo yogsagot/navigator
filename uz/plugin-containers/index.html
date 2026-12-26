@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="uz" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Konteynerlar va Android - Navigator</title>
+<meta name="description" content="Konteynerlar va Android plagini ishlab turgan Docker yoki Podman konteyneri ichidagi yoxud Android telefon yoki planshetidagi fayllarni panelda ochadi: ularni koʻzdan kechiring, koʻring va...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/uz/plugin-containers/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin-containers/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin-containers/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin-containers/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin-containers/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin-containers/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin-containers/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin-containers/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin-containers/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin-containers/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin-containers/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin-containers/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin-containers/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin-containers/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh-tw/plugin-containers/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin-containers/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin-containers/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin-containers/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin-containers/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin-containers/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin-containers/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin-containers/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin-containers/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin-containers/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin-containers/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin-containers/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin-containers/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin-containers/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin-containers/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin-containers/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin-containers/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin-containers/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin-containers/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin-containers/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin-containers/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin-containers/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin-containers/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin-containers/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin-containers/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin-containers/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin-containers/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin-containers/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin-containers/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin-containers/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin-containers/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin-containers/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin-containers/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin-containers/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin-containers/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin-containers/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin-containers/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin-containers/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin-containers/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin-containers/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin-containers/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin-containers/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin-containers/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin-containers/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin-containers/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin-containers/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin-containers/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin-containers/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa-af/plugin-containers/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin-containers/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="icon" href="../../assets/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Konteynerlar va Android</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">M</span>undarija</a>
+    <a href="../../install/index.html"><span class="hot">O</span>ʻrnatish</a>
+    <a href="../themes/index.html"><span class="hot">M</span>avzular</a>
+    <a href="../../dev/guides/uz/index.html"><span class="hot">Q</span>oʻllanmalar</a>
+    <a href="../../dev/reference/index.html"><span class="hot">M</span>aʼlumotnoma</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">T</span>il</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin-containers/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin-containers/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin-containers/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin-containers/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin-containers/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin-containers/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin-containers/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin-containers/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin-containers/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin-containers/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin-containers/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin-containers/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin-containers/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh-tw/plugin-containers/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin-containers/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin-containers/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin-containers/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin-containers/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin-containers/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin-containers/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin-containers/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin-containers/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin-containers/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin-containers/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin-containers/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin-containers/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin-containers/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin-containers/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin-containers/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin-containers/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin-containers/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin-containers/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin-containers/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin-containers/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin-containers/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin-containers/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin-containers/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin-containers/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin-containers/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin-containers/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin-containers/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin-containers/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin-containers/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin-containers/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin-containers/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="index.html" lang="uz" aria-current="true">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin-containers/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin-containers/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin-containers/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin-containers/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin-containers/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin-containers/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin-containers/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin-containers/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin-containers/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin-containers/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin-containers/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin-containers/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin-containers/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin-containers/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin-containers/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa-af/plugin-containers/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin-containers/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">S</span>hrift</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Tizimning bir xil kenglikdagi shrifti</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Mundarija</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Mundarija">
+    <div class="frame">
+      <p class="caption">Mundarija</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigator yordami</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Fayllar va jildlar</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Panellar</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Fayl amallari</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Arxivlar</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Solishtirish</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Jildlar daraxtlari</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Diskdan boshqa joylar</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Root sifatida ishlash</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Ulanishlar</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Xatchoʻplar</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Fayllarni koʻrish va oʻzgartirish</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Koʻruvchi</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Muharrir</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Makroslar</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Navigator bilan ishlash</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Buyruq satri va konsol</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Navigatorni ishga tushirish</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Oynalar</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Muloqot oynalari</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Nusxalash va qoʻyish</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Sozlamalar</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Tugmalar va ranglar</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Foydalanuvchi menyusi va fayl assotsiatsiyalari</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Plaginlar</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Vositalar</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Kalkulyator</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Yordamchi dasturlar</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Oʻyin</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Yordam haqida yordam</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Plaginlar</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-api/index.html">API mijozi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-binaries/index.html">Binar fayllar</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-photos/index.html">Fotosuratlar</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-git/index.html">Git</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-httpindex/index.html">HTTP jildlar</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-documents/index.html">Hujjatlar</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snake/index.html">Ilon</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-irc/index.html">IRC mijoz</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-processes/index.html">Jarayonlar roʻyxati</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-dirsizes/index.html">Jild oʻlchamlari</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-klondike/index.html">Klondayk pasyansi</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Konteynerlar va Android</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#konteyner-yoki-qurilmani-ochish">Konteyner yoki qurilmani ochish</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#nimalar-ishlaydi">Nimalar ishlaydi</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#u-yerda-shell">U yerda shell</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-projects/index.html">Loyihalar</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mines/index.html">Minalar</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-music/index.html">Musiqa</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-fifteen/index.html">Oʻn beshlik</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-packages/index.html">Paketlar</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-pdftools/index.html">PDF vositalari</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-player/index.html">Pleyer</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mail/index.html">Pochta</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-reversi/index.html">Reversi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vaults/index.html">Seyflar</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-encryption/index.html">Shifrlash</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-smb/index.html">SMB (Windows umumiy papkasi)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snapshots/index.html">Snapshotlar</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-sudoku/index.html">Sudoku</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-tags/index.html">Teglar</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-lsp/index.html">Til serverlari</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-share/index.html">Veb ulashish</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vcs/index.html">Versiyalar nazorati</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-services/index.html">Xizmatlar</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-preview/index.html">Yonma-yon oldindan koʻrish</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-assistant/index.html">Yordamchi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin-backups/index.html">Zaxira nusxalar</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="uz" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Konteynerlar va Android</h1>
+<article>
+<p>Konteynerlar va Android plagini ishlab turgan Docker yoki Podman konteyneri ichidagi yoxud Android telefon yoki
+planshetidagi fayllarni panelda ochadi: ularni koʻzdan kechiring, koʻring va tahrirlang, <kbd>F5</kbd> bilan fayllarni
+ichkariga va tashqariga nusxalang. U yerda shell ham ochadi. Har bir qadam buyruq ishga tushiradi: <code>docker exec</code>,
+<code>podman exec</code> yoki <code>adb shell</code>, shuning uchun buyruq oʻrnatilgan boʻlishi kerak. Buyrugʻi yoʻq band kulrang
+boʻladi, uning maslahati esa nimani oʻrnatish kerakligini aytadi.</p>
+<h2 id="konteyner-yoki-qurilmani-ochish">Konteyner yoki qurilmani ochish<a class="anchor" href="#konteyner-yoki-qurilmani-ochish" aria-hidden="true">§</a></h2>
+<p><code>Yordamchi dasturlar &gt; Ulanish &gt; Docker konteyneri...</code>, <em>Podman konteyneri...</em> yoki <em>Android qurilmasi (adb)...</em>
+(ular <kbd>Alt+F1</kbd>/<kbd>Alt+F2</kbd> oynasida <em>Havola</em> ostida ham bor) boshqa protokollarniki kabi ulanishlar menejerini ochadi.
+Saqlangan ulanishlaringiz ostida u hozir mavjud narsalarni roʻyxatlaydi: ishlab turgan konteynerlarni obrazlari bilan
+yoki ulangan qurilmalarni modellari bilan. Birini tanlang va <em>Bogʻlanish</em> tugmasini bosing. <kbd>Ctrl+R</kbd> roʻyxatni qayta
+oʻqiydi, <em>Yangi</em> esa tanlanganini saqlangan ulanish sifatida saqlab qoʻyadi.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Satr</th>
+<th>Bu nima</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Konteyner</em></td>
+<td>Konteyner nomi yoki ID si</td>
+</tr>
+<tr>
+<td><em>Foydalanuvchi</em></td>
+<td>Konteyner ichida kim nomidan ishga tushirish (<code>exec -u</code>). Boʻsh boʻlsa, konteynerning oʻz foydalanuvchisi</td>
+</tr>
+<tr>
+<td><em>Seriya №</em></td>
+<td>Qurilmaning seriya raqami, <code>adb devices</code> uni qanday koʻrsatsa shunday. Tarmoqdagi qurilmada porti ham boʻladi</td>
+</tr>
+<tr>
+<td><em>Jild</em></td>
+<td>Panel qayerdan boshlanadi. Boʻsh boʻlsa, konteynerning ishchi jildi yoki qurilmada <code>/sdcard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Buyruq satridan: <code>nav docker://web/srv</code>, <code>nav podman://box/</code> yoki <code>nav adb://R58M123ABC/sdcard/DCIM</code>.</p>
+<p>Qurilmada USB orqali sozlash (USB debugging) yoqilgan va bu kompyuterga ruxsat berilgan boʻlishi kerak. Hali ruxsat
+bermagan qurilma <em>unauthorized</em> deb koʻrsatiladi; qurilmada ruxsat bering, soʻng yana urinib koʻring.</p>
+<h2 id="nimalar-ishlaydi">Nimalar ishlaydi<a class="anchor" href="#nimalar-ishlaydi" aria-hidden="true">§</a></h2>
+<p>Koʻrish, tahrirlash, ichkariga va tashqariga nusxalash, jild yaratish, nomini oʻzgartirish, oʻchirish, atributlar va
+havolalar serverdagidek hammasi ishlaydi. Konteyner fayllarini oʻqish uchun unda shell (<code>sh</code>) va odatiy vositalar
+(<code>ls</code>, <code>stat</code>, <code>cat</code>) boʻlishi kerak; ularsiz qurilgan konteynerni ochib boʻlmaydi, Navigator buni aytadi.
+Koʻrsatilib turganda toʻxtagan konteyner ulanishni yopadi va panel diskka qaytadi.</p>
+<h2 id="u-yerda-shell">U yerda shell<a class="anchor" href="#u-yerda-shell" aria-hidden="true">§</a></h2>
+<p><code>Yordamchi dasturlar &gt; Masofaviy shell &gt; Docker konteyneri...</code>, <em>Podman konteyneri...</em> yoki <em>Android qurilmasi
+(adb)...</em> xuddi shu ulanishlar menejerida joy tanlaydi va u yerda oynada shell ochadi: foydalanuvchining login shelli
+bilan <code>docker exec -it</code> yoki <code>adb shell</code>, tanlangan jildda. Shell tugaganda oyna yopiladi, buyruqning oʻzi
+muvaffaqiyatsiz boʻlganda esa sababini oʻqiy olishingiz uchun ochiq qoladi.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Yordam</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Oʻrnatish</a>
+<a href="../plugin-klondike/index.html" data-key="F3" rel="previous"><span class="key">3</span>Oldingi</a>
+<a href="../plugin-k8s/index.html" data-key="F4" rel="next"><span class="key">4</span>Keyingi</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/containers/navigator_plugin_containers/docs/uz/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Manba kodi</a>
+</footer>
+</body>
+</html>

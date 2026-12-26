@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="lv" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atskaņotājs - Navigator</title>
+<meta name="description" content="Atskaņotāja spraudnis atskaņo mūziku fonā, kamēr jūs strādājat: atlasiet panelī dziesmas vai veselas direktorijas un atskaņojiet tās, un neliels logs rāda rindu. Tas izmanto mpv, kam jābūt...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/lv/plugin-player/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin-player/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin-player/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin-player/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin-player/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin-player/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin-player/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin-player/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin-player/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin-player/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin-player/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin-player/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin-player/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin-player/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh-tw/plugin-player/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin-player/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin-player/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin-player/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin-player/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin-player/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin-player/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin-player/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin-player/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin-player/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin-player/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin-player/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin-player/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin-player/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin-player/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin-player/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin-player/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin-player/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin-player/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin-player/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin-player/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin-player/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin-player/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin-player/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin-player/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin-player/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin-player/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin-player/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin-player/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin-player/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin-player/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin-player/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin-player/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin-player/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin-player/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin-player/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin-player/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin-player/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin-player/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin-player/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin-player/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin-player/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin-player/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin-player/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin-player/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin-player/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin-player/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin-player/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa-af/plugin-player/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin-player/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="icon" href="../../assets/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Atskaņotājs</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">S</span>aturs</a>
+    <a href="../../install/index.html"><span class="hot">I</span>nstalēšana</a>
+    <a href="../themes/index.html"><span class="hot">T</span>ēmas</a>
+    <a href="../../dev/guides/lv/index.html"><span class="hot">C</span>eļveži</a>
+    <a href="../../dev/reference/index.html"><span class="hot">R</span>okasgrāmata</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">V</span>aloda</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin-player/index.html" lang="en">English</a></li>
+<li><a href="index.html" lang="lv" aria-current="true">Latviešu</a></li>
+<li><a href="../../ru/plugin-player/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin-player/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin-player/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin-player/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin-player/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin-player/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin-player/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin-player/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin-player/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin-player/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin-player/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh-tw/plugin-player/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin-player/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin-player/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin-player/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin-player/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin-player/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin-player/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin-player/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin-player/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin-player/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin-player/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin-player/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin-player/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin-player/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin-player/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin-player/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin-player/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin-player/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin-player/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin-player/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin-player/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin-player/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin-player/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin-player/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin-player/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin-player/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin-player/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin-player/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin-player/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin-player/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin-player/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin-player/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin-player/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin-player/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin-player/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin-player/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin-player/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin-player/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin-player/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin-player/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin-player/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin-player/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin-player/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin-player/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin-player/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin-player/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin-player/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin-player/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa-af/plugin-player/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin-player/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">F</span>onts</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Sistēmas vienplatuma</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Saturs</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Saturs">
+    <div class="frame">
+      <p class="caption">Saturs</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigator palīdzība</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Faili un direktorijas</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Paneļi</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Failu darbības</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Arhīvi</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Salīdzināšana</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Direktoriju koki</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Vietas ārpus diska</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Darbs kā root</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Savienojumi</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Grāmatzīmes</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Failu aplūkošana un mainīšana</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Skatītājs</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Redaktors</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Makro</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Darbs ar Navigator</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Komandrinda un konsole</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Navigator palaišana</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Logi</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Dialoglodziņi</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Kopēšana un ielīmēšana</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Iestatījumi</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Taustiņi un krāsas</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Lietotāja izvēlne un failu asociācijas</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Spraudņi</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Rīki</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Kalkulators</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Rīki</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Spēle</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Palīdzība par palīdzību</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Spraudņi</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-api/index.html">API klients</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-assistant/index.html">Asistents</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Atskaņotājs</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#atska%C5%86o%C5%A1ana">Atskaņošana</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#atska%C5%86ot%C4%81ja-logs">Atskaņotāja logs</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#kad-navigator-beidz-darbu">Kad Navigator beidz darbu</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#uzst%C4%81d%C4%ABjumi">Uzstādījumi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-binaries/index.html">Binārie faili</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-tags/index.html">Birkas</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-preview/index.html">Dalītais priekšskatījums</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-dirsizes/index.html">Direktoriju izmēri</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-documents/index.html">Dokumenti</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-photos/index.html">Foto</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-git/index.html">Git</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-httpindex/index.html">HTTP direktorijas</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-irc/index.html">IRC klients</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-klondike/index.html">Klondaikas pasjanss</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-containers/index.html">Konteineri un Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snapshots/index.html">Momentuzņēmumi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mines/index.html">Mīnas</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-music/index.html">Mūzika</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-services/index.html">Pakalpojumi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-packages/index.html">Pakotnes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mail/index.html">Pasts</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-pdftools/index.html">PDF rīki</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-fifteen/index.html">Piecpadsmit</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-processes/index.html">Procesu saraksts</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-projects/index.html">Projekti</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-reversi/index.html">Reversi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-backups/index.html">Rezerves kopijas</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vaults/index.html">Seifi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-smb/index.html">SMB (Windows koplietojums)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-sudoku/index.html">Sudoku</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-share/index.html">Tīmekļa koplietošana</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-lsp/index.html">Valodu serveri</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vcs/index.html">Versiju kontrole</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snake/index.html">Čūska</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin-encryption/index.html">Šifrēšana</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="lv" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Atskaņotājs</h1>
+<article>
+<p>Atskaņotāja spraudnis atskaņo mūziku fonā, kamēr jūs strādājat: atlasiet panelī dziesmas vai veselas direktorijas un
+atskaņojiet tās, un neliels logs rāda rindu. Tas izmanto <a href="https://mpv.io" rel="noopener" class="external">mpv</a>, kam jābūt instalētam (pakotne <code>mpv</code>);
+bez tā komandas ir pelēkas un pasaka, kāpēc.</p>
+<h2 id="atskaņošana">Atskaņošana<a class="anchor" href="#atska%C5%86o%C5%A1ana" aria-hidden="true">§</a></h2>
+<p><code>Rīki &gt; Spraudņi &gt; Atskaņošanas rinda</code> vai skaņas faila vai direktorijas konteksta izvēlne (zem <em>Spraudņi</em>):</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Komanda</th>
+<th>Ko tā dara</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Atskaņot atlasītos</em></td>
+<td>Atskaņo atlasītos failus (vai to, uz kura ir kursors) tūlīt, rindā esošā vietā</td>
+</tr>
+<tr>
+<td><em>Pievienot rindai</em></td>
+<td>Pievieno tos aiz tā, kas jau ir rindā; atskaņo tos, ja nekas netiek atskaņots</td>
+</tr>
+<tr>
+<td><em>Rādīt atskaņotāju</em></td>
+<td>Atver rindas logu</td>
+</tr>
+<tr>
+<td><em>Apturēt</em></td>
+<td>Aptur atskaņošanu un iztukšo rindu</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Direktorija tiek atskaņota visa, ar visu, kas tajā ir. Atskaņošanas saraksti (<code>.m3u</code>, <code>.pls</code>, <code>.cue</code>) tiek atskaņoti
+tā, kā tie ir sastādīti.</p>
+<h2 id="atskaņotāja-logs">Atskaņotāja logs<a class="anchor" href="#atska%C5%86ot%C4%81ja-logs" aria-hidden="true">§</a></h2>
+<p>Logs rāda, kas skan, cik tālu tas ir pavirzījies, skaļumu un rindu (<code>▶</code> iezīmē celiņu, kas skan). Aizverot logu,
+mūzika turpina skanēt; <em>Rādīt atskaņotāju</em> to atver atkal. Tā taustiņi:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Taustiņš</th>
+<th>Ko tas dara</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Space</kbd></td>
+<td>Pauze vai atskaņot atkal</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd></td>
+<td>Atskaņot celiņu, uz kura ir kursors</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Right</kbd> / <kbd>Ctrl+Left</kbd></td>
+<td>Nākamais / iepriekšējais celiņš</td>
+</tr>
+<tr>
+<td><kbd>Right</kbd> / <kbd>Left</kbd></td>
+<td>Pārtīt uz priekšu / atpakaļ (5 sekundes)</td>
+</tr>
+<tr>
+<td><kbd>Gray +</kbd> / <kbd>Gray -</kbd></td>
+<td>Skaļāk / klusāk</td>
+</tr>
+<tr>
+<td><kbd>Ins</kbd></td>
+<td>Pievienot rindai paneļa atlasi</td>
+</tr>
+<tr>
+<td><kbd>Del</kbd></td>
+<td>Izņemt no rindas celiņu, uz kura ir kursors</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Tās pašas komandas ir loga izvēlnē <em>Atskaņotājs</em>, un tās var piesaistīt citiem taustiņiem
+<code>Iestatījumi &gt; Konfigurācija &gt; Taustiņu piesaiste</code>.</p>
+<h2 id="kad-navigator-beidz-darbu">Kad Navigator beidz darbu<a class="anchor" href="#kad-navigator-beidz-darbu" aria-hidden="true">§</a></h2>
+<p>Mūzika apstājas. Ja <code>stop_on_exit</code> ir izslēgts, tā skan tālāk, un nākamais Navigator turpina ar to pašu rindu.</p>
+<h2 id="uzstādījumi">Uzstādījumi<a class="anchor" href="#uzst%C4%81d%C4%ABjumi" aria-hidden="true">§</a></h2>
+<p>Failā <code>navigator.ini</code>, sadaļā <code>[plugin_player]</code>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Uzstādījums</th>
+<th>Ko tas dara</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>enter_plays</code></td>
+<td><kbd>Enter</kbd> uz skaņas faila to atskaņo, nevis dara to, ko saka <code>extensions.ini</code> (sākumā izslēgts)</td>
+</tr>
+<tr>
+<td><code>stop_on_exit</code></td>
+<td>Mūzika apstājas, kad Navigator beidz darbu (sākumā ieslēgts)</td>
+</tr>
+<tr>
+<td><code>mpv_options</code></td>
+<td>Ar ko mpv tiek palaists (sākumā <code>--no-video</code>: tikai skaņa)</td>
+</tr>
+<tr>
+<td><code>seek_seconds</code></td>
+<td>Cik tālu pārtin <kbd>Left</kbd> un <kbd>Right</kbd> (5)</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Palīdzība</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Instalēšana</a>
+<a href="../plugin-assistant/index.html" data-key="F3" rel="previous"><span class="key">3</span>Iepriekšējā</a>
+<a href="../plugin-binaries/index.html" data-key="F4" rel="next"><span class="key">4</span>Nākamā</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/player/navigator_plugin_player/docs/lv/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Pirmkods</a>
+</footer>
+</body>
+</html>

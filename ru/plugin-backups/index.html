@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="ru" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Резервные копии - Navigator</title>
+<meta name="description" content="Плагин backups открывает в панели репозитории restic и BorgBackup. Снимки репозитория показаны как каталоги, а внутри каждого лежит то, что в нём сохранено. F3 показывает файл таким, каким он был...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/ru/plugin-backups/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin-backups/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin-backups/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin-backups/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin-backups/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin-backups/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin-backups/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin-backups/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin-backups/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin-backups/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin-backups/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin-backups/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin-backups/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin-backups/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh-tw/plugin-backups/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin-backups/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin-backups/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin-backups/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin-backups/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin-backups/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin-backups/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin-backups/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin-backups/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin-backups/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin-backups/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin-backups/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin-backups/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin-backups/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin-backups/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin-backups/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin-backups/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin-backups/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin-backups/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin-backups/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin-backups/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin-backups/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin-backups/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin-backups/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin-backups/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin-backups/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin-backups/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin-backups/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin-backups/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin-backups/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin-backups/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin-backups/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin-backups/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin-backups/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin-backups/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin-backups/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin-backups/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin-backups/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin-backups/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin-backups/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin-backups/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin-backups/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin-backups/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin-backups/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin-backups/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin-backups/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin-backups/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin-backups/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa-af/plugin-backups/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin-backups/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="icon" href="../../assets/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Резервные копии</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">С</span>одержание</a>
+    <a href="../../install/index.html"><span class="hot">У</span>становка</a>
+    <a href="../themes/index.html"><span class="hot">Т</span>емы</a>
+    <a href="../../dev/guides/ru/index.html"><span class="hot">Р</span>уководства</a>
+    <a href="../../dev/reference/index.html"><span class="hot">С</span>правочник</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">Я</span>зык</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin-backups/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin-backups/index.html" lang="lv">Latviešu</a></li>
+<li><a href="index.html" lang="ru" aria-current="true">Русский</a></li>
+<li><a href="../../he/plugin-backups/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin-backups/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin-backups/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin-backups/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin-backups/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin-backups/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin-backups/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin-backups/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin-backups/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin-backups/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh-tw/plugin-backups/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin-backups/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin-backups/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin-backups/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin-backups/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin-backups/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin-backups/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin-backups/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin-backups/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin-backups/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin-backups/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin-backups/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin-backups/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin-backups/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin-backups/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin-backups/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin-backups/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin-backups/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin-backups/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin-backups/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin-backups/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin-backups/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin-backups/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin-backups/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin-backups/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin-backups/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin-backups/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin-backups/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin-backups/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin-backups/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin-backups/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin-backups/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin-backups/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin-backups/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin-backups/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin-backups/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin-backups/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin-backups/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin-backups/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin-backups/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin-backups/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin-backups/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin-backups/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin-backups/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin-backups/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin-backups/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin-backups/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin-backups/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa-af/plugin-backups/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin-backups/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">Ш</span>рифт</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Системный моноширинный</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Содержание</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Содержание">
+    <div class="frame">
+      <p class="caption">Содержание</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Справка Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Файлы и каталоги</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Панели</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Операции с файлами</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Архивы</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Сравнение</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Деревья каталогов</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Места помимо диска</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Работа от имени root</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Соединения</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Закладки</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Просмотр и изменение файлов</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Программа просмотра</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Редактор</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Макросы</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Работа с Navigator</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Командная строка и консоль</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Запуск Navigator</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Окна</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Диалоговые окна</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Копирование и вставка</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Настройки</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Клавиши и цвета</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Меню пользователя и связи файлов</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Плагины</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Инструменты</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Калькулятор</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Утилиты</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Игра</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Справка о справке</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Плагины</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-api/index.html">API-клиент</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-git/index.html">Git</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-irc/index.html">IRC-клиент</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-smb/index.html">SMB (общая папка Windows)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-assistant/index.html">Ассистент</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-binaries/index.html">Бинарники</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-share/index.html">Веб-доступ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-documents/index.html">Документы</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snake/index.html">Змейка</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-pdftools/index.html">Инструменты PDF</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-httpindex/index.html">Каталоги HTTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-containers/index.html">Контейнеры и Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vcs/index.html">Контроль версий</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-music/index.html">Музыка</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-packages/index.html">Пакеты</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-klondike/index.html">Пасьянс «Косынка»</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-player/index.html">Плеер</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mail/index.html">Почта</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-preview/index.html">Предпросмотр рядом</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-projects/index.html">Проекты</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-fifteen/index.html">Пятнашки</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-dirsizes/index.html">Размеры каталогов</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-reversi/index.html">Реверси</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Резервные копии</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B8%D0%B5-%D1%80%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D1%8F">Открытие репозитория</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%D1%87%D1%82%D0%BE-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D1%8B%D0%B2%D0%B0%D0%B5%D1%82%D1%81%D1%8F">Что показывается</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#%D0%BF%D0%B0%D1%80%D0%BE%D0%BB%D0%B8">Пароли</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mines/index.html">Сапёр</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-services/index.html">Службы</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snapshots/index.html">Снимки</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-processes/index.html">Список процессов</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-sudoku/index.html">Судоку</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-tags/index.html">Теги</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-photos/index.html">Фото</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vaults/index.html">Хранилища</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-encryption/index.html">Шифрование</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin-lsp/index.html">Языковые серверы</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ru" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Резервные копии</h1>
+<article>
+<p>Плагин backups открывает в панели репозитории <a href="https://restic.net" rel="noopener" class="external">restic</a> и <a href="https://www.borgbackup.org" rel="noopener" class="external">BorgBackup</a>.
+Снимки репозитория показаны как каталоги, а внутри каждого лежит то, что в нём сохранено. <kbd>F3</kbd> показывает файл таким,
+каким он был тогда, а <kbd>F5</kbd> копирует файлы и каталоги на другую панель: можно восстановить только то, что нужно, не
+восстанавливая весь снимок. Изменить что-либо в репозитории отсюда нельзя.</p>
+<p>Плагин сам запускает <code>restic</code> или <code>borg</code>, поэтому та программа, которой вы пользуетесь, должна быть установлена. Если
+команды нет, её пункт меню недоступен и говорит, что установить.</p>
+<h2 id="открытие-репозитория">Открытие репозитория<a class="anchor" href="#%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%B8%D0%B5-%D1%80%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D1%8F" aria-hidden="true">§</a></h2>
+<ul>
+<li><code>Утилиты &gt; Связи &gt; Репозиторий restic...</code> или <code>Репозиторий borg...</code>, либо те же пункты в разделе <em>Связь</em> окна
+<kbd>Alt+F1</kbd>/<kbd>Alt+F2</kbd>. Введите репозиторий так же, как передали бы его самой программе: каталог, например <code>/srv/backup</code>,
+или удалённый репозиторий, например <code>sftp:ann@nas:/srv/restic</code>, <code>s3:s3.amazonaws.com/bucket</code> или <code>ssh://ann@nas/./borg</code>.</li>
+<li>На каталоге репозитория в панели — пункт <em>Плагины &gt; Открыть как репозиторий копий</em> контекстного меню.</li>
+</ul>
+<p><kbd>Alt+H</kbd> (<em>Разорвать связь</em>) закрывает его, как и любую связь.</p>
+<h2 id="что-показывается">Что показывается<a class="anchor" href="#%D1%87%D1%82%D0%BE-%D0%BF%D0%BE%D0%BA%D0%B0%D0%B7%D1%8B%D0%B2%D0%B0%D0%B5%D1%82%D1%81%D1%8F" aria-hidden="true">§</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Где</th>
+<th>Что</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Корень</td>
+<td>restic: каждый снимок, названный по времени, когда он был сделан, и по короткому идентификатору (<code>2026-12-08_101500_ab12cd34</code>). borg: каждый архив под собственным именем</td>
+</tr>
+<tr>
+<td>Внутри снимка</td>
+<td>Файлы и каталоги, которые он сохранил, с размерами, временем и правами доступа; ссылки показывают, куда они указывали</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>restic выдаёт по одному каталогу за раз, поэтому даже огромный снимок открывается быстро. borg умеет выдавать архив
+только целиком, поэтому первый вход в архив borg читает все имена его файлов (один раз: список сохраняется). Большой
+архив может читаться долго.</p>
+<p><kbd>F3</kbd> сначала получает файл целиком, потому что ни одна из программ не умеет читать часть файла.</p>
+<h2 id="пароли">Пароли<a class="anchor" href="#%D0%BF%D0%B0%D1%80%D0%BE%D0%BB%D0%B8" aria-hidden="true">§</a></h2>
+<p>Если репозиторий зашифрован, Navigator спрашивает его пароль (borg называет его парольной фразой), а <em>Сохранить в связке
+ключей</em> сохраняет его в связке ключей рабочего стола. Программа получает его через переменные окружения
+(<code>RESTIC_PASSWORD</code>, <code>BORG_PASSPHRASE</code>), а не в командной строке, которую могли бы увидеть другие программы.</p>
+<p>Если ваше окружение уже передаёт программе пароль (<code>RESTIC_PASSWORD_FILE</code>, <code>RESTIC_PASSWORD_COMMAND</code>,
+<code>BORG_PASSCOMMAND</code> и подобные), ничего не спрашивается.</p>
+<p>Плагин читает репозитории restic, не блокируя их (<code>--no-lock</code>), поэтому просматривать их можно и во время резервного
+копирования. Для borg используется командная строка версии 1.x.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Справка</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Установка</a>
+<a href="../plugin-reversi/index.html" data-key="F3" rel="previous"><span class="key">3</span>Назад</a>
+<a href="../plugin-mines/index.html" data-key="F4" rel="next"><span class="key">4</span>Далее</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/backups/navigator_plugin_backups/docs/ru/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Исходный код</a>
+</footer>
+</body>
+</html>

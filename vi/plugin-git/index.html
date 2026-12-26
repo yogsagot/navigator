@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="vi" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Git - Navigator</title>
+<meta name="description" content="Plugin git đưa git vào Navigator: trạng thái của từng tệp và nhánh hiện tại trong các bảng, cùng các công cụ git của PyCharm -- lịch sử của kho với các nhánh của nó, một cửa sổ để stage và commit...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/vi/plugin-git/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin-git/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin-git/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin-git/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin-git/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin-git/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin-git/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin-git/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin-git/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin-git/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin-git/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin-git/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin-git/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin-git/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh-tw/plugin-git/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin-git/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin-git/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin-git/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin-git/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin-git/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin-git/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin-git/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin-git/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin-git/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin-git/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin-git/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin-git/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin-git/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin-git/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin-git/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin-git/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin-git/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin-git/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin-git/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin-git/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin-git/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin-git/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin-git/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin-git/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin-git/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin-git/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin-git/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin-git/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin-git/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin-git/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin-git/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin-git/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin-git/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin-git/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin-git/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin-git/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin-git/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin-git/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin-git/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin-git/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin-git/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin-git/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin-git/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin-git/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin-git/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin-git/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin-git/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa-af/plugin-git/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin-git/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="icon" href="../../assets/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Git</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">M</span>ục lục</a>
+    <a href="../../install/index.html"><span class="hot">C</span>ài đặt</a>
+    <a href="../themes/index.html"><span class="hot">C</span>hủ đề</a>
+    <a href="../../dev/guides/vi/index.html"><span class="hot">H</span>ướng dẫn</a>
+    <a href="../../dev/reference/index.html"><span class="hot">T</span>ham khảo</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">N</span>gôn ngữ</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin-git/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin-git/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin-git/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin-git/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin-git/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin-git/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin-git/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin-git/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin-git/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin-git/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin-git/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin-git/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin-git/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh-tw/plugin-git/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin-git/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin-git/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin-git/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin-git/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin-git/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="index.html" lang="vi" aria-current="true">Tiếng Việt</a></li>
+<li><a href="../../th/plugin-git/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin-git/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin-git/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin-git/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin-git/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin-git/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin-git/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin-git/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin-git/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin-git/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin-git/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin-git/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin-git/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin-git/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin-git/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin-git/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin-git/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin-git/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin-git/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin-git/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin-git/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin-git/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin-git/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin-git/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin-git/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin-git/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin-git/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin-git/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin-git/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin-git/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin-git/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin-git/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin-git/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin-git/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin-git/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin-git/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin-git/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin-git/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin-git/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin-git/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin-git/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa-af/plugin-git/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin-git/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">P</span>hông chữ</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Phông chữ đơn cách của hệ thống</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Mục lục</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Mục lục">
+    <div class="frame">
+      <p class="caption">Mục lục</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Trợ giúp Navigator</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Tệp và thư mục</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Bảng</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Thao tác với tệp</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Tệp nén</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">So sánh</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Cây thư mục</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Những nơi khác ngoài đĩa</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Làm việc với quyền root</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Kết nối</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Dấu trang</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Xem tệp và thay đổi chúng</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Trình xem</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Trình soạn thảo</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Macro</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Làm việc với Navigator</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Dòng lệnh và bảng điều khiển (console)</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Khởi động Navigator</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Cửa sổ</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Hộp thoại</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Sao chép và dán</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Cài đặt</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Phím và màu sắc</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Menu người dùng và liên kết kiểu tệp</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Plugin</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Công cụ</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Máy tính</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Tiện ích</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Trò chơi</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Trợ giúp về trợ giúp</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Plugin</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-share/index.html">Chia sẻ web</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-containers/index.html">Container và Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-packages/index.html">Các gói</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-httpindex/index.html">Các thư mục HTTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-pdftools/index.html">Công cụ PDF</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-processes/index.html">Danh sách tiến trình</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-dirsizes/index.html">Dung lượng thư mục</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mines/index.html">Dò mìn</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-services/index.html">Dịch vụ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-projects/index.html">Dự án</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-ftp/index.html">FTP</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Git</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#log">Log</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#c%E1%BB%ADa-s%E1%BB%95-commit">Cửa sổ Commit</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#nh%C3%A1nh">Nhánh</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#tr%E1%BA%A1ng-th%C3%A1i-trong-c%C3%A1c-b%E1%BA%A3ng">Trạng thái trong các bảng</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#c%C3%A0i-%C4%91%E1%BA%B7t">Cài đặt</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vaults/index.html">Kho mã hóa</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-lsp/index.html">Máy chủ ngôn ngữ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-encryption/index.html">Mật mã</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-music/index.html">Nhạc</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vcs/index.html">Quản lý phiên bản</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-reversi/index.html">Reversi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snake/index.html">Rắn săn mồi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-backups/index.html">Sao lưu</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-smb/index.html">SMB (chia sẻ Windows)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snapshots/index.html">Snapshot</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-sudoku/index.html">Sudoku</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mail/index.html">Thư</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-tags/index.html">Thẻ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-api/index.html">Trình khách API</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-player/index.html">Trình phát</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-fifteen/index.html">Trò Mười lăm</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-assistant/index.html">Trợ lý</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-documents/index.html">Tài liệu</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-binaries/index.html">Tệp nhị phân</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-preview/index.html">Xem trước song song</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-klondike/index.html">Xếp bài Klondike</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-photos/index.html">Ảnh</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin-irc/index.html">Ứng dụng IRC</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="vi" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Git</h1>
+<article>
+<p>Plugin git đưa git vào Navigator: trạng thái của từng tệp và nhánh hiện tại trong các bảng, cùng các công cụ git của
+PyCharm -- lịch sử của kho với các nhánh của nó, một cửa sổ để stage và commit thay đổi, và hộp thoại nhánh. Plugin làm
+việc trên kho chứa thư mục của bảng hoạt động và tự chạy lệnh <code>git</code>, nên chỉ cần cài git là đủ.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Lệnh</th>
+<th>Phím</th>
+<th>Mở ra</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Tiện ích &gt; Các plugin &gt; Git &gt; Log</code></td>
+<td><kbd>Ctrl+Shift+G</kbd></td>
+<td><a href="#log">Log</a></td>
+</tr>
+<tr>
+<td><code>Tiện ích &gt; Các plugin &gt; Git &gt; Commit...</code></td>
+<td><kbd>Alt+Shift+G</kbd></td>
+<td><a href="#c%E1%BB%ADa-s%E1%BB%95-commit">Cửa sổ Commit</a></td>
+</tr>
+<tr>
+<td><code>Tiện ích &gt; Các plugin &gt; Git &gt; Nhánh...</code></td>
+<td><kbd>Ctrl+Shift+B</kbd></td>
+<td><a href="#nh%C3%A1nh">Nhánh</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Phím nào đã được plugin khác hoặc phím tắt của chính bạn dùng thì được để trống; <code>Tùy chọn &gt; Cấu hình &gt; Phím tắt</code> liệt
+kê phím của các cửa sổ dưới <em>Log Git</em> và <em>Commit Git</em>. Bên ngoài một kho, các lệnh bị làm mờ và menu cho biết lý do.
+Menu chuột phải của một tệp trong bảng (dưới <em>Các plugin</em>) có <em>Git: lịch sử tệp này</em>, mở Log chỉ của riêng tệp đó.</p>
+<h2 id="log">Log<a class="anchor" href="#log" aria-hidden="true">§</a></h2>
+<p>Các nhánh nằm bên trái: <em>Mọi nhánh</em>, nhánh đang checkout (<em>HEAD</em>), các nhánh cục bộ, các nhánh từ xa theo từng remote,
+và các thẻ. <kbd>Enter</kbd> trên một mục sẽ hiện lịch sử của nó.</p>
+<p>Các commit nằm bên phải, mới nhất ở trên, mỗi commit kèm đồ thị commit, các nhánh và thẻ trỏ vào nó, tiêu đề, tác giả,
+ngày và hash ngắn. Những gì bạn gõ đi vào dòng <em>Lọc</em> phía trên, dòng này giữ lại các commit có mọi từ đã gõ trong tiêu
+đề, tác giả hoặc hash. Log đọc số commit mà <code>Tùy chọn &gt; Cài đặt &gt; Git</code> quy định (ban đầu là 1000).</p>
+<p>Bên dưới các commit là commit dưới con trỏ (hash, tác giả, ngày và toàn bộ thông điệp) và các tệp nó đã thay đổi.
+<kbd>Enter</kbd> hoặc <kbd>F3</kbd> trên một tệp sẽ hiện tệp đó cạnh phiên bản của nó trước commit.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Phím</th>
+<th>Tác dụng</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Tab</kbd>, <kbd>Shift+Tab</kbd></td>
+<td>Di chuyển giữa các nhánh, các commit và các tệp</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd></td>
+<td>Trên một nhánh: hiện lịch sử của nó; trên một commit: đến các tệp của nó; trên một tệp: hiện các thay đổi của nó</td>
+</tr>
+<tr>
+<td><kbd>F3</kbd></td>
+<td>Tệp dưới con trỏ cạnh phiên bản của nó trước commit</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+A</kbd></td>
+<td>Lịch sử của mọi nhánh</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+R</kbd></td>
+<td>Đọc lại kho</td>
+</tr>
+<tr>
+<td><kbd>Esc</kbd></td>
+<td>Đóng cửa sổ</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="cửa-sổ-commit">Cửa sổ Commit<a class="anchor" href="#c%E1%BB%ADa-s%E1%BB%95-commit" aria-hidden="true">§</a></h2>
+<p>Các thay đổi trong cây làm việc, dưới <em>Xung đột</em>, <em>Đã stage</em>, <em>Thay đổi</em> và <em>Chưa theo dõi</em>, mỗi tệp kèm chữ cái mà
+các bảng gán cho nó: <code>M</code> đã sửa, <code>A</code> đã thêm, <code>D</code> đã xóa, <code>R</code> đã đổi tên, <code>?</code> chưa theo dõi, <code>U</code> đang xung đột. Một tệp
+vừa thay đổi trong phần đã stage vừa thay đổi sau đó được liệt kê hai lần.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Phím</th>
+<th>Tác dụng</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Space</kbd>, <kbd>Ins</kbd></td>
+<td>Stage tệp dưới con trỏ, hoặc bỏ stage nếu nó đã được stage; trên tiêu đề của một nhóm: cả nhóm. Stage một tệp đang xung đột sẽ đánh dấu nó là đã giải quyết</td>
+</tr>
+<tr>
+<td><kbd>Gray +</kbd>, <kbd>Gray -</kbd></td>
+<td>Stage mọi thay đổi, bỏ stage tất cả</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd>, <kbd>F3</kbd></td>
+<td>Tệp cạnh phiên bản kia của nó: tệp đã stage cạnh bản của HEAD, các tệp khác cạnh bản đã stage</td>
+</tr>
+<tr>
+<td><kbd>F4</kbd></td>
+<td>Sửa tệp</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Enter</kbd></td>
+<td>Commit</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+R</kbd></td>
+<td>Đọc lại cây làm việc</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Viết thông điệp vào dòng <em>Thông điệp</em>, hoặc viết toàn bộ trong trình soạn thảo của Navigator bằng <em>Viết</em>: lưu nó ở đó,
+và cửa sổ sẽ lấy lại thông điệp. Đánh dấu <em>Sửa commit trước</em> để thay đổi commit cuối thay vì tạo commit mới; khi đó một
+thông điệp trống được điền bằng thông điệp của commit cuối. <em>Commit</em> bị làm mờ cho đến khi có thứ gì đó được stage và có
+thông điệp. <em>Hoàn tác</em> hoàn tác các thay đổi của tệp dưới con trỏ (hoặc của cả một nhóm, trên tiêu đề của nhóm) sau khi
+hỏi; các tệp git không theo dõi thì không bị động đến.</p>
+<p>Cửa sổ đọc lại cây làm việc mỗi khi Navigator lưu một tệp hoặc hoàn tất việc sao chép, di chuyển hay xóa.</p>
+<p>Các plugin khác có thể thêm cách viết thông điệp vào menu <em>Git</em> của cửa sổ: <em>Đề xuất thông điệp (Trợ lý)</em> của plugin
+assistant viết một thông điệp dựa trên những gì đã stage.</p>
+<h2 id="nhánh">Nhánh<a class="anchor" href="#nh%C3%A1nh" aria-hidden="true">§</a></h2>
+<p>Một hộp thoại các nhánh: tiêu đề của nó là nhánh đang checkout, tiếp theo là <em>Nhánh mới</em>, <em>Checkout thẻ hoặc phiên
+bản</em>, các nhánh cục bộ và các nhánh từ xa. Chọn một nhánh sẽ mở ra những gì có thể làm với nó:</p>
+<ul>
+<li><em>Checkout</em> chuyển sang nhánh đó. Một nhánh từ xa được checkout thành một nhánh cục bộ mới theo dõi nó.</li>
+<li><em>Nhánh mới từ</em> tạo một nhánh bắt đầu tại đó và checkout nó.</li>
+<li><em>Merge vào nhánh hiện tại</em> merge nhánh đó vào nhánh đang checkout. Khi merge dừng lại vì xung đột, một hộp thoại sẽ
+báo: hãy giải quyết chúng, stage các tệp trong cửa sổ Commit rồi commit.</li>
+<li><em>Đổi tên</em> đổi tên một nhánh cục bộ.</li>
+<li><em>Xóa</em> xóa một nhánh cục bộ sau khi hỏi. Nhánh có các commit không nằm trên nhánh nào khác chỉ bị xóa sau câu hỏi thứ
+hai.</li>
+</ul>
+<p>Khi git từ chối (chẳng hạn khi cây làm việc có thay đổi mà việc checkout sẽ ghi đè), thông điệp của chính git được hiển
+thị. Sau mỗi thay đổi, các bảng và các cửa sổ đang mở của plugin đọc lại kho.</p>
+<h2 id="trạng-thái-trong-các-bảng">Trạng thái trong các bảng<a class="anchor" href="#tr%E1%BA%A1ng-th%C3%A1i-trong-c%C3%A1c-b%E1%BA%A3ng" aria-hidden="true">§</a></h2>
+<p>Trong một cây làm việc git, mỗi tệp và thư mục mà bảng liệt kê kết thúc bằng một chữ cái, theo màu của các mục <em>VCS</em>
+trong <code>Tùy chọn &gt; Màu sắc</code>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Chữ cái</th>
+<th>Ý nghĩa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>M</code></td>
+<td>Đã sửa</td>
+</tr>
+<tr>
+<td><code>A</code></td>
+<td>Đã thêm (đã stage)</td>
+</tr>
+<tr>
+<td><code>D</code></td>
+<td>Đã xóa</td>
+</tr>
+<tr>
+<td><code>R</code></td>
+<td>Đã đổi tên hoặc sao chép</td>
+</tr>
+<tr>
+<td><code>?</code></td>
+<td>Chưa theo dõi</td>
+</tr>
+<tr>
+<td><code>!</code></td>
+<td>Bị bỏ qua</td>
+</tr>
+<tr>
+<td><code>U</code></td>
+<td>Chưa merge: một xung đột cần giải quyết</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Một thư mục nhận chữ cái mạnh nhất trong những gì thay đổi bên dưới nó (<code>U</code>, rồi <code>M</code>, <code>D</code>, <code>R</code>, <code>A</code>, <code>?</code>); một tệp bị
+bỏ qua không ảnh hưởng gì đến thư mục của nó. Tiêu đề của bảng ghi tên nhánh, kèm số commit nhánh đi trước và đi sau
+upstream của nó (<code>main ↑2↓1</code>; một HEAD tách rời hiện commit của nó), và chú giải của tiêu đề nói điều tương tự bằng lời.
+Tên nhánh nhường chỗ trước khi đường dẫn bị cắt ngắn đến mức không đọc được.</p>
+<p>Git được đọc sau mỗi lần liệt kê, trên luồng riêng của plugin, nên một <code>git status</code> chậm không bao giờ làm bảng bị chờ.
+Khi bật <em>Tự làm mới panel</em> (<code>Tùy chọn &gt; Trình quản lý tệp &gt; Thiết lập</code>), một <code>git add</code> hay <code>git commit</code> thực hiện bên
+ngoài Navigator được thấy ngay. Chỉ đĩa cục bộ được đọc, không bao giờ là tệp nén hay danh sách <em>Tìm:</em>.</p>
+<h2 id="cài-đặt">Cài đặt<a class="anchor" href="#c%C3%A0i-%C4%91%E1%BA%B7t" aria-hidden="true">§</a></h2>
+<p><code>Tùy chọn &gt; Cài đặt &gt; Git</code>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Cài đặt</th>
+<th>Tác dụng</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Số commit đọc mỗi lần</em></td>
+<td>Số commit mà Log đọc</td>
+</tr>
+<tr>
+<td><em>Vẽ đồ thị commit</em></td>
+<td>Đồ thị bên cạnh các tiêu đề</td>
+</tr>
+<tr>
+<td><em>Mở Log trên mọi nhánh</em></td>
+<td>Log bắt đầu với lịch sử của mọi nhánh, nếu không thì với nhánh đang checkout</td>
+</tr>
+<tr>
+<td><em>Trạng thái git</em></td>
+<td>Chữ cái của từng tệp và tên nhánh trong các bảng (<a href="#tr%E1%BA%A1ng-th%C3%A1i-trong-c%C3%A1c-b%E1%BA%A3ng">Trạng thái trong các bảng</a>)</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Trợ giúp</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Cài đặt</a>
+<a href="../plugin-ftp/index.html" data-key="F3" rel="previous"><span class="key">3</span>Trước</a>
+<a href="../plugin-vaults/index.html" data-key="F4" rel="next"><span class="key">4</span>Tiếp</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/git/navigator_plugin_git/docs/vi/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Mã nguồn</a>
+</footer>
+</body>
+</html>
