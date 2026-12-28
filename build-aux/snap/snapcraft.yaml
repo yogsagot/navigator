@@ -1,0 +1,73 @@
+# Navigator as a classic snap.  Here, not in packaging/, because snapcraft
+# looks for its file only at the project's root, snap/ or build-aux/snap/.
+#
+# Classic, not strict: strict confinement would make the console's shell the
+# snap's, leave no sudo or pkexec for As root, show only the sandbox in
+# /proc, and hide the host's git, ssh, 7z, docker... -- everything an
+# orthodox file manager runs.  The Store grants classic after a review on
+# forum.snapcraft.io (release-packaging skill).
+#
+# The content is the AppImage's tree (packaging/appimage/build.sh
+# --appdir-only): python-appimage's relocatable CPython, which needs only the
+# host's glibc, so nothing is patched onto core24's loader; Navigator's
+# checked tree in usr/lib/navigator-fm; the three extras.  The variables snapd
+# exports (SNAP, SNAP_*) are taken out of the environment by
+# navigator/lib/system/bundle.py, so the console's programs do not inherit them.
+#
+#   snapcraft pack       (in the repository root; LXD builds it)
+name: navigator-fm
+base: core24
+adopt-info: navigator
+license: MIT
+contact: https://github.com/yogsagot/navigator/issues
+icon: packaging/share/icons/hicolor/scalable/apps/org.navigatorfm.Navigator.svg
+confinement: classic
+grade: stable
+
+platforms:
+  amd64:
+  arm64:
+
+apps:
+  navigator-fm:
+    command: bin/nav
+    common-id: org.navigatorfm.Navigator
+    desktop: usr/share/applications/org.navigatorfm.Navigator.desktop
+
+parts:
+  navigator:
+    plugin: nil
+    # git: the committed files alone, not the working tree's venv/ and build/;
+    # so a local `snapcraft pack' builds HEAD, not uncommitted changes.
+    source: .
+    source-type: git
+    build-packages: [python3-venv, curl]
+    parse-info: [usr/share/metainfo/org.navigatorfm.Navigator.metainfo.xml]
+    override-build: |
+      set -eu
+      craftctl set version="$(sed -n 's/^__version__ = "\(.*\)"$/\1/p' navigator/__init__.py)"
+      python3 -m venv "$CRAFT_PART_BUILD/.wheel-venv"
+      "$CRAFT_PART_BUILD/.wheel-venv/bin/pip" install --quiet build
+      rm -rf dist
+      "$CRAFT_PART_BUILD/.wheel-venv/bin/python" -m build --wheel -o dist .
+      case "$CRAFT_ARCH_BUILD_FOR" in
+        amd64) arch=x86_64 ;;
+        arm64) arch=aarch64 ;;
+        *) echo "no snap for $CRAFT_ARCH_BUILD_FOR" >&2; exit 1 ;;
+      esac
+      packaging/appimage/build.sh "$arch" --appdir-only "$CRAFT_PART_INSTALL"
+      # The AppImage's own entry points mean nothing in a snap.
+      rm -f "$CRAFT_PART_INSTALL/AppRun" "$CRAFT_PART_INSTALL/.DirIcon" \
+        "$CRAFT_PART_INSTALL"/org.navigatorfm.Navigator.*
+      install -Dm755 packaging/snap/nav "$CRAFT_PART_INSTALL/bin/nav"
+      # The snap's command is navigator-fm (nav once the Store grants the
+      # alias), and TryExec=nav would hide the entry until then.
+      sed -i -e 's/^Exec=nav /Exec=navigator-fm /' -e '/^TryExec=/d' \
+        "$CRAFT_PART_INSTALL/usr/share/applications/org.navigatorfm.Navigator.desktop"
+
+# The linter's classic check wants every ELF patched onto core24's loader and
+# libraries; the manylinux interpreter deliberately runs on the host's glibc.
+lint:
+  ignore:
+    - classic
+    - library

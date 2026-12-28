@@ -13,6 +13,7 @@ on:
     branches: [master]
     paths:
       - "packaging/**"
+      - "build-aux/**"
       - ".copr/**"
       - "pyproject.toml"
       - "setup.py"
@@ -101,6 +102,32 @@ jobs:
           image=$(ls build/appimage/*.AppImage)
           cd /tmp
           test "$("$GITHUB_WORKSPACE/$image" --appimage-extract-and-run --navigator-root-helper < /dev/null | head -1)" = NAVROOT1
+
+  snap:
+    name: Snap (${{ matrix.runner }})
+    strategy:
+      matrix:
+        runner: [ubuntu-24.04, ubuntu-24.04-arm]
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: snapcore/action-build@v1
+        id: build
+      - name: Install it, run it, and look at what it hands its children
+        run: |
+          set -eu
+          sudo snap install --classic --dangerous "${{ steps.build.outputs.snap }}"
+          cd /tmp
+          navigator-fm --version
+          navigator-fm --version | grep -qF "from /snap/navigator-fm/"
+          navigator-fm --version | grep -qF ", snap revision "
+          navigator-fm --list-themes | grep -qx default
+          # The helper As root starts, from the snap's own interpreter.
+          python=/snap/navigator-fm/current/opt/python3.12/bin/python3.12
+          sudo "$python" -I -B -c 'import sys; sys.path.insert(0, "/snap/navigator-fm/current/usr/lib/navigator-fm")
+          from navigator.lib.system.roothelper import main; main()' < /dev/null | head -1 | grep -qx NAVROOT1
 
   nix:
     name: Nix (nixpkgs' package.nix)

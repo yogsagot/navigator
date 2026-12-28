@@ -928,8 +928,7 @@ def version_banner() -> str:
         version = __version__
     here = Path(__file__).resolve().parent
     python = ".".join(str(n) for n in sys.version_info[:3])
-    image = f", AppImage {bundle.APPIMAGE}" if bundle.APPIMAGE is not None else ""
-    return f"nav {version} from {here} (python {python}{image})"
+    return f"nav {version} from {here} (python {python}{bundle.description()})"
 
 
 def load_keybindings() -> None:

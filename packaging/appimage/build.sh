@@ -2,6 +2,7 @@
 # Build Navigator's AppImage for one architecture.
 #
 #   packaging/appimage/build.sh ARCH [OUTPUT_DIR]
+#   packaging/appimage/build.sh ARCH --appdir-only DIRECTORY
 #
 # ARCH is x86_64 or aarch64, and must be this machine's: the image's own
 # interpreter installs the extras' compiled wheels.  Needs a wheel in dist/
@@ -22,15 +23,32 @@
 #   pip-install them later.
 # - The update information lets AppImageUpdate and Gear Lever fetch the next
 #   release's .zsync from GitHub's latest release.
+#
+# --appdir-only stops once the tree is assembled and checked, writing it into
+# DIRECTORY (new or empty) instead of packing it: the classic snap's whole
+# content (packaging/snap/snapcraft.yaml), which needs exactly this tree --
+# its own relocatable interpreter, nothing exported -- and so is not built
+# a second way.
 set -eu
 
 ROOT=$(cd "$(dirname "$0")/../.." && pwd)
 cd "$ROOT"
 
 ARCH=${1:?appimage/build.sh: name the architecture, x86_64 or aarch64}
-OUT=${2:-build/appimage}
+ONLY_APPDIR=
+if [ "${2:-}" = --appdir-only ]; then
+    ONLY_APPDIR=${3:?appimage/build.sh: --appdir-only names the directory to write}
+    if [ -e "$ONLY_APPDIR" ] && [ -n "$(ls -A "$ONLY_APPDIR")" ]; then
+        echo "appimage/build.sh: $ONLY_APPDIR is not empty" >&2
+        exit 1
+    fi
+    mkdir -p "$ONLY_APPDIR"
+    APPDIR=$(cd "$ONLY_APPDIR" && pwd)
+else
+    OUT=${2:-build/appimage}
+    APPDIR=build/appimage-stage/Navigator.AppDir
+fi
 CACHE=build/appimage-cache
-APPDIR=build/appimage-stage/Navigator.AppDir
 
 PYTHON_RELEASE=https://github.com/niess/python-appimage/releases/download/python3.12
 PYTHON_FILE_x86_64=python3.12.15-cp312-cp312-manylinux2014_x86_64.AppImage
@@ -77,14 +95,21 @@ fetch() {
     chmod +x "$CACHE/$2"
 }
 fetch "$PYTHON_RELEASE" "$PYTHON_FILE" "$PYTHON_SHA256"
-fetch "$TOOL_RELEASE" "appimagetool-$ARCH.AppImage" "$TOOL_SHA256"
-fetch "$RUNTIME_RELEASE" "runtime-$ARCH" "$RUNTIME_SHA256"
+if [ -z "$ONLY_APPDIR" ]; then
+    fetch "$TOOL_RELEASE" "appimagetool-$ARCH.AppImage" "$TOOL_SHA256"
+    fetch "$RUNTIME_RELEASE" "runtime-$ARCH" "$RUNTIME_SHA256"
+fi
 
 # The interpreter's image, unpacked (no FUSE needed) into a fresh AppDir.
 rm -rf build/appimage-stage
 mkdir -p build/appimage-stage
 (cd build/appimage-stage && "$ROOT/$CACHE/$PYTHON_FILE" --appimage-extract > /dev/null)
-mv build/appimage-stage/squashfs-root "$APPDIR"
+if [ -n "$ONLY_APPDIR" ]; then
+    cp -a build/appimage-stage/squashfs-root/. "$APPDIR/"
+    rm -rf build/appimage-stage/squashfs-root
+else
+    mv build/appimage-stage/squashfs-root "$APPDIR"
+fi
 PY="$APPDIR/opt/python3.12/bin/python3.12"
 SITE=$("$PY" -c 'import sysconfig; print(sysconfig.get_paths()["purelib"])')
 
@@ -108,6 +133,12 @@ rm -rf "$APPDIR/AppRun" "$APPDIR"/python*.desktop "$APPDIR/python.png" "$APPDIR/
     "$APPDIR/opt/python3.12/lib/python3.12/test" "$APPDIR/opt/python3.12/lib/python3.12/idlelib" \
     "$APPDIR/opt/python3.12/lib/python3.12/tkinter" "$APPDIR/opt/python3.12/lib/python3.12/turtledemo"
 rm -f "$APPDIR"/usr/bin/pip* "$APPDIR"/opt/python3.12/bin/pip*
+# python-appimage's own desktop entry, AppStream file and icon: they describe
+# Python, and a desktop or snapcraft that reads usr/share would take them for
+# Navigator's (snapcraft did, pointing the snap's icon at python.png).
+rm -f "$APPDIR"/usr/share/applications/python*.desktop "$APPDIR"/usr/share/metainfo/python*.appdata.xml \
+    "$APPDIR"/usr/share/icons/hicolor/256x256/apps/python.png
+rmdir -p "$APPDIR/usr/share/icons/hicolor/256x256/apps" 2>/dev/null || true
 find "$APPDIR" -name '__pycache__' -type d -prune -exec rm -rf {} +
 
 # The launcher, and what a desktop and AppImage tooling read.
@@ -127,6 +158,11 @@ ln -sf org.navigatorfm.Navigator.svg "$APPDIR/.DirIcon"
     echo "appimage/build.sh: an extra does not import in the image" >&2
     exit 1
 }
+
+if [ -n "$ONLY_APPDIR" ]; then
+    echo "appimage/build.sh: the tree is in $APPDIR ($(du -sh "$APPDIR" | cut -f1))"
+    exit 0
+fi
 
 mkdir -p "$OUT"
 IMAGE=$OUT/Navigator-$ARCH.AppImage

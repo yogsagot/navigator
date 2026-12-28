@@ -4,7 +4,7 @@
 
 Source: [`navigator/lib/system/bundle.py`](https://github.com/yogsagot/navigator/blob/master/navigator/lib/system/bundle.py)
 
-Whether Navigator runs from an AppImage, and the variables the AppImage runtime leaves.
+Whether Navigator runs from an AppImage or a classic snap, and the variables their runtimes leave.
 
 The runtime mounts the image on FUSE (`/tmp/.mount_XXXX`) and exports
 `APPIMAGE` (the image file), `APPDIR` (the mount), `ARGV0` and `OWD`.
@@ -22,7 +22,13 @@ Two things follow:
   scrub in every spawner.  [`restore_environment()`](#restore_environment) gives them back to
   `restart_process`, whose new copy has to know it is in an AppImage too.
 
-The interpreter inside is python-appimage's manylinux build, whose OpenSSL
+A **classic snap** (`packaging/snap/`) is the same tree, mounted by snapd
+under `/snap/navigator-fm/REVISION`, which root can read: As root needs
+nothing there.  But snapd exports `SNAP` and a score of `SNAP_*`
+variables, which other snaps' launchers and many programs (VS Code, Electron)
+read as *I am that snap*; [`adopt()`](#adopt) takes those out the same way.
+
+Both carry python-appimage's interpreter, a manylinux build whose OpenSSL
 looks for certificates under `/opt/_internal`, which no host has.  Exporting
 `SSL_CERT_FILE` would be one more variable every child inherits, so
 [`adopt()`](#adopt) instead makes `ssl.SSLContext.load_default_certs()` also
@@ -31,15 +37,16 @@ load the host's bundle (else the image's own copy), unless the user set
 
 ## Functions
 
-### `ours()`
+### `kind_of()`
 
 ```python
-def ours(environ: Mapping[str, str], executable: str) -> bool
+def kind_of(environ: Mapping[str, str], executable: str) -> str | None
 ```
 
-Whether *environ* describes the AppImage *executable* runs from: `APPIMAGE`
-an existing file and *executable* inside `APPDIR`.  A stray `APPIMAGE` --
-Navigator started from another AppImage's terminal -- is not ours.
+What *environ* says *executable* runs from: `"appimage"` (`APPIMAGE` an
+existing file, *executable* inside `APPDIR`), `"snap"` (*executable* inside
+`SNAP`), else None.  A stray variable -- Navigator started from another
+AppImage's or snap's terminal -- is not ours, and is passed through.
 
 ### `adopt()`
 
@@ -48,7 +55,16 @@ def adopt(environ: dict[str, str] | None=None, executable: str | None=None) -> P
 ```
 
 Take the runtime's variables out of *environ* (`os.environ`) when they are
-this copy's own, and set [`APPIMAGE`](#appimage).  Returns it; idempotent.
+this copy's own, and set [`KIND`](#kind) and [`APPIMAGE`](#appimage).  Returns [`KIND`](#kind);
+idempotent.
+
+### `description()`
+
+```python
+def description() -> str
+```
+
+How `nav --version` names the bundle this copy runs from, or `""`.
 
 ### `restore_environment()`
 
@@ -64,7 +80,7 @@ def restore_environment(environ: Mapping[str, str]) -> dict[str, str]
 def certificates(mount: str) -> str | None
 ```
 
-The certificate bundle an AppImage mounted at *mount* verifies TLS against: the host's, else its own.
+The certificate bundle a bundle mounted at *mount* verifies TLS against: the host's, else its own.
 
 ### `_load_certificates_from()`
 
@@ -115,6 +131,14 @@ APPIMAGE: Path | None = None
 ```
 
 The image file this copy runs from, or None outside an AppImage (set by [`adopt()`](#adopt)).
+
+### `KIND`
+
+```python
+KIND: str | None = None
+```
+
+`"appimage"`, `"snap"`, or None for anything else (set by [`adopt()`](#adopt)).
 
 ### `_TAKEN`
 

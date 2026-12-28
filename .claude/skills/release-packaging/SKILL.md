@@ -197,6 +197,22 @@ environment has none of the four, HTTPS fails without the hook and works with it
 the release) attaches both; `packages.yml` builds them on a packaging change. `tests/test_appimage.py` checks the pins,
 the installed files and AppRun's two branches.
 
+**Snap** (`build-aux/snap/snapcraft.yaml` -- snapcraft finds its file only at the root, `snap/` or
+`build-aux/snap/` -- and the launcher `packaging/snap/nav`): **classic**, because strict confinement would give the
+console the snap's shell, no sudo/pkexec, a sandboxed `/proc` and none of the host's programs. Its content is the
+AppImage's tree, `packaging/appimage/build.sh ARCH --appdir-only $CRAFT_PART_INSTALL` (python-appimage's
+interpreter runs on the host's glibc, so nothing is patched onto core24's loader and the linter's `classic` and
+`library` checks are ignored), the part `source-type: git` so the working tree's `venv/` and `build/` are not copied
+(a local `snapcraft pack` builds HEAD). The app is `navigator-fm` (`nav` needs a Store alias); the desktop file's
+`Exec` is rewritten to it and `TryExec=nav` dropped. **As root needs nothing**: root reads `/snap/`, so the default
+helper line works. `bundle.adopt()` takes `SNAP` and every `SNAP_*` out of the environment (other snaps and
+Electron apps read `SNAP` as their own) and applies the same TLS hook; `--version` says `snap revision N`.
+`packages.yml`'s `snap` job builds (snapcore/action-build), installs `--dangerous` and runs it on both
+architectures; `release.yml`'s `snap` job uploads to **edge** with `SNAPCRAFT_STORE_CREDENTIALS` (warns and passes
+without). The Store side is the maintainer's: register the name, the secret, then a classic-confinement request on
+forum.snapcraft.io (store-requests) -- classic is granted by category, and a file manager is not a listed one.
+`tests/test_snap.py` checks the YAML and the launcher.
+
 **nixpkgs** (`packaging/nix/`): `package.nix` is in the form `pkgs/by-name/na/navigator-fm/package.nix` takes, and
 a template like the PKGBUILD -- `version` a placeholder, `hash = lib.fakeHash`. `packaging/nix/update.sh VERSION
 [TARBALL]` writes the published copy into `build/nix/`, hashing the tag's tarball with **`nar_hash.py`**: the hash

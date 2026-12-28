@@ -1,0 +1,12 @@
+#!/bin/sh
+# Navigator's command in the classic snap (build-aux/snap/snapcraft.yaml):
+# packaging/appimage/AppRun's second half, with $SNAP where the AppImage has
+# its mount.  -sP and the directory as an argument, never PYTHONPATH, for the
+# reasons packaging/linux/nav.sh gives.  As root needs no branch here: root
+# can read /snap/, so the helper is this interpreter, started -I as anywhere
+# else (navigator/lib/system/elevate.py).
+exec "$SNAP/opt/python3.12/bin/python3.12" -sP -c '
+import runpy, sys
+sys.path.insert(0, sys.argv.pop(1))
+runpy.run_module("navigator", run_name="__main__", alter_sys=True)
+' "$SNAP/usr/lib/navigator-fm" "$@"
