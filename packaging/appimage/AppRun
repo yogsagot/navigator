@@ -1,0 +1,42 @@
+#!/bin/sh
+# Navigator's AppImage entry point: what the runtime runs once it has mounted
+# the image (APPDIR, normally /tmp/.mount_XXXX).
+#
+# The tree is the .deb's: packaging/stage.sh's pure-Python private directory
+# in usr/lib/navigator-fm, put on sys.path from inside the interpreter, never
+# through PYTHONPATH, which every program Navigator starts would inherit (see
+# packaging/linux/nav.sh, which this follows).  The interpreter is
+# python-appimage's, relocatable through $ORIGIN, so neither PYTHONHOME nor
+# LD_LIBRARY_PATH is set either; the runtime's own APPIMAGE/APPDIR/ARGV0/OWD
+# are taken out by navigator.lib.system.bundle before anything is spawned.
+# The directory goes in as an argument, not spliced into the code, so no path
+# is ever quoted inside Python.
+#
+# --navigator-root-helper is As root.  Root cannot read the user's FUSE mount,
+# so Navigator runs this image *file* as root (sudo/pkexec), which mounts a
+# copy root does see, and this starts the helper from it: -I so nothing of
+# the environment or the current directory is imported as root, -B so no
+# .pyc is written (navigator.lib.system.elevate, which starts it the same way
+# outside an AppImage).
+HERE=$(dirname "$(readlink -f "$0")")
+PYTHON="$HERE/opt/python3.12/bin/python3.12"
+LIB="$HERE/usr/lib/navigator-fm"
+
+if [ "${1:-}" = --navigator-root-helper ]; then
+    exec "$PYTHON" -I -B -c '
+import sys
+sys.path.insert(0, sys.argv.pop(1))
+from navigator.lib.system.roothelper import main
+main()
+' "$LIB"
+fi
+
+# -sP as in nav.sh: -P keeps the current directory off sys.path (a pyte.py
+# lying there would shadow the real one), -s the user's ~/.local packages.
+# restart_process re-executes this command line from sys.orig_argv, which
+# still holds the directory, so a restart finds it again.
+exec "$PYTHON" -sP -c '
+import runpy, sys
+sys.path.insert(0, sys.argv.pop(1))
+runpy.run_module("navigator", run_name="__main__", alter_sys=True)
+' "$LIB" "$@"

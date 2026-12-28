@@ -57,7 +57,7 @@ from navigator.lib.appearance.scheme import (
 from navigator.lib.config.file_history import remember_windows, save_edit_bounds
 from navigator.lib.file_ops.clip import CLIP
 from navigator.lib.system.background import BACKGROUND
-from navigator.lib.system import dirwatch, errorlog
+from navigator.lib.system import bundle, dirwatch, errorlog
 from navigator.settings import COLOR_DEPTHS, MARK_LOOKS, SETTINGS, cache_dir, config_path, database_path
 from navigator.widgets.manager.commands import HideLeft, HideRight
 from navigator.widgets.manager.manager import Manager
@@ -928,7 +928,8 @@ def version_banner() -> str:
         version = __version__
     here = Path(__file__).resolve().parent
     python = ".".join(str(n) for n in sys.version_info[:3])
-    return f"nav {version} from {here} (python {python})"
+    image = f", AppImage {bundle.APPIMAGE}" if bundle.APPIMAGE is not None else ""
+    return f"nav {version} from {here} (python {python}{image})"
 
 
 def load_keybindings() -> None:
@@ -1160,6 +1161,9 @@ def main(argv: list[str] | None = None) -> int:
     """The ``nav`` command on *argv* (``sys.argv``'s by default): ``nav plugin VERB``, or Navigator itself.
     Returns the exit status."""
     arguments = sys.argv[1:] if argv is None else argv
+    # Before anything is spawned: the AppImage runtime's variables are not
+    # for the programs Navigator starts (navigator.lib.system.bundle).
+    bundle.adopt()
     # ``nav plugin VERB ...`` -- not ``nav plugin``, a directory of that name.
     if arguments[:1] == ["plugin"]:
         from navigator.lib.plugins import cli
@@ -1326,7 +1330,7 @@ def restart_process() -> None:
     sys.stdout.flush()
     sys.stderr.flush()
     arguments = [sys.executable, *getattr(sys, "orig_argv", sys.argv)[1:]]
-    os.execve(sys.executable, arguments, {**os.environ, RESTARTED: "1"})
+    os.execve(sys.executable, arguments, {**bundle.restore_environment(os.environ), RESTARTED: "1"})
 
 
 def _start_directory(text: str) -> Any:

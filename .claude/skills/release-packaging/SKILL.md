@@ -177,6 +177,26 @@ know what it provides and navigator-fm shows *unresolvable*; it resolves on its 
 the project's Repositories tab; check its package index for the seven first (`repodata/*primary.xml.zst` under
 `download.opensuse.org/distribution/leap/VERSION/repo/oss/x86_64/`).
 
+**AppImage** (`packaging/appimage/`): `build.sh ARCH` (x86_64 or aarch64, on a machine of that architecture)
+unpacks python-appimage's CPython 3.12 manylinux2014 image, puts `packaging/stage.sh`'s checked tree in
+`usr/lib/navigator-fm` as the `.deb` has it, pip-installs the three extras (compiled: an AppImage's user cannot add
+them later) into the interpreter's own site-packages, removes pip, Tcl/Tk, tests and python-appimage's
+`sitecustomize.py`, and packs with appimagetool 1.9.1 and the type-2 runtime 20251108 (static; it needs only a
+`fusermount` on PATH, not libfuse2). All three downloads are pinned by SHA-256 and cached in `build/appimage-cache/`;
+**python-appimage replaces a minor release's files in place** at each patch release, so a 404 there means pinning the
+new file. The output is `Navigator-ARCH.AppImage` with no version, so `releases/latest/download/` names the newest,
+plus a `.zsync` (zsyncmake comes inside appimagetool) for the embedded `gh-releases-zsync` update information. Three
+things are load-bearing: **As root** runs the image file as root (`navigator-elevation`); **`bundle.adopt()`**, first
+in `main()`, takes the runtime's `APPIMAGE`/`APPDIR`/`ARGV0`/`OWD` out of `os.environ` so no child sees them
+(`restart_process` puts them back), and `AppRun` sets no variable itself, passing the tree's directory as an argument;
+and **TLS**: the manylinux OpenSSL looks under `/opt/_internal`, which no host has, so `adopt()` makes
+`SSLContext.load_default_certs` also load the host's bundle (else the image's `certs.pem`) rather than export
+`SSL_CERT_FILE`, unless the user set one. Verified 2026-12-28 on x86_64: runs on FUSE and extracted, the console's
+environment has none of the four, HTTPS fails without the hook and works with it, the helper answers `NAVROOT1`.
+`release.yml`'s `appimage` job (a matrix on `ubuntu-24.04` and `ubuntu-24.04-arm`, after `packages`, which creates
+the release) attaches both; `packages.yml` builds them on a packaging change. `tests/test_appimage.py` checks the pins,
+the installed files and AppRun's two branches.
+
 **nixpkgs** (`packaging/nix/`): `package.nix` is in the form `pkgs/by-name/na/navigator-fm/package.nix` takes, and
 a template like the PKGBUILD -- `version` a placeholder, `hash = lib.fakeHash`. `packaging/nix/update.sh VERSION
 [TARBALL]` writes the published copy into `build/nix/`, hashing the tag's tarball with **`nar_hash.py`**: the hash

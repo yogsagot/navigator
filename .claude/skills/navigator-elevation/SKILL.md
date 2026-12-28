@@ -17,6 +17,7 @@ of that operation goes through it without asking again** (DN's *All*).
   - sudo runs as `sudo -S -p MARKER -- python -I -B -c BOOT` in a new session with no terminal of ours: its prompt
     comes through stderr and is recognised by `MARKER`; *Sorry* before it means `wrong`. The password goes to sudo's
     stdin and is never kept. pkexec's polkit agent asks for itself, so `begin` may wait (`START_TIMEOUT`).
+  - **In an AppImage** (`navigator/lib/system/bundle.py`, `bundle.APPIMAGE`) the helper is instead `sudo ... -- IMAGE --navigator-root-helper`: root cannot read the user's FUSE mount (no `allow_other`), so it runs the image *file*, which mounts root's own copy, and `packaging/appimage/AppRun` starts the helper from it with `-I -B`. `code_paths()` is then the image file alone, which the user owns, so the question says so.
   - `[system] elevate` (`auto` = sudo else pkexec, `sudo`, `pkexec`, `off`); `available()` is false when already
     root, off, or no tool installed -- then As root is not offered at all.
   - `release()` at the end of every operation closes the helper when `[system] root_timeout` is 0; otherwise the

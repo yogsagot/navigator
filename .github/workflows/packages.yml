@@ -78,6 +78,30 @@ jobs:
       - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
       - run: packaging/obs/local-build.sh /tmp/obs
 
+  appimage:
+    name: AppImage (${{ matrix.arch }})
+    strategy:
+      matrix:
+        include:
+          - arch: x86_64
+            runner: ubuntu-24.04
+          - arch: aarch64
+            runner: ubuntu-24.04-arm
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install build && python -m build --wheel -o dist .
+      # build.sh runs the image itself (extracted: no FUSE on a runner).
+      - run: ./packaging/appimage/build.sh ${{ matrix.arch }} build/appimage
+      - name: As root's helper starts from the image
+        run: |
+          image=$(ls build/appimage/*.AppImage)
+          cd /tmp
+          test "$("$GITHUB_WORKSPACE/$image" --appimage-extract-and-run --navigator-root-helper < /dev/null | head -1)" = NAVROOT1
+
   nix:
     name: Nix (nixpkgs' package.nix)
     runs-on: ubuntu-latest

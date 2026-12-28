@@ -127,6 +127,20 @@ The first start unpacks it into `~/.shiv/` (or `$SHIV_ROOT`), about 110 MB, and 
 file unpacks beside the old one, so delete the older `nav_*` directories there (named after the file) after updating.
 If the system's `python3` is older than 3.12, run it with a newer one: `python3.12 ~/.local/bin/nav`.
 
+### AppImage
+
+`Navigator-x86_64.AppImage` (and `Navigator-aarch64.AppImage` for 64-bit ARM) is Navigator with its own Python and
+every extra, for any Linux from about 2014 onwards, with nothing to install:
+
+```sh
+curl -fLo ~/.local/bin/nav https://github.com/yogsagot/navigator/releases/latest/download/Navigator-x86_64.AppImage
+chmod +x ~/.local/bin/nav
+```
+
+It mounts itself with FUSE's `fusermount` (or `fusermount3`), which nearly every desktop has; where it is missing,
+start it as `nav --appimage-extract-and-run`. AppImageUpdate and Gear Lever can update it in place. *As root* works as
+elsewhere: Navigator runs the AppImage file itself as root, so keep it somewhere only you can write to.
+
 Navigator's own plugins -- FTP, SMB, S3 and rclone drives, containers, git, encryption, projects, the process list,
 services and more -- are not in any of these packages. Install one with `nav plugin install ID` or from *Options >
 Plugins > Catalogue*.

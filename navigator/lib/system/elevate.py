@@ -33,6 +33,7 @@ from pathlib import Path
 from typing import Any
 
 from navkit.i18n import tr, tr_noop
+from navigator.lib.system import bundle
 from navigator.lib.system.roothelper import READY, receive, send
 from navigator.settings import ELEVATE
 from navigator.lib.system.which import which as _which
@@ -167,6 +168,10 @@ class Elevation:
         # ``-B``: nothing imported as root writes a ``.pyc`` -- it would be
         # root's, in the user's tree (or site-packages), and outlive this.
         helper = [sys.executable, "-I", "-B", "-c", _BOOT]
+        if bundle.APPIMAGE is not None:
+            # Root cannot read the image's FUSE mount, so it runs the image
+            # file, which mounts its own copy; AppRun starts the helper.
+            helper = [str(bundle.APPIMAGE), bundle.ROOT_HELPER_ARGUMENT]
         if self.command is not None:
             return list(self.command)
         if tool == "sudo":
@@ -439,6 +444,9 @@ def code_paths() -> list[Path]:
     start even under ``-I``."""
     import sysconfig
 
+    if bundle.APPIMAGE is not None:
+        # The image file is what root runs (ElevationManager.argv).
+        return [bundle.APPIMAGE]
     paths = [Path(sys.executable), Path(sys.executable).resolve(), Path(_ROOT) / "navigator"]
     for key in ("purelib", "platlib"):
         paths.append(Path(sysconfig.get_paths()[key]))

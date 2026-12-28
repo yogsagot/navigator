@@ -9,6 +9,7 @@ The host system: the subshell, worker threads, disks, memory, printing.
 ## Modules
 
 - [`background`](background.md) -- Operations sent to the background: what the menu bar's mark reads.
+- [`bundle`](bundle.md) -- Whether Navigator runs from an AppImage, and the variables the AppImage runtime leaves.
 - [`desktop`](desktop.md) -- The desktop's plumbing: GIO's or KDE's KIO, one of them a session.
 - [`desktop_entry`](desktop_entry.md) -- The freedesktop pieces GIO and KIO share: `.desktop` files, a display, a detached application.
 - [`dirwatch`](dirwatch.md) -- Telling a panel that the directory it shows has changed on disk.

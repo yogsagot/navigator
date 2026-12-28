@@ -208,6 +208,35 @@ jobs:
             dist/*.whl
             dist/*.tar.gz
 
+  # The AppImage, one a architecture, each on a machine of its own: the
+  # image's interpreter installs the extras' compiled wheels for itself.
+  # After `packages', which creates the GitHub release these files join, so
+  # two jobs never race to create it.
+  appimage:
+    needs: packages
+    strategy:
+      matrix:
+        include:
+          - arch: x86_64
+            runner: ubuntu-24.04
+          - arch: aarch64
+            runner: ubuntu-24.04-arm
+    runs-on: ${{ matrix.runner }}
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: wheel
+          path: dist/
+      - run: ./packaging/appimage/build.sh ${{ matrix.arch }} build/appimage
+      - uses: softprops/action-gh-release@v3
+        with:
+          files: |
+            build/appimage/*.AppImage
+            build/appimage/*.AppImage.zsync
+
   publish-repo:
     needs: packages
     runs-on: ubuntu-latest
