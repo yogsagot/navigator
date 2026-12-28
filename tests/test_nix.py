@@ -141,9 +141,14 @@ def test_update_writes_the_published_package(tmp_path):
     published = (out / "package.nix").read_text()
     assert '  version = "9.8.7";\n' in published
     assert f'hash = "{nar_hash(str(tarball))}";' in published and "fakeHash" not in published
-    template = re.search(r'^  version = "(.*)";$', PACKAGE.read_text(), re.M).group(1)
+    assert "    maintainers = with lib.maintainers; [ yogsagot ];\n" in published
+    # Otherwise the template, less its first paragraph (about this repository).
+    text = PACKAGE.read_text()
+    template = re.search(r'^  version = "(.*)";$', text, re.M).group(1)
     assert published.replace('"9.8.7"', f'"{template}"', 1).replace(
-        f'"{nar_hash(str(tarball))}"', "lib.fakeHash") == PACKAGE.read_text()
+        f'"{nar_hash(str(tarball))}"', "lib.fakeHash").replace(
+        "with lib.maintainers; [ yogsagot ]", "[ ]") == text.split("\n#\n", 1)[1]
+    assert published.startswith("# Why not one buildPythonApplication")
 
 
 @pytest.mark.skipif(not shutil.which("bash"), reason="bash is not installed")

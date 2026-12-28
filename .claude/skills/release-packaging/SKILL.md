@@ -199,7 +199,7 @@ prefixed onto it. The library's check runs the right-to-left tests, the outer de
 `nav --version`/`--list-themes` from `$TMPDIR`. **Unverified here** (no Nix on this machine): both files parse
 (tree-sitter's Nix grammar), and the tests check what they can without Nix; nothing has been built.
 `tests/test_nix.py` checks dependencies and extras against pyproject's (`NIX_NAMES`), the files installed and tests
-run, the launcher line, NAR hashes, and `update.sh`. `.github/workflows/packages.yml` builds it (below). Not done: the nixpkgs pull request (the maintainer's GitHub account; nixpkgs wants a `maintainers` entry).
+run, the launcher line, NAR hashes, and `update.sh`. `.github/workflows/packages.yml` builds it (below). The nixpkgs copy differs from the template in two more ways, both `update.sh`'s: the first comment paragraph (about this repository) is dropped, and `maintainers = [ ]` becomes `with lib.maintainers; [ yogsagot ]` -- empty in the template so `default.nix` still evaluates against a nixpkgs without that entry. So a new release is `update.sh VERSION`, the file copied over `pkgs/by-name/na/navigator-fm/package.nix`, nothing edited by hand.
 
 **`.github/workflows/packages.yml`** builds those three as their own build machines would, from the commit, on a
 push to master touching `packaging/`, `.copr/`, `pyproject.toml`, `setup.py` or `requirements.txt`, and by hand

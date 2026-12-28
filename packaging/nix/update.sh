@@ -27,10 +27,16 @@ top=$( (tar -tzf "$TARBALL" || true) | head -1 | cut -d/ -f1)
 hash=$("$PYTHON" -I "$ROOT/packaging/nix/nar_hash.py" "$TARBALL")
 
 mkdir -p "$OUT"
-sed -e "s|^  version = \".*\";|  version = \"$VERSION\";|" \
+# The template's first paragraph is about this repository, and its empty
+# maintainers keep default.nix evaluating against a nixpkgs without
+# lib.maintainers.yogsagot; the nixpkgs copy drops the one and names the maintainer.
+sed -e '1,/^#$/d' \
+    -e "s|^  version = \".*\";|  version = \"$VERSION\";|" \
     -e "s|hash = lib.fakeHash;|hash = \"$hash\";|" \
+    -e "s|^    maintainers = \[ \];|    maintainers = with lib.maintainers; [ yogsagot ];|" \
     "$ROOT/packaging/nix/package.nix" > "$OUT/package.nix"
 grep -qF "version = \"$VERSION\";" "$OUT/package.nix" || { echo "update.sh: the version was not written" >&2; exit 1; }
+grep -qF "[ yogsagot ];" "$OUT/package.nix" || { echo "update.sh: the maintainer was not written" >&2; exit 1; }
 if grep -q "fakeHash" "$OUT/package.nix"; then
     echo "update.sh: the hash is still a placeholder" >&2
     exit 1
