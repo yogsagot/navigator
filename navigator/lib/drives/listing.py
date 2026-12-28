@@ -549,13 +549,13 @@ def free_space_of(path: Path) -> tuple[int, str] | None:
     drive.  ``None`` when it cannot be told.  A thread runs it."""
     import shutil
 
-    from navigator.lib.system import diskinfo
+    from navigator.lib.system import diskinfo, procfs
     try:
         free = shutil.disk_usage(path).free
     except OSError:
         return None
     try:
-        mounts = Path("/proc/self/mounts").read_text(encoding="utf-8", errors="replace")
+        mounts = procfs.read_text(procfs.MOUNTS, encoding="utf-8", errors="replace")
     except OSError:
         mounts = ""
     return free, diskinfo.mount_of(path.resolve(), mounts)[0]

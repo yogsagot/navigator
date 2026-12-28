@@ -407,7 +407,8 @@ def build(entries: Path, *, sources: Sources, locker: Locker, previous: dict[str
                     continue
                 versions.append({"version": manifest.version, "api": manifest.api, "navigator": manifest.navigator,
                                  "wheel": {"url": found.url, "sha256": sha256_of(path), "size": path.stat().st_size},
-                                 "locks": collapse(locks)})
+                                 "locks": collapse(locks),
+                                 **({"platforms": list(manifest.platforms)} if manifest.platforms else {})})
                 newest = newest or manifest
         if not versions:
             report.append(f"{plugin_id}: left out: no release passed")

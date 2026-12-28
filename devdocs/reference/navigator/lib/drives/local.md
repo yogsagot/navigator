@@ -31,7 +31,7 @@ site = LOCAL_SITE
 #### `LocalDrive.capabilities`
 
 ```python
-capabilities = EVERYTHING
+capabilities = LOCAL_CAPABILITIES
 ```
 
 #### `LocalDrive.quick_listing`

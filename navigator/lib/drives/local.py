@@ -14,7 +14,7 @@ import shutil
 from collections.abc import Callable
 from typing import IO, Any
 
-from navigator.lib.drives.base import EVERYTHING, Child, Drive
+from navigator.lib.drives.base import LOCAL_CAPABILITIES, Child, Drive
 from navigator.lib.drives.location import LOCAL_SITE, Location
 
 
@@ -22,7 +22,7 @@ class LocalDrive(Drive):
     """The disk: every step an ``os`` call on the location's :attr:`~Location.local` path, with every
     capability and a listing that is quick."""
     site = LOCAL_SITE
-    capabilities = EVERYTHING
+    capabilities = LOCAL_CAPABILITIES
     quick_listing = True
 
     def scan(self, location: Location, show_hidden: bool, sort: str, *, free: bool,

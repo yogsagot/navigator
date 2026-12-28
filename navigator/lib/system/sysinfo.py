@@ -39,8 +39,11 @@ class SystemFacts:
 
 
 def _read(path: Path) -> str:
+    # procfs: on macOS the /proc and /etc files are made from sysctl & co.
+    from navigator.lib.system import procfs
+
     try:
-        return path.read_text(encoding="utf-8", errors="replace").strip()
+        return procfs.read_text(path, encoding="utf-8", errors="replace").strip()
     except OSError:
         return ""
 

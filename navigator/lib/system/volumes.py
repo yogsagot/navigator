@@ -30,6 +30,7 @@ from collections.abc import Callable
 from dataclasses import dataclass, replace
 from pathlib import Path
 
+from navigator.lib.system import procfs
 from navigator.lib.system.diskinfo import label_of, unescape
 from navigator.lib.system.gio import GioVolume
 from navigator.lib.system.kio import KioVolume
@@ -40,6 +41,7 @@ PSEUDO_TYPES = frozenset((
     "autofs", "binfmt_misc", "bpf", "cgroup", "cgroup2", "configfs", "debugfs", "devpts", "devtmpfs",
     "efivarfs", "fusectl", "hugetlbfs", "mqueue", "nsfs", "overlay", "proc", "pstore", "ramfs",
     "rpc_pipefs", "securityfs", "selinuxfs", "squashfs", "sysfs", "tmpfs", "tracefs",
+    "devfs", "nullfs",  # macOS's
 ))
 
 #: Network file systems: real, though no ``/dev`` device backs them.
@@ -119,6 +121,8 @@ def is_real(device: str, fs_type: str, point: str = "") -> bool:
     image Enter or the desktop mounted."""
     if fs_type in PSEUDO_TYPES or fs_type in PLUMBING_FUSE:
         return False
+    if point.startswith("/System/Volumes/") and point.rstrip("/") != "/System/Volumes/Data":
+        return False  # macOS's boot, update and swap volumes
     if fs_type in NETWORK_TYPES or fs_type.startswith(("nfs", "fuse.")):
         return True
     if device.startswith("/dev/loop"):
@@ -135,7 +139,7 @@ def volume_name(device: str, label: str) -> str:
     return device
 
 
-def gather(*, mounts: Path = Path("/proc/self/mounts"),
+def gather(*, mounts: Path = Path(procfs.MOUNTS),
            labels: Path = Path("/dev/disk/by-label")) -> list[Volume]:
     """Every mounted volume, by mount point, real or not: a thread runs it.
 
@@ -144,7 +148,7 @@ def gather(*, mounts: Path = Path("/proc/self/mounts"),
     listed without numbers: there is nothing on it to go to.
     """
     try:
-        text = mounts.read_text(encoding="utf-8", errors="replace")
+        text = procfs.read_text(mounts, encoding="utf-8", errors="replace")
     except OSError:
         return []
     found: list[Volume] = []

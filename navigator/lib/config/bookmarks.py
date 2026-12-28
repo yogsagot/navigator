@@ -35,6 +35,7 @@ from typing import Any
 
 from navkit.database import DATABASE
 
+from navigator.lib.system import procfs
 from navigator.models.bookmark import Bookmark
 from navigator.models.marker import Marker
 
@@ -174,13 +175,13 @@ def unescape_mount(field: str) -> str:
 
 
 def mounted_places(
-    mounts: Path = Path("/proc/self/mounts"),
+    mounts: Path = Path(procfs.MOUNTS),
     mnt: Path = Path("/mnt"),
     media: Path = Path("/media"),
     run_media: Path = Path("/run/media"),
     user: str | None = None,
 ) -> list[Path]:
-    """What is mounted under ``/mnt``, ``/media`` and ``/run/media/$USER`` now.
+    """What is mounted under ``/mnt``, ``/media``, ``/run/media/$USER`` and macOS's ``/Volumes`` now.
 
     Read from *mounts*, so an empty mount point is not offered; a system
     without ``/proc`` gets every directory where a drive would be instead,
@@ -189,10 +190,10 @@ def mounted_places(
     """
     user = user if user is not None else _user(Path.home())
     try:
-        text = mounts.read_text(encoding="utf-8", errors="surrogateescape")
+        text = procfs.read_text(mounts, encoding="utf-8", errors="surrogateescape")
     except OSError:
         return _mount_directories(mnt, media, run_media, user)
-    parents = {mnt, media, media / user, run_media / user}
+    parents = {mnt, media, media / user, run_media / user, Path("/Volumes")}
     found: set[Path] = set()
     for line in text.splitlines():
         fields = line.split()

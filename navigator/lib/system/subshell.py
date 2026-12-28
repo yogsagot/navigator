@@ -159,6 +159,7 @@ __nav_complete() {
     line=$(printf '%s' "$1" | base64 -d 2>/dev/null) point=$2
     left=${line:0:point}
     local -a words reply=()
+    local __nav_item
     read -ra words <<< "$left"
     [[ -z $left || $left =~ [[:space:]]$ ]] && words+=("")
     local cword=$(( ${#words[@]} - 1 ))
@@ -170,7 +171,7 @@ __nav_complete() {
         words=("${words[@]:0:cword}" "$cur")
     fi
     if (( cword == 0 )) && [[ $cur != */* ]]; then
-        mapfile -t reply < <(compgen -c -- "$cur" 2>/dev/null | sort -u)
+        reply=(); while IFS= read -r __nav_item; do reply+=("$__nav_item"); done < <(compgen -c -- "$cur" 2>/dev/null | sort -u)
     else
         cmd=${words[0]}
         spec=$(complete -p -- "$cmd" 2>/dev/null)
@@ -192,14 +193,14 @@ __nav_complete() {
         elif [[ -n $spec ]]; then
             spec=${spec#complete }
             spec=${spec% *}
-            mapfile -t reply < <(eval "compgen $spec -- \"\$cur\"" 2>/dev/null)
+            reply=(); while IFS= read -r __nav_item; do reply+=("$__nav_item"); done < <(eval "compgen $spec -- \"\$cur\"" 2>/dev/null)
         fi
         if (( ${#reply[@]} == 0 )) && [[ -z $spec || $spec == *default* ]]; then
-            mapfile -t reply < <(compgen -f -- "$cur" 2>/dev/null)
+            reply=(); while IFS= read -r __nav_item; do reply+=("$__nav_item"); done < <(compgen -f -- "$cur" 2>/dev/null)
         fi
     fi
     printf '@MARK@;C;%s;%s\007' "$(( ${#left} - ${#cur} ))" \
-        "$( (( ${#reply[@]} )) && printf '%s\0' "${reply[@]}" | base64 -w0)"
+        "$( (( ${#reply[@]} )) && printf '%s\0' "${reply[@]}" | base64 | tr -d '\n')"
 }
 """
 
@@ -230,7 +231,7 @@ __nav_complete() {
         reply=(${~pat}*(N))
     fi
     printf '@MARK@;C;%s;%s\a' "$(( ${#left} - ${#cur} ))" \
-        "$( (( ${#reply} )) && print -rn -- ${(pj:\0:)reply} | base64 -w0)"
+        "$( (( ${#reply} )) && print -rn -- ${(pj:\0:)reply} | base64 | tr -d '\n')"
 }
 """
 
@@ -258,9 +259,10 @@ __nav_forget() {
 __nav_history() {
     __nav_forget
     local -a entries
-    mapfile -t entries < <(HISTTIMEFORMAT= fc -lnr -1000 2>/dev/null | sed 's/^[[:space:]]*//')
+    local __nav_item
+    entries=(); while IFS= read -r __nav_item; do entries+=("$__nav_item"); done < <(HISTTIMEFORMAT= fc -lnr -1000 2>/dev/null | sed 's/^[[:space:]]*//')
     printf '@MARK@;H;%s\007' \
-        "$( (( ${#entries[@]} )) && printf '%s\0' "${entries[@]}" | base64 -w0)"
+        "$( (( ${#entries[@]} )) && printf '%s\0' "${entries[@]}" | base64 | tr -d '\n')"
 }
 __nav_atuin() {
     local line out
@@ -268,7 +270,7 @@ __nav_atuin() {
     shift
     printf '@MARK@;O\007'
     out=$(ATUIN_SHELL_BASH=t ATUIN_LOG=error ATUIN_QUERY="$line" atuin search "$@" -i 3>&1 1>&2 2>&3)
-    printf '@MARK@;R;%s\007' "$(printf '%s' "$out" | base64 -w0)"
+    printf '@MARK@;R;%s\007' "$(printf '%s' "$out" | base64 | tr -d '\n')"
 }
 __nav_keys() {
     local keys line up= search= cd= file=
@@ -298,14 +300,14 @@ __nav_history() {
     local -a entries
     entries=("${(@f)$(fc -lnr -1000 2>/dev/null)}")
     printf '@MARK@;H;%s\a' \
-        "$( (( ${#entries} )) && print -rn -- ${(pj:\0:)entries} | base64 -w0)"
+        "$( (( ${#entries} )) && print -rn -- ${(pj:\0:)entries} | base64 | tr -d '\n')"
 }
 __nav_atuin() {
     local line=$(print -rn -- $1 | base64 -d 2>/dev/null) out
     shift
     printf '@MARK@;O\a'
     out=$(ATUIN_SHELL_ZSH=t ATUIN_LOG=error ATUIN_QUERY=$line atuin search "$@" -i 3>&1 1>&2 2>&3)
-    printf '@MARK@;R;%s\a' "$(print -rn -- $out | base64 -w0)"
+    printf '@MARK@;R;%s\a' "$(print -rn -- $out | base64 | tr -d '\n')"
 }
 __nav_keys() {
     local up= search= cd= file=
@@ -369,7 +371,7 @@ __nav_fzf() {
                   fzf --walker=file,dir,follow,hidden --query="$query")
         fi ;;
     esac
-    printf '@MARK@;R;%s\007' "$(printf '%s' "$out" | base64 -w0)"
+    printf '@MARK@;R;%s\007' "$(printf '%s' "$out" | base64 | tr -d '\n')"
 }
 """
 
@@ -410,7 +412,7 @@ __nav_fzf() {
                   fzf --walker=file,dir,follow,hidden --query=$query)
         fi ;;
     esac
-    printf '@MARK@;R;%s\a' "$(print -rn -- $out | base64 -w0)"
+    printf '@MARK@;R;%s\a' "$(print -rn -- $out | base64 | tr -d '\n')"
 }
 """
 

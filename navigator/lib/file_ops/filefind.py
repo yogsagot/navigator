@@ -71,6 +71,7 @@ from pathlib import Path
 from typing import Any, Callable, Iterable
 
 from navigator.lib.appearance import filetypes
+from navigator.lib.system import procfs
 from navigator.lib.system.job import Job
 
 #: *Scope*'s three, in the dialog's order.
@@ -320,7 +321,14 @@ class FindListing:
 DISK_KINDS = frozenset({
     "ext2", "ext3", "ext4", "xfs", "btrfs", "zfs", "f2fs", "jfs", "reiserfs", "bcachefs", "nilfs2",
     "vfat", "exfat", "ntfs", "ntfs3", "fuseblk", "hfsplus", "apfs",
+    # macOS's names (procfs): HFS+ is "hfs" there and FAT "msdos".
+    "hfs", "msdos",
 })
+
+
+#: The volumes macOS mounts under ``/System/Volumes`` for itself: boot,
+#: update and swap plumbing, not where anyone keeps files (``Data`` is).
+MACOS_SYSTEM_VOLUMES = ("VM", "Preboot", "Update", "xarts", "iSCPreboot", "Hardware")
 
 
 #: The kernel's file systems: a walk never crosses into one (it may start
@@ -330,6 +338,7 @@ VIRTUAL_KINDS = frozenset({
     "proc", "sysfs", "devtmpfs", "devpts", "cgroup", "cgroup2", "securityfs", "debugfs", "tracefs", "pstore",
     "bpf", "mqueue", "hugetlbfs", "configfs", "fusectl", "binfmt_misc", "efivarfs", "nsfs", "rpc_pipefs",
     "selinuxfs", "autofs",
+    "devfs", "nullfs",  # macOS's
 })
 
 #: A running system's kernel places, by name: what a search keeps out of on a
@@ -337,16 +346,18 @@ VIRTUAL_KINDS = frozenset({
 #: (``Drive.system_root``) -- :data:`VIRTUAL_KINDS`' rule where the mounts
 #: cannot be asked.  ``/run`` is memory full of sockets, which a remote
 #: drive cannot tell from a disk; ``/acct`` and ``/config`` are Android's.
-SYSTEM_PLACES = frozenset({"/proc", "/sys", "/dev", "/run", "/acct", "/config"})
+SYSTEM_PLACES = frozenset({"/proc", "/sys", "/dev", "/run", "/acct", "/config",
+                           # macOS's own volumes beside the system and the data one.
+                           *(f"/System/Volumes/{name}" for name in MACOS_SYSTEM_VOLUMES)})
 
 #: Where the mounts are read from (a test points it elsewhere).
-MOUNTS_TABLE = Path("/proc/self/mounts")
+MOUNTS_TABLE = Path(procfs.MOUNTS)
 
 
 def _read_mounts() -> str:
     """:data:`MOUNTS_TABLE`'s text, empty without one."""
     try:
-        return MOUNTS_TABLE.read_text(encoding="utf-8", errors="surrogateescape")
+        return procfs.read_text(MOUNTS_TABLE, encoding="utf-8", errors="surrogateescape")
     except OSError:
         return ""
 
@@ -380,12 +391,12 @@ def disk_mounts(text: str) -> list[Path]:
     return found
 
 
-def searchable_mounts(table: Path = Path("/proc/self/mounts")) -> list[Path]:
+def searchable_mounts(table: Path = Path(procfs.MOUNTS)) -> list[Path]:
     """*All drives*' mounts now: :func:`disk_mounts` of *table*, less what
     the user cannot enter and a second mount of one file system (a bind
     mount).  Reads the disk, so it runs on the search's thread."""
     try:
-        text = table.read_text(encoding="utf-8", errors="surrogateescape")
+        text = procfs.read_text(table, encoding="utf-8", errors="surrogateescape")
     except OSError:
         return []
     found: list[Path] = []

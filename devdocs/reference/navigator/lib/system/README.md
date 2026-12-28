@@ -25,6 +25,7 @@ The host system: the subshell, worker threads, disks, memory, printing.
 - [`memory`](memory.md) -- Whether a file fits in memory: DN's `MemAvail` check and `OutOfMemory`.
 - [`notify`](notify.md) -- Which way a desktop notification goes, as `[system] notifications` says.
 - [`printing`](printing.md) -- Printing: the system's spooler, where DOS Navigator had its own.
+- [`procfs`](procfs.md) -- The few Linux `/proc` (and `/etc`) files Navigator reads, readable on macOS too.
 - [`programinfo`](programinfo.md) -- What Ctrl+L's *Current file* says of a Linux program: a departure, DOS Navigator's `TDiskInfo` described the directory alone, and DOS had no ELF.
 - [`progress`](progress.md) -- Work on a thread, with a box that appears if it takes a while.
 - [`roothelper`](roothelper.md) -- The process that does a refused step as root: run under `sudo`/`pkexec`.

@@ -15,7 +15,9 @@ from collections.abc import Iterable
 from pathlib import Path, PurePosixPath
 from typing import IO, Any
 
-from navigator.lib.drives.base import CHMOD, CHOWN, FSFLAGS, HARDLINK, RENAME, SYMLINK, WRITE, XATTR, Child, Drive
+from navigator.lib.drives.base import (
+    CHMOD, CHOWN, FSFLAGS, HARDLINK, LINUX_ONLY, RENAME, SYMLINK, WRITE, XATTR, Child, Drive,
+)
 from navigator.lib.drives.local import LocalDrive
 from navigator.lib.drives.location import LOCAL_SITE, Location, Site
 from navigator.lib.system.elevate import ELEVATION
@@ -329,7 +331,7 @@ class RootSiteDrive(Drive):
     is not watched for changes, and the free space is not asked."""
 
     site = ROOT_SITE
-    capabilities = frozenset((WRITE, RENAME, SYMLINK, HARDLINK, CHMOD, CHOWN, XATTR, FSFLAGS))
+    capabilities = frozenset((WRITE, RENAME, SYMLINK, HARDLINK, CHMOD, CHOWN, XATTR, FSFLAGS)) - LINUX_ONLY
     #: The disk, through one pipe to the helper.
     quick_listing = True
 

@@ -112,6 +112,8 @@ class Release:
     sha256: str
     size: int = 0
     locks: tuple[Lock, ...] = ()
+    #: Its ``plugin.toml``'s ``platforms``: empty for every system.
+    platforms: tuple[str, ...] = ()
 
     def lock_for(self, python: str | None = None, machine: str | None = None) -> Lock | None:
         """The lock for this Python (``3.12``) and machine (``linux_x86_64``):
@@ -143,7 +145,7 @@ class Entry:
                machine: str | None = None) -> list[Release]:
         """Its releases this Navigator can install, newest first: the plugin
         API spoken, this version (*version*, Navigator's) in the range, and a
-        lock for this Python and machine."""
+        lock for this Python and machine, and this system among its platforms."""
         from navigator import __version__
         from navigator.plugin import SUPPORTED_APIS
 
@@ -151,7 +153,7 @@ class Entry:
         supported = SUPPORTED_APIS if apis is None else apis
         found = [release for release in self.releases
                  if release.api in supported and manifests.matches(release.navigator, here)
-                 and release.lock_for(python, machine) is not None]
+                 and manifests.runs_here(release.platforms) and release.lock_for(python, machine) is not None]
         return sorted(found, key=lambda release: newer_key(release.version), reverse=True)
 
     def release(self, version: str) -> Release | None:
@@ -231,7 +233,8 @@ def parse(data: Any, address: str = "") -> Index:
                               for lock in version.get("locks", []))
                 releases.append(Release(str(version["version"]), int(version["api"]), str(version.get("navigator", "")),
                                         _absolute(str(wheel["url"]), address), str(wheel["sha256"]),
-                                        int(wheel.get("size", 0)), locks))
+                                        int(wheel.get("size", 0)), locks,
+                                        tuple(str(each) for each in version.get("platforms", []))))
             category = str(raw.get("category", "") or "")
             if category and category not in manifests.CATEGORIES:
                 category = "other"  # a newer Navigator's category: listed, under Other

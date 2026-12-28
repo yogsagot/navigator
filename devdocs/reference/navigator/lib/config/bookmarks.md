@@ -105,10 +105,10 @@ A `/proc/self/mounts` path with its octal escapes (`\040` for a space) undone.
 ### `mounted_places()`
 
 ```python
-def mounted_places(mounts: Path=Path('/proc/self/mounts'), mnt: Path=Path('/mnt'), media: Path=Path('/media'), run_media: Path=Path('/run/media'), user: str | None=None) -> list[Path]
+def mounted_places(mounts: Path=Path(procfs.MOUNTS), mnt: Path=Path('/mnt'), media: Path=Path('/media'), run_media: Path=Path('/run/media'), user: str | None=None) -> list[Path]
 ```
 
-What is mounted under `/mnt`, `/media` and `/run/media/$USER` now.
+What is mounted under `/mnt`, `/media`, `/run/media/$USER` and macOS's `/Volumes` now.
 
 Read from *mounts*, so an empty mount point is not offered; a system
 without `/proc` gets every directory where a drive would be instead,

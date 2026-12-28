@@ -34,6 +34,7 @@ from typing import Any
 from urllib.parse import quote, unquote
 
 from navkit.i18n import tr
+from navigator.lib.system import procfs
 from navigator.lib.system.job import Job, Stopped
 
 #: An info file's suffix, and its first line.
@@ -81,7 +82,7 @@ def _mounts() -> list[str]:
     from navigator.lib.system.volumes import parse_mounts
 
     try:
-        text = Path("/proc/self/mounts").read_text(errors="replace")
+        text = procfs.read_text(procfs.MOUNTS, errors="replace")
     except OSError:
         return []
     return [point for _device, point, _type in parse_mounts(text)]

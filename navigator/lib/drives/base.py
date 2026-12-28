@@ -27,6 +27,7 @@ from __future__ import annotations
 import errno
 import os
 import stat
+import sys
 from collections.abc import Callable
 from typing import IO, Any, NamedTuple
 
@@ -49,8 +50,17 @@ XATTR = "xattr"
 #: Inode flags, ``chattr``'s (Alt+E's *Flags*).
 FSFLAGS = "fsflags"
 
-#: Everything: the local disk's.
+#: Everything: the local disk's on Linux.
 EVERYTHING = frozenset((WRITE, RENAME, SYMLINK, HARDLINK, CHMOD, CHOWN, FREE_SPACE, XATTR, FSFLAGS))
+
+#: What only Linux has of :data:`EVERYTHING`: ``os.listxattr`` and the POSIX ACLs
+#: in ``system.posix_acl_*`` (Python has neither on macOS), and the inode flags'
+#: ``FS_IOC_GETFLAGS`` ioctl.  Elsewhere Alt+E's ACL, Xattrs and Flags tabs grey
+#: out as on a drive without them (a departure until macOS's own are wired).
+LINUX_ONLY = frozenset((XATTR, FSFLAGS)) if not sys.platform.startswith("linux") else frozenset()
+
+#: What the local disk can do here.
+LOCAL_CAPABILITIES = EVERYTHING - LINUX_ONLY
 
 
 class DriveGone(OSError):
@@ -497,5 +507,5 @@ class PollWatch:
 __all__ = [
     "CHMOD", "CHOWN", "Child", "Drive", "DriveGone", "EVERYTHING", "FREE_SPACE",
     "FileStat", "HARDLINK", "PollWatch", "RENAME", "SYMLINK", "WRITE", "XATTR",
-    "FSFLAGS", "unsupported",
+    "FSFLAGS", "LINUX_ONLY", "LOCAL_CAPABILITIES", "unsupported",
 ]

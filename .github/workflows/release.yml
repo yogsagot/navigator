@@ -475,6 +475,39 @@ jobs:
           export GIT_SSH_COMMAND="ssh -i $key -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new"
           packaging/gentoo/publish.sh "${GITHUB_REF_NAME#v}"
 
+  # The Homebrew tap (github.com/yogsagot/homebrew-navigator): the formula
+  # for this tag, resolved against what PyPI now holds (so after pypi),
+  # installed from source and tested on macOS before it is pushed.  Without
+  # the HOMEBREW_TAP_KEY secret (a write deploy key on the tap alone) it
+  # warns and passes, as gentoo does.
+  homebrew:
+    needs: pypi
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Write the formula
+        run: python3 packaging/homebrew/update.py "${GITHUB_REF_NAME#v}"
+      - name: Install it and run its test
+        run: packaging/homebrew/local-build.sh build/homebrew/navigator-fm.rb
+      - name: Publish the tap
+        env:
+          # Through the environment, never interpolated into the script body.
+          HOMEBREW_TAP_KEY: ${{ secrets.HOMEBREW_TAP_KEY }}
+        run: |
+          set -eu
+          if [ -z "$HOMEBREW_TAP_KEY" ]; then
+            echo "::warning::no HOMEBREW_TAP_KEY secret: the Homebrew tap was not updated to ${GITHUB_REF_NAME}"
+            exit 0
+          fi
+          key=$RUNNER_TEMP/tap-key
+          trap 'rm -f "$key"' EXIT
+          (umask 077; printf '%s\n' "$HOMEBREW_TAP_KEY" > "$key")
+          export GIT_SSH_COMMAND="ssh -i $key -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new"
+          FORMULA=build/homebrew/navigator-fm.rb packaging/homebrew/publish.sh "${GITHUB_REF_NAME#v}"
+
   # The classic snap, one an architecture, to the Store's edge channel.
   # Promotion to stable is `snapcraft release' by hand, after the Store's
   # classic-confinement review.  Without the SNAPCRAFT_STORE_CREDENTIALS

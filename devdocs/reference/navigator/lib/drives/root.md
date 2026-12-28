@@ -505,7 +505,7 @@ site = ROOT_SITE
 #### `RootSiteDrive.capabilities`
 
 ```python
-capabilities = frozenset((WRITE, RENAME, SYMLINK, HARDLINK, CHMOD, CHOWN, XATTR, FSFLAGS))
+capabilities = frozenset((WRITE, RENAME, SYMLINK, HARDLINK, CHMOD, CHOWN, XATTR, FSFLAGS)) -...
 ```
 
 #### `RootSiteDrive.quick_listing`

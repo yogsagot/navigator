@@ -752,7 +752,26 @@ Inode flags, `chattr`'s (Alt+E's *Flags*).
 EVERYTHING = frozenset((WRITE, RENAME, SYMLINK, HARDLINK, CHMOD, CHOWN, FREE_SPACE, XATTR,...
 ```
 
-Everything: the local disk's.
+Everything: the local disk's on Linux.
+
+### `LINUX_ONLY`
+
+```python
+LINUX_ONLY = frozenset((XATTR, FSFLAGS)) if not sys.platform.startswith('linux') else froz...
+```
+
+What only Linux has of [`EVERYTHING`](#everything): `os.listxattr` and the POSIX ACLs
+in `system.posix_acl_*` (Python has neither on macOS), and the inode flags'
+`FS_IOC_GETFLAGS` ioctl.  Elsewhere Alt+E's ACL, Xattrs and Flags tabs grey
+out as on a drive without them (a departure until macOS's own are wired).
+
+### `LOCAL_CAPABILITIES`
+
+```python
+LOCAL_CAPABILITIES = EVERYTHING - LINUX_ONLY
+```
+
+What the local disk can do here.
 
 ### `Child`
 

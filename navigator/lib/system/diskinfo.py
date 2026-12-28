@@ -46,7 +46,7 @@ from navkit.i18n import tr, tr_n
 from navkit.text import escape_caption
 
 from navigator.lib.config import country
-from navigator.lib.system import mediainfo, programinfo
+from navigator.lib.system import mediainfo, procfs, programinfo
 
 #: DN's ``sDirInfo`` and ``sFileID``, in the order it looked for them.
 INFO_FILES = ("DirInfo", "File_ID.DIZ")
@@ -143,7 +143,13 @@ def _resident() -> int | None:
         with open("/proc/self/statm") as file:
             return int(file.read().split()[1]) * os.sysconf("SC_PAGE_SIZE")
     except (OSError, ValueError, IndexError):
-        return None
+        pass
+    if procfs.DARWIN:
+        # No /proc: the peak resident size, which macOS gives in bytes.
+        import resource
+
+        return resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+    return None
 
 
 def _info_file(directory: Path) -> tuple[str, list[str], str]:
@@ -164,8 +170,8 @@ def _info_file(directory: Path) -> tuple[str, list[str], str]:
     return "", [], ""
 
 
-def gather(directory: Path, *, mounts: Path = Path("/proc/self/mounts"),
-           meminfo: Path = Path("/proc/meminfo")) -> DiskFacts:
+def gather(directory: Path, *, mounts: Path = Path(procfs.MOUNTS),
+           meminfo: Path = Path(procfs.MEMINFO)) -> DiskFacts:
     """Everything the panel shows that is not the listing's: a thread runs it."""
     facts = DiskFacts()
     try:
@@ -174,14 +180,14 @@ def gather(directory: Path, *, mounts: Path = Path("/proc/self/mounts"),
     except OSError:
         pass
     try:
-        text = mounts.read_text(encoding="utf-8", errors="replace")
+        text = procfs.read_text(mounts, encoding="utf-8", errors="replace")
     except OSError:
         text = ""
     facts.mount, facts.device, facts.fs_type = mount_of(Path(directory).resolve(), text)
     if facts.device.startswith("/dev/"):
         facts.label = label_of(facts.device)
     try:
-        facts.memory_total, facts.memory_available = _meminfo(meminfo.read_text())
+        facts.memory_total, facts.memory_available = _meminfo(procfs.read_text(meminfo))
     except OSError:
         pass
     facts.memory_navigator = _resident()

@@ -13,7 +13,8 @@ into Python lines does not fail politely: the kernel's OOM killer takes the
 whole process, or swap takes the machine.  So the editor asks first, here.
 
 What is asked is Linux's `MemAvailable` -- what can be allocated without
-swapping -- and the system's free pages where there is no `/proc`.  Nothing
+swapping; macOS's free, inactive and speculative pages (`procfs`) -- and
+the system's free pages where neither answers.  Nothing
 known is no guard: a refusal on a guess would be worse than DN's silence.
 
 A departure: DN refused a text over 25000 lines too (`LCount > 25000`,

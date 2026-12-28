@@ -152,6 +152,15 @@ tags: tuple[str, ...] = ()
 
 Words to find it by: lower case, at most [`MAX_TAGS`](#max_tags).
 
+#### `Manifest.platforms`
+
+```python
+platforms: tuple[str, ...] = ()
+```
+
+The systems it runs on ([`PLATFORMS`](#platforms)), empty for every one: a
+plugin that reads `/proc` or runs systemctl says `["linux"]`.
+
 #### `Manifest.path`
 
 ```python
@@ -221,6 +230,22 @@ def parse(text: str, path: Path | None=None) -> Manifest
 
 *text*, a `plugin.toml`, checked.
 
+### `this_platform()`
+
+```python
+def this_platform() -> str
+```
+
+This system as [`PLATFORMS`](#platforms) names it: `sys.platform` less a version (`linux`, `darwin`).
+
+### `runs_here()`
+
+```python
+def runs_here(platforms: Any, platform: str | None=None) -> bool
+```
+
+Whether a plugin for *platforms* (empty: any) runs on *platform* (this system's).
+
 ### `_release()`
 
 ```python
@@ -259,6 +284,14 @@ FILE = 'plugin.toml'
 ```
 
 The manifest's name, at the root of the plugin's package.
+
+### `PLATFORMS`
+
+```python
+PLATFORMS = ('linux', 'darwin')
+```
+
+The systems `platforms` may name: `sys.platform`'s words for them.
 
 ### `ID`
 

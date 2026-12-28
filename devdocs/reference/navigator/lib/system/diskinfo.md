@@ -199,7 +199,7 @@ def label_of(device: str, labels: Path=Path('/dev/disk/by-label')) -> str
 ### `gather()`
 
 ```python
-def gather(directory: Path, *, mounts: Path=Path('/proc/self/mounts'), meminfo: Path=Path('/proc/meminfo')) -> DiskFacts
+def gather(directory: Path, *, mounts: Path=Path(procfs.MOUNTS), meminfo: Path=Path(procfs.MEMINFO)) -> DiskFacts
 ```
 
 Everything the panel shows that is not the listing's: a thread runs it.

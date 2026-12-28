@@ -35,10 +35,14 @@ from typing import Any
 from navkit.i18n import tr_noop
 
 __all__ = ["CATEGORIES", "FILE", "DataPolicy", "Manifest", "ManifestError", "category_caption", "compatible",
-           "kind_line", "matches", "parse", "read"]
+           "kind_line", "matches", "parse", "read",
+           "PLATFORMS", "runs_here", "this_platform"]
 
 #: The manifest's name, at the root of the plugin's package.
 FILE = "plugin.toml"
+
+#: The systems ``platforms`` may name: ``sys.platform``'s words for them.
+PLATFORMS = ("linux", "darwin")
 
 #: What an id may be: lower-case letters and digits, a letter first.  No
 #: ``_``: a plugin owns ``plugin_<id>`` and ``plugin_<id>_<name>``, and with
@@ -123,6 +127,9 @@ class Manifest:
     category: str = ""
     #: Words to find it by: lower case, at most :data:`MAX_TAGS`.
     tags: tuple[str, ...] = ()
+    #: The systems it runs on (:data:`PLATFORMS`), empty for every one: a
+    #: plugin that reads ``/proc`` or runs systemctl says ``["linux"]``.
+    platforms: tuple[str, ...] = ()
     #: The ``plugin.toml`` it was read from; its directory is the package.
     path: Path | None = None
 
@@ -199,9 +206,28 @@ def parse(text: str, path: Path | None = None) -> Manifest:
     for tag in tags:
         if not TAG.match(tag):
             raise ManifestError(f"{where}tag {tag!r} is not lower-case letters and digits (and + . -), at most 20")
+    platforms = table.get("platforms", [])
+    if not isinstance(platforms, list) or not all(isinstance(each, str) for each in platforms):
+        raise ManifestError(f"{where}platforms is not a list of strings")
+    for each in platforms:
+        if each not in PLATFORMS:
+            raise ManifestError(f"{where}platform {each!r} is not one of {', '.join(PLATFORMS)}")
     return Manifest(plugin_id, text_of("name", required=True), text_of("version", required=True), api, entry,
                     navigator, text_of("description"), text_of("homepage"), text_of("license"), policy,
-                    category=category, tags=tuple(dict.fromkeys(tags)), path=path)
+                    category=category, tags=tuple(dict.fromkeys(tags)), platforms=tuple(dict.fromkeys(platforms)),
+                    path=path)
+
+
+def this_platform() -> str:
+    """This system as :data:`PLATFORMS` names it: ``sys.platform`` less a version (``linux``, ``darwin``)."""
+    import sys
+
+    return "linux" if sys.platform.startswith("linux") else sys.platform
+
+
+def runs_here(platforms: Any, platform: str | None = None) -> bool:
+    """Whether a plugin for *platforms* (empty: any) runs on *platform* (this system's)."""
+    return not platforms or (platform or this_platform()) in platforms
 
 
 # -- versions ----------------------------------------------------------------------------------------
@@ -270,4 +296,6 @@ def compatible(manifest: Manifest, version: str | None = None, apis: Any = None)
                 f"{', '.join(str(each) for each in sorted(supported))}")
     if not matches(manifest.navigator, version):
         return f"made for Navigator {manifest.navigator}; this is {version}"
+    if not runs_here(manifest.platforms):
+        return f"made for {', '.join(manifest.platforms)}; this is {this_platform()}"
     return ""

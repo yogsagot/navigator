@@ -227,6 +227,12 @@ is why it is at the top level and not under `navigator/`.
   catalogue shows Category as a column only when the grid is wide (`CatalogueList.SORTS` is a property: a column's
   sort by position), else under the grid with the tags (`manifest.kind_line`, the Plugins box's too). A new
   category means a caption in all 62 catalogues -- keep the list short.
+- **`platforms` in `plugin.toml`** (2026-12-28, for macOS): `manifest.PLATFORMS` (`linux`, `darwin` -- `sys.platform`'s
+  words, `this_platform()` folding `linux*`), empty for every system. `compatible()` refuses the load with *made
+  for linux; this is darwin*; the index builder writes a release's `platforms` only when it has some (schema still
+  1: an older Navigator ignores the key), and `Entry.usable()` leaves out a release whose platforms exclude this
+  system. processes, services, snapshots, vaults and packages say `["linux"]`; cron does not (its crontab half
+  works on macOS; its systemd half greys by itself when `systemctl` is missing).
 - **Anything asking what "Navigator's Python has" reads `site-packages` only**: `store.environment()` too, the
   versions an install checks against. Reading all of `sys.path` took a running store plugin for a pip install and
   refused its update (*installed in Navigator's Python already (pip)*), and counted other plugins' bundled

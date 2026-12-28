@@ -89,12 +89,17 @@ homepage = "https://..."
 license = "MIT"
 category = "files"                               # where the catalogue lists it (optional, one of the table below)
 tags = ["protect", "erase", "safety"]            # words the catalogue's Find matches (optional, at most 8)
+platforms = ["linux"]                            # the systems it runs on: linux, darwin (optional; empty for every one)
 
 [data]                                           # what removing it with its data deletes
 settings = true                                  # [plugin_protect*] in navigator.ini
 tables = false                                   # plugin_protect_* tables in navigator.db
 keybindings = false                              # [plugin_protect*] in keybindings.ini
 ```
+
+`platforms` is for a plugin that reads `/proc` or runs a tool only Linux has (systemctl, snapper, udisks): on
+another system it is neither offered by `nav plugin search`/`install` nor loaded, and Utilities > Plugins says
+*made for linux; this is darwin* rather than the plugin failing at start.
 
 `category` is one of a fixed list, so the catalogue can group and filter by it and every language names it
 (`nav plugin search --categories` prints it):

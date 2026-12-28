@@ -411,7 +411,7 @@ The mount points in `/proc/self/mounts` *text* that are on a disk
 ### `searchable_mounts()`
 
 ```python
-def searchable_mounts(table: Path=Path('/proc/self/mounts')) -> list[Path]
+def searchable_mounts(table: Path=Path(procfs.MOUNTS)) -> list[Path]
 ```
 
 *All drives*' mounts now: [`disk_mounts()`](#disk_mounts) of *table*, less what
@@ -599,6 +599,15 @@ left out rather than walked, so `proc`, `sysfs`, `tmpfs`, `overlay`
 and the like need no list; `squashfs`, `iso9660` and `udf` are DN's
 `SlowDrive` CD, and network kinds the departure the docstring records.
 
+### `MACOS_SYSTEM_VOLUMES`
+
+```python
+MACOS_SYSTEM_VOLUMES = ('VM', 'Preboot', 'Update', 'xarts', 'iSCPreboot', 'Hardware')
+```
+
+The volumes macOS mounts under `/System/Volumes` for itself: boot,
+update and swap plumbing, not where anyone keeps files (`Data` is).
+
 ### `VIRTUAL_KINDS`
 
 ```python
@@ -612,7 +621,7 @@ a network; `tmpfs` is not, as `/tmp` and `/dev/shm` hold real files.
 ### `SYSTEM_PLACES`
 
 ```python
-SYSTEM_PLACES = frozenset({'/proc', '/sys', '/dev', '/run', '/acct', '/config'})
+SYSTEM_PLACES = frozenset({'/proc', '/sys', '/dev', '/run', '/acct', '/config', *(f'/System/V...
 ```
 
 A running system's kernel places, by name: what a search keeps out of on a
@@ -624,7 +633,7 @@ drive cannot tell from a disk; `/acct` and `/config` are Android's.
 ### `MOUNTS_TABLE`
 
 ```python
-MOUNTS_TABLE = Path('/proc/self/mounts')
+MOUNTS_TABLE = Path(procfs.MOUNTS)
 ```
 
 Where the mounts are read from (a test points it elsewhere).

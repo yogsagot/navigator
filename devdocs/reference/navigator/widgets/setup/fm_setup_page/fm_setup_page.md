@@ -88,6 +88,17 @@ def accept() -> dict[str, Any]
 The keyed controls' values: `{name: value}` when they are all the
 page's own section's, else `{section: {name: value}}`.
 
+## Functions
+
+### `linux_only_mask()`
+
+```python
+def linux_only_mask(items: list[str], english: tuple[str, ...]=BEHAVIOR_ITEMS) -> int
+```
+
+An `enable_mask` over *items* with [`LINUX_ONLY`](#linux_only)'s cleared, found by
+their place in *english* (the captions may be translated).
+
 ## Data
 
 ### `MIN_WIDTH`
@@ -97,3 +108,21 @@ MIN_WIDTH = 12
 ```
 
 The narrowest *Miller column width* takes: `miller_view.MIN_WIDTH`.
+
+### `LINUX_ONLY`
+
+```python
+LINUX_ONLY = ('F8 moves to Trash', 'ENTER mounts disc images', 'Pass other files to desktop')
+```
+
+The *Behavior* items only Linux's desktop plumbing does: the freedesktop
+Trash (macOS's Finder keeps another), udisks' loop devices and GIO/KIO's
+applications.  Greyed elsewhere, by their English captions.
+
+### `BEHAVIOR_ITEMS`
+
+```python
+BEHAVIOR_ITEMS = ('Auto change directory', 'Drag-and-drop from columns', 'Beep after copy', 'E...
+```
+
+*Behavior*'s items in English, in their order (the markup's).

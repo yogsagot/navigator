@@ -179,7 +179,7 @@ What a volume is called: its label, else its device's name, else the device.
 ### `gather()`
 
 ```python
-def gather(*, mounts: Path=Path('/proc/self/mounts'), labels: Path=Path('/dev/disk/by-label')) -> list[Volume]
+def gather(*, mounts: Path=Path(procfs.MOUNTS), labels: Path=Path('/dev/disk/by-label')) -> list[Volume]
 ```
 
 Every mounted volume, by mount point, real or not: a thread runs it.

@@ -7,7 +7,8 @@ into Python lines does not fail politely: the kernel's OOM killer takes the
 whole process, or swap takes the machine.  So the editor asks first, here.
 
 What is asked is Linux's ``MemAvailable`` -- what can be allocated without
-swapping -- and the system's free pages where there is no ``/proc``.  Nothing
+swapping; macOS's free, inactive and speculative pages (``procfs``) -- and
+the system's free pages where neither answers.  Nothing
 known is no guard: a refusal on a guess would be worse than DN's silence.
 
 A departure: DN refused a text over 25000 lines too (``LCount > 25000``,
@@ -19,6 +20,8 @@ from __future__ import annotations
 
 import os
 from typing import Any
+
+from navigator.lib.system import procfs
 
 #: DN's ``erNotEnoughMemory``.
 NOT_ENOUGH_MEMORY = "Not enough memory to complete operation."
@@ -54,8 +57,7 @@ def parse_meminfo(text: str) -> int | None:
 def available_memory() -> int | None:
     """How many bytes can be allocated without swapping, or None if not known."""
     try:
-        with open("/proc/meminfo", encoding="ascii", errors="replace") as file:
-            found = parse_meminfo(file.read())
+        found = parse_meminfo(procfs.read_text(procfs.MEMINFO, encoding="ascii", errors="replace"))
         if found is not None:
             return found
     except OSError:

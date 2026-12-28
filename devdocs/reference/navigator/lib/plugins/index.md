@@ -128,6 +128,14 @@ size: int = 0
 locks: tuple[Lock, ...] = ()
 ```
 
+#### `Release.platforms`
+
+```python
+platforms: tuple[str, ...] = ()
+```
+
+Its `plugin.toml`'s `platforms`: empty for every system.
+
 #### `Release.lock_for()`
 
 ```python
@@ -212,7 +220,7 @@ def usable(version: str | None=None, apis: Any=None, python: str | None=None, ma
 
 Its releases this Navigator can install, newest first: the plugin
 API spoken, this version (*version*, Navigator's) in the range, and a
-lock for this Python and machine.
+lock for this Python and machine, and this system among its platforms.
 
 #### `Entry.release()`
 

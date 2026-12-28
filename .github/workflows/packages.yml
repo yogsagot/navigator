@@ -1,6 +1,6 @@
 # The distribution packages that are built on other people's machines --
 # Fedora's COPR, the AUR, openSUSE's OBS, nixpkgs, Gentoo users' for the
-# overlay -- built here first, from the commit, the way those machines build them.
+# overlay, Homebrew's -- built here first, from the commit, the way those machines build them.
 # Without this the first real build of a spec, PKGBUILD, ebuild or
 # package.nix would be its first run.
 #
@@ -66,6 +66,29 @@ jobs:
       # packs them with tar.
       - uses: actions/checkout@v7
       - run: packaging/gentoo/local-build.sh /var/db/repos/navigator-fm
+
+  homebrew:
+    name: Homebrew (the tap's formula)
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      # The commit as the tag's tarball would be, and its own dependencies,
+      # not the last release's.
+      - name: Write the formula for this commit
+        run: |
+          set -eu
+          version=$(python3 -c 'import re; print(re.search(r"__version__ = \"(.+)\"", open("navigator/__init__.py").read())[1])')
+          git archive --prefix="navigator-$version/" -o "$RUNNER_TEMP/navigator.tar.gz" HEAD
+          python3 packaging/homebrew/update.py "$version" --tarball "$RUNNER_TEMP/navigator.tar.gz" \
+              --url "file://$RUNNER_TEMP/navigator.tar.gz" --resolve-from .
+      - run: packaging/homebrew/local-build.sh build/homebrew/navigator-fm.rb
+      - uses: actions/upload-artifact@v7
+        with:
+          name: navigator-fm.rb
+          path: build/homebrew/navigator-fm.rb
 
   obs:
     name: openSUSE (the OBS spec)

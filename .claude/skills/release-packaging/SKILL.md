@@ -213,6 +213,29 @@ without). The Store side is the maintainer's: register the name, the secret, the
 forum.snapcraft.io (store-requests) -- classic is granted by category, and a file manager is not a listed one.
 `tests/test_snap.py` checks the YAML and the launcher.
 
+**Homebrew** (`packaging/homebrew/`, the tap **github.com/yogsagot/homebrew-navigator**, `brew install
+yogsagot/navigator/navigator-fm`): `navigator-fm.rb` is the template of the tap's `Formula/navigator-fm.rb`,
+filled by `update.py VERSION` -- the tag's GitHub tarball (not the PyPI sdist, which leaves out
+`packaging/share/`'s man page and desktop files), and a `resource` per dependency resolved by pip under
+`packaging/constraints.txt` (so python-bidi stays 0.4.2, pure Python; 0.5+ is Rust and every install would build it)
+with each one's PyPI sdist. `brew update-python-resources` is not used: it ignores the constraint and needs a Mac.
+`virtualenv_install_with_resources` and `depends_on "python@3.13"`; the extras are left out (compiled). The venv's
+`nav` script has `libexec/bin` as `sys.path[0]`, so no `-P` launcher, and As root's helper is the venv's
+interpreter, which root reads. `local-build.sh FORMULA` installs it through a throwaway local tap (Homebrew installs
+only from taps), runs `brew test` and checks the venv carries Navigator. `release.yml`'s `homebrew` job (macos-15,
+after `pypi`: the resolve reads PyPI) builds, tests and runs `publish.sh` with the deploy key `HOMEBREW_TAP_KEY`
+(warns and passes without); `packages.yml`'s checks the commit from a `git archive` (`--tarball`, `--url file://`,
+`--resolve-from .`) and uploads the formula as an artefact, which is what to try on a Mac by hand.
+`tests/test_homebrew.py` fills the template and publishes into a bare repository.
+
+**macOS** itself (2026-12-28; CI's `macos` job, `continue-on-error` until green): `/proc` is read through
+`navigator/lib/system/procfs.py`, whose `read_text` passes Linux's files through and on macOS synthesizes the same
+text for the mount table (getfsstat), meminfo (sysctl, host_statistics64), cpuinfo, uptime and os-release, so every
+parser and its test seam stays Linux's. Off Linux the local drive has no `xattr`/`fsflags` capabilities
+(`drives.base.LINUX_ONLY`), File Manager Setup greys *F8 moves to Trash*, *ENTER mounts disc images* and *Pass other
+files to desktop* (`fm_setup_page.LINUX_ONLY`), and the Linux-bound plugins say `platforms = ["linux"]`. The shell
+hooks avoid bash 4's `mapfile` and GNU's `base64 -w0` (macOS's bash is 3.2, its base64 BSD's).
+
 **nixpkgs** (`packaging/nix/`): `package.nix` is in the form `pkgs/by-name/na/navigator-fm/package.nix` takes, and
 a template like the PKGBUILD -- `version` a placeholder, `hash = lib.fakeHash`. `packaging/nix/update.sh VERSION
 [TARBALL]` writes the published copy into `build/nix/`, hashing the tag's tarball with **`nar_hash.py`**: the hash
