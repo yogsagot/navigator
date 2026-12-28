@@ -27,7 +27,7 @@
 }:
 
 let
-  version = "0.0.5";
+  version = "0.0.6";
 
   unwrapped = python3.pkgs.buildPythonPackage {
     pname = "navigator-fm";

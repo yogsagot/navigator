@@ -140,6 +140,9 @@ python3 -m pytest -o addopts= -o pythonpath= -p no:cacheprovider \
 %{_mandir}/man1/nav.1%{?ext_man}
 
 %changelog
+* Mon Dec 28 2026 Juris Krumgolds <juris.krumgolds@gmail.com>
+- Update to 0.0.6
+
 * Tue Dec 22 2026 Juris Krumgolds <juris.krumgolds@gmail.com>
 - Update to 0.0.5
 

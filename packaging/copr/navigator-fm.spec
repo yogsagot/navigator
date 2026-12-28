@@ -92,6 +92,9 @@ appstream-util validate-relax --nonet %{buildroot}%{_metainfodir}/org.navigatorf
 %{_mandir}/man1/nav.1*
 
 %changelog
+* Mon Dec 28 2026 Juris Krumgolds <juris.krumgolds@gmail.com> - 0.0.6-1
+- Update to 0.0.6
+
 * Tue Dec 22 2026 Juris Krumgolds <juris.krumgolds@gmail.com> - 0.0.5-1
 - Update to 0.0.5
 
