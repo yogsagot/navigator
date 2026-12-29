@@ -9,6 +9,7 @@ import json
 import shutil
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 import pytest
@@ -102,21 +103,27 @@ def test_fetch_takes_the_first_address_that_answers_and_says_it_is_unverified(tm
 
 @pytest.mark.skipif(shutil.which("gpg") is None, reason="gpg is not installed")
 def test_a_signed_index_is_verified_and_a_tampered_one_refused(tmp_path):
-    home = tmp_path / "gnupg"
-    home.mkdir(mode=0o700)
+    # Under /tmp: on macOS gpg-agent's sockets go in the home, and under
+    # pytest's directory there their paths pass a socket's 104 characters.
+    home = Path(tempfile.mkdtemp(prefix="gnupg-", dir="/tmp"))
+    home.chmod(0o700)
     gpg = ["gpg", "--homedir", str(home), "--batch", "--quiet", "--passphrase", "", "--pinentry-mode", "loopback"]
-    subprocess.run([*gpg, "--quick-gen-key", "Index <index@example.org>", "ed25519", "sign", "never"], check=True,
-                   capture_output=True)
-    key = tmp_path / "key.asc"
-    key.write_bytes(subprocess.run([*gpg, "--armor", "--export"], check=True, capture_output=True).stdout)
-    data = b'{"schema": 1, "plugins": {}}'
-    (tmp_path / "data").write_bytes(data)
-    signature = subprocess.run([*gpg, "--armor", "--detach-sign", "--output", "-", str(tmp_path / "data")],
-                               check=True, capture_output=True).stdout
-    assert index.verify(data, signature, key) == (True, "")
-    with pytest.raises(index.IndexError_, match="does not match"):
-        index.verify(data + b" ", signature, key)
-    assert index.verify(data, None, key) == (False, "the plugin index is not signed")
+    try:
+        subprocess.run([*gpg, "--quick-gen-key", "Index <index@example.org>", "ed25519", "sign", "never"],
+                       check=True, capture_output=True)
+        key = tmp_path / "key.asc"
+        key.write_bytes(subprocess.run([*gpg, "--armor", "--export"], check=True, capture_output=True).stdout)
+        data = b'{"schema": 1, "plugins": {}}'
+        (tmp_path / "data").write_bytes(data)
+        signature = subprocess.run([*gpg, "--armor", "--detach-sign", "--output", "-", str(tmp_path / "data")],
+                                   check=True, capture_output=True).stdout
+        assert index.verify(data, signature, key) == (True, "")
+        with pytest.raises(index.IndexError_, match="does not match"):
+            index.verify(data + b" ", signature, key)
+        assert index.verify(data, None, key) == (False, "the plugin index is not signed")
+    finally:
+        subprocess.run(["gpgconf", "--homedir", str(home), "--kill", "all"], capture_output=True, check=False)
+        shutil.rmtree(home, ignore_errors=True)
 
 
 # -- installing and updating ---------------------------------------------------------------------------

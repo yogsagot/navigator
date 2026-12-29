@@ -896,7 +896,9 @@ def divider_columns(panel) -> list[int]:
 def test_a_divider_meets_the_frame_in_a_tee_matching_the_frame(tree):
     SETTINGS.panel_defaults.free_space = False  # the listing down to the frame
     SETTINGS.panel_defaults.current_file = SETTINGS.panel_defaults.selected_files = False
-    app = navigator(tree, size=(200, 24))  # wide enough that the path leaves a divider clear
+    # Wide enough that the path leaves a divider clear -- macOS's temporary
+    # directory alone is some 90 characters.
+    app = navigator(tree, size=(400, 24))
     run_app(app, [])
     for panel in (app.manager.left, app.manager.right):
         panel.cycle_view_mode()
@@ -2085,8 +2087,8 @@ def test_the_console_runs_a_real_child(tree, monkeypatch):
     run_app(app, [*keys, KeyEvent("enter")] + [lambda a: None] * 6,
             settle=0.3, timeout=20)
     screen = "\n".join(app.shell.console.screen.screen.display)
-    assert f"{tree}>echo captured" in screen
-    assert "\ncaptured" in screen
+    assert f"{tree}>echo captured" in screen, screen
+    assert "\ncaptured" in screen, screen
     assert app.shell.console_visible is False
     assert app.shell.command_line.value == ""
 
@@ -2158,8 +2160,23 @@ def test_the_icon_gutter_shifts_the_name_without_touching_the_size_column(tree):
     assert fancy.manager.left.name_width == plain.manager.left.name_width
 
 
-def test_every_kind_of_entry_gets_midnight_commanders_type_mark(tmp_path):
+def test_every_kind_of_entry_gets_midnight_commanders_type_mark():
     """Read through the panel's own rescan, so the link wiring is covered too."""
+    import os
+    import shutil
+    import socket
+    import tempfile
+
+    # Under /tmp: a socket's path holds 104 characters on macOS, fewer than
+    # its temporary directory and pytest's names take.
+    tmp_path = Path(tempfile.mkdtemp(prefix="marks-", dir="/tmp"))
+    try:
+        _type_marks_in(tmp_path)
+    finally:
+        shutil.rmtree(tmp_path, ignore_errors=True)
+
+
+def _type_marks_in(tmp_path):
     import os
     import socket
 

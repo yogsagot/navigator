@@ -3,6 +3,7 @@ renames on a thread with Undo, and the box driving them."""
 
 from __future__ import annotations
 
+import sys
 import time
 from pathlib import Path
 
@@ -373,6 +374,9 @@ def test_in_a_listing_each_file_is_renamed_in_its_own_directory(place, monkeypat
 
 @pytest.fixture
 def messy(tmp_path, monkeypatch):
+    if sys.platform == "darwin":
+        # APFS refuses a name that is not UTF-8 (EILSEQ) and folds README into readme.
+        pytest.skip("macOS's file system cannot hold these names")
     monkeypatch.setattr("navigator.lib.system.subshell.Subshell.start", lambda self, *a, **k: None)
     from navigator.widgets.file_ops.multi_rename_dialog import multi_rename_dialog
 

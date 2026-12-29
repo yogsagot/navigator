@@ -7,6 +7,7 @@ run it against :class:`FakeTerminal` and post events directly with
 
 from __future__ import annotations
 
+import os
 import time
 from pathlib import Path
 
@@ -497,3 +498,11 @@ def key_bar_hints(app) -> list[tuple[str, str]]:
     from navigator.widgets.shell.keybar.keybar import Hint
 
     return [(key, item.title) for key, item, _, _ in app.shell.keybar.items() if isinstance(item, Hint)]
+
+
+def pytest_runtest_logreport(report):
+    """With ``NAVIGATOR_REPORT_AT_ONCE=1``, a failure's traceback is printed as it
+    happens, not in the summary at the end -- which a CI runner taken away
+    mid-run (GitHub's macOS ones, 2026-12-29) never reaches."""
+    if os.environ.get("NAVIGATOR_REPORT_AT_ONCE") == "1" and report.failed:
+        print(f"\n----- {report.nodeid} ({report.when}) -----\n{report.longreprtext}\n", flush=True)

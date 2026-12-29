@@ -95,6 +95,10 @@ jobs:
       # rather than GitHub's six hours.
       - name: Run the tests
         timeout-minutes: 90
+        env:
+          # Each failure's traceback as it happens (tests/conftest.py): the
+          # runner has been taken away before the summary.
+          NAVIGATOR_REPORT_AT_ONCE: "1"
         run: python -m pytest -o addopts="" -o faulthandler_timeout=300 -v -rfE
       - name: The console end to end, on a pty, with zsh and with macOS's bash 3.2
         if: always()

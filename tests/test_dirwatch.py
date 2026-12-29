@@ -58,13 +58,18 @@ def test_a_new_file_and_a_deleted_one_are_heard(tmp_path):
     watch.cancel()
 
 
-def test_reading_a_file_or_the_directory_is_not_a_change(tmp_path):
+def test_reading_a_file_or_the_directory_is_not_a_change(tmp_path, monkeypatch):
     (tmp_path / "old.txt").write_text("x")
     heard = threading.Event()
+    events = []
+    hear = dirwatch._Directory.on_any_event
+    monkeypatch.setattr(dirwatch._Directory, "on_any_event",
+                        lambda self, event: (events.append(event), hear(self, event))[1])
     watch = dirwatch.watch(tmp_path, heard.set)
     (tmp_path / "old.txt").read_text()
     list(tmp_path.iterdir())
-    assert not heard.wait(0.3)
+    # What was heard, said: macOS's FSEvents is the one that heard something.
+    assert not heard.wait(0.3), events
     watch.cancel()
 
 
