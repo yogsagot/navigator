@@ -67,11 +67,13 @@ jobs:
       - uses: actions/checkout@v7
       - run: packaging/gentoo/local-build.sh /var/db/repos/navigator-fm
 
-  # On Intel: GitHub's arm64 Macs are often short (jobs cancelled unstarted,
-  # 2026-12-29), and the formula is pure Python, built the same on either.
+  # Apple silicon, though GitHub's arm64 Macs are often short (a job can be
+  # cancelled unstarted): Homebrew has no bottles for Intel (Tier 3), so there
+  # every dependency is compiled, and then will not link over the image's own
+  # /usr/local/bin/openssl and python3.13 (2026-12-29).
   homebrew:
     name: Homebrew (the tap's formula)
-    runs-on: macos-15-intel
+    runs-on: macos-15
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7

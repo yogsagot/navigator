@@ -225,7 +225,11 @@ interpreter, which root reads. `local-build.sh FORMULA` installs it through a th
 only from taps), runs `brew test` and checks the venv carries Navigator. `release.yml`'s `homebrew` job (macos-15,
 after `pypi`: the resolve reads PyPI) builds, tests and runs `publish.sh` with the deploy key `HOMEBREW_TAP_KEY`
 (warns and passes without); `packages.yml`'s checks the commit from a `git archive` (`--tarball`, `--url file://`,
-`--resolve-from .`) and uploads the formula as an artefact, which is what to try on a Mac by hand.
+`--resolve-from .`) and uploads the formula as an artefact, which is what to try on a Mac by hand. Both jobs stay on
+**arm64** (`macos-15`) even when GitHub has none to spare: Homebrew is Tier 3 on Intel, with no bottles, so
+`macos-15-intel` compiles OpenSSL and Python and then cannot link them over the image's own `/usr/local/bin`. Not
+`HOMEBREW_NO_INSTALL_FROM_API` either -- it clones homebrew/core, and every installed dependency gets "upgraded"
+from source. A file URL carries no version, so `--url` also writes `version`.
 `tests/test_homebrew.py` fills the template and publishes into a bare repository.
 
 **macOS** itself (2026-12-28; CI's `macos` job, `continue-on-error` until green): `/proc` is read through

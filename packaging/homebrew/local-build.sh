@@ -18,7 +18,9 @@ mkdir -p "$TAP_DIR/Formula"
 cp "$FORMULA" "$TAP_DIR/Formula/navigator-fm.rb"
 trap 'brew untap --force "$TAP" > /dev/null 2>&1 || true' EXIT
 
-HOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_INSTALL_FROM_API=1 brew install --build-from-source "$TAP/navigator-fm"
+# Not HOMEBREW_NO_INSTALL_FROM_API: it clones homebrew/core, whose formulae
+# then disagree with what is installed and every dependency is "upgraded".
+HOMEBREW_NO_AUTO_UPDATE=1 brew install --build-from-source "$TAP/navigator-fm"
 brew test "$TAP/navigator-fm"
 
 cd /tmp
