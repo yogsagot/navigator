@@ -158,6 +158,18 @@ ln -sf org.navigatorfm.Navigator.svg "$APPDIR/.DirIcon"
     echo "appimage/build.sh: an extra does not import in the image" >&2
     exit 1
 }
+# python-appimage's directories are 0700.  In an AppImage that goes unseen --
+# the mount shows them as the user's own -- but a snap's files are root's, and
+# a user could not reach the interpreter (exec: Permission denied).  Everyone
+# reads, nobody but the owner writes, whatever the umask; then asked, in case
+# a later step undoes it.
+chmod -R u+rwX,go+rX,go-w "$APPDIR"
+closed=$(find "$APPDIR" \( -type d ! -perm -o=rx \) -o \( ! -type l ! -perm -o=r \) | head -5)
+if [ -n "$closed" ]; then
+    echo "appimage/build.sh: not readable by everyone (a snap's users could not run it):" >&2
+    echo "$closed" >&2
+    exit 1
+fi
 
 if [ -n "$ONLY_APPDIR" ]; then
     echo "appimage/build.sh: the tree is in $APPDIR ($(du -sh "$APPDIR" | cut -f1))"

@@ -94,3 +94,12 @@ def test_the_helper_code_runs(tmp_path):
     done = subprocess.run([sys.executable, "-I", "-B", "-c", code, str(ROOT)], input=b"",
                           capture_output=True, timeout=30)
     assert done.stdout.startswith(READY)
+
+
+def test_the_tree_is_opened_to_everyone_after_the_last_file_is_in():
+    """python-appimage's directories are 0700: in a snap, whose files are root's, a user
+    got ``exec: Permission denied`` on the interpreter (packages.yml, 2026-12-28)."""
+    text = BUILD.read_text()
+    chmod = text.index('chmod -R u+rwX,go+rX,go-w "$APPDIR"')
+    assert chmod > text.index("stage.sh") and chmod > text.rindex("pip install")
+    assert "! -perm -o=rx" in text[chmod:text.index('if [ -n "$ONLY_APPDIR" ]; then\n    echo')]
