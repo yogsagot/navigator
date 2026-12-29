@@ -30,7 +30,12 @@ fi
 # head stops reading after one line; tar's SIGPIPE then is expected, not a failure.
 top=$( (tar -tzf "$TARBALL" || true) | head -1 | cut -d/ -f1)
 [ "$top" = "navigator-$VERSION" ] || { echo "update.sh: the tarball holds $top, not navigator-$VERSION" >&2; exit 1; }
-sum=$(sha256sum "$TARBALL" | cut -d' ' -f1)
+# sha256sum is GNU's; macOS has Perl's shasum.
+if command -v sha256sum > /dev/null; then
+    sum=$(sha256sum "$TARBALL" | cut -d' ' -f1)
+else
+    sum=$(shasum -a 256 "$TARBALL" | cut -d' ' -f1)
+fi
 
 mkdir -p "$OUT"
 sed -e "s/^pkgver=.*/pkgver=$VERSION/" \

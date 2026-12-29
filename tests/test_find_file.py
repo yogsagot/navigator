@@ -864,6 +864,10 @@ def test_a_bare_name_in_the_mask_is_a_prefix():
 
 
 def test_a_search_for_a_bare_name_finds_its_prefix_case_kept(tmp_path):
+    (tmp_path / "probe").write_text("x")
+    if (tmp_path / "PROBE").exists():
+        pytest.skip("the file system folds case (macOS's default): readme.txt and README.TXT are one file")
+    (tmp_path / "probe").unlink()
     for name in ("readme.txt", "readme-dev.md", "README.TXT", "areadme"):
         (tmp_path / name).write_text("x")
     assert found(FindRequest(mask="readme"), tmp_path) == ["readme-dev.md", "readme.txt"]

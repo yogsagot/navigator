@@ -234,7 +234,11 @@ text for the mount table (getfsstat), meminfo (sysctl, host_statistics64), cpuin
 parser and its test seam stays Linux's. Off Linux the local drive has no `xattr`/`fsflags` capabilities
 (`drives.base.LINUX_ONLY`), File Manager Setup greys *F8 moves to Trash*, *ENTER mounts disc images* and *Pass other
 files to desktop* (`fm_setup_page.LINUX_ONLY`), and the Linux-bound plugins say `platforms = ["linux"]`. The shell
-hooks avoid bash 4's `mapfile` and GNU's `base64 -w0` (macOS's bash is 3.2, its base64 BSD's).
+hooks avoid bash 4's `mapfile` and GNU's `base64 -w0` (macOS's bash is 3.2, its base64 BSD's). Tests meet
+three things Linux never shows: a pty holds about a kilobyte, so a test that stops reading its master hangs the
+writer for ever (the first run sat six hours in `test_graphemes`; the job now has `faulthandler_timeout` and
+time limits); APFS folds case by default, so `a` and `A` are one file; and with no `/run/user`, gpg-agent's
+sockets go in `GNUPGHOME`, which under macOS's temporary directory is past a socket's 104 characters.
 
 **nixpkgs** (`packaging/nix/`): `package.nix` is in the form `pkgs/by-name/na/navigator-fm/package.nix` takes, and
 a template like the PKGBUILD -- `version` a placeholder, `hash = lib.fakeHash`. `packaging/nix/update.sh VERSION

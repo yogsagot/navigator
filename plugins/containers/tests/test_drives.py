@@ -98,6 +98,11 @@ def at(scheme: str, host: str, path) -> Location:
 @pytest.fixture(params=["docker", "podman", "adb"])
 def place(request, engines, tmp_path):
     """A directory with things in it, on each kind of drive."""
+    if not sys.platform.startswith("linux"):
+        # The fake engines run the drive's commands here, and the drive speaks
+        # GNU's and toybox's stat -c, as inside a container or on Android;
+        # macOS's BSD stat has no -c.
+        pytest.skip("the fake engines need GNU stat on the host")
     root = tmp_path / "there"
     (root / "sub").mkdir(parents=True)
     (root / "a b.txt").write_text("alpha")

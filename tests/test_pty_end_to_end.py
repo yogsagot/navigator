@@ -77,6 +77,15 @@ class Session:
         pyte.ByteStream(screen).feed(self.output)
         return screen.display
 
+    def settle(self, quiet: float = 0.5, timeout: float = 15.0) -> None:
+        """Read until nothing more has come for *quiet* seconds."""
+        deadline = time.monotonic() + timeout
+        while time.monotonic() < deadline:
+            seen = len(self.output)
+            self.read_until(lambda out: len(out) > seen, timeout=quiet)
+            if len(self.output) == seen:
+                return
+
     def send(self, data: bytes) -> None:
         os.write(self.fd, data)
 
@@ -135,8 +144,13 @@ def test_hebrew_runs_mirrored_with_the_terminal_s_bidi_off_and_back(hebrew):
     top = hebrew.screen()[0].rstrip()
     assert top.endswith("≡") and top.index(painted) > COLUMNS // 2, top
 
+    hebrew.settle()
+    before = len(hebrew.output)
     hebrew.send(b"\x1bx")  # Alt+X: DN's quit, which asks first
-    time.sleep(0.5)
+    # Enter only once the question is painted -- a slow machine (macOS's
+    # runner) had it reach the command line first: a repaint, then quiet.
+    assert hebrew.read_until(lambda out: len(out) > before), "Alt+X painted nothing"
+    hebrew.settle()
     hebrew.send(b"\r")     # the dialog's default button: yes, quit
     assert hebrew.wait() == 0, hebrew.output[-2000:]
     tail = hebrew.output[hebrew.output.rindex(BIDI_EXPLICIT):]

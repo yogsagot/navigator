@@ -112,6 +112,10 @@ def watch(path: Path, notify: Notify) -> Watch:
         directory = _DIRECTORIES.get(path)
         if directory is None:
             directory = _Directory()
+            if not path.is_dir():
+                # inotify refuses a missing directory itself; macOS's FSEvents
+                # would watch for one to be made, and keep the watch for ever.
+                return Watch()
             observer = _observer()
             try:
                 directory.watch = observer.schedule(directory, str(path), recursive=False)

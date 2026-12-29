@@ -4,7 +4,9 @@
 from __future__ import annotations
 
 import os
+import shutil
 import subprocess
+import tempfile
 import threading
 import time
 from pathlib import Path
@@ -135,12 +137,16 @@ def test_a_failing_program_says_why_and_leaves_no_target(tmp_path):
 
 
 @pytest.fixture
-def gnupg(tmp_path_factory, monkeypatch):
-    home = tmp_path_factory.mktemp("gnupg")
+def gnupg(monkeypatch):
+    # Under /tmp, not pytest's directory: without /run/user (macOS) gpg-agent
+    # puts its sockets in GNUPGHOME, and macOS's temporary directory makes
+    # their paths longer than a socket's 104 characters -- no key is made.
+    home = Path(tempfile.mkdtemp(prefix="gnupg-", dir="/tmp"))
     home.chmod(0o700)
     monkeypatch.setenv("GNUPGHOME", str(home))
     yield home
     subprocess.run(["gpgconf", "--kill", "all"], capture_output=True, check=False)
+    shutil.rmtree(home, ignore_errors=True)
 
 
 @pytest.fixture

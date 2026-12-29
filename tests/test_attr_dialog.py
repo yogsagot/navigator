@@ -5,6 +5,7 @@ from __future__ import annotations
 import asyncio
 import os
 import stat
+import sys
 import time
 from pathlib import Path
 
@@ -730,6 +731,9 @@ from navigator.lib.file_ops import acl, fsflags  # noqa: E402
 from navigator.widgets.file_ops.acl_entry_dialog import AclEntryDialog  # noqa: E402
 from navigator.widgets.file_ops.xattr_entry_dialog import XattrEntryDialog  # noqa: E402
 
+linux_only = pytest.mark.skipif(not sys.platform.startswith("linux"),
+                                reason="ACLs, xattrs and file flags are Linux's here (drives.base.LINUX_ONLY)")
+
 
 def with_acl(path: Path) -> Path:
     """*path* given an ACL naming its owner by name, or the test skipped."""
@@ -748,6 +752,7 @@ def test_the_pages_are_mode_acl_xattrs_and_flags(tmp_path):
     assert dialog.tabs.captions() == ["Mode", "ACL", "Xattrs", "Flags"]
 
 
+@linux_only
 def test_the_acl_and_xattrs_pages_list_what_the_file_has(tmp_path):
     with_acl(make(tmp_path / "f", 0o640))
     dialog = AttrDialog(entries=[entry("f")], here=tmp_path)
@@ -757,6 +762,7 @@ def test_the_acl_and_xattrs_pages_list_what_the_file_has(tmp_path):
     assert not dialog.acl_list.disabled and dialog.acl_note.text == ""
 
 
+@linux_only
 def test_only_the_acl_and_xattr_rows_changed_go_in_the_request(tmp_path):
     with_acl(make(tmp_path / "f", 0o640))
     dialog = AttrDialog(entries=[entry("f")], here=tmp_path)
@@ -841,6 +847,7 @@ def test_the_xattr_box_reads_getfattr_spellings():
     assert editing.attr_name.disabled and editing.data.value == '"0x1"'
 
 
+@linux_only
 def test_ins_on_the_acl_list_adds_an_entry_picked_from_the_users(two):
     a, b = two
     with_acl(a / "one.txt")

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import os
 import stat
+import sys
 import time
 
 import pytest
@@ -310,6 +311,9 @@ def test_a_request_with_nothing_in_it_says_so(tmp_path):
 
 from navigator.lib.file_ops import acl, fsflags  # noqa: E402
 
+linux_only = pytest.mark.skipif(not sys.platform.startswith("linux"),
+                                reason="ACLs, xattrs and file flags are Linux's here (drives.base.LINUX_ONLY)")
+
 
 def xattrs_or_skip(path):
     try:
@@ -332,6 +336,7 @@ def test_a_request_with_only_extended_changes_is_not_empty(tmp_path):
     assert not AttrRequest([tmp_path], flags_set=fsflags.BY_LETTER["A"]).changes_nothing
 
 
+@linux_only
 def test_the_survey_shares_what_every_file_has_and_marks_the_rest(tmp_path):
     a = make(tmp_path / "a", 0o644)
     b = make(tmp_path / "b", 0o644)
@@ -346,6 +351,7 @@ def test_the_survey_shares_what_every_file_has_and_marks_the_rest(tmp_path):
     assert found.xattrs == {"user.same": b"1", "user.differs": None, "user.only": None}
 
 
+@linux_only
 def test_the_survey_reads_named_acl_entries_and_leaves_the_acl_attributes_out(tmp_path):
     a = make(tmp_path / "a", 0o640)
     acls_or_skip(a)
@@ -356,6 +362,7 @@ def test_the_survey_reads_named_acl_entries_and_leaves_the_acl_attributes_out(tm
     assert acl.ACCESS not in found.xattrs
 
 
+@linux_only
 def test_xattrs_are_set_and_removed(tmp_path):
     a = make(tmp_path / "a", 0o644)
     xattrs_or_skip(a)
@@ -364,6 +371,7 @@ def test_xattrs_are_set_and_removed(tmp_path):
     assert os.listxattr(a) == ["user.new"] and os.getxattr(a, "user.new") == b"\x00\xff"
 
 
+@linux_only
 def test_an_acl_entry_added_then_the_last_removed_leaves_the_mode_as_it_was(tmp_path):
     a = make(tmp_path / "a", 0o640)
     acls_or_skip(a)
@@ -378,6 +386,7 @@ def test_an_acl_entry_added_then_the_last_removed_leaves_the_mode_as_it_was(tmp_
     assert mode_of(a) == 0o640
 
 
+@linux_only
 def test_group_bits_pressed_with_an_acl_change_become_the_mask(tmp_path):
     a = make(tmp_path / "a", 0o640)
     acls_or_skip(a)
@@ -386,6 +395,7 @@ def test_group_bits_pressed_with_an_acl_change_become_the_mask(tmp_path):
     assert acl.parse(os.getxattr(a, acl.ACCESS)).mask == 4
 
 
+@linux_only
 def test_a_default_acl_goes_to_directories_only_under_recursion(tmp_path):
     d = tmp_path / "d"
     (d / "sub").mkdir(parents=True)

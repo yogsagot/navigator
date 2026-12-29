@@ -164,7 +164,8 @@ def test_without_proc_the_free_pages_are_asked(monkeypatch):
     def no_proc(*args, **kwargs):
         raise FileNotFoundError(args[0])
 
-    monkeypatch.setattr(memory, "open", no_proc, raising=False)
+    # /proc (or macOS's synthesized meminfo) is read through procfs.
+    monkeypatch.setattr(memory.procfs, "read_text", no_proc)
     pages = {"SC_AVPHYS_PAGES": 10, "SC_PAGE_SIZE": 4096}
     monkeypatch.setattr(memory.os, "sysconf", lambda name: pages[name])
     assert memory.available_memory() == 40960

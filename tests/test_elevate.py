@@ -25,6 +25,9 @@ from navigator.lib.system import elevate
 from navigator.lib.system.elevate import ELEVATION, MARKER, READY_STATE, Asked, Refused
 from navigator.settings import SETTINGS
 
+linux_only = pytest.mark.skipif(not sys.platform.startswith("linux"),
+                                reason="ACLs, xattrs and file flags are Linux's here (drives.base.LINUX_ONLY)")
+
 IS_ROOT = hasattr(os, "geteuid") and os.geteuid() == 0
 BOOT = [sys.executable, "-I", "-c", elevate._BOOT]
 
@@ -2159,6 +2162,7 @@ def test_a_click_on_the_root_mark_closes_root_access(started, tmp_path, quiet_co
     assert not ELEVATION.running
 
 
+@linux_only
 def test_the_helper_reads_and_writes_extended_attributes_and_flags(started, tmp_path):
     """Alt+E's ACL, Xattrs and Flags pages, as root: the six ops through the helper."""
     from navigator.lib.drives.location import Location

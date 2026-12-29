@@ -90,15 +90,23 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - run: pip install -r requirements.txt -r requirements-dev.txt
+      # A test that hangs prints every thread's stack after five minutes
+      # (pytest's own faulthandler_timeout), and the step gives up after 90
+      # rather than GitHub's six hours.
       - name: Run the tests
-        run: python -m pytest -o addopts="" -v -rfE
+        timeout-minutes: 90
+        run: python -m pytest -o addopts="" -o faulthandler_timeout=300 -v -rfE
       - name: The console end to end, on a pty, with zsh and with macOS's bash 3.2
         if: always()
+        timeout-minutes: 10
         run: |
-          SHELL=/bin/zsh NAVIGATOR_PTY_TESTS=1 python -m pytest -o addopts="" -v tests/test_pty_end_to_end.py
-          SHELL=/bin/bash NAVIGATOR_PTY_TESTS=1 python -m pytest -o addopts="" -v tests/test_pty_end_to_end.py
+          status=0
+          SHELL=/bin/zsh NAVIGATOR_PTY_TESTS=1 python -m pytest -o addopts="" -v -rfE tests/test_pty_end_to_end.py || status=1
+          SHELL=/bin/bash NAVIGATOR_PTY_TESTS=1 python -m pytest -o addopts="" -v -rfE tests/test_pty_end_to_end.py || status=1
+          exit $status
       - name: The repository's plugins' tests and checks
         if: always()
+        timeout-minutes: 30
         run: |
           status=0
           for plugin in plugins/*/; do

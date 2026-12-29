@@ -10,6 +10,7 @@ from navml.widgets.dialog.label import Label
 from navml.widgets.dialog.radio_buttons import RadioButtons
 from navigator.widgets.setup.settings_page import SettingsPage
 
+import sys
 from typing import Any
 
 

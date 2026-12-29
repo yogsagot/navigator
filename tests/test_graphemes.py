@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import os
+import select
 import threading
 
 import pytest
@@ -106,23 +107,32 @@ def test_start_measures_the_terminal(column, mode):
             info = TerminalInfo.detect(is_tty=True, env={"TERM": "xterm-256color", "LANG": "C.UTF-8"})
             terminal = Terminal(input_stream=tty_in, output_stream=tty_out, info=info)
 
+            done = threading.Event()
+
             def answer():
                 seen = b""
                 while b"\x1b[6n" not in seen:
                     seen += os.read(master, 4096)
                 os.write(master, b"a\x1b[2;" + str(column).encode() + b"Rb")
+                # Go on reading what the terminal writes (stop()'s resets
+                # included): macOS's pty holds about a kilobyte, and a write
+                # into a full one waits for ever.
+                while not done.is_set():
+                    if select.select([master], [], [], 0.05)[0]:
+                        os.read(master, 4096)
 
             thread = threading.Thread(target=answer, daemon=True)
             thread.start()
             terminal.start()
             try:
-                thread.join(2)
                 assert graphemes.MODE == mode
                 assert terminal.held_input
                 assert terminal.read() == b"ab"
                 assert not terminal.held_input
             finally:
                 terminal.stop()
+                done.set()
+                thread.join(2)
     finally:
         os.close(master)
         os.close(slave)
