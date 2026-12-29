@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import errno
+import sys
 from pathlib import PurePosixPath
 
 import pytest
@@ -13,6 +14,11 @@ from navigator.lib.drives.sessions import Answers
 
 from navigator_plugin_k8s import drive as k8s
 from navigator_plugin_k8s import live, shell_argv, shell_closes
+
+
+# The fake kubectl runs the drive's commands here, and the drive speaks GNU's
+# and toybox's stat -c, as inside a container; macOS's BSD stat has no -c.
+needs_gnu_stat = pytest.mark.skipif(not sys.platform.startswith("linux"), reason="the fake kubectl needs GNU stat")
 
 
 def at(path: str, context: str = "") -> Location:
@@ -40,6 +46,7 @@ def test_the_levels_namespaces_pods_containers(cluster):
         drive.stat(at("/default/nobody"))
 
 
+@needs_gnu_stat
 def test_inside_a_container_files_are_read_and_written(cluster):
     root, calls = cluster
     drive = connected()
@@ -70,6 +77,7 @@ def test_nothing_above_a_container_changes_nor_moves_between_containers(cluster)
     assert refused.value.errno == errno.EXDEV
 
 
+@needs_gnu_stat
 def test_a_pod_not_running_or_gone_is_that_places_failure_not_the_drives(cluster):
     drive = connected()
     entries, error, _ = drive.scan(at("/default/batch-1/job"), False, "name", free=False)

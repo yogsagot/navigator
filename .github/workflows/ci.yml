@@ -97,11 +97,22 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - run: pip install -r requirements.txt -r requirements-dev.txt
+      # What the tests meet that differs from Linux's: which 7-Zip (7zz or
+      # p7zip's 7z, which reads a password from the terminal), bash 3.2, gpg.
+      - name: The system's tools
+        run: |
+          for tool in 7zz 7z 7za unrar gpg zsh bash; do
+            printf '%s: %s\n' "$tool" "$(command -v "$tool" || echo missing)"
+          done
+          for tool in 7zz 7z; do command -v "$tool" > /dev/null && "$tool" | sed -n 2p; done
+          bash --version | head -1
+          sw_vers
       # A test that hangs prints every thread's stack after five minutes
-      # (pytest's own faulthandler_timeout), and the step gives up after 90
-      # rather than GitHub's six hours.
+      # (pytest's own faulthandler_timeout), and the step gives up after 150
+      # rather than GitHub's six hours: arm64 takes some 40 minutes, the Intel
+      # Mac 86 (2026-12-29).
       - name: Run the tests
-        timeout-minutes: 90
+        timeout-minutes: 150
         env:
           # Each failure's traceback as it happens (tests/conftest.py): the
           # runner has been taken away before the summary.
@@ -121,6 +132,14 @@ jobs:
         run: |
           status=0
           for plugin in plugins/*/; do
+            # A plugin for another system (platforms = ["linux"]) refuses to
+            # load here, and that is all its tests would find.
+            if ! python -c 'import sys
+          from navigator.lib.plugins import manifest as m
+          sys.exit(not m.runs_here(m.read(next(__import__("pathlib").Path(sys.argv[1]).glob("navigator_plugin_*/plugin.toml"))).platforms))' "$plugin"; then
+              echo "skipped: $plugin is not for this system"
+              continue
+            fi
             python -m pytest -o addopts="" -v "${plugin}tests" || status=1
             python -m navigator plugin check "$plugin" || status=1
           done

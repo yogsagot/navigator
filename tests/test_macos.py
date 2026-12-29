@@ -47,7 +47,7 @@ def test_the_index_offers_a_release_only_where_it_runs(monkeypatch):
     assert len(index.plugins["any"].usable("0.0.6", {1}, "3.12", "darwin_arm64")) == 1
 
 
-@pytest.mark.parametrize("plugin", ["processes", "services", "snapshots", "vaults", "packages"])
+@pytest.mark.parametrize("plugin", ["processes", "services", "snapshots", "vaults", "packages", "tags"])
 def test_the_linux_bound_plugins_say_so(plugin):
     found = manifests.read(ROOT / "plugins" / plugin / f"navigator_plugin_{plugin}" / "plugin.toml")
     assert found.platforms == ("linux",)

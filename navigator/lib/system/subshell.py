@@ -57,6 +57,7 @@ import re
 import secrets
 import shlex
 import shutil
+import sys
 import tempfile
 from dataclasses import dataclass
 from pathlib import Path
@@ -260,7 +261,13 @@ __nav_history() {
     __nav_forget
     local -a entries
     local __nav_item
-    entries=(); while IFS= read -r __nav_item; do entries+=("$__nav_item"); done < <(HISTTIMEFORMAT= fc -lnr -1000 2>/dev/null | sed 's/^[[:space:]]*//')
+    # history N, not fc -l -N: bash 3.2's fc refuses a range longer than the
+    # history (macOS's, at first) where later ones list what there is.  Each
+    # line is "%5d%c %s" -- the number, * if edited, a blank -- oldest first.
+    # Newest first, reversed by awk (tac is GNU's, tail -r BSD's).
+    entries=(); while IFS= read -r __nav_item; do entries+=("$__nav_item"); done < <(
+        HISTTIMEFORMAT= builtin history 1000 2>/dev/null | sed -e 's/^ *[0-9][0-9]*[* ] //' -e 's/^[[:space:]]*//' |
+        awk '{ line[NR] = $0 } END { for (i = NR; i > 0; i--) print line[i] }')
     printf '@MARK@;H;%s\007' \
         "$( (( ${#entries[@]} )) && printf '%s\0' "${entries[@]}" | base64 | tr -d '\n')"
 }
@@ -558,7 +565,11 @@ def shell_argv(shell: str, directory: Path, nonce: str,
     if name == "bash":
         rc = directory / "bashrc"
         rc.write_text(_bash_rc(nonce, feeds_zoxide))
-        return [shell, "--rcfile", str(rc), "-i"], {}
+        # macOS's bash (3.2) opens every interactive shell with "The default
+        # interactive shell is now zsh" and a support link, which would stand
+        # in the console behind the panels; Apple's own switch keeps it quiet.
+        return [shell, "--rcfile", str(rc), "-i"], (
+            {"BASH_SILENCE_DEPRECATION_WARNING": "1"} if sys.platform == "darwin" else {})
     if name == "zsh":
         (directory / ".zshenv").write_text(_zsh_env())
         (directory / ".zshrc").write_text(_zsh_rc(nonce, feeds_zoxide))
@@ -998,6 +1009,11 @@ class Subshell:
             # A tab is a completion request and a newline an Enter to a line
             # editor; pasted, the line is taken as written.
             data = b"\x1b[200~" + data + b"\x1b[201~"
+        else:
+            # Unbracketed -- macOS's bash 3.2 has no bracketed paste -- a tab
+            # would be completed.  Ctrl+V before it is a literal next key to
+            # readline, libedit and the terminal's own line editing alike.
+            data = data.replace(b"\t", b"\x16\t")
         self.process.write(data + b"\r")
 
     @property

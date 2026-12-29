@@ -22,6 +22,7 @@ import html
 import os
 import secrets
 import socket
+import socketserver
 import threading
 import zipfile
 from collections.abc import Callable
@@ -268,6 +269,12 @@ class _Server(ThreadingHTTPServer):
         super().__init__(address, _Handler)
         self.spec = spec
         self.token = token
+
+    def server_bind(self) -> None:
+        # HTTPServer's asks socket.getfqdn() for server_name, a reverse lookup
+        # that takes seconds on macOS (and anywhere DNS is slow); only CGI reads it.
+        socketserver.TCPServer.server_bind(self)
+        self.server_name, self.server_port = str(self.server_address[0]), int(self.server_address[1])
 
 
 class Share:

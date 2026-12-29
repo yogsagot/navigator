@@ -66,9 +66,13 @@ def test_reading_a_file_or_the_directory_is_not_a_change(tmp_path, monkeypatch):
     monkeypatch.setattr(dirwatch._Directory, "on_any_event",
                         lambda self, event: (events.append(event), hear(self, event))[1])
     watch = dirwatch.watch(tmp_path, heard.set)
+    # macOS's FSEvents replays what happened just before the watch -- the
+    # directory and old.txt made -- once; heard out before anything is read.
+    while heard.wait(0.5):
+        heard.clear()
+        events.clear()
     (tmp_path / "old.txt").read_text()
     list(tmp_path.iterdir())
-    # What was heard, said: macOS's FSEvents is the one that heard something.
     assert not heard.wait(0.3), events
     watch.cancel()
 

@@ -13,6 +13,7 @@ import base64
 import os
 import re
 import shutil
+import subprocess
 from pathlib import Path
 
 import pytest
@@ -130,6 +131,17 @@ def test_a_line_with_a_tab_in_it_is_not_completed(shell, tmp_path):
     assert "a|b|" in text(screen)[-1]
 
 
+def test_a_tab_reaches_readline_without_bracketed_paste_as_itself(home, tmp_path):
+    # macOS's bash 3.2 has no bracketed paste: the line goes in unbracketed,
+    # and a tab must not be taken for completion.
+    if shutil.which("bash") is None:
+        pytest.skip("bash is not installed")
+    rc(home, bash="PS1='$PWD>'; bind 'set enable-bracketed-paste off' 2>/dev/null", zsh="")
+    screen, finished, _ = run(session("bash", [("printf '%s|' a\tb", tmp_path)]))
+    assert finished[0][0] == 0
+    assert "a|b|" in text(screen)[-1]
+
+
 @pytest.mark.parametrize("shell", SHELLS)
 def test_a_line_editor_s_variables_are_not_inherited(shell, tmp_path, monkeypatch):
     # `nav` run from atuin's search with enter_accept inherits these from the
@@ -229,6 +241,19 @@ def test_a_prompt_put_back_loses_its_prefix(shell, home, tmp_path):
 
 
 HOOKED = [param for param in SHELLS if param.values[0] != "sh"]
+
+
+def bash_lists_its_commands() -> bool:
+    """Whether bash has ``bind -X`` (4.3 and later), through which the hook
+    finds atuin's and fzf's keys: macOS's 3.2 has not, and keeps readline's."""
+    if shutil.which("bash") is None:
+        return False
+    found = subprocess.run(["bash", "-c", "echo ${BASH_VERSINFO[0]} ${BASH_VERSINFO[1]}"],
+                           capture_output=True, text=True).stdout.split()
+    return tuple(map(int, found)) >= (4, 3)
+
+
+needs_bind_x = pytest.mark.skipif(not bash_lists_its_commands(), reason="bash before 4.3 has no bind -X")
 
 
 @pytest.mark.parametrize("shell", HOOKED)
@@ -539,6 +564,7 @@ def fake_atuin(home: Path) -> Path:
     return bin_dir
 
 
+@needs_bind_x
 def test_an_atuin_up_binding_is_recognised_and_run(home, tmp_path, monkeypatch):
     if shutil.which("bash") is None:
         pytest.skip("bash is not installed")
@@ -632,7 +658,8 @@ async def picked(shell: str, cwd: Path, kind: str, line: str = "", listing: Path
     return subshell, chosen
 
 
-@pytest.mark.parametrize("shell", HOOKED)
+@pytest.mark.parametrize("shell", [*(pytest.param(*each.values, marks=[*each.marks, needs_bind_x], id=each.id)
+                                     if each.values[0] == "bash" else each for each in HOOKED)])
 def test_fzf_s_key_bindings_are_recognised(shell, home, tmp_path, fzf_path):
     rc(home,
        bash="__fzf_history__() { :; }\n__fzf_cd__() { :; }\nfzf-file-widget() { :; }\n"

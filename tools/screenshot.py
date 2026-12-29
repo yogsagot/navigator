@@ -1538,6 +1538,13 @@ def plugin_scenes() -> tuple[Scene, ...]:
 PLUGIN_SCENES = plugin_scenes()
 
 
+def _runs_here(package: Path) -> bool:
+    """Whether *package*'s plugin runs on this system (its ``platforms``)."""
+    from navigator.lib.plugins import manifest
+
+    return manifest.runs_here(manifest.read(package / manifest.FILE).platforms)
+
+
 def _registered(package: Path) -> Any:
     """*package*'s plugin found and registered by Navigator's own loader --
     before the theme is loaded, so its stylesheet is part of it -- to start
@@ -2109,6 +2116,8 @@ def main(argv: list[str] | None = None) -> int:
     for scene in (*SCENES, *PLUGIN_SCENES):
         if scene.plugin is not None and args.language is not None and not (scene.plugin / "docs" / args.language).is_dir():
             continue  # a language the plugin's Help is not written in
+        if scene.plugin is not None and not _runs_here(scene.plugin):
+            continue  # a plugin for another system (processes on macOS): painted where it runs
         if args.only in (None, scene.name) and not (args.no_readme and scene is README_SCENE):
             outputs.update(outputs_of(scene, args.theme, size, args.language))
     stale = [path for path, text in outputs.items() if not path.exists() or path.read_text(encoding="utf-8") != text]

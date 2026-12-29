@@ -778,8 +778,9 @@ def test_the_panel_title_says_what_it_leaves_out(place):
 def test_a_panel_title_that_says_it_all_has_no_tooltip(place):
     from navigator.__main__ import Navigator
 
-    # Wide enough for the test's own temporary path to fit whole.
-    app = Navigator(place / "one", place / "two", terminal=FakeTerminal(240, 30))
+    # Wide enough for the test's own temporary path to fit whole -- some 120
+    # characters under macOS's temporary directory.
+    app = Navigator(place / "one", place / "two", terminal=FakeTerminal(400, 30))
     seen = []
 
     def look(a):
@@ -811,7 +812,7 @@ def test_a_read_only_file_system_is_marked_in_the_title_and_said_in_its_tooltip(
             return getattr(self._real, name)
 
     monkeypatch.setattr(panel_module.os, "statvfs", Mounted)
-    app = Navigator(ro, place / "two", terminal=FakeTerminal(240, 30))
+    app = Navigator(ro, place / "two", terminal=FakeTerminal(400, 30))  # the path whole, as above
     seen = {}
 
     def look(a):

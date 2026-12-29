@@ -2086,9 +2086,11 @@ def test_the_console_runs_a_real_child(tree, monkeypatch):
     # to read from the pty, so the test has to yield rather than sleep.
     run_app(app, [*keys, KeyEvent("enter")] + [lambda a: None] * 6,
             settle=0.3, timeout=20)
-    screen = "\n".join(app.shell.console.screen.screen.display)
-    assert f"{tree}>echo captured" in screen, screen
-    assert "\ncaptured" in screen, screen
+    rows = app.shell.console.screen.screen.display
+    screen = "\n".join(rows)
+    # Rows run together: a long temporary directory (macOS's) wraps the prompt.
+    assert f"{tree}>echo captured" in "".join(rows), screen
+    assert any(row.rstrip() == "captured" for row in rows), screen
     assert app.shell.console_visible is False
     assert app.shell.command_line.value == ""
 

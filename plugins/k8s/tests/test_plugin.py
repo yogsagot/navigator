@@ -2,13 +2,22 @@
 
 from __future__ import annotations
 
+import sys
 from pathlib import PurePosixPath
+
+import pytest
 
 from conftest import PACKAGE
 
 from navigator.testing import IDLE, LISTED, Sandbox, Until, plugin_app, run_app
 
 
+# The fake kubectl runs the drive's commands here, and the drive speaks GNU's
+# and toybox's stat -c, as inside a container; macOS's BSD stat has no -c.
+needs_gnu_stat = pytest.mark.skipif(not sys.platform.startswith("linux"), reason="the fake kubectl needs GNU stat")
+
+
+@needs_gnu_stat
 def test_a_panel_goes_into_a_container_and_the_link_manager_lists_the_running_ones(cluster, tmp_path):
     from navigator.lib.drives import remote_shell, sessions
     from navigator.lib.drives.location import Location, Site

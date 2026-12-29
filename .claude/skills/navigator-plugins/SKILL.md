@@ -231,7 +231,7 @@ is why it is at the top level and not under `navigator/`.
   words, `this_platform()` folding `linux*`), empty for every system. `compatible()` refuses the load with *made
   for linux; this is darwin*; the index builder writes a release's `platforms` only when it has some (schema still
   1: an older Navigator ignores the key), and `Entry.usable()` leaves out a release whose platforms exclude this
-  system. processes, services, snapshots, vaults and packages say `["linux"]`; cron does not (its crontab half
+  system. processes, services, snapshots, vaults, packages and tags (Python has no xattrs on macOS) say `["linux"]`; cron does not (its crontab half
   works on macOS; its systemd half greys by itself when `systemctl` is missing).
 - **Anything asking what "Navigator's Python has" reads `site-packages` only**: `store.environment()` too, the
   versions an install checks against. Reading all of `sys.path` took a running store plugin for a pip install and
