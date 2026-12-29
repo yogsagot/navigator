@@ -60,4 +60,4 @@ def test_publish_commits_the_formula_once(tmp_path):
 
 def test_a_commit_is_checked_from_a_local_tarball():
     text = _update().render("9.8.7", "a" * 64, [], url="file:///tmp/navigator.tar.gz")
-    assert 'url "file:///tmp/navigator.tar.gz"' in text and "archive/refs/tags" not in text
+    assert 'url "file:///tmp/navigator.tar.gz"\n  version "9.8.7"\n' in text and "archive/refs/tags" not in text

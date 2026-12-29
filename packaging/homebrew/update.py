@@ -74,7 +74,8 @@ def render(version: str, sha256: str, resources: list[tuple[str, str, str]], url
             raise SystemExit(f"update.py: the template has no {placeholder.strip()}")
         text = text.replace(placeholder, value)
     if url is not None:
-        text = text.replace(f'url "{TARBALL.format(version=version)}"', f'url "{url}"', 1)
+        # Homebrew reads the version off the URL, and a local file's has none.
+        text = text.replace(f'url "{TARBALL.format(version=version)}"', f'url "{url}"\n  version "{version}"', 1)
     return text
 
 
