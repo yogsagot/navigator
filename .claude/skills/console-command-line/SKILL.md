@@ -28,6 +28,9 @@ dependency and it is load-bearing.
   (the kernel signals the child). **`write` loses no byte**: what the non-blocking pty will not take yet (a paste or a
   macro to a busy child) waits in `_pending`, in order, flushed by `loop.add_writer`; a child gone drops it. A program that needs the real terminal goes through the relay (below), never a
   blocking call with the terminal stopped.
+- **`PtyProcess.signal` signals group `pid`, never `os.getpgid(pid)`**: until the child reaches `pty.fork`'s
+  `setsid` its group is Navigator's, and a signal straight after `start()` went to Navigator itself (CI's macOS
+  runner was killed by `test_a_child_can_be_terminated`, 2026-12-29). No such group yet: the child alone.
 - **A child is never given `LINES`/`COLUMNS`** (`PtyProcess.environment()` drops them, even if Navigator inherited
   them). ncurses lets them override the pty's size for good, so `htop` kept drawing for its starting size after
   every `SIGWINCH`. mc (S-Lang), top and btop ignore them, which is why only htop showed it. The size is the pty's

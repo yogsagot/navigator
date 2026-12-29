@@ -18,6 +18,7 @@ application's to lend (``Application.release_terminal``), not this module's.
 
 from __future__ import annotations
 
+import contextlib
 import fcntl
 import os
 import pty
@@ -178,8 +179,17 @@ class PtyProcess:
         """Signal the child's whole process group."""
         if not self.is_running or self.pid is None:
             return
+        # The group the child leads (pty.fork's setsid makes its id the
+        # child's), never os.getpgid(pid): asked before the child has reached
+        # setsid -- a signal straight after start, which macOS's slower fork
+        # made common -- that is *our* group, and Navigator signalled itself
+        # (and in CI the runner: "received a shutdown signal", 2026-12-29).
         try:
-            os.killpg(os.getpgid(self.pid), signum)
+            os.killpg(self.pid, signum)
+        except ProcessLookupError:
+            # No such group yet: the child alone, still in ours.
+            with contextlib.suppress(OSError):
+                os.kill(self.pid, signum)
         except OSError:
             pass
 

@@ -157,6 +157,29 @@ def test_a_child_can_be_terminated():
     assert not process.is_running
 
 
+def test_a_signal_goes_to_the_childs_group_never_ours(monkeypatch):
+    """Signalled before the child has reached setsid, its group was ours:
+    Navigator (and CI's runner) signalled itself.  The group named by the
+    child's pid, and failing that the child alone."""
+    from navkit import process as module
+
+    sent = []
+    child = PtyProcess(["/bin/true"])
+    child.pid = 4242
+    monkeypatch.setattr(PtyProcess, "is_running", property(lambda self: True))
+    monkeypatch.setattr(module.os, "getpgid", lambda pid: pytest.fail("the group was looked up"))
+
+    def no_group_yet(group, signum):
+        sent.append(("group", group, signum))
+        raise ProcessLookupError
+
+    monkeypatch.setattr(module.os, "killpg", no_group_yet)
+    monkeypatch.setattr(module.os, "kill", lambda pid, signum: sent.append(("pid", pid, signum)))
+    child.terminate()
+    assert sent == [("group", 4242, signal.SIGTERM), ("pid", 4242, signal.SIGTERM)]
+    assert os.getpgrp() not in [group for kind, group, _ in sent if kind == "group"]
+
+
 def test_starting_twice_is_refused():
     async def drive():
         finished = asyncio.Event()

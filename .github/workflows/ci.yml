@@ -97,8 +97,15 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - run: pip install -r requirements.txt -r requirements-dev.txt
-      # What the tests meet that differs from Linux's: which 7-Zip (7zz or
-      # p7zip's 7z, which reads a password from the terminal), bash 3.2, gpg.
+      # The official 7-Zip (7zz), which Navigator prefers: the image has only
+      # p7zip 17.05's 7z, which on macOS takes no password from standard input
+      # -- every one reads as wrong -- and fails a rewrite holding a dangling link.
+      - name: 7-Zip
+        run: |
+          brew install sevenzip || echo "::warning::sevenzip did not install, so the 7z tests meet p7zip"
+        env:
+          HOMEBREW_NO_AUTO_UPDATE: "1"
+      # What the tests meet that differs from Linux's: which 7-Zip, bash 3.2, gpg.
       - name: The system's tools
         run: |
           for tool in 7zz 7z 7za unrar gpg zsh bash; do

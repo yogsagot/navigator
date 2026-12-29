@@ -329,7 +329,10 @@ ever a kernel mount, which Disk > Volumes already lists. `reference/design.md` h
   Interface's *History size*.
 - **`archive.py`** DN's `TArcDrive` (`ARCVIEW.PAS`): `ArchiveDrive` over `zipfile`/`tarfile` (any compression
   `tarfile.open` reads), and over **`arctool.ToolArchive`** for 7z and rar, told by signature (`arctool.kind_of`):
-  7-Zip's command line (`7zz`, `7z`, `7za` -- no rar codec in `7za`), and for rar **`unrar` first** (`tool_for`;
+  7-Zip's command line (`7zz`, `7z`, `7za` -- no rar codec in `7za`; `7zz` first: on macOS, p7zip's `7z` (17.05
+  on GitHub's runners) takes every password as wrong and fails a rewrite holding a dangling link -- most likely
+  its `getpass()` wants a terminal where glibc's falls back to stdin; not yet confirmed, and the macOS CI job
+  installs Homebrew's `sevenzip` for `7zz`, 2026-12-29), and for rar **`unrar` first** (`tool_for`;
   7-Zip 23's codec decrypts no encrypted rar -- *Unsupported Method* -- and fails `7z t` on a rar5 symlink), 7-Zip
   the fallback; listed with `7z l -slt -ba` (`parse_slt`; `unrar lta -c-`, `parse_unrar`, which skips `Type:
   Service` blocks -- `QO`, the quick-open record a larger rar carries, would otherwise list as a file), each member
