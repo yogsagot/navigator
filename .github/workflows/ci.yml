@@ -77,13 +77,20 @@ jobs:
   # been green once -- its failures are the port's to-do list -- then required.
   # Not stopped at the first failure, and the plugins' loop runs every plugin,
   # so one run shows everything that breaks there.
+  # Apple silicon on both Pythons, and Intel once: GitHub's arm64 Macs are
+  # often short (jobs cancelled unstarted, 2026-12-29), and on Intel procfs.py
+  # takes getfsstat$INODE64, which arm64 never calls.
   macos:
-    runs-on: macos-15
+    name: macos (${{ matrix.runner }}, ${{ matrix.python }})
+    runs-on: ${{ matrix.runner }}
     continue-on-error: true
     strategy:
       fail-fast: false
       matrix:
-        python: ["3.12", "3.13"]
+        include:
+          - {runner: macos-15, python: "3.12"}
+          - {runner: macos-15, python: "3.13"}
+          - {runner: macos-15-intel, python: "3.13"}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
