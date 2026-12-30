@@ -221,13 +221,15 @@ def run_app(
 
     async def actions_then_exit() -> None:
         await asyncio.sleep(settle)
-        for action in actions:
+        for place, action in enumerate(actions):
             if isinstance(action, Until):
                 loop = asyncio.get_running_loop()
                 deadline = loop.time() + action.timeout
                 while not action.predicate(app):
                     if loop.time() > deadline:
-                        action.step = actions.index(action)
+                        # Its place, never actions.index(): IDLE and LISTED are one object
+                        # used many times, and index() names the first of them.
+                        action.step = place
                         waited_out.append(action)
                         app.exit()
                         return

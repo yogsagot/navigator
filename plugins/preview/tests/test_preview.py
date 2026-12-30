@@ -164,10 +164,16 @@ def test_the_bottom_frame_toggles_the_split_for_markup_alone(place):
         app.post_event(MouseClickEvent(ox + strip.x + start + 1, oy + strip.y, "left", "press"))
         app.post_event(MouseClickEvent(ox + strip.x + start + 1, oy + strip.y, "left", "release"))
 
-    run_app(app, [*editing(place / "notes.md"), IDLE, click, IDLE,
+    def closed(app):
+        return getattr(window(app), "editor", None) is None
+
+    # Each step waits for what it needs, not IDLE: on CI's Macs some task of the
+    # editor's outlived IDLE's two seconds (2026-12-30), and IDLE says not which.
+    run_app(app, [*editing(place / "notes.md"), Until(lambda a: item_of(a) is not None, timeout=10), click,
+                  Until(lambda a: window(a).pane == PANE, timeout=10),
                   lambda a: seen.update(on=window(a).pane == PANE),
-                  lambda a: window(a).request_close(), IDLE,
-                  *editing(place / "plain.txt"), IDLE,
+                  lambda a: window(a).request_close(), Until(closed, timeout=10),
+                  *editing(place / "plain.txt"), Until(lambda a: window(a).options.spans, timeout=10),
                   lambda a: seen.update(plain=item_of(a))])
     assert seen["label"] and seen["on"] is True
     assert seen["plain"] is None

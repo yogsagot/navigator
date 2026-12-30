@@ -150,3 +150,16 @@ def test_plugin_app_says_why_a_plugin_did_not_register(project, tmp_path):
             plugin_app(project / "navigator_plugin_hello")
         with pytest.raises(AssertionError, match="not a plugin package"):
             plugin_app(tmp_path)
+
+
+def test_a_wait_that_runs_out_is_named_by_its_own_place_not_its_first():
+    """IDLE and LISTED are one object used many times: the report names the one that ran out."""
+    from conftest import FakeTerminal
+
+    from navkit.application import Application
+    from navkit.widget import Widget
+
+    app = Application(Widget(), terminal=FakeTerminal(80, 25))
+    shared = Until(lambda a: not a.__dict__.get("stuck"), timeout=0.2)
+    with pytest.raises(AssertionError, match=r"step 3:"):
+        run_app(app, [shared, lambda a: a.__dict__.update(stuck=True), lambda a: None, shared])

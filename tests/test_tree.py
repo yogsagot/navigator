@@ -525,11 +525,14 @@ def test_a_cursor_at_rest_in_the_tree_takes_the_panel_with_it(places, monkeypatc
 
     monkeypatch.setattr(Manager, "LOCATE_DELAY", 0.01)
     app = navigator(places)
+    alpha = (places / "alpha").resolve()
+    # The panel follows after LOCATE_DELAY, from a timer: waited for, never a bare
+    # step (CI's arm64 Mac had not got there yet, 2026-12-30).
     run_app(app, [
         *tree_on(places), KeyEvent("tab"), KeyEvent("+", "+"),
-        KeyEvent("down"), lambda a: None,
+        KeyEvent("down"), Until(lambda a: a.manager.left.path == alpha, timeout=5),
     ], settle=0.1)
-    assert app.manager.left.path == (places / "alpha").resolve()
+    assert app.manager.left.path == alpha
 
 
 def test_the_menu_entry_is_ctrl_t_and_is_enabled(places):
