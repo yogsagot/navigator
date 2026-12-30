@@ -17,6 +17,10 @@ MIN_WIDTH = 12
 #: applications.  Greyed elsewhere, by their English captions.
 LINUX_ONLY = ("F8 moves to Trash", "ENTER mounts disc images", "Pass other files to desktop")
 
+#: Whether :data:`LINUX_ONLY` is greyed: off Linux.  ``tools/screenshot.py``
+#: clears it, so Help's pictures show the page as Linux does wherever painted.
+GREYS_LINUX_ONLY = not sys.platform.startswith("linux")
+
 
 class FMSetupPage(SettingsPage):
     """DN's ``TFMSetup``: Options, Show and TagChar, and the right button."""
@@ -27,7 +31,7 @@ class FMSetupPage(SettingsPage):
         self.tag_sign.tooltip = self.section.tooltip("tag_sign")
         self.miller_width.value = str(self.section.miller_width)
         self.miller_width.tooltip = self.section.tooltip("miller_width")
-        if not sys.platform.startswith("linux"):
+        if GREYS_LINUX_ONLY:
             self.behavior.enable_mask = linux_only_mask(self.behavior.items, english=BEHAVIOR_ITEMS)
 
     def accept(self) -> dict[str, Any]:

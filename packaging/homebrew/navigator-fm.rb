@@ -19,6 +19,9 @@ class NavigatorFm < Formula
   license "MIT"
 
   depends_on "python@3.13"
+  # The official 7-Zip (7zz), which Navigator prefers: macOS's p7zip 7z takes
+  # no password from standard input, so every encrypted 7z would read as wrong.
+  depends_on "sevenzip"
 
 @RESOURCES@
   def install

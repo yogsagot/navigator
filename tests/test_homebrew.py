@@ -61,3 +61,8 @@ def test_publish_commits_the_formula_once(tmp_path):
 def test_a_commit_is_checked_from_a_local_tarball():
     text = _update().render("9.8.7", "a" * 64, [], url="file:///tmp/navigator.tar.gz")
     assert 'url "file:///tmp/navigator.tar.gz"\n  version "9.8.7"\n' in text and "archive/refs/tags" not in text
+
+
+def test_7zz_comes_with_navigator():
+    """p7zip's 7z takes every password as wrong on macOS: the formula brings the official 7-Zip."""
+    assert 'depends_on "sevenzip"' in (ROOT / "packaging" / "homebrew" / "navigator-fm.rb").read_text(encoding="utf-8")

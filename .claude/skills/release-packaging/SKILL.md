@@ -219,7 +219,7 @@ filled by `update.py VERSION` -- the tag's GitHub tarball (not the PyPI sdist, w
 `packaging/share/`'s man page and desktop files), and a `resource` per dependency resolved by pip under
 `packaging/constraints.txt` (so python-bidi stays 0.4.2, pure Python; 0.5+ is Rust and every install would build it)
 with each one's PyPI sdist. `brew update-python-resources` is not used: it ignores the constraint and needs a Mac.
-`virtualenv_install_with_resources` and `depends_on "python@3.13"`; the extras are left out (compiled). The venv's
+`virtualenv_install_with_resources` and `depends_on "python@3.13"`, plus `depends_on "sevenzip"` (the official `7zz`: macOS's p7zip takes every 7z password as wrong, `navigator-drives`); the extras are left out (compiled). The venv's
 `nav` script has `libexec/bin` as `sys.path[0]`, so no `-P` launcher, and As root's helper is the venv's
 interpreter, which root reads. `local-build.sh FORMULA` installs it through a throwaway local tap (Homebrew installs
 only from taps), runs `brew test` and checks the venv carries Navigator. `release.yml`'s `homebrew` job (macos-15,

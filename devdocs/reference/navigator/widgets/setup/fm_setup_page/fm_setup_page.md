@@ -119,6 +119,15 @@ The *Behavior* items only Linux's desktop plumbing does: the freedesktop
 Trash (macOS's Finder keeps another), udisks' loop devices and GIO/KIO's
 applications.  Greyed elsewhere, by their English captions.
 
+### `GREYS_LINUX_ONLY`
+
+```python
+GREYS_LINUX_ONLY = not sys.platform.startswith('linux')
+```
+
+Whether [`LINUX_ONLY`](#linux_only) is greyed: off Linux.  `tools/screenshot.py`
+clears it, so Help's pictures show the page as Linux does wherever painted.
+
 ### `BEHAVIOR_ITEMS`
 
 ```python

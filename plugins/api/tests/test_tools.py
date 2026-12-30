@@ -205,7 +205,7 @@ def test_history_lists_filters_opens_and_deletes(shop, server):  # noqa: F811
     def filtered(app):
         window = active(app)
         seen["all"] = list(window.entries.items)
-        window.filter.value = "404"
+        window.filter.value = "status/404"  # never bare "404": the server's random port may hold it
 
     run_app(app, [Until(started), fill, lambda a: a.spawn(a.run_command(ShowHistory())),
                   Until(lambda a: isinstance(active(a), HistoryWindow), timeout=5.0), IDLE, filtered,

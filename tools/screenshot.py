@@ -2112,6 +2112,11 @@ def main(argv: list[str] | None = None) -> int:
             parser.error(f"--size wants WIDTHxHEIGHT, not {args.size!r}")
         size = (width, height)
 
+    # Help's pictures are Linux's wherever they are painted: a Mac would grey
+    # File Manager Setup's Linux-only items and make every check stale.
+    from navigator.widgets.setup.fm_setup_page import fm_setup_page
+
+    fm_setup_page.GREYS_LINUX_ONLY = False
     outputs: dict[Path, str] = {}
     for scene in (*SCENES, *PLUGIN_SCENES):
         if scene.plugin is not None and args.language is not None and not (scene.plugin / "docs" / args.language).is_dir():
