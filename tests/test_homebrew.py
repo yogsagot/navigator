@@ -46,7 +46,8 @@ def test_navigator_itself_is_not_a_resource():
 @pytest.mark.skipif(not shutil.which("git") or not shutil.which("bash"), reason="git and bash are needed")
 def test_publish_commits_the_formula_once(tmp_path):
     tap = tmp_path / "tap.git"
-    subprocess.run(["git", "init", "--quiet", "--bare", str(tap)], check=True)
+    # GitHub's empty repository, its unborn HEAD named main: the first push is master all the same.
+    subprocess.run(["git", "init", "--quiet", "--bare", "-b", "main", str(tap)], check=True)
     formula = tmp_path / "navigator-fm.rb"
     formula.write_text("class NavigatorFm < Formula\nend\n")
     env = {"TAP_URL": str(tap), "FORMULA": str(formula), "PATH": "/usr/bin:/bin", "HOME": str(tmp_path)}
@@ -56,6 +57,9 @@ def test_publish_commits_the_formula_once(tmp_path):
     assert "already has" in second.stdout
     log = subprocess.run(["git", "--git-dir", str(tap), "log", "--all", "--format=%s"], capture_output=True, text=True)
     assert log.stdout.split("\n")[:1] == ["navigator-fm 9.8.7"] and log.stdout.count("navigator-fm") == 1
+    branches = subprocess.run(["git", "--git-dir", str(tap), "branch", "--format=%(refname:short)"],
+                              capture_output=True, text=True, check=True).stdout.split()
+    assert branches == ["master"]
 
 
 def test_a_commit_is_checked_from_a_local_tarball():

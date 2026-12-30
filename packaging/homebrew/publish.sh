@@ -24,6 +24,14 @@ fi
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
 git clone --quiet "$TAP_URL" "$work/tap"
+# The tap's branch is master, whatever its remote HEAD names: an empty tap
+# (the first release, GitHub's unborn HEAD "main") gets master, which GitHub
+# then takes as its default branch.
+if git -C "$work/tap" rev-parse --quiet --verify refs/remotes/origin/master > /dev/null; then
+    git -C "$work/tap" checkout --quiet -B master origin/master
+else
+    git -C "$work/tap" symbolic-ref HEAD refs/heads/master
+fi
 mkdir -p "$work/tap/Formula"
 cp "$FORMULA" "$work/tap/Formula/navigator-fm.rb"
 cd "$work/tap"
@@ -37,5 +45,5 @@ GIT_AUTHOR_EMAIL=${GIT_AUTHOR_EMAIL:-noreply@navigatorfm.org} \
 GIT_COMMITTER_NAME=${GIT_COMMITTER_NAME:-Navigator release} \
 GIT_COMMITTER_EMAIL=${GIT_COMMITTER_EMAIL:-noreply@navigatorfm.org} \
     git commit --quiet -m "navigator-fm $VERSION"
-git push --quiet origin HEAD
+git push --quiet origin master
 echo "publish.sh: navigator-fm $VERSION published to $TAP_URL"
