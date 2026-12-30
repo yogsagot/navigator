@@ -3,6 +3,8 @@ preview plugin's since 2026-12-11)."""
 
 from __future__ import annotations
 
+from pathlib import Path
+
 import pytest
 
 from conftest import IDLE, Until, navigator, run_app, started
@@ -28,10 +30,18 @@ def place(tmp_path):
 
 
 def editing(path):
-    """Waits for the plugin to start, then opens an editor on *path*."""
+    """Waits for the plugin to start, opens an editor on *path* and waits for it.
+
+    The file is read on a thread: on a slow runner (CI's Intel Mac) that
+    outlasts ``IDLE``'s two seconds, so the window is waited for by itself."""
     def open_it(app):
         app.shell.spawn(open_editor(app.shell.desktop, path))
-    return [Until(started), open_it]
+
+    def opened(app):
+        editor = getattr(window(app), "editor", None)
+        return editor is not None and editor.path is not None and Path(editor.path).name == path.name
+
+    return [Until(started), open_it, Until(opened, timeout=10)]
 
 
 def window(app):
