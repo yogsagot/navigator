@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="bn" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>কন্টেইনার ও Android - Navigator</title>
+<meta name="description" content="কন্টেইনার ও Android প্লাগইন একটি চলমান Docker বা Podman কন্টেইনারের ভেতরের, অথবা একটি Android ফোন বা ট্যাবলেটের ফাইলগুলো একটি প্যানেলে খোলে: সেগুলো ব্রাউজ করুন, দেখুন ও সম্পাদনা করুন, আর F5 দিয়ে...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/bn/plugin-containers/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin-containers/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin-containers/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin-containers/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin-containers/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin-containers/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin-containers/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin-containers/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin-containers/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin-containers/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin-containers/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin-containers/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin-containers/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin-containers/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh-tw/plugin-containers/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin-containers/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin-containers/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin-containers/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin-containers/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin-containers/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin-containers/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin-containers/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin-containers/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin-containers/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin-containers/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin-containers/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin-containers/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin-containers/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin-containers/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin-containers/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin-containers/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin-containers/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin-containers/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin-containers/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin-containers/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin-containers/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin-containers/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin-containers/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin-containers/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin-containers/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin-containers/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin-containers/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin-containers/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin-containers/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin-containers/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin-containers/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin-containers/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin-containers/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin-containers/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin-containers/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin-containers/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin-containers/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin-containers/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin-containers/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin-containers/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin-containers/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin-containers/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin-containers/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin-containers/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin-containers/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin-containers/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin-containers/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa-af/plugin-containers/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin-containers/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="icon" href="../../assets/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">কন্টেইনার ও Android</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">স</span>ূচিপত্র</a>
+    <a href="../../install/index.html"><span class="hot">ই</span>নস্টল</a>
+    <a href="../themes/index.html"><span class="hot">থ</span>িম</a>
+    <a href="../../dev/guides/bn/index.html"><span class="hot">গ</span>াইড</a>
+    <a href="../../dev/reference/index.html"><span class="hot">র</span>েফারেন্স</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">ভ</span>াষা</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin-containers/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin-containers/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin-containers/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin-containers/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin-containers/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin-containers/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin-containers/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin-containers/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin-containers/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin-containers/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin-containers/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin-containers/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin-containers/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh-tw/plugin-containers/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin-containers/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin-containers/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin-containers/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin-containers/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin-containers/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin-containers/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin-containers/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin-containers/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="index.html" lang="bn" aria-current="true">বাংলা</a></li>
+<li><a href="../../fa/plugin-containers/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin-containers/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin-containers/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin-containers/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin-containers/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin-containers/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin-containers/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin-containers/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin-containers/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin-containers/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin-containers/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin-containers/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin-containers/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin-containers/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin-containers/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin-containers/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin-containers/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin-containers/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin-containers/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin-containers/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin-containers/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin-containers/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin-containers/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin-containers/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin-containers/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin-containers/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin-containers/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin-containers/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin-containers/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin-containers/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin-containers/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin-containers/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin-containers/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin-containers/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin-containers/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin-containers/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin-containers/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin-containers/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa-af/plugin-containers/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin-containers/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">ফ</span>ন্ট</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> সিস্টেমের মনোস্পেস ফন্ট</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ সূচিপত্র</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="সূচিপত্র">
+    <div class="frame">
+      <p class="caption">সূচিপত্র</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigator সাহায্য</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> ফাইল ও ডিরেক্টরি</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">প্যানেল</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">ফাইলের কাজ</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">আর্কাইভ</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">তুলনা</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">ডিরেক্টরি ট্রি</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">ডিস্ক ছাড়া অন্য জায়গা</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">root হিসেবে কাজ</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">সংযোগ</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">বুকমার্ক</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> ফাইল দেখা ও বদলানো</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">দর্শক</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">সম্পাদক</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">ম্যাক্রো</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Navigator নিয়ে কাজ</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">কমান্ড লাইন ও কনসোল</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Navigator চালু করা</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">উইন্ডো</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">ডায়ালগ বক্স</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">কপি ও পেস্ট</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">সেটিংস</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">কী ও রং</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">ব্যবহারকারী মেনু ও ফাইল অ্যাসোসিয়েশন</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">প্লাগইন</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> সরঞ্জাম</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">ক্যালকুলেটর</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">ইউটিলিটি</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">খেলা</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">সাহায্য বিষয়ে সাহায্য</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> প্লাগইন</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-api/index.html">API ক্লায়েন্ট</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-git/index.html">Git</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-httpindex/index.html">HTTP ডিরেক্টরিসমূহ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-irc/index.html">IRC ক্লায়েন্ট</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-pdftools/index.html">PDF টুল</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-smb/index.html">SMB (Windows শেয়ার)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-encryption/index.html">এনক্রিপশন</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-share/index.html">ওয়েব শেয়ার</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">কন্টেইনার ও Android</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%E0%A6%95%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A7%87%E0%A6%87%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE-%E0%A6%A1%E0%A6%BF%E0%A6%AD%E0%A6%BE%E0%A6%87%E0%A6%B8-%E0%A6%96%E0%A7%8B%E0%A6%B2%E0%A6%BE">কন্টেইনার বা ডিভাইস খোলা</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%E0%A6%95%E0%A7%80-%E0%A6%95%E0%A6%BE%E0%A6%9C-%E0%A6%95%E0%A6%B0%E0%A7%87">কী কাজ করে</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#%E0%A6%B8%E0%A7%87%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%B6%E0%A7%87%E0%A6%B2">সেখানে একটি শেল</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-klondike/index.html">ক্লনডাইক সলিটেয়ার</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-music/index.html">গান</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-photos/index.html">ছবি</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-tags/index.html">ট্যাগ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-dirsizes/index.html">ডিরেক্টরির আকার</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-documents/index.html">নথি</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-fifteen/index.html">পনেরো ধাঁধা</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-packages/index.html">প্যাকেজ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-projects/index.html">প্রকল্প</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-processes/index.html">প্রসেস তালিকা</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-player/index.html">প্লেয়ার</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-binaries/index.html">বাইনারি</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-preview/index.html">বিভক্ত পূর্বদর্শন</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-backups/index.html">ব্যাকআপ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vaults/index.html">ভল্ট</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mines/index.html">মাইন</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mail/index.html">মেইল</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-reversi/index.html">রিভার্সি</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-lsp/index.html">ল্যাঙ্গুয়েজ সার্ভার</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vcs/index.html">সংস্করণ নিয়ন্ত্রণ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-assistant/index.html">সহকারী</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snake/index.html">সাপ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-sudoku/index.html">সুডোকু</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-services/index.html">সেবা</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin-snapshots/index.html">স্ন্যাপশট</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="bn" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">কন্টেইনার ও Android</h1>
+<article>
+<p>কন্টেইনার ও Android প্লাগইন একটি চলমান Docker বা Podman কন্টেইনারের ভেতরের, অথবা একটি Android ফোন বা ট্যাবলেটের
+ফাইলগুলো একটি প্যানেলে খোলে: সেগুলো ব্রাউজ করুন, দেখুন ও সম্পাদনা করুন, আর <kbd>F5</kbd> দিয়ে ফাইল ভেতরে ও বাইরে কপি
+করুন। এটি সেখানে একটি শেলও খোলে। প্রতিটি ধাপ একটি কমান্ড চালায়: <code>docker exec</code>, <code>podman exec</code> বা <code>adb shell</code>, তাই
+কমান্ডটি ইনস্টল করা থাকতে হবে। যে আইটেমের কমান্ড নেই সেটি ধূসর থাকে, এবং তার টুলটিপ বলে কী ইনস্টল করতে হবে।</p>
+<h2 id="কন্টেইনার-বা-ডিভাইস-খোলা">কন্টেইনার বা ডিভাইস খোলা<a class="anchor" href="#%E0%A6%95%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A7%87%E0%A6%87%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BE-%E0%A6%A1%E0%A6%BF%E0%A6%AD%E0%A6%BE%E0%A6%87%E0%A6%B8-%E0%A6%96%E0%A7%8B%E0%A6%B2%E0%A6%BE" aria-hidden="true">§</a></h2>
+<p><code>ইউটিলিটি &gt; লিংক &gt; Docker কন্টেইনার...</code>, <em>Podman কন্টেইনার...</em> বা <em>Android ডিভাইস (adb)...</em> (<kbd>Alt+F1</kbd>/<kbd>Alt+F2</kbd>
+তালিকায় <em>লিংক</em>-এর নিচেও) অন্য প্রোটোকলগুলোর মতো একটি লিংক ম্যানেজার খোলে। আপনার সংরক্ষিত লিংকগুলোর নিচে এটি
+এখন যা আছে তা তালিকাভুক্ত করে: চলমান কন্টেইনারগুলো তাদের ইমেজসহ, অথবা সংযুক্ত ডিভাইসগুলো তাদের মডেলসহ। একটি বেছে
+নিন এবং <em>সংযোগ</em> চাপুন। <kbd>Ctrl+R</kbd> তালিকাটি আবার পড়ে, আর <em>নতুন</em> বেছে নেওয়াটিকে সংরক্ষিত লিংক হিসেবে রাখে।</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>লাইন</th>
+<th>এটি কী</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>কন্টেইনার</em></td>
+<td>কন্টেইনারের নাম বা ID</td>
+</tr>
+<tr>
+<td><em>ব্যবহারকারী</em></td>
+<td>কন্টেইনারের ভেতরে কোন ইউজার হিসেবে চালানো হবে (<code>exec -u</code>)। খালি থাকলে কন্টেইনারের নিজের ইউজার</td>
+</tr>
+<tr>
+<td><em>সিরিয়াল</em></td>
+<td>ডিভাইসের সিরিয়াল নম্বর, <code>adb devices</code> যেভাবে তালিকাভুক্ত করে। নেটওয়ার্কে থাকা ডিভাইসের সঙ্গে তার পোর্টও থাকে</td>
+</tr>
+<tr>
+<td><em>ডিরেক্টরি</em></td>
+<td>প্যানেল কোথা থেকে শুরু হয়। খালি থাকলে কন্টেইনারের কার্যকরী ডিরেক্টরি, বা ডিভাইসে <code>/sdcard</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>কমান্ড লাইন থেকে: <code>nav docker://web/srv</code>, <code>nav podman://box/</code> বা <code>nav adb://R58M123ABC/sdcard/DCIM</code>।</p>
+<p>ডিভাইসে USB ডিবাগিং চালু থাকতে হবে এবং এই কম্পিউটারের জন্য অনুমতি দেওয়া থাকতে হবে। যে ডিভাইস এখনও অনুমতি দেয়নি
+সেটি <em>unauthorized</em> হিসেবে তালিকাভুক্ত হয়; ডিভাইসে অনুমতি দিন, তারপর আবার চেষ্টা করুন।</p>
+<h2 id="কী-কাজ-করে">কী কাজ করে<a class="anchor" href="#%E0%A6%95%E0%A7%80-%E0%A6%95%E0%A6%BE%E0%A6%9C-%E0%A6%95%E0%A6%B0%E0%A7%87" aria-hidden="true">§</a></h2>
+<p>দেখা, সম্পাদনা, ভেতরে ও বাইরে কপি, ডিরেক্টরি তৈরি, নাম বদল, মোছা, অ্যাট্রিবিউট ও লিংক সবই কাজ করে, সার্ভারের
+মতোই। কন্টেইনারের ফাইল পড়তে তাতে একটি শেল (<code>sh</code>) ও সাধারণ টুলগুলো (<code>ls</code>, <code>stat</code>, <code>cat</code>) থাকতে হবে; সেগুলো ছাড়া
+তৈরি কন্টেইনার খোলা যায় না, এবং Navigator তা জানায়। দেখানোর সময় কোনো কন্টেইনার থেমে গেলে সংযোগটি বন্ধ হয়ে যায়,
+আর প্যানেল ডিস্কে ফিরে যায়।</p>
+<h2 id="সেখানে-একটি-শেল">সেখানে একটি শেল<a class="anchor" href="#%E0%A6%B8%E0%A7%87%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%B6%E0%A7%87%E0%A6%B2" aria-hidden="true">§</a></h2>
+<p><code>ইউটিলিটি &gt; রিমোট শেল &gt; Docker কন্টেইনার...</code>, <em>Podman কন্টেইনার...</em> বা <em>Android ডিভাইস (adb)...</em> একই লিংক
+ম্যানেজারে একটি জায়গা বেছে নেয় এবং সেখানে একটি উইন্ডোতে শেল খোলে: ইউজারের লগইন শেলসহ <code>docker exec -it</code>, অথবা
+<code>adb shell</code>, বেছে নেওয়া ডিরেক্টরিতে। শেল শেষ হলে উইন্ডোটি বন্ধ হয়, আর কমান্ডটি নিজেই ব্যর্থ হলে থেকে যায়, যাতে
+আপনি কারণটি পড়তে পারেন।</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>সাহায্য</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>ইনস্টল</a>
+<a href="../plugin-share/index.html" data-key="F3" rel="previous"><span class="key">3</span>আগের</a>
+<a href="../plugin-klondike/index.html" data-key="F4" rel="next"><span class="key">4</span>পরের</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/containers/navigator_plugin_containers/docs/bn/README.md" data-key="F8" rel="noopener"><span class="key">8</span>সোর্স কোড</a>
+</footer>
+</body>
+</html>

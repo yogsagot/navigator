@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="fi" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Git - Navigator</title>
+<meta name="description" content="Git-laajennus tuo gitin Navigatoriin: kunkin tiedoston tilan ja haaran paneeleihin sekä PyCharmin git-työkalut -- säilön historian haaroineen, ikkunan muutosten valmisteluun ja commitointiin sekä...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/fi/plugin-git/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin-git/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin-git/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin-git/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin-git/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin-git/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin-git/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin-git/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin-git/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin-git/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin-git/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin-git/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin-git/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin-git/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh-tw/plugin-git/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin-git/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin-git/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin-git/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin-git/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin-git/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin-git/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin-git/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin-git/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin-git/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin-git/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin-git/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin-git/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin-git/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin-git/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin-git/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin-git/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin-git/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin-git/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin-git/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin-git/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin-git/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin-git/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin-git/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin-git/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin-git/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin-git/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin-git/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin-git/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin-git/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin-git/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin-git/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin-git/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin-git/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin-git/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin-git/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin-git/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin-git/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin-git/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin-git/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin-git/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin-git/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin-git/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin-git/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin-git/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin-git/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin-git/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin-git/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa-af/plugin-git/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin-git/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="icon" href="../../assets/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Git</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">S</span>isältö</a>
+    <a href="../../install/index.html"><span class="hot">A</span>sennus</a>
+    <a href="../themes/index.html"><span class="hot">T</span>eemat</a>
+    <a href="../../dev/guides/fi/index.html"><span class="hot">O</span>ppaat</a>
+    <a href="../../dev/reference/index.html"><span class="hot">V</span>iite</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">K</span>ieli</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin-git/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin-git/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin-git/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin-git/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin-git/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin-git/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin-git/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin-git/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin-git/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin-git/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin-git/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin-git/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin-git/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh-tw/plugin-git/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin-git/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin-git/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin-git/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin-git/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin-git/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin-git/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin-git/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin-git/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin-git/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin-git/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin-git/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin-git/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin-git/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin-git/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin-git/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin-git/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin-git/index.html" lang="da">Dansk</a></li>
+<li><a href="index.html" lang="fi" aria-current="true">Suomi</a></li>
+<li><a href="../../nb/plugin-git/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin-git/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin-git/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin-git/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin-git/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin-git/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin-git/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin-git/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin-git/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin-git/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin-git/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin-git/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin-git/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin-git/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin-git/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin-git/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin-git/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin-git/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin-git/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin-git/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin-git/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin-git/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin-git/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin-git/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin-git/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin-git/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin-git/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin-git/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin-git/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa-af/plugin-git/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin-git/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">K</span>irjasin</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Järjestelmän tasalevyinen kirjasin</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Sisältö</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Sisältö">
+    <div class="frame">
+      <p class="caption">Sisältö</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigatorin ohje</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Tiedostot ja hakemistot</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Paneelit</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Tiedostotoiminnot</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Arkistot</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Vertailu</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Hakemistopuut</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Muut paikat kuin levy</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Työskentely rootina</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Yhteydet</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Kirjanmerkit</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Tiedostojen katselu ja muokkaus</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Katselin</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Muokkain</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Makrot</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Navigatorin käyttö</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Komentorivi ja konsoli</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Navigatorin käynnistys</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Ikkunat</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Valintaikkunat</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Kopioi ja liitä</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Asetukset</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Näppäimet ja värit</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Käyttäjävalikko ja tiedostoliitokset</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Laajennukset</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Työkalut</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Laskin</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Työkalut</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Peli</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Ohje ohjeesta</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Laajennukset</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-fifteen/index.html">15-peli</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-api/index.html">API-asiakas</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-documents/index.html">Asiakirjat</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-assistant/index.html">Avustaja</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-binaries/index.html">Binäärit</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-ftp/index.html">FTP</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Git</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#loki">Loki</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#commit-ikkuna">Commit-ikkuna</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#haarat">Haarat</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#tila-paneeleissa">Tila paneeleissa</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#asetukset">Asetukset</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-dirsizes/index.html">Hakemistojen koot</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vaults/index.html">Holvit</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-httpindex/index.html">HTTP-hakemistot</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-irc/index.html">IRC-asiakas</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-preview/index.html">Jaettu esikatselu</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-lsp/index.html">Kielipalvelimet</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-klondike/index.html">Klondike-pasianssi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snake/index.html">Mato</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mines/index.html">Miinat</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-music/index.html">Musiikki</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-packages/index.html">Paketit</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-services/index.html">Palvelut</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-pdftools/index.html">PDF-työkalut</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-projects/index.html">Projektit</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-processes/index.html">Prosessiluettelo</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-reversi/index.html">Reversi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-encryption/index.html">Salaus</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-smb/index.html">SMB (Windows-jako)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-player/index.html">Soitin</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-sudoku/index.html">Sudoku</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mail/index.html">Sähköposti</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-containers/index.html">Säiliöt ja Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snapshots/index.html">Tilannevedokset</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-tags/index.html">Tunnisteet</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-photos/index.html">Valokuvat</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-backups/index.html">Varmuuskopiot</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-share/index.html">Verkkojako</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin-vcs/index.html">Versionhallinta</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="fi" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Git</h1>
+<article>
+<p>Git-laajennus tuo gitin Navigatoriin: kunkin tiedoston tilan ja haaran paneeleihin sekä PyCharmin git-työkalut --
+säilön historian haaroineen, ikkunan muutosten valmisteluun ja commitointiin sekä haarojen ikkunan. Se toimii sillä
+säilöllä, jossa aktiivinen paneeli on, ja ajaa itse <code>git</code>-komentoa, joten se tarvitsee vain asennetun gitin.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Komento</th>
+<th>Näppäin</th>
+<th>Mitä se avaa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Työkalut &gt; Laajennukset &gt; Git &gt; Loki</code></td>
+<td><kbd>Ctrl+Shift+G</kbd></td>
+<td><a href="#loki">Loki</a></td>
+</tr>
+<tr>
+<td><code>Työkalut &gt; Laajennukset &gt; Git &gt; Commitoi...</code></td>
+<td><kbd>Alt+Shift+G</kbd></td>
+<td><a href="#commit-ikkuna">Commit-ikkuna</a></td>
+</tr>
+<tr>
+<td><code>Työkalut &gt; Laajennukset &gt; Git &gt; Haarat...</code></td>
+<td><kbd>Ctrl+Shift+B</kbd></td>
+<td><a href="#haarat">Haarat</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Näppäin, jota jokin toinen laajennus tai omat näppäinsidoksesi jo käyttävät, jätetään vapaaksi;
+<code>Valinnat &gt; Määritykset &gt; Näppäinsidokset</code> näyttää ikkunoiden näppäimet kohdissa <em>Git-loki</em> ja <em>Git-commit</em>. Säilön
+ulkopuolella komennot ovat harmaina, ja valikko kertoo miksi. Paneelissa tiedoston hiiren oikean painikkeen valikossa
+(kohdassa <em>Laajennukset</em>) on <em>Git: tämän tiedoston historia</em>, joka avaa lokin pelkästään siitä tiedostosta.</p>
+<h2 id="loki">Loki<a class="anchor" href="#loki" aria-hidden="true">§</a></h2>
+<p>Haarat ovat vasemmalla: <em>Kaikki haarat</em>, uloskuitattu haara (<em>HEAD</em>), paikalliset haarat, etähaarat etäsäilöittäin ja
+tagit. <kbd>Enter</kbd> haaran kohdalla näyttää sen historian.</p>
+<p>Commitit ovat oikealla, uusin ensin, kukin commit-graafin, siihen osoittavien haarojen ja tagien, aiheen, tekijän,
+päiväyksen ja lyhyen tiivisteen kanssa. Kirjoittaminen menee niiden yläpuolella olevalle <em>Suodatin</em>-riville, joka
+jättää näkyviin ne commitit, joiden aihe, tekijä tai tiiviste sisältää jokaisen kirjoitetun sanan. Loki lukee niin monta
+committia kuin <code>Valinnat &gt; Asetukset &gt; Git</code> määrää (aluksi 1000).</p>
+<p>Committien alla näkyvät kohdistimen alla oleva commit (sen tiiviste, tekijä, päiväys ja koko viesti) ja sen muuttamat
+tiedostot. <kbd>Enter</kbd> tai <kbd>F3</kbd> tiedoston kohdalla näyttää sen rinnakkain commitia edeltävän version kanssa.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Näppäin</th>
+<th>Mitä se tekee</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Tab</kbd>, <kbd>Shift+Tab</kbd></td>
+<td>Siirtyy haarojen, committien ja tiedostojen välillä</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd></td>
+<td>Haarassa näyttää sen historian; commitissa siirtyy sen tiedostoihin; tiedostossa näyttää sen muutokset</td>
+</tr>
+<tr>
+<td><kbd>F3</kbd></td>
+<td>Kohdistimen alla oleva tiedosto commitia edeltävän version rinnalla</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+A</kbd></td>
+<td>Kaikkien haarojen historia</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+R</kbd></td>
+<td>Lukee säilön uudelleen</td>
+</tr>
+<tr>
+<td><kbd>Esc</kbd></td>
+<td>Sulkee ikkunan</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="commit-ikkuna">Commit-ikkuna<a class="anchor" href="#commit-ikkuna" aria-hidden="true">§</a></h2>
+<p>Työpuun muutokset ryhmissä <em>Ristiriidat</em>, <em>Valmistellut</em>, <em>Muutokset</em> ja <em>Seuraamattomat</em>, kukin tiedosto sillä
+kirjaimella, jonka paneelit sille antavat: <code>M</code> muutettu, <code>A</code> lisätty, <code>D</code> poistettu, <code>R</code> nimetty uudelleen,
+<code>?</code> seuraamaton, <code>U</code> ristiriidassa. Tiedosto, joka on muuttunut sekä valmistellussa että sen jälkeen, näkyy kahdesti.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Näppäin</th>
+<th>Mitä se tekee</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><kbd>Space</kbd>, <kbd>Ins</kbd></td>
+<td>Valmistelee kohdistimen alla olevan tiedoston tai peruu valmistelun, jos se on valmisteltu; ryhmän otsikossa koko ryhmän. Ristiriitaisen tiedoston valmistelu merkitsee sen ratkaistuksi</td>
+</tr>
+<tr>
+<td><kbd>Gray +</kbd>, <kbd>Gray -</kbd></td>
+<td>Valmistelee kaikki muutokset, peruu kaikki valmistelut</td>
+</tr>
+<tr>
+<td><kbd>Enter</kbd>, <kbd>F3</kbd></td>
+<td>Tiedosto sen toisen version rinnalla: valmisteltu tiedosto HEADin version rinnalla, muut valmistellun rinnalla</td>
+</tr>
+<tr>
+<td><kbd>F4</kbd></td>
+<td>Muokkaa tiedostoa</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Enter</kbd></td>
+<td>Commitoi</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+R</kbd></td>
+<td>Lukee työpuun uudelleen</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Kirjoita viesti <em>Viesti</em>-riville tai koko viesti Navigatorin editorissa painikkeella <em>Viesti</em>: tallenna se siellä, niin
+ikkuna ottaa sen takaisin. Valitse <em>Korjaa edellistä</em>, kun haluat muuttaa viimeisintä committia uuden tekemisen sijaan;
+tyhjä viesti täytetään silloin viimeisimmän commitin viestillä. <em>Commitoi</em> on harmaana, kunnes jotain on valmisteltu ja
+viesti on kirjoitettu. <em>Peru</em> peruu kysyttyään kohdistimen alla olevan tiedoston muutokset (tai otsikossa koko ryhmän);
+tiedostoihin, joita git ei seuraa, ei kosketa.</p>
+<p>Ikkuna lukee työpuun uudelleen aina, kun Navigator tallentaa tiedoston tai saa kopioinnin, siirron tai poiston valmiiksi.</p>
+<p>Muut laajennukset voivat lisätä ikkunan <em>Git</em>-valikkoon tapoja kirjoittaa viesti: avustajalaajennuksen <em>Ehdota viestiä
+(Avustaja)</em> kirjoittaa viestin valmistellun perusteella.</p>
+<h2 id="haarat">Haarat<a class="anchor" href="#haarat" aria-hidden="true">§</a></h2>
+<p>Haarojen ikkuna: sen otsikkona on uloskuitattu haara, sitten <em>Uusi haara</em>, <em>Siirry tagiin tai versioon</em>, paikalliset
+haarat ja etähaarat. Haaran valitseminen avaa sille tehtävissä olevat toimet:</p>
+<ul>
+<li><em>Siirry</em> vaihtaa siihen. Etähaara kuitataan ulos uutena paikallisena haarana, joka seuraa sitä.</li>
+<li><em>Uusi haara tästä</em> luo siitä alkavan haaran ja siirtyy siihen.</li>
+<li><em>Yhdistä nykyiseen</em> yhdistää sen uloskuitattuun haaraan. Kun yhdistäminen pysähtyy ristiriitoihin, ikkuna kertoo
+sen: ratkaise ne, valmistele tiedostot Commit-ikkunassa ja commitoi.</li>
+<li><em>Nimeä uudelleen</em> nimeää paikallisen haaran uudelleen.</li>
+<li><em>Poista</em> poistaa paikallisen haaran kysyttyään. Haara, jonka commitit eivät ole millään muulla haaralla, poistetaan
+vasta toisen kysymyksen jälkeen.</li>
+</ul>
+<p>Kun git kieltäytyy (esimerkiksi kun uloskuittaus kirjoittaisi työpuun muutosten päälle), näytetään gitin oma viesti.
+Jokaisen muutoksen jälkeen paneelit ja laajennuksen avoimet ikkunat lukevat säilön uudelleen.</p>
+<h2 id="tila-paneeleissa">Tila paneeleissa<a class="anchor" href="#tila-paneeleissa" aria-hidden="true">§</a></h2>
+<p>Git-työpuussa jokaisen paneelin luetteleman tiedoston ja hakemiston perässä on kirjain, joka näkyy
+<code>Valinnat &gt; Värit</code> -kohdan <em>VCS</em>-merkintöjen väreissä:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Kirjain</th>
+<th>Merkitys</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>M</code></td>
+<td>Muutettu</td>
+</tr>
+<tr>
+<td><code>A</code></td>
+<td>Lisätty (valmisteltu)</td>
+</tr>
+<tr>
+<td><code>D</code></td>
+<td>Poistettu</td>
+</tr>
+<tr>
+<td><code>R</code></td>
+<td>Nimetty uudelleen tai kopioitu</td>
+</tr>
+<tr>
+<td><code>?</code></td>
+<td>Seuraamaton</td>
+</tr>
+<tr>
+<td><code>!</code></td>
+<td>Ohitettu</td>
+</tr>
+<tr>
+<td><code>U</code></td>
+<td>Yhdistämätön: ratkaistava ristiriita</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Hakemisto saa vahvimman kirjaimen siitä, mitä sen alla on muuttunut (<code>U</code>, sitten <code>M</code>, <code>D</code>, <code>R</code>, <code>A</code>, <code>?</code>); ohitettu
+tiedosto ei kerro hakemistostaan mitään. Paneelin otsikko nimeää haaran ja kertoo, kuinka paljon se on edellä ja jäljessä
+upstreamiaan (<code>main ↑2↓1</code>; irrotettu HEAD näyttää commitinsa), ja otsikon työkaluvihje sanoo saman sanoin. Haara väistyy,
+ennen kuin polku leikattaisiin liian lyhyeksi luettavaksi.</p>
+<p>Git luetaan jokaisen listauksen jälkeen laajennuksen omassa säikeessä, joten hidas <code>git status</code> ei koskaan pidätä
+paneelia. Kun <em>Paneelien autopäivitys</em> on päällä (<code>Valinnat &gt; Tiedostonhallinta &gt; Asetukset</code>), Navigatorin ulkopuolella
+tehty <code>git add</code> tai <code>git commit</code> näkyy heti. Vain paikallinen levy luetaan, ei koskaan arkistoa tai <em>Etsi:</em>-listausta.</p>
+<h2 id="asetukset">Asetukset<a class="anchor" href="#asetukset" aria-hidden="true">§</a></h2>
+<p><code>Valinnat &gt; Asetukset &gt; Git</code>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Asetus</th>
+<th>Mitä se tekee</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Kerralla luettavat commitit</em></td>
+<td>Kuinka monta committia loki lukee</td>
+</tr>
+<tr>
+<td><em>Piirrä commit-graafi</em></td>
+<td>Graafi aiheiden vieressä</td>
+</tr>
+<tr>
+<td><em>Avaa loki kaikista haaroista</em></td>
+<td>Loki alkaa kaikkien haarojen historiasta, muuten uloskuitatusta haarasta</td>
+</tr>
+<tr>
+<td><em>Gitin tila</em></td>
+<td>Kunkin tiedoston kirjain ja haara paneeleissa (<a href="#tila-paneeleissa">Tila paneeleissa</a>)</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Ohje</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Asennus</a>
+<a href="../plugin-ftp/index.html" data-key="F3" rel="previous"><span class="key">3</span>Edellinen</a>
+<a href="../plugin-dirsizes/index.html" data-key="F4" rel="next"><span class="key">4</span>Seuraava</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/git/navigator_plugin_git/docs/fi/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Lähdekoodi</a>
+</footer>
+</body>
+</html>

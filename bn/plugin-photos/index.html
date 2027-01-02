@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="bn" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ছবি - Navigator</title>
+<meta name="description" content="photos প্লাগইন প্যানেলে দেখায় একটি ছবির EXIF কী বলে, ছবিগুলো কখন তোলা হয়েছে সেই অনুসারে তাদের নাম বদলায়, এবং একসঙ্গে অনেক ছবি রূপান্তর করে। এর জন্য Pillow, Python-এর ছবি-লাইব্রেরি দরকার (pip...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/bn/plugin-photos/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin-photos/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin-photos/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin-photos/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin-photos/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin-photos/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin-photos/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin-photos/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin-photos/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin-photos/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin-photos/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin-photos/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin-photos/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin-photos/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh-tw/plugin-photos/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin-photos/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin-photos/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin-photos/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin-photos/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin-photos/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin-photos/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin-photos/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin-photos/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin-photos/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin-photos/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin-photos/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin-photos/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin-photos/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin-photos/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin-photos/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin-photos/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin-photos/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin-photos/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin-photos/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin-photos/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin-photos/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin-photos/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin-photos/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin-photos/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin-photos/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin-photos/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin-photos/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin-photos/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin-photos/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin-photos/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin-photos/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin-photos/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin-photos/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin-photos/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin-photos/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin-photos/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin-photos/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin-photos/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin-photos/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin-photos/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin-photos/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin-photos/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin-photos/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin-photos/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin-photos/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin-photos/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin-photos/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa-af/plugin-photos/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin-photos/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="icon" href="../../assets/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">ছবি</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">স</span>ূচিপত্র</a>
+    <a href="../../install/index.html"><span class="hot">ই</span>নস্টল</a>
+    <a href="../themes/index.html"><span class="hot">থ</span>িম</a>
+    <a href="../../dev/guides/bn/index.html"><span class="hot">গ</span>াইড</a>
+    <a href="../../dev/reference/index.html"><span class="hot">র</span>েফারেন্স</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">ভ</span>াষা</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin-photos/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin-photos/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin-photos/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin-photos/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin-photos/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin-photos/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin-photos/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin-photos/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin-photos/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin-photos/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin-photos/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin-photos/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin-photos/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh-tw/plugin-photos/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin-photos/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin-photos/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin-photos/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin-photos/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin-photos/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin-photos/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin-photos/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin-photos/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="index.html" lang="bn" aria-current="true">বাংলা</a></li>
+<li><a href="../../fa/plugin-photos/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin-photos/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin-photos/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin-photos/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin-photos/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin-photos/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin-photos/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin-photos/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin-photos/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin-photos/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin-photos/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin-photos/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin-photos/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin-photos/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin-photos/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin-photos/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin-photos/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin-photos/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin-photos/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin-photos/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin-photos/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin-photos/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin-photos/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin-photos/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin-photos/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin-photos/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin-photos/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin-photos/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin-photos/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin-photos/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin-photos/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin-photos/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin-photos/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin-photos/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin-photos/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin-photos/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin-photos/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin-photos/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa-af/plugin-photos/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin-photos/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">ফ</span>ন্ট</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> সিস্টেমের মনোস্পেস ফন্ট</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ সূচিপত্র</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="সূচিপত্র">
+    <div class="frame">
+      <p class="caption">সূচিপত্র</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigator সাহায্য</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> ফাইল ও ডিরেক্টরি</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">প্যানেল</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">ফাইলের কাজ</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">আর্কাইভ</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">তুলনা</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">ডিরেক্টরি ট্রি</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">ডিস্ক ছাড়া অন্য জায়গা</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">root হিসেবে কাজ</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">সংযোগ</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">বুকমার্ক</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> ফাইল দেখা ও বদলানো</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">দর্শক</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">সম্পাদক</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">ম্যাক্রো</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Navigator নিয়ে কাজ</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">কমান্ড লাইন ও কনসোল</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Navigator চালু করা</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">উইন্ডো</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">ডায়ালগ বক্স</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">কপি ও পেস্ট</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">সেটিংস</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">কী ও রং</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">ব্যবহারকারী মেনু ও ফাইল অ্যাসোসিয়েশন</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">প্লাগইন</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> সরঞ্জাম</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">ক্যালকুলেটর</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">ইউটিলিটি</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">খেলা</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">সাহায্য বিষয়ে সাহায্য</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> প্লাগইন</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-api/index.html">API ক্লায়েন্ট</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-git/index.html">Git</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-httpindex/index.html">HTTP ডিরেক্টরিসমূহ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-irc/index.html">IRC ক্লায়েন্ট</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-pdftools/index.html">PDF টুল</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-smb/index.html">SMB (Windows শেয়ার)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-encryption/index.html">এনক্রিপশন</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-share/index.html">ওয়েব শেয়ার</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-containers/index.html">কন্টেইনার ও Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-klondike/index.html">ক্লনডাইক সলিটেয়ার</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-music/index.html">গান</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">ছবি</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%E0%A6%AA%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B2%E0%A7%87">প্যানেলে</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%E0%A6%A4%E0%A7%8B%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A4%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%96-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%A8%E0%A6%BE%E0%A6%AE-%E0%A6%AC%E0%A6%A6%E0%A6%B2">তোলার তারিখ অনুসারে নাম বদল</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#%E0%A6%9B%E0%A6%AC%E0%A6%BF-%E0%A6%B0%E0%A7%82%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%B0">ছবি রূপান্তর</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-tags/index.html">ট্যাগ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-dirsizes/index.html">ডিরেক্টরির আকার</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-documents/index.html">নথি</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-fifteen/index.html">পনেরো ধাঁধা</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-packages/index.html">প্যাকেজ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-projects/index.html">প্রকল্প</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-processes/index.html">প্রসেস তালিকা</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-player/index.html">প্লেয়ার</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-binaries/index.html">বাইনারি</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-preview/index.html">বিভক্ত পূর্বদর্শন</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-backups/index.html">ব্যাকআপ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vaults/index.html">ভল্ট</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mines/index.html">মাইন</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mail/index.html">মেইল</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-reversi/index.html">রিভার্সি</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-lsp/index.html">ল্যাঙ্গুয়েজ সার্ভার</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vcs/index.html">সংস্করণ নিয়ন্ত্রণ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-assistant/index.html">সহকারী</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snake/index.html">সাপ</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-sudoku/index.html">সুডোকু</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-services/index.html">সেবা</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin-snapshots/index.html">স্ন্যাপশট</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="bn" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">ছবি</h1>
+<article>
+<p>photos প্লাগইন প্যানেলে দেখায় একটি ছবির EXIF কী বলে, ছবিগুলো কখন তোলা হয়েছে সেই অনুসারে তাদের নাম বদলায়, এবং একসঙ্গে অনেক ছবি রূপান্তর করে। এর জন্য Pillow, Python-এর ছবি-লাইব্রেরি দরকার (<code>pip install Pillow</code>); এটি ছাড়া কমান্ডগুলো ধূসর থাকে এবং সে কথা জানায়।</p>
+<h2 id="প্যানেলে">প্যানেলে<a class="anchor" href="#%E0%A6%AA%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B2%E0%A7%87" aria-hidden="true">§</a></h2>
+<p><em>কলাম সেটআপ</em> বাক্সে (<kbd>Alt+K</kbd>) বিস্তারিত দৃশ্যের জন্য তিনটি কলাম আছে, শুরুতে বন্ধ:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>কলাম</th>
+<th>কী দেখায়</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>তোলা</em></td>
+<td>ছবিটি কখন তোলা হয়েছে, ক্যামেরা যেমন রেকর্ড করেছে</td>
+</tr>
+<tr>
+<td><em>ক্যামেরা</em></td>
+<td>ক্যামেরার নির্মাতা ও মডেল</td>
+</tr>
+<tr>
+<td><em>পিক্সেল</em></td>
+<td>এর প্রস্থ ও উচ্চতা, যেভাবে এটি দেখা যায় (ক্যামেরা যে ছবিকে ঘোরানো বলে রেকর্ড করেছে তা ঘোরানো অবস্থায় দেখানো হয়)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><kbd>Alt+B</kbd>-এ (সাজানোর ক্রম) আছে <em>তোলার তারিখ অনুসারে</em>: সবচেয়ে পুরোনো থেকে ছবিগুলো, তারপর সেই ফাইলগুলো যেগুলো কখন তোলা হয়েছে তা বলে না।</p>
+<p>ছবিগুলো কেবল তখনই পড়া হয় যখন এই কলামগুলোর কোনোটি দেখানো হয়, বা প্যানেল তোলার তারিখ অনুসারে সাজানো থাকে, তাই যে ডিরেক্টরিতে আপনি এগুলো ব্যবহার করেন না সেখানে প্লাগইনের কোনো খরচ নেই। JPEG, TIFF, PNG, WebP এবং (সেগুলোর জন্য Pillow-এর প্লাগইন থাকলে) HEIC ও AVIF ছবি পড়া হয়।</p>
+<h2 id="তোলার-তারিখ-অনুসারে-নাম-বদল">তোলার তারিখ অনুসারে নাম বদল<a class="anchor" href="#%E0%A6%A4%E0%A7%8B%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A4%E0%A6%BE%E0%A6%B0%E0%A6%BF%E0%A6%96-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%A8%E0%A6%BE%E0%A6%AE-%E0%A6%AC%E0%A6%A6%E0%A6%B2" aria-hidden="true">§</a></h2>
+<p>ছবিগুলো চিহ্নিত করুন এবং <code>ইউটিলিটি &gt; প্লাগইন &gt; ছবি (EXIF) &gt; তোলার তারিখে নাম বদল...</code> বেছে নিন, অথবা কোনো ছবির ডান-ক্লিক মেনুতে (<em>প্লাগইন</em>-এর অধীনে) একই এন্ট্রি। এটি একাধিক নাম বদলের বক্স (<kbd>Alt+A</kbd>) খোলে, যেখানে প্রতিটি ছবির তোলার তারিখ তার সময় হয় এবং নামের মাস্ক থাকে <code>[Y]-[M]-[D]_[h][m][s]</code>, ফলে <code>IMG_4021.jpg</code> হয়ে যায় <code>2026-07-14_183302.jpg</code>। বক্সটি যা যা করে সবই আছে: মাস্ক বদলান (<code>[Y][M][D]_[C:3]</code>, <code>[N]_[Y]</code>...), কোনো কিছুর নাম বদলানোর আগে প্রতিটি নতুন নাম দেখুন, এবং <kbd>Ctrl+Z</kbd> দিয়ে নাম বদল ফিরিয়ে নিন। যে ছবি কখন তোলা হয়েছে তা বলে না, সেটি তার ফাইলের সময় ব্যবহার করে।</p>
+<p>এখানে যে মাস্ক দিয়ে আপনি শুরু করেছেন তা বক্সের নিজের মাস্ক হিসেবে রাখা হয় না: পরের <kbd>Alt+A</kbd> শুরু হয় সেখানে আপনি শেষবার যা ব্যবহার করেছিলেন তা থেকে।</p>
+<h2 id="ছবি-রূপান্তর">ছবি রূপান্তর<a class="anchor" href="#%E0%A6%9B%E0%A6%AC%E0%A6%BF-%E0%A6%B0%E0%A7%82%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%B0" aria-hidden="true">§</a></h2>
+<p>ছবিগুলো চিহ্নিত করুন এবং <code>ইউটিলিটি &gt; প্লাগইন &gt; ছবি (EXIF) &gt; ছবি রূপান্তর...</code> বেছে নিন:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>পছন্দ</th>
+<th>কী করে</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>সোজা করুন</em></td>
+<td>ক্যামেরা যেভাবে ধরে রাখা হয়েছিল বলে রেকর্ড করেছে, সেভাবে প্রতিটি ছবি ঘোরায়, যাতে সেটি সব জায়গায় সোজা দেখায়</td>
+</tr>
+<tr>
+<td><em>ছোট করুন</em></td>
+<td>যে ছবির দীর্ঘতম দিক দেওয়া পিক্সেল সংখ্যার চেয়ে বেশি তাকে ছোট করে; এর চেয়ে ছোট ছবি যেমন আছে তেমনই থাকে</td>
+</tr>
+<tr>
+<td><em>মেটাডেটা সরান</em></td>
+<td>EXIF (ক্যামেরা, সেটিংস, তোলার স্থান) ও রঙের প্রোফাইল বাদ দেয়। ছবি শেয়ার করার আগে এটি করুন</td>
+</tr>
+<tr>
+<td><em>ফাইলের সময় রাখুন</em></td>
+<td>নতুন ফাইলগুলো মূল ফাইলের পরিবর্তনের সময় রাখে</td>
+</tr>
+<tr>
+<td><em>ফাইল ফরম্যাট</em></td>
+<td>JPEG, PNG, WebP বা TIFF হিসেবে, অথবা প্রতিটিকে তার নিজের ফরম্যাটে সংরক্ষণ করে</td>
+</tr>
+<tr>
+<td><em>মান</em></td>
+<td>JPEG ও WebP-এর জন্য: 95 মূলটি থেকে প্রায় আলাদা করা যায় না, কম হলে ফাইল ছোট হয়</td>
+</tr>
+<tr>
+<td><em>লিখুন</em></td>
+<td>মূল ফাইলগুলোর ওপরে, অথবা এমন নতুন ফাইল হিসেবে যাদের নামে প্রত্যয় যোগ করা হয়েছে (<code>photo_edited.jpg</code>)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>JPEG আবার সংরক্ষণ করলে প্রতিবার একটু মান নষ্ট হয়, যা-ই বেছে নেওয়া হোক। অন্য ফরম্যাটে রূপান্তর একটি নতুন ফাইল (<code>photo.png</code>) লেখে এবং মূলটি রেখে দেয়। প্রতিটি ছবি হয় পুরোটা লেখা হয়, নয়তো একেবারেই না: যেটি ব্যর্থ হয় তা শেষে তালিকায় দেখানো হয়, আর বাকিগুলোর কাজ হয়ে যায়।</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>সাহায্য</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>ইনস্টল</a>
+<a href="../plugin-music/index.html" data-key="F3" rel="previous"><span class="key">3</span>আগের</a>
+<a href="../plugin-tags/index.html" data-key="F4" rel="next"><span class="key">4</span>পরের</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/photos/navigator_plugin_photos/docs/bn/README.md" data-key="F8" rel="noopener"><span class="key">8</span>সোর্স কোড</a>
+</footer>
+</body>
+</html>

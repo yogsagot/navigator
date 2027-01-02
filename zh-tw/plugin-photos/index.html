@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="zh-TW" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>相片 - Navigator</title>
+<meta name="description" content="相片外掛程式在面板中顯示圖片的 EXIF 所記錄的內容，依拍攝時間重新命名圖片，並一次轉換多張圖片。它需要 Python 的影像程式庫 Pillow（pip install Pillow）；沒有它時，這些命令會顯示為灰色並加以說明。">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/zh-tw/plugin-photos/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin-photos/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin-photos/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin-photos/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin-photos/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin-photos/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin-photos/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin-photos/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin-photos/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin-photos/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin-photos/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin-photos/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin-photos/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin-photos/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh-tw/plugin-photos/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin-photos/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin-photos/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin-photos/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin-photos/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin-photos/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin-photos/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin-photos/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin-photos/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin-photos/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin-photos/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin-photos/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin-photos/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin-photos/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin-photos/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin-photos/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin-photos/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin-photos/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin-photos/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin-photos/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin-photos/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin-photos/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin-photos/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin-photos/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin-photos/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin-photos/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin-photos/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin-photos/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin-photos/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin-photos/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin-photos/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin-photos/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin-photos/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin-photos/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin-photos/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin-photos/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin-photos/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin-photos/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin-photos/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin-photos/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin-photos/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin-photos/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin-photos/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin-photos/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin-photos/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin-photos/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin-photos/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin-photos/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa-af/plugin-photos/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin-photos/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="icon" href="../../assets/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">相片</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">目</span>錄</a>
+    <a href="../../install/index.html"><span class="hot">安</span>裝</a>
+    <a href="../themes/index.html"><span class="hot">主</span>題</a>
+    <a href="../../dev/guides/zh-tw/index.html"><span class="hot">指</span>南</a>
+    <a href="../../dev/reference/index.html"><span class="hot">參</span>考</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">語</span>言</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin-photos/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin-photos/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin-photos/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin-photos/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin-photos/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin-photos/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin-photos/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin-photos/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin-photos/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin-photos/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin-photos/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin-photos/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin-photos/index.html" lang="ko">한국어</a></li>
+<li><a href="index.html" lang="zh-TW" aria-current="true">繁體中文</a></li>
+<li><a href="../../uk/plugin-photos/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin-photos/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin-photos/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin-photos/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin-photos/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin-photos/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin-photos/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin-photos/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin-photos/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin-photos/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin-photos/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin-photos/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin-photos/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin-photos/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin-photos/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin-photos/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin-photos/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin-photos/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin-photos/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin-photos/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin-photos/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin-photos/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin-photos/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin-photos/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin-photos/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin-photos/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin-photos/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin-photos/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin-photos/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin-photos/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin-photos/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin-photos/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin-photos/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin-photos/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin-photos/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin-photos/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin-photos/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin-photos/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin-photos/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin-photos/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin-photos/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin-photos/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin-photos/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin-photos/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin-photos/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin-photos/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin-photos/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa-af/plugin-photos/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin-photos/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">字</span>型</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> 系統等寬字型</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ 目錄</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="目錄">
+    <div class="frame">
+      <p class="caption">目錄</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigator 說明</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> 檔案與目錄</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">面板</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">檔案操作</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">壓縮檔</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">比較</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">目錄樹</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">磁碟以外的位置</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">以 root 身分工作</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">連線</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">書籤</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> 檢視與修改檔案</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">檢視器</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">編輯器</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">巨集</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> 使用 Navigator</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">命令列與主控台</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">啟動 Navigator</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">視窗</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">對話方塊</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">複製與貼上</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">設定</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">按鍵與顏色</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">使用者選單與檔案關聯</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">外掛</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> 工具</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">計算機</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">公用程式</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">遊戲</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">說明的說明</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> 外掛</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-api/index.html">API 用戶端</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-git/index.html">Git</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-httpindex/index.html">HTTP 目錄</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-irc/index.html">IRC 用戶端</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-pdftools/index.html">PDF 工具</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-smb/index.html">SMB (Windows 共用)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-binaries/index.html">二進位檔</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vaults/index.html">保險庫</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-backups/index.html">備份</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-klondike/index.html">克朗代克接龍</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-preview/index.html">分割預覽</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-encryption/index.html">加密</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-assistant/index.html">助理</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-containers/index.html">容器與 Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-projects/index.html">專案</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snapshots/index.html">快照</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-player/index.html">播放器</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-fifteen/index.html">數字推盤</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-sudoku/index.html">數獨</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-documents/index.html">文件</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-services/index.html">服務</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-tags/index.html">標籤</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vcs/index.html">版本控制</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-dirsizes/index.html">目錄大小</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">相片</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%E5%9C%A8%E9%9D%A2%E6%9D%BF%E4%B8%AD">在面板中</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#%E4%BE%9D%E6%8B%8D%E6%94%9D%E6%97%A5%E6%9C%9F%E9%87%8D%E6%96%B0%E5%91%BD%E5%90%8D">依拍攝日期重新命名</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#%E8%BD%89%E6%8F%9B%E5%9C%96%E7%89%87">轉換圖片</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-share/index.html">網頁分享</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-processes/index.html">行程清單</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-lsp/index.html">語言伺服器</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snake/index.html">貪食蛇</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mines/index.html">踩地雷</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-packages/index.html">軟體包</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mail/index.html">郵件</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-music/index.html">音樂</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin-reversi/index.html">黑白棋</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="zh-TW" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">相片</h1>
+<article>
+<p>相片外掛程式在面板中顯示圖片的 EXIF 所記錄的內容，依拍攝時間重新命名圖片，並一次轉換多張圖片。它需要 Python 的影像程式庫 Pillow（<code>pip install Pillow</code>）；沒有它時，這些命令會顯示為灰色並加以說明。</p>
+<h2 id="在面板中">在面板中<a class="anchor" href="#%E5%9C%A8%E9%9D%A2%E6%9D%BF%E4%B8%AD" aria-hidden="true">§</a></h2>
+<p><em>欄設定</em> 對話方塊（<kbd>Alt+K</kbd>）中有供詳細檢視使用的三個欄，一開始全部關閉：</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>欄</th>
+<th>顯示的內容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>拍攝時間</em></td>
+<td>圖片的拍攝時間，依相機的記錄</td>
+</tr>
+<tr>
+<td><em>相機</em></td>
+<td>相機的品牌與型號</td>
+</tr>
+<tr>
+<td><em>像素</em></td>
+<td>圖片看起來的寬度與高度（相機記錄為已旋轉的圖片會以旋轉後的樣子顯示）</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><kbd>Alt+B</kbd>（排列順序）中有 <em>依拍攝日期</em>：圖片從最舊的開始，接著是沒有記錄拍攝時間的檔案。</p>
+<p>只有在顯示其中某一欄，或面板依拍攝日期排列時才會讀取圖片，因此在不使用它們的目錄中，本外掛程式沒有任何負擔。可讀取 JPEG、TIFF、PNG、WebP 以及（搭配 Pillow 的相應外掛程式）HEIC 與 AVIF 圖片。</p>
+<h2 id="依拍攝日期重新命名">依拍攝日期重新命名<a class="anchor" href="#%E4%BE%9D%E6%8B%8D%E6%94%9D%E6%97%A5%E6%9C%9F%E9%87%8D%E6%96%B0%E5%91%BD%E5%90%8D" aria-hidden="true">§</a></h2>
+<p>選取圖片後選擇 <code>工具 &gt; 外掛程式 &gt; 相片 (EXIF) &gt; 依拍攝日期重新命名...</code>，或圖片右鍵選單中（<em>外掛程式</em> 下）的同一項。它會開啟批次重新命名對話方塊（<kbd>Alt+A</kbd>），以每張圖片的拍攝日期作為其時間，名稱遮罩為 <code>[Y]-[M]-[D]_[h][m][s]</code>，於是 <code>IMG_4021.jpg</code> 會變成 <code>2026-07-14_183302.jpg</code>。對話方塊的所有功能都能使用：修改遮罩（<code>[Y][M][D]_[C:3]</code>、<code>[N]_[Y]</code>...），在任何檔案重新命名之前查看每個新名稱，並以 <kbd>Ctrl+Z</kbd> 復原重新命名。沒有記錄拍攝時間的圖片會使用其檔案的時間。</p>
+<p>在這裡開始使用的遮罩不會保存為對話方塊自己的遮罩：下一次 <kbd>Alt+A</kbd> 仍從您上次在那裡使用的遮罩開始。</p>
+<h2 id="轉換圖片">轉換圖片<a class="anchor" href="#%E8%BD%89%E6%8F%9B%E5%9C%96%E7%89%87" aria-hidden="true">§</a></h2>
+<p>選取圖片後選擇 <code>工具 &gt; 外掛程式 &gt; 相片 (EXIF) &gt; 轉換圖片...</code>：</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>選項</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>轉正方向</em></td>
+<td>依相機記錄的持握方向旋轉每張圖片，讓它在任何地方都以正確的方向顯示</td>
+</tr>
+<tr>
+<td><em>縮小</em></td>
+<td>縮小最長邊超過指定像素數的圖片；較小的圖片保持原樣</td>
+</tr>
+<tr>
+<td><em>移除中繼資料</em></td>
+<td>去掉 EXIF（相機、設定、拍攝地點）與色彩描述檔。分享圖片之前請這麼做</td>
+</tr>
+<tr>
+<td><em>保留檔案時間</em></td>
+<td>新檔案保留原檔案的修改時間</td>
+</tr>
+<tr>
+<td><em>檔案格式</em></td>
+<td>儲存為 JPEG、PNG、WebP 或 TIFF，或各自保持原有格式</td>
+</tr>
+<tr>
+<td><em>品質</em></td>
+<td>用於 JPEG 與 WebP：95 與原圖幾乎看不出差別，越低檔案越小</td>
+</tr>
+<tr>
+<td><em>寫入</em></td>
+<td>覆寫原檔案，或寫成名稱加上後綴的新檔案（<code>photo_edited.jpg</code>）</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>無論選擇什麼，JPEG 每重新儲存一次都會損失一點品質。轉換為其他格式會寫入一個新檔案（<code>photo.png</code>）並保留原檔案。每張圖片要麼完整寫入，要麼完全不寫：失敗的圖片會在最後列出，其餘的照常完成。</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>說明</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>安裝</a>
+<a href="../plugin-dirsizes/index.html" data-key="F3" rel="previous"><span class="key">3</span>上一頁</a>
+<a href="../plugin-share/index.html" data-key="F4" rel="next"><span class="key">4</span>下一頁</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/photos/navigator_plugin_photos/docs/zh_TW/README.md" data-key="F8" rel="noopener"><span class="key">8</span>原始碼</a>
+</footer>
+</body>
+</html>

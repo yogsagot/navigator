@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="sk" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sudoku - Navigator</title>
+<meta name="description" content="Vyplňte mriežku tak, aby každý riadok, každý stĺpec a každý štvorec 3 × 3 obsahoval číslice 1 až 9, každú raz. Zvoľte ≡ &gt; Hry &gt; Sudoku. Každá úloha sa vytvorí nanovo a má práve jedno riešenie.">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/sk/plugin-sudoku/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin-sudoku/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin-sudoku/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin-sudoku/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin-sudoku/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin-sudoku/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin-sudoku/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin-sudoku/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin-sudoku/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin-sudoku/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin-sudoku/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin-sudoku/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin-sudoku/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin-sudoku/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh-tw/plugin-sudoku/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin-sudoku/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin-sudoku/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin-sudoku/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin-sudoku/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin-sudoku/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin-sudoku/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin-sudoku/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin-sudoku/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin-sudoku/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin-sudoku/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin-sudoku/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin-sudoku/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin-sudoku/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin-sudoku/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin-sudoku/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin-sudoku/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin-sudoku/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin-sudoku/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin-sudoku/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin-sudoku/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin-sudoku/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin-sudoku/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin-sudoku/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin-sudoku/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin-sudoku/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin-sudoku/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin-sudoku/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin-sudoku/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin-sudoku/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin-sudoku/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin-sudoku/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin-sudoku/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin-sudoku/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin-sudoku/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin-sudoku/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin-sudoku/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin-sudoku/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin-sudoku/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin-sudoku/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin-sudoku/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin-sudoku/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin-sudoku/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin-sudoku/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin-sudoku/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin-sudoku/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin-sudoku/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin-sudoku/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa-af/plugin-sudoku/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin-sudoku/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="icon" href="../../assets/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Sudoku</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">O</span>bsah</a>
+    <a href="../../install/index.html"><span class="hot">I</span>nštalácia</a>
+    <a href="../themes/index.html"><span class="hot">T</span>émy</a>
+    <a href="../../dev/guides/sk/index.html"><span class="hot">P</span>ríručky</a>
+    <a href="../../dev/reference/index.html"><span class="hot">R</span>eferencia</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">J</span>azyk</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin-sudoku/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin-sudoku/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin-sudoku/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin-sudoku/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin-sudoku/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin-sudoku/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin-sudoku/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin-sudoku/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin-sudoku/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin-sudoku/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin-sudoku/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin-sudoku/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin-sudoku/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh-tw/plugin-sudoku/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin-sudoku/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin-sudoku/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin-sudoku/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin-sudoku/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin-sudoku/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin-sudoku/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin-sudoku/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin-sudoku/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin-sudoku/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin-sudoku/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin-sudoku/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin-sudoku/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin-sudoku/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin-sudoku/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin-sudoku/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin-sudoku/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin-sudoku/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin-sudoku/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin-sudoku/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="index.html" lang="sk" aria-current="true">Slovenčina</a></li>
+<li><a href="../../bg/plugin-sudoku/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin-sudoku/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin-sudoku/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin-sudoku/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin-sudoku/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin-sudoku/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin-sudoku/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin-sudoku/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin-sudoku/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin-sudoku/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin-sudoku/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin-sudoku/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin-sudoku/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin-sudoku/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin-sudoku/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin-sudoku/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin-sudoku/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin-sudoku/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin-sudoku/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin-sudoku/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin-sudoku/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin-sudoku/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin-sudoku/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin-sudoku/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin-sudoku/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin-sudoku/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin-sudoku/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa-af/plugin-sudoku/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin-sudoku/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">P</span>ísmo</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Systémové písmo s pevnou šírkou</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Obsah</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Obsah">
+    <div class="frame">
+      <p class="caption">Obsah</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Pomocník Navigatora</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Súbory a adresáre</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Panely</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Operácie so súbormi</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Archívy</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Porovnávanie</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Stromy adresárov</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Iné miesta než disk</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Práca ako root</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Pripojenia</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Záložky</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Prezeranie a úprava súborov</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Prehliadač</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Editor</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Makrá</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Práca s Navigatorom</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Príkazový riadok a konzola</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Spustenie Navigatora</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Okná</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Dialógové okná</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Kopírovanie a vkladanie</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Nastavenia</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Klávesy a farby</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Používateľská ponuka a asociácie súborov</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Zásuvné moduly</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Nástroje</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Kalkulačka</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Nástroje</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Hra</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Pomoc k pomoci</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Zásuvné moduly</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-httpindex/index.html">Adresáre HTTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-assistant/index.html">Asistent</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-packages/index.html">Balíky</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-binaries/index.html">Binárne súbory</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-documents/index.html">Dokumenty</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-photos/index.html">Fotky</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-git/index.html">Git</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snake/index.html">Had</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-music/index.html">Hudba</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-lsp/index.html">Jazykové servery</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-api/index.html">Klient API</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-irc/index.html">Klient IRC</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-containers/index.html">Kontajnery a Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mines/index.html">Míny</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-preview/index.html">Náhľad vedľa</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-pdftools/index.html">Nástroje PDF</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mail/index.html">Pošta</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-player/index.html">Prehrávač</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-projects/index.html">Projekty</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-fifteen/index.html">Pätnástka</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-reversi/index.html">Reversi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-services/index.html">Služby</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-smb/index.html">SMB (zdieľanie Windows)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snapshots/index.html">Snímky</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-klondike/index.html">Solitér Klondike</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vcs/index.html">Správa verzií</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Sudoku</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#ako-hra%C5%A5">Ako hrať</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#n%C3%A1vrat-k-%C3%BAlohe">Návrat k úlohe</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#rekordy">Rekordy</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#nastavenie">Nastavenie</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vaults/index.html">Trezory</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-dirsizes/index.html">Veľkosti adresárov</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-share/index.html">Zdieľanie cez web</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-processes/index.html">Zoznam procesov</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-backups/index.html">Zálohy</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-encryption/index.html">Šifrovanie</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin-tags/index.html">Štítky</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="sk" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Sudoku</h1>
+<article>
+<p>Vyplňte mriežku tak, aby každý riadok, každý stĺpec a každý štvorec 3 × 3 obsahoval číslice 1 až 9, každú raz.
+Zvoľte <code>≡ &gt; Hry &gt; Sudoku</code>. Každá úloha sa vytvorí nanovo a má práve jedno riešenie.</p>
+<h2 id="ako-hrať">Ako hrať<a class="anchor" href="#ako-hra%C5%A5" aria-hidden="true">§</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Kláves</th>
+<th>Čo robí</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Šípky</td>
+<td>Posúvajú kurzor (cez okraj dokola na druhú stranu)</td>
+</tr>
+<tr>
+<td><code>1</code>–<code>9</code></td>
+<td>Zapíše číslicu; tá istá číslica znova ju vymaže</td>
+</tr>
+<tr>
+<td><kbd>Del</kbd>, <kbd>Backspace</kbd>, <code>0</code></td>
+<td>Vymaže políčko</td>
+</tr>
+<tr>
+<td><kbd>Ins</kbd>, <code>P</code></td>
+<td>Ceruzka zapnutá alebo vypnutá: číslice sa potom zapisujú ako poznámky</td>
+</tr>
+<tr>
+<td><kbd>Alt+1</kbd>–<kbd>Alt+9</kbd></td>
+<td>Poznámka, v ktoromkoľvek režime</td>
+</tr>
+<tr>
+<td><kbd>F3</kbd></td>
+<td>Rada</td>
+</tr>
+<tr>
+<td><kbd>F6</kbd></td>
+<td>Kontrola</td>
+</tr>
+<tr>
+<td><kbd>Ctrl+Z</kbd>, <kbd>Alt+Backspace</kbd> / <kbd>Ctrl+Y</kbd></td>
+<td>Späť / Znova</td>
+</tr>
+<tr>
+<td><kbd>F2</kbd></td>
+<td>Nová hra</td>
+</tr>
+<tr>
+<td><kbd>F4</kbd></td>
+<td>Rekordy</td>
+</tr>
+<tr>
+<td><kbd>F5</kbd></td>
+<td>Nastavenie</td>
+</tr>
+<tr>
+<td><kbd>Esc</kbd></td>
+<td>Zatvorí okno</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Kliknutie vyberie políčko. Vlastné číslice úlohy sú tučné a nedajú sa zmeniť. Číslica, ktorá koliduje s inou vo svojom
+riadku, stĺpci alebo štvorci, sa zobrazí červenou a každé políčko s číslicou pod kurzorom je označené.</p>
+<p><strong>Poznámky</strong>: malé číslice v políčku (zobrazia sa najviac tri; riadok pod mriežkou vypíše všetky poznámky políčka pod
+kurzorom). Zapísaná číslica sa odstráni z poznámok okolo.</p>
+<p><strong>Rada</strong> vyplní jedno políčko a povie prečo: je to jediná číslica, ktorá sa doň hodí, alebo jediné zostávajúce miesto
+pre číslicu v jej riadku, stĺpci alebo štvorci. <strong>Kontrola</strong> označí zle vyplnené políčka, až do vášho ďalšieho ťahu.</p>
+<h2 id="návrat-k-úlohe">Návrat k úlohe<a class="anchor" href="#n%C3%A1vrat-k-%C3%BAlohe" aria-hidden="true">§</a></h2>
+<p>Zatvorte okno alebo ukončite Navigator s nedokončenou úlohou a pri ďalšom otvorení Sudoku sa vráti tak, ako ste ju
+nechali (s poznámkami, časom a všetkým). <kbd>F2</kbd> namiesto toho začne novú.</p>
+<h2 id="rekordy">Rekordy<a class="anchor" href="#rekordy" aria-hidden="true">§</a></h2>
+<p>Pre každú obtiažnosť sa uchováva desať najlepších časov. Úloha vyriešená s radou sa do poradia nezaradí.</p>
+<h2 id="nastavenie">Nastavenie<a class="anchor" href="#nastavenie" aria-hidden="true">§</a></h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Obtiažnosť</th>
+<th>Čo si riešenie vyžaduje</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ľahká</td>
+<td>Len políčka, do ktorých sa hodí jediná číslica; zadaných aspoň 36 číslic</td>
+</tr>
+<tr>
+<td>Stredná</td>
+<td>Aj číslice, ktorým zostalo jediné miesto v riadku, stĺpci alebo štvorci</td>
+</tr>
+<tr>
+<td>Ťažká</td>
+<td>Viac než to: dvojice, reťazce alebo skúšanie číslice</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>OK vytvorí novú úlohu. Uchováva sa v <code>navigator.ini</code> ako <code>difficulty</code> v sekcii <code>[plugin_sudoku]</code>.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Pomoc</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Inštalácia</a>
+<a href="../plugin-vcs/index.html" data-key="F3" rel="previous"><span class="key">3</span>Predchádzajúca</a>
+<a href="../plugin-vaults/index.html" data-key="F4" rel="next"><span class="key">4</span>Nasledujúca</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/sudoku/navigator_plugin_sudoku/docs/sk/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Zdrojový kód</a>
+</footer>
+</body>
+</html>

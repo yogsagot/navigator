@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="ne" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>कागजातहरू - Navigator</title>
+<meta name="description" content="documents प्लगइनले F3 लाई पुस्तक, कार्यालय कागजात, नोटबुक, reStructuredText र PDF पढ्न दिन्छ। ती दर्शकको मार्कअप दृश्य मा खुल्छन्, HTML पृष्ठजस्तै मिलाएर: शीर्षक, अनुच्छेद, सूची, बाकस-वर्णले...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/ne/plugin-documents/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin-documents/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin-documents/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin-documents/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin-documents/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin-documents/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin-documents/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin-documents/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin-documents/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin-documents/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin-documents/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin-documents/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin-documents/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin-documents/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh-tw/plugin-documents/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin-documents/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin-documents/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin-documents/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin-documents/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin-documents/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin-documents/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin-documents/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin-documents/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin-documents/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin-documents/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin-documents/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin-documents/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin-documents/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin-documents/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin-documents/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin-documents/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin-documents/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin-documents/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin-documents/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin-documents/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin-documents/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin-documents/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin-documents/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin-documents/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin-documents/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin-documents/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin-documents/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin-documents/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin-documents/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin-documents/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin-documents/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin-documents/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin-documents/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin-documents/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin-documents/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin-documents/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin-documents/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin-documents/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin-documents/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin-documents/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin-documents/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin-documents/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin-documents/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin-documents/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin-documents/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin-documents/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin-documents/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa-af/plugin-documents/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin-documents/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="icon" href="../../assets/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">कागजातहरू</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">स</span>ामग्री</a>
+    <a href="../../install/index.html"><span class="hot">स</span>्थापना</a>
+    <a href="../themes/index.html"><span class="hot">थ</span>िमहरू</a>
+    <a href="../../dev/guides/ne/index.html"><span class="hot">ग</span>ाइड</a>
+    <a href="../../dev/reference/index.html"><span class="hot">स</span>न्दर्भ</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">भ</span>ाषा</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin-documents/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin-documents/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin-documents/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin-documents/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin-documents/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin-documents/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin-documents/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin-documents/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin-documents/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin-documents/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin-documents/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin-documents/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin-documents/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh-tw/plugin-documents/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin-documents/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin-documents/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin-documents/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin-documents/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin-documents/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin-documents/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin-documents/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin-documents/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin-documents/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin-documents/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin-documents/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin-documents/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin-documents/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin-documents/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin-documents/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin-documents/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin-documents/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin-documents/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin-documents/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin-documents/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin-documents/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin-documents/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin-documents/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin-documents/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin-documents/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin-documents/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin-documents/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin-documents/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin-documents/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin-documents/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin-documents/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin-documents/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin-documents/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin-documents/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin-documents/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin-documents/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin-documents/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin-documents/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin-documents/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin-documents/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin-documents/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin-documents/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin-documents/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin-documents/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin-documents/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin-documents/index.html" lang="ku">Kurdî</a></li>
+<li><a href="index.html" lang="ne" aria-current="true">नेपाली</a></li>
+<li><a href="../../fa-af/plugin-documents/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin-documents/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">फ</span>न्ट</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> प्रणालीको मोनोस्पेस फन्ट</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ सामग्री</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="सामग्री">
+    <div class="frame">
+      <p class="caption">सामग्री</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigator मद्दत</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> फाइल र फोल्डरहरू</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">प्यानलहरू</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">फाइल कार्य</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">संग्रह</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">तुलना</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">फोल्डर रूख</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">डिस्कबाहेकका ठाउँ</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">रुटका रूपमा काम गर्ने</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">जडानहरू</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">बुकमार्क</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> फाइल हेर्ने र बदल्ने</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">दर्शक</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">सम्पादक</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">म्याक्रो</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Navigator सँग काम गर्ने</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">आदेश लाइन र कन्सोल</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Navigator सुरु गर्ने</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">विन्डोहरू</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">संवाद बाकस</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">प्रतिलिपि र टाँस</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">सेटिङ</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">कुञ्जी र रङ</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">प्रयोगकर्ता मेनु र फाइल सम्बन्ध</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">प्लगइनहरू</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> उपकरणहरू</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">क्याल्कुलेटर</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">उपकरणहरू</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">खेल</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">मद्दतबारे मद्दत</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> प्लगइनहरू</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-api/index.html">API क्लाइन्ट</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-git/index.html">Git</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-httpindex/index.html">HTTP फोल्डरहरू</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-irc/index.html">IRC क्लाइन्ट</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-pdftools/index.html">PDF उपकरण</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-smb/index.html">SMB (Windows सेयर)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-encryption/index.html">इन्क्रिप्सन</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-containers/index.html">कन्टेनर र Android</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">कागजातहरू</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#%E0%A4%B8%E0%A5%87%E0%A4%9F%E0%A4%BF%E0%A4%99%E0%A4%B9%E0%A4%B0%E0%A5%82">सेटिङहरू</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-klondike/index.html">क्लोन्डाइक सोलिटेयर</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-tags/index.html">ट्यागहरू</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-fifteen/index.html">पन्ध्र पजल</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-projects/index.html">परियोजनाहरू</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-packages/index.html">प्याकेजहरू</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-processes/index.html">प्रक्रिया सूची</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-player/index.html">प्लेयर</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-photos/index.html">फोटो</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-dirsizes/index.html">फोल्डर आकार</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-binaries/index.html">बाइनरी</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-backups/index.html">ब्याकअप</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vaults/index.html">भल्टहरू</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-lsp/index.html">भाषा सर्भरहरू</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mines/index.html">माइन्स</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mail/index.html">मेल</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-reversi/index.html">रिभर्सी</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-preview/index.html">विभाजित पूर्वावलोकन</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-share/index.html">वेब सेयर</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vcs/index.html">संस्करण नियन्त्रण</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-music/index.html">सङ्गीत</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snake/index.html">सर्प</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-assistant/index.html">सहायक</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-sudoku/index.html">सुडोकु</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-services/index.html">सेवाहरू</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin-snapshots/index.html">स्न्यापसटहरू</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="ne" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">कागजातहरू</h1>
+<article>
+<p>documents प्लगइनले F3 लाई पुस्तक, कार्यालय कागजात, नोटबुक, reStructuredText र PDF पढ्न दिन्छ। ती दर्शकको <em>मार्कअप दृश्य</em> मा खुल्छन्, HTML पृष्ठजस्तै मिलाएर: शीर्षक, अनुच्छेद, सूची, बाकस-वर्णले कोरिएका तालिका, र तपाईंले पछ्याउन सक्ने लिङ्क। <kbd>Shift+F3</kbd>, वा <code>हेर्नुहोस् &gt; मार्कअप दृश्य</code>, ले फाइलका आफ्नै बाइटहरूमा फर्काउँछ।</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>फाइलहरू</th>
+<th>के देखाइन्छ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>.epub</code></td>
+<td>EPUB पुस्तक: यसको शीर्षक, त्यसपछि पढ्ने क्रममा हरेक अध्याय</td>
+</tr>
+<tr>
+<td><code>.docx</code>, <code>.docm</code>, <code>.dotx</code>, <code>.dotm</code></td>
+<td>Word कागजात: शीर्षक, अङ्कित र बुँदागत सूची, तालिका, बाक्लो र तिरछा अक्षर, लिङ्क, त्यसपछि फुटनोट र अन्त्य टिप्पणी</td>
+</tr>
+<tr>
+<td><code>.odt</code>, <code>.ott</code></td>
+<td>OpenDocument पाठ: शीर्षक, सूची, तालिका, लिङ्क, त्यसपछि टिप्पणी</td>
+</tr>
+<tr>
+<td><code>.ods</code>, <code>.ots</code></td>
+<td>OpenDocument स्प्रेडसिट: हरेक पाना एउटा शीर्षक र यसका सेलहरूले देखाउने कुराको तालिका, बढीमा 2000 पङ्क्ति र 256 स्तम्भ</td>
+</tr>
+<tr>
+<td><code>.odp</code>, <code>.otp</code></td>
+<td>OpenDocument प्रस्तुति: हरेक स्लाइड एउटा शीर्षक र यसको पाठ</td>
+</tr>
+<tr>
+<td><code>.fb2</code>, <code>.fb2.zip</code></td>
+<td>FictionBook पुस्तक: शीर्षक, लेखकहरू, टिप्पणी, त्यसपछि यसका अध्याय, कविता र सूक्तिहरू</td>
+</tr>
+<tr>
+<td><code>.ipynb</code></td>
+<td>Jupyter नोटबुक: यसका Markdown सेल, कर्नेलको भाषामा रङ लगाइएको हरेक कोड सेल, र सेलले छापेको कुरा</td>
+</tr>
+<tr>
+<td><code>.rst</code>, <code>.rest</code></td>
+<td>reStructuredText पृष्ठ: खण्ड, सूची, तालिका, शाब्दिक ब्लक र लिङ्क, docutils ले पढेको</td>
+</tr>
+<tr>
+<td><code>.pdf</code></td>
+<td>PDF को पाठ, पृष्ठैपिच्छे, pypdf ले पढेको। चित्रहरू छोडिन्छन्, र फाइलभित्र प्याक गरिएको PDF को पाठ <kbd>F7</kbd> ले फेला पार्दैन</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>वर्ड प्रोसेसरले मिलाउने कुरा — फन्ट, पृष्ठ विच्छेद, चित्र, स्तम्भ — देखाइँदैन; चित्रको विवरण भए, चित्र कोष्ठकभित्रको त्यही विवरण हुन्छ। 64 MiB सम्मको फाइल खुल्छ; यसको पाठ मात्र पढिन्छ।</p>
+<p>आफ्नो नामले भनेजस्तो नभएको, वा बिग्रिएको फाइल किन भनेर बताउने पृष्ठका रूपमा खुल्छ। इन्क्रिप्ट गरिएको कागजात, वा जसका भागहरू खोल्दा फाइलमा भएभन्दा धेरै गुणा ठूलो हुने कागजात पनि त्यसरी नै खुल्छ।</p>
+<h2 id="सेटिङहरू">सेटिङहरू<a class="anchor" href="#%E0%A4%B8%E0%A5%87%E0%A4%9F%E0%A4%BF%E0%A4%99%E0%A4%B9%E0%A4%B0%E0%A5%82" aria-hidden="true">§</a></h2>
+<p><em>विकल्पहरू &gt; सेटिङहरू &gt; कागजातहरू</em> ले F3 ले reStructuredText र PDF रेन्डर गर्छ कि गर्दैन, र प्रत्येकले कुन फाइल नामहरू लिन्छ भन्ने <code>;</code> ले छुट्याइएका मास्कका रूपमा बताउँछ। बन्द गरिएको ढाँचा फाइलको आफ्नै पाठका रूपमा खुल्छ। परिवर्तनहरू F3 ले खोल्ने अर्को फाइलदेखि लागू हुन्छन्।</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>मद्दत</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>स्थापना</a>
+<a href="../plugin-containers/index.html" data-key="F3" rel="previous"><span class="key">3</span>अघिल्लो</a>
+<a href="../plugin-klondike/index.html" data-key="F4" rel="next"><span class="key">4</span>अर्को</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/documents/navigator_plugin_documents/docs/ne/README.md" data-key="F8" rel="noopener"><span class="key">8</span>स्रोत कोड</a>
+</footer>
+</body>
+</html>

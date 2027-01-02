@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="tr" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Müzik - Navigator</title>
+<meta name="description" content="Müzik eklentisi şarkılarınızın etiketlerini okur -- MP3, FLAC, Ogg, Opus, M4A ve diğerleri --, bunları panellerde gösterir, şarkıları bunlara göre yeniden adlandırır ve bunları düzenler.">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/tr/plugin-music/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin-music/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin-music/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin-music/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin-music/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin-music/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin-music/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin-music/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin-music/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin-music/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin-music/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin-music/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin-music/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin-music/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh-tw/plugin-music/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin-music/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin-music/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin-music/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin-music/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin-music/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin-music/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin-music/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin-music/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin-music/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin-music/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin-music/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin-music/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin-music/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin-music/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin-music/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin-music/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin-music/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin-music/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin-music/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin-music/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin-music/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin-music/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin-music/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin-music/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin-music/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin-music/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin-music/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin-music/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin-music/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin-music/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin-music/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin-music/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin-music/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin-music/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin-music/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin-music/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin-music/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin-music/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin-music/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin-music/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin-music/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin-music/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin-music/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin-music/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin-music/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin-music/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin-music/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa-af/plugin-music/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin-music/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="icon" href="../../assets/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Müzik</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">İ</span>çindekiler</a>
+    <a href="../../install/index.html"><span class="hot">K</span>urulum</a>
+    <a href="../themes/index.html"><span class="hot">T</span>emalar</a>
+    <a href="../../dev/guides/tr/index.html"><span class="hot">K</span>ılavuzlar</a>
+    <a href="../../dev/reference/index.html"><span class="hot">B</span>aşvuru</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">D</span>il</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin-music/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin-music/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin-music/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin-music/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin-music/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin-music/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin-music/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin-music/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin-music/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin-music/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin-music/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin-music/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin-music/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh-tw/plugin-music/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin-music/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin-music/index.html" lang="pl">Polski</a></li>
+<li><a href="index.html" lang="tr" aria-current="true">Türkçe</a></li>
+<li><a href="../../nl/plugin-music/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin-music/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin-music/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin-music/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin-music/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin-music/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin-music/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin-music/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin-music/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin-music/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin-music/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin-music/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin-music/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin-music/index.html" lang="da">Dansk</a></li>
+<li><a href="../../fi/plugin-music/index.html" lang="fi">Suomi</a></li>
+<li><a href="../../nb/plugin-music/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin-music/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin-music/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin-music/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin-music/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin-music/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin-music/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin-music/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin-music/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin-music/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin-music/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin-music/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin-music/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin-music/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin-music/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin-music/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin-music/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin-music/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin-music/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin-music/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin-music/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin-music/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin-music/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin-music/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin-music/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin-music/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin-music/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin-music/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin-music/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa-af/plugin-music/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin-music/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">Y</span>azı tipi</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Sistemin eş aralıklı yazı tipi</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ İçindekiler</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="İçindekiler">
+    <div class="frame">
+      <p class="caption">İçindekiler</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigator yardımı</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Dosyalar ve dizinler</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Paneller</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Dosya işlemleri</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Arşivler</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Karşılaştırma</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Dizin ağaçları</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Disk dışındaki yerler</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Root olarak çalışma</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Bağlantılar</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Yer imleri</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Dosyalara bakma ve onları değiştirme</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Görüntüleyici</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Düzenleyici</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Makrolar</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Navigator ile çalışma</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Komut satırı ve konsol</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Navigator&#x27;ı başlatma</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Pencereler</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">İletişim kutuları</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Kopyalama ve yapıştırma</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Ayarlar</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Tuşlar ve renkler</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Kullanıcı menüsü ve dosya ilişkilendirmeleri</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Eklentiler</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Araçlar</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Hesap makinesi</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Araçlar</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Oyun</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Yardım hakkında yardım</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Eklentiler</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-s3/index.html">Amazon S3</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snapshots/index.html">Anlık görüntüler</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-api/index.html">API istemcisi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-assistant/index.html">Asistan</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-documents/index.html">Belgeler</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-lsp/index.html">Dil sunucuları</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-dirsizes/index.html">Dizin boyutları</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-tags/index.html">Etiketler</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-photos/index.html">Fotoğraflar</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-git/index.html">Git</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-services/index.html">Hizmetler</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-httpindex/index.html">HTTP dizinleri</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-irc/index.html">IRC istemcisi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-binaries/index.html">İkili dosyalar</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-containers/index.html">Kapsayıcılar ve Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vaults/index.html">Kasalar</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-klondike/index.html">Klondike solitaire</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mines/index.html">Mayın Tarlası</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Müzik</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#panellerde">Panellerde</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#etiketlere-g%C3%B6re-yeniden-adland%C4%B1rma">Etiketlere göre yeniden adlandırma</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#etiketleri-d%C3%BCzenleme">Etiketleri düzenleme</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-fifteen/index.html">On beş bulmacası</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-packages/index.html">Paketler</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-pdftools/index.html">PDF araçları</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mail/index.html">Posta</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-projects/index.html">Projeler</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-reversi/index.html">Reversi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-smb/index.html">SMB (Windows paylaşımı)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-sudoku/index.html">Sudoku</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-processes/index.html">Süreç listesi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vcs/index.html">Sürüm denetimi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-share/index.html">Web paylaşımı</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-preview/index.html">Yan önizleme</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-backups/index.html">Yedekler</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snake/index.html">Yılan</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-player/index.html">Çalar</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin-encryption/index.html">Şifreleme</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="tr" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Müzik</h1>
+<article>
+<p>Müzik eklentisi şarkılarınızın etiketlerini okur -- MP3, FLAC, Ogg, Opus, M4A ve diğerleri --, bunları panellerde
+gösterir, şarkıları bunlara göre yeniden adlandırır ve bunları düzenler.</p>
+<h2 id="panellerde">Panellerde<a class="anchor" href="#panellerde" aria-hidden="true">§</a></h2>
+<p><em>Sütun ayarları</em> kutusunda (<kbd>Alt+K</kbd>) ayrıntılı görünüm için <em>Sanatçı</em>, <em>Albüm</em>, <em>Başlık</em>, <em>Parça</em> (<code>3/12</code>) ve <em>Uzunluk</em>
+(<code>3:45</code>) sütunları vardır; hepsi başta kapalıdır. <kbd>Alt+B</kbd> (sıralama düzeni) <em>albüme ve parçaya göre</em> seçeneğini içerir:
+albüm sanatçısına, albüme, diske ve parçaya göre, bir albümün çalındığı sırayla.</p>
+<p>Şarkılar yalnızca bu sütunlardan biri gösterilirken ya da panel albüme göre sıralanmışken okunur; böylece bunları
+kullanmadığınız bir dizin hiçbir şeye mal olmaz.</p>
+<h2 id="etiketlere-göre-yeniden-adlandırma">Etiketlere göre yeniden adlandırma<a class="anchor" href="#etiketlere-g%C3%B6re-yeniden-adland%C4%B1rma" aria-hidden="true">§</a></h2>
+<p>Şarkıları seçin ve <code>Araçlar &gt; Eklentiler &gt; Müzik etiketleri &gt; Etiketlere göre yeniden adlandır...</code> komutunu seçin
+(<code>Dosya &gt; Ad araçları</code> içinde de bulunur). Bu, toplu ad değiştirme kutusunu (<kbd>Alt+A</kbd>) her şarkının etiketleri ad
+maskesinin alanları olarak açar; maske <code>[F:track] - [F:title]</code> ile başlar: <code>track01.mp3</code>, <code>01 - Hells Bells.mp3</code>
+olur. Maskeyi istediğiniz gibi değiştirin:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Alan</th>
+<th>Yerine koyduğu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>[F:artist]</code>, <code>[F:albumartist]</code></td>
+<td>Sanatçı, albümün sanatçısı</td>
+</tr>
+<tr>
+<td><code>[F:album]</code>, <code>[F:title]</code>, <code>[F:genre]</code></td>
+<td>Albüm, şarkının başlığı, türü</td>
+</tr>
+<tr>
+<td><code>[F:track]</code>, <code>[F:disc]</code></td>
+<td>İki basamak genişliğinde parça numarası (<code>03</code>); disk numarası</td>
+</tr>
+<tr>
+<td><code>[F:year]</code></td>
+<td>Yıl</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Bir etiketteki <code>/</code> (<code>AC/DC</code>) <code>_</code> olur ve etiketi olmayan bir şarkı o alanı boş bırakır. Kutunun yaptığı her şey
+oradadır: her yeni adın önizlemesi, denetimler ve <kbd>Ctrl+Z</kbd>.</p>
+<h2 id="etiketleri-düzenleme">Etiketleri düzenleme<a class="anchor" href="#etiketleri-d%C3%BCzenleme" aria-hidden="true">§</a></h2>
+<p><code>Araçlar &gt; Eklentiler &gt; Müzik etiketleri &gt; Etiketleri düzenle...</code> ya da bir şarkının sağ tık menüsündeki
+<em>Müzik: etiketleri düzenle...</em> (<em>Eklentiler</em> altında) başlığı, sanatçıyı, albümü, albüm sanatçısını, yılı, parçayı,
+diski ve türü gösterir. Birkaç şarkı seçiliyken bir alan hepsinde ortak olanı gösterir ve farklı oldukları yerde
+boştur: yalnızca değiştirdiğiniz alanlar, seçili her şarkıya yazılır. Hepsinde bulunan bir alanı boşaltmak o etiketi
+kaldırır.</p>
+<p>Şarkılar ayrı bir iş parçacığında yazılır, çok sayıda şarkı için bir ilerleme kutusuyla. <code>Dosya &gt; Geri al</code>
+(<kbd>Ctrl+Z</kbd>) eski etiketleri geri koyar.</p>
+<p>Eklenti <code>mutagen</code> Python paketine ihtiyaç duyar; o olmadan komutlar soluk görünür ve bunu belirtir.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Yardım</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Kurulum</a>
+<a href="../plugin-mines/index.html" data-key="F3" rel="previous"><span class="key">3</span>Önceki</a>
+<a href="../plugin-fifteen/index.html" data-key="F4" rel="next"><span class="key">4</span>Sonraki</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/music/navigator_plugin_music/docs/tr/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Kaynak kod</a>
+</footer>
+</body>
+</html>

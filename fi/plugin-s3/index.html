@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="fi" dir="ltr" class="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amazon S3 - Navigator</title>
+<meta name="description" content="S3-laajennus avaa bucketeja paneeliin: Amazon S3:ssa tai missä tahansa palvelussa, joka puhuu sen protokollaa, kuten MinIO, Ceph, Cloudflare R2, Backblaze B2, Wasabi tai DigitalOcean Spaces. Voit...">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://navigatorfm.org/fi/plugin-s3/">
+<link rel="alternate" hreflang="en" href="https://navigatorfm.org/en/plugin-s3/">
+<link rel="alternate" hreflang="lv" href="https://navigatorfm.org/lv/plugin-s3/">
+<link rel="alternate" hreflang="ru" href="https://navigatorfm.org/ru/plugin-s3/">
+<link rel="alternate" hreflang="he" href="https://navigatorfm.org/he/plugin-s3/">
+<link rel="alternate" hreflang="ar" href="https://navigatorfm.org/ar/plugin-s3/">
+<link rel="alternate" hreflang="ja" href="https://navigatorfm.org/ja/plugin-s3/">
+<link rel="alternate" hreflang="zh" href="https://navigatorfm.org/zh/plugin-s3/">
+<link rel="alternate" hreflang="de" href="https://navigatorfm.org/de/plugin-s3/">
+<link rel="alternate" hreflang="fr" href="https://navigatorfm.org/fr/plugin-s3/">
+<link rel="alternate" hreflang="es" href="https://navigatorfm.org/es/plugin-s3/">
+<link rel="alternate" hreflang="pt" href="https://navigatorfm.org/pt/plugin-s3/">
+<link rel="alternate" hreflang="it" href="https://navigatorfm.org/it/plugin-s3/">
+<link rel="alternate" hreflang="ko" href="https://navigatorfm.org/ko/plugin-s3/">
+<link rel="alternate" hreflang="zh-TW" href="https://navigatorfm.org/zh-tw/plugin-s3/">
+<link rel="alternate" hreflang="uk" href="https://navigatorfm.org/uk/plugin-s3/">
+<link rel="alternate" hreflang="pl" href="https://navigatorfm.org/pl/plugin-s3/">
+<link rel="alternate" hreflang="tr" href="https://navigatorfm.org/tr/plugin-s3/">
+<link rel="alternate" hreflang="nl" href="https://navigatorfm.org/nl/plugin-s3/">
+<link rel="alternate" hreflang="id" href="https://navigatorfm.org/id/plugin-s3/">
+<link rel="alternate" hreflang="vi" href="https://navigatorfm.org/vi/plugin-s3/">
+<link rel="alternate" hreflang="th" href="https://navigatorfm.org/th/plugin-s3/">
+<link rel="alternate" hreflang="hi" href="https://navigatorfm.org/hi/plugin-s3/">
+<link rel="alternate" hreflang="bn" href="https://navigatorfm.org/bn/plugin-s3/">
+<link rel="alternate" hreflang="fa" href="https://navigatorfm.org/fa/plugin-s3/">
+<link rel="alternate" hreflang="ur" href="https://navigatorfm.org/ur/plugin-s3/">
+<link rel="alternate" hreflang="cs" href="https://navigatorfm.org/cs/plugin-s3/">
+<link rel="alternate" hreflang="sv" href="https://navigatorfm.org/sv/plugin-s3/">
+<link rel="alternate" hreflang="ro" href="https://navigatorfm.org/ro/plugin-s3/">
+<link rel="alternate" hreflang="hu" href="https://navigatorfm.org/hu/plugin-s3/">
+<link rel="alternate" hreflang="el" href="https://navigatorfm.org/el/plugin-s3/">
+<link rel="alternate" hreflang="da" href="https://navigatorfm.org/da/plugin-s3/">
+<link rel="alternate" hreflang="fi" href="https://navigatorfm.org/fi/plugin-s3/">
+<link rel="alternate" hreflang="nb" href="https://navigatorfm.org/nb/plugin-s3/">
+<link rel="alternate" hreflang="sk" href="https://navigatorfm.org/sk/plugin-s3/">
+<link rel="alternate" hreflang="bg" href="https://navigatorfm.org/bg/plugin-s3/">
+<link rel="alternate" hreflang="hr" href="https://navigatorfm.org/hr/plugin-s3/">
+<link rel="alternate" hreflang="sr" href="https://navigatorfm.org/sr/plugin-s3/">
+<link rel="alternate" hreflang="sl" href="https://navigatorfm.org/sl/plugin-s3/">
+<link rel="alternate" hreflang="lt" href="https://navigatorfm.org/lt/plugin-s3/">
+<link rel="alternate" hreflang="et" href="https://navigatorfm.org/et/plugin-s3/">
+<link rel="alternate" hreflang="ca" href="https://navigatorfm.org/ca/plugin-s3/">
+<link rel="alternate" hreflang="ms" href="https://navigatorfm.org/ms/plugin-s3/">
+<link rel="alternate" hreflang="fil" href="https://navigatorfm.org/fil/plugin-s3/">
+<link rel="alternate" hreflang="sw" href="https://navigatorfm.org/sw/plugin-s3/">
+<link rel="alternate" hreflang="az" href="https://navigatorfm.org/az/plugin-s3/">
+<link rel="alternate" hreflang="uz" href="https://navigatorfm.org/uz/plugin-s3/">
+<link rel="alternate" hreflang="kk" href="https://navigatorfm.org/kk/plugin-s3/">
+<link rel="alternate" hreflang="ka" href="https://navigatorfm.org/ka/plugin-s3/">
+<link rel="alternate" hreflang="hy" href="https://navigatorfm.org/hy/plugin-s3/">
+<link rel="alternate" hreflang="be" href="https://navigatorfm.org/be/plugin-s3/">
+<link rel="alternate" hreflang="gl" href="https://navigatorfm.org/gl/plugin-s3/">
+<link rel="alternate" hreflang="eu" href="https://navigatorfm.org/eu/plugin-s3/">
+<link rel="alternate" hreflang="sq" href="https://navigatorfm.org/sq/plugin-s3/">
+<link rel="alternate" hreflang="is" href="https://navigatorfm.org/is/plugin-s3/">
+<link rel="alternate" hreflang="mk" href="https://navigatorfm.org/mk/plugin-s3/">
+<link rel="alternate" hreflang="ky" href="https://navigatorfm.org/ky/plugin-s3/">
+<link rel="alternate" hreflang="tk" href="https://navigatorfm.org/tk/plugin-s3/">
+<link rel="alternate" hreflang="tg" href="https://navigatorfm.org/tg/plugin-s3/">
+<link rel="alternate" hreflang="mn" href="https://navigatorfm.org/mn/plugin-s3/">
+<link rel="alternate" hreflang="ku" href="https://navigatorfm.org/ku/plugin-s3/">
+<link rel="alternate" hreflang="ne" href="https://navigatorfm.org/ne/plugin-s3/">
+<link rel="alternate" hreflang="fa-AF" href="https://navigatorfm.org/fa-af/plugin-s3/">
+<link rel="alternate" hreflang="ltg" href="https://navigatorfm.org/ltg/plugin-s3/">
+<script>
+  // The Font menu's choice, put back before the first paint so the page never flashes in the other font.
+  try { var font = localStorage.getItem("navigator-font"); if (font === "vga" || font === "system") document.documentElement.className = font; } catch (error) {}
+</script>
+<link rel="icon" href="../../assets/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/palette.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Amazon S3</a>
+
+<header class="menubar">
+  <nav class="menus">
+    <a class="system" href="../../index.html" title="Navigator">≡</a>
+    <a href="../index.html"><span class="hot">S</span>isältö</a>
+    <a href="../../install/index.html"><span class="hot">A</span>sennus</a>
+    <a href="../themes/index.html"><span class="hot">T</span>eemat</a>
+    <a href="../../dev/guides/fi/index.html"><span class="hot">O</span>ppaat</a>
+    <a href="../../dev/reference/index.html"><span class="hot">V</span>iite</a>
+    <a href="https://github.com/yogsagot/navigator" rel="noopener">GitHub</a>
+    <details class="menu" id="language">
+      <summary><span class="hot">K</span>ieli</summary>
+      <ul class="menubox">
+<li><a href="../../en/plugin-s3/index.html" lang="en">English</a></li>
+<li><a href="../../lv/plugin-s3/index.html" lang="lv">Latviešu</a></li>
+<li><a href="../../ru/plugin-s3/index.html" lang="ru">Русский</a></li>
+<li><a href="../../he/plugin-s3/index.html" lang="he">עברית</a></li>
+<li><a href="../../ar/plugin-s3/index.html" lang="ar">العربية</a></li>
+<li><a href="../../ja/plugin-s3/index.html" lang="ja">日本語</a></li>
+<li><a href="../../zh/plugin-s3/index.html" lang="zh">中文</a></li>
+<li><a href="../../de/plugin-s3/index.html" lang="de">Deutsch</a></li>
+<li><a href="../../fr/plugin-s3/index.html" lang="fr">Français</a></li>
+<li><a href="../../es/plugin-s3/index.html" lang="es">Español</a></li>
+<li><a href="../../pt/plugin-s3/index.html" lang="pt">Português</a></li>
+<li><a href="../../it/plugin-s3/index.html" lang="it">Italiano</a></li>
+<li><a href="../../ko/plugin-s3/index.html" lang="ko">한국어</a></li>
+<li><a href="../../zh-tw/plugin-s3/index.html" lang="zh-TW">繁體中文</a></li>
+<li><a href="../../uk/plugin-s3/index.html" lang="uk">Українська</a></li>
+<li><a href="../../pl/plugin-s3/index.html" lang="pl">Polski</a></li>
+<li><a href="../../tr/plugin-s3/index.html" lang="tr">Türkçe</a></li>
+<li><a href="../../nl/plugin-s3/index.html" lang="nl">Nederlands</a></li>
+<li><a href="../../id/plugin-s3/index.html" lang="id">Bahasa Indonesia</a></li>
+<li><a href="../../vi/plugin-s3/index.html" lang="vi">Tiếng Việt</a></li>
+<li><a href="../../th/plugin-s3/index.html" lang="th">ไทย</a></li>
+<li><a href="../../hi/plugin-s3/index.html" lang="hi">हिन्दी</a></li>
+<li><a href="../../bn/plugin-s3/index.html" lang="bn">বাংলা</a></li>
+<li><a href="../../fa/plugin-s3/index.html" lang="fa">فارسی</a></li>
+<li><a href="../../ur/plugin-s3/index.html" lang="ur">اردو</a></li>
+<li><a href="../../cs/plugin-s3/index.html" lang="cs">Čeština</a></li>
+<li><a href="../../sv/plugin-s3/index.html" lang="sv">Svenska</a></li>
+<li><a href="../../ro/plugin-s3/index.html" lang="ro">Română</a></li>
+<li><a href="../../hu/plugin-s3/index.html" lang="hu">Magyar</a></li>
+<li><a href="../../el/plugin-s3/index.html" lang="el">Ελληνικά</a></li>
+<li><a href="../../da/plugin-s3/index.html" lang="da">Dansk</a></li>
+<li><a href="index.html" lang="fi" aria-current="true">Suomi</a></li>
+<li><a href="../../nb/plugin-s3/index.html" lang="nb">Norsk bokmål</a></li>
+<li><a href="../../sk/plugin-s3/index.html" lang="sk">Slovenčina</a></li>
+<li><a href="../../bg/plugin-s3/index.html" lang="bg">Български</a></li>
+<li><a href="../../hr/plugin-s3/index.html" lang="hr">Hrvatski</a></li>
+<li><a href="../../sr/plugin-s3/index.html" lang="sr">Српски</a></li>
+<li><a href="../../sl/plugin-s3/index.html" lang="sl">Slovenščina</a></li>
+<li><a href="../../lt/plugin-s3/index.html" lang="lt">Lietuvių</a></li>
+<li><a href="../../et/plugin-s3/index.html" lang="et">Eesti</a></li>
+<li><a href="../../ca/plugin-s3/index.html" lang="ca">Català</a></li>
+<li><a href="../../ms/plugin-s3/index.html" lang="ms">Bahasa Melayu</a></li>
+<li><a href="../../fil/plugin-s3/index.html" lang="fil">Filipino</a></li>
+<li><a href="../../sw/plugin-s3/index.html" lang="sw">Kiswahili</a></li>
+<li><a href="../../az/plugin-s3/index.html" lang="az">Azərbaycanca</a></li>
+<li><a href="../../uz/plugin-s3/index.html" lang="uz">Oʻzbekcha</a></li>
+<li><a href="../../kk/plugin-s3/index.html" lang="kk">Қазақ тілі</a></li>
+<li><a href="../../ka/plugin-s3/index.html" lang="ka">ქართული</a></li>
+<li><a href="../../hy/plugin-s3/index.html" lang="hy">Հայերեն</a></li>
+<li><a href="../../be/plugin-s3/index.html" lang="be">Беларуская</a></li>
+<li><a href="../../gl/plugin-s3/index.html" lang="gl">Galego</a></li>
+<li><a href="../../eu/plugin-s3/index.html" lang="eu">Euskara</a></li>
+<li><a href="../../sq/plugin-s3/index.html" lang="sq">Shqip</a></li>
+<li><a href="../../is/plugin-s3/index.html" lang="is">Íslenska</a></li>
+<li><a href="../../mk/plugin-s3/index.html" lang="mk">Македонски</a></li>
+<li><a href="../../ky/plugin-s3/index.html" lang="ky">Кыргызча</a></li>
+<li><a href="../../tk/plugin-s3/index.html" lang="tk">Türkmençe</a></li>
+<li><a href="../../tg/plugin-s3/index.html" lang="tg">Тоҷикӣ</a></li>
+<li><a href="../../mn/plugin-s3/index.html" lang="mn">Монгол</a></li>
+<li><a href="../../ku/plugin-s3/index.html" lang="ku">Kurdî</a></li>
+<li><a href="../../ne/plugin-s3/index.html" lang="ne">नेपाली</a></li>
+<li><a href="../../fa-af/plugin-s3/index.html" lang="fa-AF">دری</a></li>
+<li><a href="../../ltg/plugin-s3/index.html" lang="ltg">Latgaļu</a></li>
+      </ul>
+    </details>
+    <details class="menu" id="font" hidden>
+      <summary><span class="hot">K</span>irjasin</summary>
+      <ul class="menubox" role="menu">
+        <li><button type="button" role="menuitemradio" data-font="system"><span class="mark">( )</span> Järjestelmän tasalevyinen kirjasin</button></li>
+        <li><button type="button" role="menuitemradio" data-font="vga"><span class="mark">( )</span> VGA 8x16</button></li>
+      </ul>
+    </details>
+  </nav>
+  <label class="tree-toggle" for="tree-toggle">≡ Sisältö</label>
+</header>
+
+<input type="checkbox" id="tree-toggle" class="tree-toggle-state" hidden>
+<div class="desktop">
+  <nav class="window panel" aria-label="Sisältö">
+    <div class="frame">
+      <p class="caption">Sisältö</p>
+      <div class="scroll">
+      <ul class="tree" dir="ltr">
+<li class="root"><span class="lines" aria-hidden="true"></span><a class="label" href="../index.html">Navigatorin ohje</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-0"><span class="mark">[-]</span> Tiedostot ja hakemistot</button></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../panels.html">Paneelit</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../file-operations.html">Tiedostotoiminnot</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../archives.html">Arkistot</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../compare.html">Vertailu</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../trees.html">Hakemistopuut</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../drives.html">Muut paikat kuin levy</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../as-root.html">Työskentely rootina</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../connections.html">Yhteydet</a></li>
+<li class="page" data-in="contents-0"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../bookmarks.html">Kirjanmerkit</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-1"><span class="mark">[-]</span> Tiedostojen katselu ja muokkaus</button></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../viewer.html">Katselin</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../editor.html">Muokkain</a></li>
+<li class="page" data-in="contents-1"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../macros.html">Makrot</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-2"><span class="mark">[-]</span> Navigatorin käyttö</button></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../console.html">Komentorivi ja konsoli</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../command-line.html">Navigatorin käynnistys</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../windows.html">Ikkunat</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../dialogs.html">Valintaikkunat</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../clipboard.html">Kopioi ja liitä</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../settings.html">Asetukset</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../customizing.html">Näppäimet ja värit</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../user-menu.html">Käyttäjävalikko ja tiedostoliitokset</a></li>
+<li class="page" data-in="contents-2"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../plugins.html">Laajennukset</a></li>
+<li class="group"><span class="lines" aria-hidden="true">├─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-3"><span class="mark">[-]</span> Työkalut</button></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../calculator.html">Laskin</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../utilities.html">Työkalut</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ ├─</span><a class="label" href="../game.html">Peli</a></li>
+<li class="page" data-in="contents-3"><span class="lines" aria-hidden="true">│ └─</span><a class="label" href="../help.html">Ohje ohjeesta</a></li>
+<li class="group"><span class="lines" aria-hidden="true">└─</span><button type="button" class="label toggle" aria-expanded="true" data-group="contents-4"><span class="mark">[-]</span> Laajennukset</button></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-fifteen/index.html">15-peli</a></li>
+<li class="page selected" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="index.html" aria-current="page">Amazon S3</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#bucketin-avaaminen">Bucketin avaaminen</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ ├─</span><a class="label" href="#mit%C3%A4-n%C3%A4ytet%C3%A4%C3%A4n">Mitä näytetään</a></li>
+<li class="section" data-in="contents-4"><span class="lines" aria-hidden="true">  │ └─</span><a class="label" href="#kun-se-ep%C3%A4onnistuu">Kun se epäonnistuu</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-api/index.html">API-asiakas</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-documents/index.html">Asiakirjat</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-assistant/index.html">Avustaja</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-binaries/index.html">Binäärit</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-cron/index.html">Cron</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-ftp/index.html">FTP</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-git/index.html">Git</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-dirsizes/index.html">Hakemistojen koot</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-vaults/index.html">Holvit</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-httpindex/index.html">HTTP-hakemistot</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-irc/index.html">IRC-asiakas</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-preview/index.html">Jaettu esikatselu</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-lsp/index.html">Kielipalvelimet</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-klondike/index.html">Klondike-pasianssi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-k8s/index.html">Kubernetes</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snake/index.html">Mato</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mines/index.html">Miinat</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-music/index.html">Musiikki</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-packages/index.html">Paketit</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-services/index.html">Palvelut</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-pdftools/index.html">PDF-työkalut</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-projects/index.html">Projektit</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-processes/index.html">Prosessiluettelo</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-rclone/index.html">rclone</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-reversi/index.html">Reversi</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-encryption/index.html">Salaus</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-smb/index.html">SMB (Windows-jako)</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-player/index.html">Soitin</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-sudoku/index.html">Sudoku</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-mail/index.html">Sähköposti</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-containers/index.html">Säiliöt ja Android</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-snapshots/index.html">Tilannevedokset</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-tags/index.html">Tunnisteet</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-photos/index.html">Valokuvat</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-backups/index.html">Varmuuskopiot</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  ├─</span><a class="label" href="../plugin-share/index.html">Verkkojako</a></li>
+<li class="page" data-in="contents-4"><span class="lines" aria-hidden="true">  └─</span><a class="label" href="../plugin-vcs/index.html">Versionhallinta</a></li>
+      </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="window help" id="page" lang="fi" dir="ltr">
+    <div class="frame">
+      <h1 class="caption">Amazon S3</h1>
+<article>
+<p>S3-laajennus avaa bucketeja paneeliin: Amazon S3:ssa tai missä tahansa palvelussa, joka puhuu sen protokollaa, kuten MinIO, Ceph, Cloudflare R2, Backblaze B2, Wasabi tai DigitalOcean Spaces. Voit selata niitä, katsella ja muokata tiedostoja sekä kopioida tiedostoja sinne ja sieltä <kbd>F5</kbd>:llä. Se tarvitsee Python-paketin <code>boto3</code>, joka tulee laajennuksen asennuksen mukana.</p>
+<h2 id="bucketin-avaaminen">Bucketin avaaminen<a class="anchor" href="#bucketin-avaaminen" aria-hidden="true">§</a></h2>
+<p><code>Työkalut &gt; Yhteys &gt; S3 (Amazon S3)...</code> (tai <em>S3</em> <kbd>Alt+F1</kbd>/<kbd>Alt+F2</kbd>-luettelon osassa <em>Yhteys</em>) avaa yhteyshallinnan kuten muillakin protokollilla (ohjeen sivu <em>Yhteydet</em>), näillä riveillä:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Rivi</th>
+<th>Mikä se on</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Päätepiste</em></td>
+<td>Palvelun osoite. Uusi yhteys alkaa Amazonin osoitteella <code>s3.amazonaws.com</code>; myös alueellinen, kuten <code>s3.eu-west-1.amazonaws.com</code>, toimii. Mikä tahansa muu osoite, kuten <code>minio.lan:9000</code>, on oma palvelunsa</td>
+</tr>
+<tr>
+<td><em>Käyttöavain</em></td>
+<td>Kuka olet. Tyhjänä käytetään jo määritettyjä AWS-tunnistetietoja (ympäristö, <code>~/.aws</code>, instanssin rooli); <code>~/.aws</code>-profiilin nimi käyttää sitä profiilia; mikä tahansa muu on käyttöavaimen tunnus, ja sen salaista avainta kysytään salasanana</td>
+</tr>
+<tr>
+<td><em>Bucket/hak.</em></td>
+<td>Bucket ja hakemisto sen sisällä, josta paneeli alkaa. Tyhjänä luetellaan bucketit</td>
+</tr>
+<tr>
+<td><em>Salaa TLS:llä (HTTPS)</em></td>
+<td>Valittuna palveluun yhdistetään HTTPS:n yli (<code>s3://</code>); valitsematta tavallisen HTTP:n yli (<code>s3+http://</code>), kuten viereisen koneen MinIOon usein</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Salaisen avaimen voi kysyttäessä säilyttää työpöydän avainnipussa; mihinkään muualle sitä ei koskaan kirjoiteta.</p>
+<p>Komentoriviltä: <code>nav s3://s3.amazonaws.com/bucket/dir</code> tai <code>nav s3+http://KEY@minio.lan:9000/bucket</code>.</p>
+<h2 id="mitä-näytetään">Mitä näytetään<a class="anchor" href="#mit%C3%A4-n%C3%A4ytet%C3%A4%C3%A4n" aria-hidden="true">§</a></h2>
+<p>Juuri luettelee tilin bucketit. Avain, joka ei saa luetella niitä, voi silti avata bucketin nimellä. Bucketin sisällä hakemistot ovat objektien etuliitteitä <code>/</code>-merkkiin asti.</p>
+<ul>
+<li>Sinne kopioitava tiedosto lähetetään kokonaisena: suuri tiedosto lähtee osina sitä mukaa kuin sitä luetaan.</li>
+<li>Tiedoston uudelleennimeäminen kopioi sen palvelimella ja poistaa alkuperäisen. Hakemisto kopioidaan ja sitten poistetaan.</li>
+<li>Objekteilla ei ole asetettavia oikeuksia, omistajia tai linkkejä, ja niiden aika on se, jolloin ne lähetettiin palvelimelle.</li>
+</ul>
+<h2 id="kun-se-epäonnistuu">Kun se epäonnistuu<a class="anchor" href="#kun-se-ep%C3%A4onnistuu" aria-hidden="true">§</a></h2>
+<p>Päätepiste, johon ei saada yhteyttä, sulkee yhteyden, ja paneeli palaa levylle. Väärää salaista avainta kysytään uudelleen. Jos tunnistetietoja ei ole lainkaan, Navigator kehottaa antamaan käyttöavaimen tai määrittämään sellaisen hakemistoon <code>~/.aws</code>.</p>
+
+</article>
+      <footer class="credits" lang="en" dir="ltr">
+        Navigator · MIT licence · <a href="https://github.com/yogsagot/navigator" rel="noopener">github.com/yogsagot/navigator</a> ·
+        VGA font: PxPlus IBM VGA 8x16 by VileR, <a href="https://int10h.org/oldschool-pc-fonts/" rel="noopener">int10h.org</a>,
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener">CC BY-SA 4.0</a>
+      </footer>
+    </div>
+  </main>
+</div>
+
+<footer class="keybar">
+<a href="../index.html" data-key="F1"><span class="key">1</span>Ohje</a>
+<a href="../../install/index.html" data-key="F2"><span class="key">2</span>Asennus</a>
+<a href="../plugin-fifteen/index.html" data-key="F3" rel="previous"><span class="key">3</span>Edellinen</a>
+<a href="../plugin-api/index.html" data-key="F4" rel="next"><span class="key">4</span>Seuraava</a>
+<a href="https://github.com/yogsagot/navigator/blob/master/plugins/s3/navigator_plugin_s3/docs/fi/README.md" data-key="F8" rel="noopener"><span class="key">8</span>Lähdekoodi</a>
+</footer>
+</body>
+</html>
